@@ -12,6 +12,32 @@
 (() => {
   'use strict';
 
+  // ---------- Ad click ids ----------
+  // Same scheme as the ad landing pages (ot_ cookie, 90 days, version 2), so a
+  // visitor who arrives from an ad and fills in a form on any other page still
+  // carries the Google click id and campaign fields into the Jotform hidden
+  // fields. Nothing personal is stored.
+  const CLICK_KEYS = ['gclid','gbraid','wbraid','campaignid','adgroupid','creative','keyword','matchtype','device','network','utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
+  const clickParams = (() => {
+    const out = {};
+    try {
+      const url = new URL(location.href);
+      const store = (k, v) => { try { sessionStorage.setItem('ot_' + k, v); } catch (e) {} try { document.cookie = 'ot_' + k + '=' + encodeURIComponent(v) + ';max-age=7776000;path=/;SameSite=Lax;Secure'; } catch (e) {} };
+      const read = (k) => { try { const s = sessionStorage.getItem('ot_' + k); if (s) return s; } catch (e) {} const m = document.cookie.match(new RegExp('(?:^|; )ot_' + k + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : ''; };
+      const purge = () => CLICK_KEYS.forEach((k) => { try { sessionStorage.removeItem('ot_' + k); } catch (e) {} try { document.cookie = 'ot_' + k + '=;max-age=0;path=/;SameSite=Lax;Secure'; } catch (e) {} });
+      if (read('v') !== '2') { purge(); store('v', '2'); }
+      const present = CLICK_KEYS.filter((k) => url.searchParams.get(k));
+      if (present.length) { purge(); present.forEach((k) => store(k, url.searchParams.get(k))); }
+      CLICK_KEYS.forEach((k) => { const v = read(k); if (v) out[k] = v; });
+    } catch (e) {}
+    return out;
+  })();
+  const jotformSrc = (id) => {
+    const qs = new URLSearchParams(clickParams);
+    qs.set('parentURL', location.href);
+    return 'https://form.jotform.com/' + id + '?' + qs.toString();
+  };
+
   // ---------- Scroll reveal ----------
   // We don't hide .reveal in CSS — above-the-fold content paints
   // immediately. Here we stamp `.r-hide` only on elements that are
@@ -294,7 +320,7 @@
       );
       iframe.addEventListener('load', () => settle(id));
       pending[id] = { host, ph, timer: setTimeout(() => showFallback(id), FALLBACK_MS) };
-      iframe.src = 'https://form.jotform.com/' + id;
+      iframe.src = jotformSrc(id);
       host.insertBefore(iframe, ph);
 
       await loadHandler();
