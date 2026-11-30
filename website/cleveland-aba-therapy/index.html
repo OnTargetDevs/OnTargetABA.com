@@ -595,6 +595,23 @@ details[open] .pm::after{transform:rotate(0)}
 </div>
 
 <script>
+// Brand-ad visitors (utm_campaign=cleveland_brand) see the brand campaign's own tracking line, 440-374-7700, for the whole visit; everyone else keeps 216-910-4201.
+(function(){
+  var brand=/(?:^|[?&])utm_campaign=cleveland_brand(?:&|$)/.test(location.search);
+  try{if(brand){sessionStorage.setItem('ota_cle_line','brand');}else if(sessionStorage.getItem('ota_cle_line')==='brand'){brand=true;}}catch(e){}
+  if(!brand)return;
+  var links=document.querySelectorAll('a[href="tel:+12169104201"]');
+  for(var i=0;i<links.length;i++){
+    var a=links[i];
+    a.setAttribute('href','tel:+14403747700');
+    if(a.hasAttribute('aria-label'))a.setAttribute('aria-label',a.getAttribute('aria-label').replace('216-910-4201','440-374-7700'));
+    var w=document.createTreeWalker(a,NodeFilter.SHOW_TEXT,null),n;
+    while((n=w.nextNode())){if(n.nodeValue.indexOf('216-910-4201')>-1)n.nodeValue=n.nodeValue.replace('216-910-4201','440-374-7700');}
+  }
+})();
+</script>
+
+<script>
 (function(){
   var form=document.getElementById('get-started');
   // Every CTA lands on the form card.
