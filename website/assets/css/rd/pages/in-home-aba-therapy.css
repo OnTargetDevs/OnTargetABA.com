@@ -5,24 +5,36 @@
 .rd-inhome-chiprow .rd-chip { text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; padding: 0 1rem; }
 .rd-hero__art .rd-inhome-heroring { max-width: 300px; margin-inline: auto; }
 
-/* Session cards: three across from tablet up, no orphan card */
+/* Italic coral accent words in headings (old beta voice) */
+.rd-inhome-accent { font-style: italic; color: var(--c-coral); }
+
 @media (min-width: 768px) {
   .rd-hero__art .rd-inhome-heroring { max-width: 460px; }
-  .rd-inhome-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .rd-inhome-split--mediafirst .rd-split__media { order: -1; }
 }
 
-/* Parents: phone reads text, photo, quote; desktop puts the quote under the text */
-@media (min-width: 768px) {
-  .rd-inhome-parents { grid-template-areas: "text media" "quote media"; align-items: start; row-gap: 0; }
-  .rd-inhome-parents > .rd-inhome-parents__text { grid-area: text; }
-  .rd-inhome-parents > .rd-split__media { grid-area: media; align-self: center; }
-  .rd-inhome-parents > .rd-inhome-quote { grid-area: quote; }
-}
+/* Why at home: four items, two by two, no orphan */
+@media (min-width: 1024px) { .rd-inhome-why { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-.rd-inhome-quote { margin-top: 28px; border-left: 4px solid var(--c-coral); padding-left: 16px; }
-.rd-inhome-quote blockquote { font-family: 'Fraunces', Georgia, serif; font-size: 1.35rem; line-height: 1.35; color: var(--c-ink); }
-.rd-inhome-quote figcaption { margin-top: 8px; font-size: .9rem; color: var(--c-mute); }
-@media (min-width: 768px) { .rd-inhome-quote blockquote { font-size: 1.6rem; } }
+/* Session: old beta cards, stacked on phones, three across from tablet up */
+.rd-inhome-session { position: relative; overflow: hidden; border-block: 1px solid var(--c-line); }
+.rd-inhome-cards { display: grid; gap: 16px; }
+.rd-inhome-card { background: var(--c-cream); border-radius: 24px; padding: 24px; box-shadow: 0 0 0 1px var(--c-line); }
+.rd-inhome-card .rd-h3 { margin-top: 18px; }
+.rd-inhome-card p { margin-top: 8px; color: var(--c-ink-soft); line-height: 1.55; }
+.rd-inhome-card__icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 16px; color: #fff; }
+.rd-inhome-card__icon--coral { background: var(--c-coral-bright); }
+.rd-inhome-card__icon--teal { background: var(--c-teal); }
+.rd-inhome-card__icon--sun { background: var(--c-sun); color: var(--c-ink); }
+@media (min-width: 768px) { .rd-inhome-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
 
-.rd-city .rd-center__addr { color: var(--c-ink-soft); }
+/* Parent review: large centered quote, as on the old beta */
+.rd-inhome-review { border-block: 1px solid var(--c-line); }
+.rd-inhome-review__inner { max-width: 56rem; text-align: center; }
+.rd-inhome-review__mark { display: block; margin-inline: auto; }
+.rd-inhome-review__quote { margin-top: 20px; font-size: 1.75rem; font-weight: 600; line-height: 1.3; color: var(--c-ink); text-wrap: balance; }
+.rd-inhome-review__by { margin-top: 28px; display: inline-flex; align-items: center; gap: 12px; text-align: left; }
+.rd-inhome-review__avatar { width: 48px; height: 48px; flex-shrink: 0; display: grid; place-items: center; border-radius: 50%; background: var(--c-sun-soft); color: var(--c-ink); font-weight: 700; }
+.rd-inhome-review__name { display: block; font-weight: 600; color: var(--c-ink); }
+.rd-inhome-review__label { display: block; font-size: .9rem; color: var(--c-mute); }
+@media (min-width: 768px) { .rd-inhome-review__quote { font-size: 2.25rem; } }
