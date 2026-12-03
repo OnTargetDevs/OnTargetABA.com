@@ -45,7 +45,6 @@ We work with most major providers, including:
 * Humana
 * Buckeye Health Plan
 * ambetter
-* Cigna
 * Molina
 * Medical Mutual
 
