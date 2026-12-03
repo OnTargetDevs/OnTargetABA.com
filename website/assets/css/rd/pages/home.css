@@ -258,3 +258,22 @@
   .rd-home-wait__photo::before { animation: none; }
   .rd-ring .rd-ring__r, .rd-home-win.reveal, .rd-home-loc.reveal, .rd-home-loc__call svg, [data-mobile-cta] { transition: none; }
 }
+
+/* Where does ABA therapy happen: the live site's photo cards (Nate 12/03) */
+.rd-sets { display: grid; gap: 18px; }
+.rd-set { display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; text-decoration: none; color: var(--c-ink); box-shadow: 0 10px 28px -14px rgba(8,66,76,.35); transition: transform .25s ease, box-shadow .25s ease; }
+.rd-set:hover, .rd-set:focus-visible { transform: translateY(-4px); box-shadow: 0 18px 36px -16px rgba(8,66,76,.45); }
+.rd-set__img { display: block; width: 100%; height: auto; aspect-ratio: 442 / 216; object-fit: cover; }
+.rd-set__body { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 26px; border-bottom: 14px solid; }
+.rd-set__tag { font-size: .85rem; font-weight: 600; }
+.rd-set__title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.45rem; line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
+.rd-set__body p { margin: 0; font-size: .98rem; line-height: 1.55; }
+.rd-set__more { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1.5px solid currentColor; border-radius: 999px; font-weight: 600; font-size: .9rem; }
+.rd-set--center .rd-set__body { background: #F7F1DC; border-color: #F1C40F; }
+.rd-set--home .rd-set__body { background: #F4C1BF; border-color: #EF5350; }
+.rd-set--school .rd-set__body { background: #A9D3CB; border-color: #08424C; }
+.rd-set--ei .rd-set__body { background: #08424C; border-color: #F1C40F; color: #FDFBF3; }
+.rd-set--ei .rd-set__tag { color: #F1C40F; }
+@media (min-width: 640px) { .rd-sets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; } }
+@media (min-width: 1200px) { .rd-sets { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .rd-set { transition: none; } .rd-set:hover { transform: none; } }
