@@ -24,7 +24,7 @@
       var p = new URLSearchParams(location.search);
       slug = (p.get('slug') || '').trim();
     }
-    slug = slug.replace(/[^a-z0-9-]/gi, '');
+    slug = slug.replace(/[^a-z0-9-]/gi, '').replace(/^-+/, '');
     if (slug) {
       var url = origin + '/blog/posts/' + slug;
       var el = document.getElementById('seo-canonical');
@@ -341,7 +341,7 @@
     const params = new URLSearchParams(location.search);
     slug = (params.get('slug') || '').trim();
   }
-  slug = slug.replace(/[^a-z0-9-]/gi, '');
+  slug = slug.replace(/[^a-z0-9-]/gi, '').replace(/^-+/, '');
 
   const els = {
     loading: document.getElementById('loading'),
