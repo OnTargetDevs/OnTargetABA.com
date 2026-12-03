@@ -876,3 +876,8 @@ body {
 .deco-teal .text-white\/60 { color: var(--c-ink) !important; }
 .bg-coral .font-semibold.text-sun:not(.rounded-full),
 .from-teal .font-semibold.text-sun:not(.rounded-full) { color: #FFF6D6; }
+
+/* Plan-tile grids with five tiles: the last one fills its row instead of sitting alone */
+.payer-last { grid-column: 1 / -1; }
+@media (min-width: 640px) { .payer-last:not(.payer-last--md) { grid-column: auto; } }
+@media (min-width: 1024px) { .payer-last { grid-column: auto; } }
