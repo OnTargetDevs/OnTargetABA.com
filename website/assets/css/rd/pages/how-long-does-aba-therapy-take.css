@@ -32,6 +32,35 @@
 .rd-howlong-wins svg { flex-shrink: 0; margin-top: 3px; color: var(--c-sun); }
 @media (min-width: 768px) { .rd-howlong-wins { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; } }
 
-/* Single review card */
-.rd-howlong-quote { max-width: 640px; margin: 24px 0 0; }
-.rd-howlong-quote .review-card { height: auto; }
+/* Phones: the section heading comes before its photo */
+@media (max-width: 767.98px) {
+  .rd-split > .rd-split__media { order: 2; }
+  .rd-page .rd-steps { margin-top: 28px; }
+  .rd-howlong-stack { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Midpage invitation: warm glows, yellow italic words */
+.rd-howlong-call { position: relative; overflow: hidden; }
+.rd-howlong-call .rd-wrap { position: relative; z-index: 1; }
+.rd-howlong-call__in { max-width: 46rem; margin-inline: auto; text-align: center; }
+.rd-howlong-call__in .rd-lede { margin-inline: auto; }
+.rd-howlong-call__in .rd-actions { justify-content: center; }
+.rd-howlong-call em { font-style: italic; color: var(--c-sun); }
+.rd-howlong-call__glow { width: 320px; height: 320px; left: -120px; bottom: -140px; opacity: .35; }
+.rd-howlong-call__glow--sun { left: auto; bottom: auto; right: -140px; top: -160px; opacity: .25; }
+
+/* Single review card: large and centered */
+.rd-howlong-say { text-align: center; }
+.rd-howlong-say .rd-lede { margin-inline: auto; }
+.rd-howlong-quote { max-width: 900px; margin: 24px auto 0; }
+.rd-howlong-quote .review-card { height: auto; padding: 24px 22px; border-radius: 24px; }
+.rd-howlong-quote .review-quote { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: 1.3rem; line-height: 1.4; color: var(--c-ink); text-wrap: pretty; }
+.rd-howlong-quote .review-quote em { font-style: italic; color: var(--c-coral); }
+@media (min-width: 768px) {
+  .rd-howlong-quote .review-card { padding: 44px 52px 36px; gap: 18px; }
+  .rd-howlong-quote .review-quote { font-size: 1.9rem; line-height: 1.35; }
+  .rd-howlong-quote .review-meta { padding-top: 20px; }
+}
+
+/* Closing line: no single word left on its own row */
+.rd-warmclose__body, .rd-warmclose .rd-small { text-wrap: balance; }

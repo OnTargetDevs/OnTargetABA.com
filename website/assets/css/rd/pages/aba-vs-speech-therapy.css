@@ -41,8 +41,8 @@
   .rd-avs-compare th, .rd-avs-compare td { padding: 18px 22px; vertical-align: top; }
   .rd-avs-compare tr + tr th, .rd-avs-compare tr + tr td, .rd-avs-compare tbody tr:first-child > * { border-top: 1px solid var(--c-line); }
   .rd-avs-compare thead th { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.3rem; color: var(--c-ink); }
-  .rd-avs-compare tbody th { width: 18%; font-size: 14px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--c-coral); }
-  .rd-avs-compare td { font-size: 16px; line-height: 1.55; color: var(--c-ink-soft); }
+  .rd-avs-compare tbody th { width: 18%; font-size: 1.1rem; line-height: 1.4; font-weight: 700; color: var(--c-coral); }
+  .rd-avs-compare td { font-size: 1.0625rem; line-height: 1.5; color: var(--c-ink); }
   .rd-avs-compare .rd-avs-col-aba { background: rgba(245,80,80,.06); }
 }
 
@@ -57,13 +57,30 @@
 .rd-avs-week li b { color: var(--c-ink); font-weight: 700; }
 .rd-avs-week .rd-small { margin-top: 12px; }
 @media (min-width: 768px) {
-  .rd-avs-week { padding: 28px; }
-  .rd-avs-split .rd-split__media { order: -1; }
+  .rd-avs-week { padding: 28px; margin-top: 0; }
+  .rd-avs-split { gap: clamp(32px, 4vw, 64px); }
+}
+
+/* Same-time section: text on the left, then the sample week, button and a small photo on the right */
+.rd-avs-side { display: grid; justify-items: stretch; }
+.rd-avs-side .rd-split__media { justify-self: center; width: min(60vw, 220px); margin-top: 28px; }
+@media (max-width: 767.98px) {
+  .rd-avs-split { gap: 0; }
+  .rd-avs-stack { grid-template-columns: minmax(0, 1fr); }
+  .rd-page .rd-steps { margin-top: 28px; }
 }
 
 /* "One is enough" cards on the dark band */
 .rd-svc--ink ul { font-size: 15px; }
 .rd-band .rd-avs-duo .rd-svc--ink { background: rgba(251,250,234,.06); border-color: rgba(251,250,234,.14); }
 
-/* "Both" patterns: swipe rail on phones, 2 columns on tablets, 3x2 from 1024px */
+/* "Both" patterns: one compact list on phones, 2 columns on tablets, 3x2 from 1024px */
+@media (max-width: 767.98px) {
+  .rd-page .rd-avs-rail { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); overflow: visible; margin-inline: 0; padding: 0; gap: 0; background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; }
+  .rd-avs-rail .rd-svc { height: auto; gap: 2px; padding: 14px 18px; background: none; border: 0; border-radius: 0; }
+  .rd-avs-rail .rd-svc + .rd-svc { border-top: 1px solid var(--c-line); }
+}
 @media (min-width: 1024px) { .rd-avs-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Closing line: no single word left on its own row */
+.rd-warmclose__body, .rd-warmclose .rd-small { text-wrap: balance; }
