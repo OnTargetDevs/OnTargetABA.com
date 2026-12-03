@@ -730,7 +730,7 @@
     els.featuredImg.alt = post.title;
     els.featuredTitle.textContent = post.title;
     els.featuredExcerpt.textContent = post.excerpt || '';
-    els.featuredDate.textContent = formatDate(post.date) + (post.read_time ? ' · ' + post.read_time : '');
+    els.featuredDate.textContent = formatDate(post.date) + (post.read_time ? ' \u00b7 ' + post.read_time : '');
     els.featuredCat.textContent = post.category || 'Latest';
     els.featuredWrap.classList.remove('hidden');
   }
