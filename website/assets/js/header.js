@@ -74,8 +74,9 @@
   function getActiveSection(headerData) {
     const slug = pageSlug();
     const map = (headerData && headerData.activeSectionMap) || {};
+    if (map[slug]) return map[slug];
     if (slug.indexOf('/blog/') === 0) return 'Blog';
-    return map[slug] || '';
+    return '';
   }
 
   function renderCrumbs(headerData) {

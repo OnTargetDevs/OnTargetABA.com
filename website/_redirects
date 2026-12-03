@@ -113,6 +113,83 @@
 /blog/posts/autism-screening-why-early-autism-screening-matters-for-your-child   /blog/posts/early-autism-screening   301
 /blog/posts/autism-screening-why-early-autism-screening-matters-for-your-child/   /blog/posts/early-autism-screening   301
 # =============================================================
+# Live WordPress URLs with no same-path page on the new site (12/03 audit
+# of the live sitemap + old llms.txt). Must precede /blog/:slug below.
+# =============================================================
+/sitemap_index.xml   /sitemap.xml   301
+/aba-therapy-insurance-coverage/   /insurance   301
+/aba-therapy-insurance-coverage   /insurance   301
+/aba-therapy-insurance/   /insurance   301
+/aba-therapy-insurance   /insurance   301
+/aba-therapy-insurance/what-is-aba-therapy/   /blog/posts/what-is-aba-therapy   301
+/aba-therapy-insurance/what-is-aba-therapy   /blog/posts/what-is-aba-therapy   301
+/aba-therapy-insurance/aba-therapy-vs-play-therapy/   /blog/posts/aba-therapy-vs-play-therapy   301
+/aba-therapy-insurance/aba-therapy-vs-play-therapy   /blog/posts/aba-therapy-vs-play-therapy   301
+/autism-diagnosis/   /autism-testing   301
+/autism-diagnosis   /autism-testing   301
+/autism-diagnosis-no-waitlist/   /autism-testing   301
+/autism-diagnosis-no-waitlist   /autism-testing   301
+/autism-diagnosis/occupational-therapy-vs-aba/   /aba-vs-occupational-therapy   301
+/autism-diagnosis/occupational-therapy-vs-aba   /aba-vs-occupational-therapy   301
+/about/aba-therapy-vs-cbt-key-differences-explained/   /blog/posts/aba-therapy-vs-cbt   301
+/about/aba-therapy-vs-cbt-key-differences-explained   /blog/posts/aba-therapy-vs-cbt   301
+/early-intervention/   /early-intervention-autism-program   301
+/early-intervention   /early-intervention-autism-program   301
+/locations/aba-therapy-cleveland-oh/   /cleveland   301
+/locations/aba-therapy-cleveland-oh   /cleveland   301
+/locations/aba-therapy-columbus-oh/   /columbus   301
+/locations/aba-therapy-columbus-oh   /columbus   301
+/locations/aba-therapy-utah/   /salt-lake-city   301
+/locations/aba-therapy-utah   /salt-lake-city   301
+/locations/aba-therapy-in-ohio/cleveland/   /cleveland   301
+/locations/aba-therapy-in-ohio/cleveland   /cleveland   301
+/locations/aba-therapy-in-ohio/columbus/   /columbus   301
+/locations/aba-therapy-in-ohio/columbus   /columbus   301
+/locations/aba-therapy-in-ohio/gahanna/   /gahanna-ohio   301
+/locations/aba-therapy-in-ohio/gahanna   /gahanna-ohio   301
+/locations/aba-therapy-in-ohio/new-albany/   /gahanna-ohio   301
+/locations/aba-therapy-in-ohio/new-albany   /gahanna-ohio   301
+/locations/aba-therapy-in-ohio/westerville/   /gahanna-ohio   301
+/locations/aba-therapy-in-ohio/westerville   /gahanna-ohio   301
+/locations/aba-therapy-in-ohio/bexley/   /reynoldsburg-ohio   301
+/locations/aba-therapy-in-ohio/bexley   /reynoldsburg-ohio   301
+/locations/aba-therapy-in-ohio/whitehall/   /reynoldsburg-ohio   301
+/locations/aba-therapy-in-ohio/whitehall   /reynoldsburg-ohio   301
+/locations/aba-therapy-in-ohio/dublin/   /columbus   301
+/locations/aba-therapy-in-ohio/dublin   /columbus   301
+/locations/aba-therapy-in-ohio/hilliard/   /columbus   301
+/locations/aba-therapy-in-ohio/hilliard   /columbus   301
+/locations/aba-therapy-in-ohio/upper-arlington/   /columbus   301
+/locations/aba-therapy-in-ohio/upper-arlington   /columbus   301
+/locations/aba-therapy-in-ohio/worthington/   /columbus   301
+/locations/aba-therapy-in-ohio/worthington   /columbus   301
+/locations/aba-therapy-in-ohio/powell/   /columbus   301
+/locations/aba-therapy-in-ohio/powell   /columbus   301
+/locations/aba-therapy-in-ohio/delaware/   /columbus   301
+/locations/aba-therapy-in-ohio/delaware   /columbus   301
+/locations/aba-therapy-in-ohio/sunbury/   /columbus   301
+/locations/aba-therapy-in-ohio/sunbury   /columbus   301
+/locations/aba-therapy-in-ohio/lewis-center/   /columbus   301
+/locations/aba-therapy-in-ohio/lewis-center   /columbus   301
+# Emoji posts as WordPress links them (percent-encoded, either case).
+/blog/%f0%9f%8c%bf-finding-calm-how-downtime-supports-progress-in-aba-therapy/   /blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy   301
+/blog/%f0%9f%8c%bf-finding-calm-how-downtime-supports-progress-in-aba-therapy   /blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy   301
+/blog/posts/%f0%9f%8c%bf-finding-calm-how-downtime-supports-progress-in-aba-therapy/   /blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy   301
+/blog/posts/%f0%9f%8c%bf-finding-calm-how-downtime-supports-progress-in-aba-therapy   /blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy   301
+/blog/%F0%9F%8C%BF-finding-calm-how-downtime-supports-progress-in-aba-therapy/   /blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy   301
+/blog/%F0%9F%8C%BF-finding-calm-how-downtime-supports-progress-in-aba-therapy   /blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy   301
+/blog/posts/%F0%9F%8C%BF-finding-calm-how-downtime-supports-progress-in-aba-therapy/   /blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy   301
+/blog/posts/%F0%9F%8C%BF-finding-calm-how-downtime-supports-progress-in-aba-therapy   /blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy   301
+/blog/%f0%9f%8e%83-smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025/   /blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   301
+/blog/%f0%9f%8e%83-smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   /blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   301
+/blog/posts/%f0%9f%8e%83-smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025/   /blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   301
+/blog/posts/%f0%9f%8e%83-smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   /blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   301
+/blog/%F0%9F%8E%83-smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025/   /blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   301
+/blog/%F0%9F%8E%83-smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   /blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   301
+/blog/posts/%F0%9F%8E%83-smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025/   /blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   301
+/blog/posts/%F0%9F%8E%83-smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   /blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025   301
+
+# =============================================================
 # WP taxonomy / author archives served UNDER /blog/ (the /category/*,
 # /author/*, /tag/* rules above only catch the bare-root form; Yoast's
 # live permalinks are /blog/category/... and /blog/author/...).

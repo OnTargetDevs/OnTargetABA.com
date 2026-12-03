@@ -54,7 +54,9 @@ for (const path of files) {
   // For blog/post.html the relative root is "../" because the
   // page lives in /blog/. For everything else the assets path
   // is "assets/fonts/..." relative to the page.
-  const isInBlogDir = /[\\/]blog[\\/]/.test(path) && !path.endsWith(`${'blog'}.html`);
+  // Only direct children of blog/; deeper legacy pages (blog/wp_mapit_map/...)
+  // link fonts by absolute path, which already contains the bare mark.
+  const isInBlogDir = /[\\/]blog[\\/][^\\/]+\.html$/.test(path);
   const preloadHref = (isInBlogDir ? '../' : '') + PRELOAD_MARK;
   const preloadHrefBody = (isInBlogDir ? '../' : '') + PRELOAD_MARK_BODY;
 

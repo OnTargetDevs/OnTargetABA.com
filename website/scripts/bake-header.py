@@ -71,9 +71,12 @@ def get_crumbs(data: dict, slug: str):
 
 
 def get_active_section(data: dict, slug: str) -> str:
+    mapped = (data.get("activeSectionMap") or {}).get(slug)
+    if mapped:
+        return mapped
     if slug.startswith("/blog/"):
         return "Blog"
-    return (data.get("activeSectionMap") or {}).get(slug) or ""
+    return ""
 
 
 def render_crumbs(data: dict, slug: str, has_static: bool) -> str:
@@ -204,6 +207,8 @@ def main() -> int:
     data = json.loads((ROOT / "assets/data/header.json").read_text(encoding="utf-8"))
     pages = sorted(ROOT.glob("*.html")) + sorted((ROOT / "blog").glob("*.html"))
     pages += sorted(p for p in ROOT.glob("*/**/*.html") if p.parts[len(ROOT.parts)] not in ("admin", "blog", "node_modules"))
+    # Legacy WordPress paths nested under /blog/ (e.g. /blog/wp_mapit_map/ohio-map/).
+    pages += sorted((ROOT / "blog").glob("*/**/*.html"))
     counts: dict[str, int] = {}
     for p in pages:
         r = bake(p, data)
