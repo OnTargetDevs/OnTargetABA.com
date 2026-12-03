@@ -1269,3 +1269,6 @@ p a[href^="tel:"], li a[href^="tel:"], .rd-nobr { white-space: nowrap; }
 /* A skills grid inside a half-width column never needs more than two columns */
 .rd-split .rd-skills--grid { grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 1200px) { .rd-split .rd-skills--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; } }
+
+/* Plan strip note: the strip mixes Ohio and Utah plans */
+.rd-ticker__note { margin: 10px 0 0; font-size: .82rem; line-height: 1.4; opacity: .8; text-align: center; }
