@@ -1,4 +1,4 @@
-/* Locations page (locations.html). Builds on the rd-* classes in app.css; page-only classes use rd-loc-. */
+/* Locations page (locations.html). Center cards use the shared .rd-home-loc* classes in app.css; page-only additions use rd-loc-. */
 
 /* Hero: fact pills under the actions; anchor chips scroll past the sticky header */
 .rd-loc-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
@@ -7,73 +7,95 @@
   padding: 6px 12px; font-size: 13px; font-weight: 600; color: var(--c-ink); line-height: 1.3;
 }
 a.rd-chip { text-decoration: none; }
-#cleveland, #columbus, #salt-lake { scroll-margin-top: 96px; }
+#cleveland, #columbus, #salt-lake,
+#mayfield-village, #nela-park, #airport-early-learners, #airport-school-age, #reynoldsburg, #murray { scroll-margin-top: 96px; }
 @media (max-width: 767.98px) {
   .rd-hero__art:has(.rd-loc-hero-img) { width: min(86vw, 340px); }
 }
 
-/* Ohio photo */
-.rd-loc-photo { width: 100%; }
-.rd-loc-photo img { display: block; width: 100%; height: auto; aspect-ratio: 442 / 216; object-fit: cover; border-radius: 24px; }
-@media (min-width: 768px) { .rd-loc-photo { max-width: 442px; justify-self: end; } }
+/* Warm section tints (old beta cream and blush) */
+.rd-loc-cream { background: var(--c-cream); }
+.rd-loc-blush { background: var(--c-coral-soft); }
 
-/* City group labels and the center grid: stacked on phones, 2 then 3 columns */
-.rd-loc-group {
-  margin: 40px 0 12px; font-size: 13px; font-weight: 700; letter-spacing: .08em;
-  text-transform: uppercase; color: var(--c-teal-deep);
-}
-.rd-loc-grid { display: grid; gap: 12px; }
-@media (min-width: 768px) {
-  .rd-loc-group { margin-top: 56px; }
-  .rd-loc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-}
-@media (min-width: 1100px) { .rd-loc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* Answer-first summary */
+.rd-loc-answer { font-size: 1.08rem; line-height: 1.65; color: var(--c-ink-soft); max-width: 68ch; }
 
-/* Center card */
-.rd-loc-card {
-  display: flex; flex-direction: column; gap: 6px; min-width: 0;
-  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; padding: 20px;
-  color: var(--c-ink);
+/* Centers at a glance table: a real table on wide screens, stacked rows on phones */
+.rd-loc-tablewrap { margin-top: 24px; max-width: 100%; overflow-x: auto; }
+.rd-loc-table { width: 100%; border-collapse: collapse; font-size: .95rem; color: var(--c-ink); }
+.rd-loc-table caption {
+  caption-side: top; text-align: left; padding-bottom: 10px;
+  font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--c-teal-deep);
 }
-.rd-loc-card .rd-h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.45rem; letter-spacing: -0.02em; line-height: 1.15; }
-.rd-loc-card__tag { font-size: .85rem; font-weight: 600; color: var(--c-mute); }
-.rd-loc-card__sub { font-size: .95rem; font-weight: 600; color: var(--c-teal-deep); }
-.rd-loc-card__addr { font-size: 15px; line-height: 1.45; color: var(--c-ink-soft); margin-top: 6px; }
-.rd-loc-card__svc, .rd-loc-card__hours { font-size: 14px; line-height: 1.5; color: var(--c-ink-soft); }
-.rd-loc-card__hours { font-weight: 600; }
-.rd-loc-card__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 12px; }
-.rd-loc-card > .rd-textlink { align-self: flex-start; }
+.rd-loc-table th, .rd-loc-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--c-line); vertical-align: top; }
+.rd-loc-table thead th { background: var(--c-cream); font-size: .82rem; font-weight: 700; color: var(--c-mute); }
+.rd-loc-table tbody th { font-weight: 700; }
+.rd-loc-table a { color: var(--c-coral); font-weight: 600; text-decoration: none; }
+.rd-loc-table a:hover { text-decoration: underline; }
+.rd-loc-table tbody th a { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-line); text-underline-offset: 3px; }
+@media (max-width: 639.98px) {
+  .rd-loc-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .rd-loc-table, .rd-loc-table tbody, .rd-loc-table tr { display: block; }
+  .rd-loc-table tr {
+    background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 18px;
+    padding: 6px 14px; margin-bottom: 10px;
+  }
+  .rd-loc-table tbody th, .rd-loc-table td {
+    display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; align-items: center;
+    padding: 4px 0; border-bottom: 0; min-height: 36px;
+  }
+  .rd-loc-table tbody th::before, .rd-loc-table td::before {
+    content: attr(data-label); font-size: .75rem; font-weight: 600; color: var(--c-mute);
+  }
+  .rd-loc-table tbody th { font-size: 1.05rem; }
+  .rd-loc-table a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+/* Center cards: extra lines on the shared card */
+.rd-loc-locs { margin-top: 28px; }
+.rd-loc-card__sub { margin-top: 4px; font-size: .92rem; font-weight: 600; color: var(--c-coral); }
+.rd-loc-card .rd-home-hrs { margin-bottom: 10px; }
+.rd-loc-card__svc { display: grid; gap: 6px; margin-bottom: 16px; }
+.rd-loc-card__svc li { display: flex; gap: 8px; align-items: flex-start; font-size: .9rem; line-height: 1.45; color: var(--c-ink-soft); }
+.rd-loc-card__svc svg { flex-shrink: 0; margin-top: 2px; color: var(--c-teal); }
+.rd-loc-card__links {
+  position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px;
+  padding-top: 8px; border-top: 1px solid var(--c-line);
+}
 .rd-loc-dir {
-  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px;
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px;
   border: 1px solid rgba(8,66,76,.25); border-radius: 999px;
-  font-weight: 700; font-size: .95rem; color: var(--c-ink); white-space: nowrap;
+  font-weight: 700; font-size: .92rem; color: var(--c-ink); white-space: nowrap;
   transition: border-color .2s, background-color .2s;
 }
+.rd-loc-dir svg { color: var(--c-coral); }
 .rd-page a.rd-loc-dir { text-decoration: none; }
-.rd-loc-dir:hover { border-color: var(--c-ink); }
+.rd-loc-dir:hover { border-color: var(--c-ink); background: var(--c-cream); }
 
-/* Dark card in the Utah band */
-.rd-loc-solo { margin-top: 24px; max-width: 460px; }
-.rd-loc-card--dark { background: rgba(251,250,234,.06); border-color: rgba(251,250,234,.18); color: var(--c-cream); }
-.rd-band .rd-loc-card--dark .rd-loc-card__tag { color: #D8E7E3; }
-.rd-band .rd-loc-card--dark .rd-loc-card__sub { color: var(--c-sun); }
-.rd-band .rd-loc-card--dark .rd-loc-card__addr,
-.rd-band .rd-loc-card--dark .rd-loc-card__svc,
-.rd-band .rd-loc-card--dark .rd-loc-card__hours { color: #D8E7E3; }
-.rd-loc-card--dark .rd-loc-dir { color: var(--c-cream); border-color: rgba(251,250,234,.4); }
-.rd-loc-card--dark .rd-loc-dir:hover { background: rgba(251,250,234,.1); border-color: rgba(251,250,234,.6); }
+/* Ohio photo: fills the open grid cell next to the Cleveland cards */
+.rd-loc-photo { margin: 0; min-width: 0; }
+.rd-loc-photo img { display: block; width: 100%; height: auto; aspect-ratio: 442 / 216; object-fit: cover; border-radius: 24px; }
+.rd-loc-photo figcaption { margin-top: 8px; }
+@media (min-width: 768px) and (max-width: 1099.98px) { .rd-loc-photo { grid-column: 1 / -1; } }
+@media (min-width: 1100px) { .rd-loc-photo { align-self: center; } }
 
-/* Utah towns: static pills, not links */
-.rd-loc-towns__label { margin-top: 24px; }
-.rd-loc-towns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+/* Areas we serve: label, town pills, county line, city page link */
+.rd-loc-areas { margin-top: 28px; }
+.rd-loc-areas__label { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--c-teal-deep); }
+.rd-band .rd-loc-areas__label { color: var(--c-sun); }
+.rd-loc-towns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
 .rd-loc-towns li {
   padding: 6px 14px; border-radius: 999px; font-size: 14px; line-height: 1.4;
-  border: 1px solid var(--c-line); color: var(--c-ink);
+  background: var(--c-paper); border: 1px solid var(--c-line); color: var(--c-ink);
 }
-.rd-band .rd-loc-towns li { border-color: rgba(251,250,234,.3); color: var(--c-cream); }
+.rd-band .rd-loc-towns li { background: transparent; border-color: rgba(251,250,234,.3); color: var(--c-cream); }
 
-/* Ohio in-home areas: two items, two columns on desktop */
-@media (min-width: 1024px) { .rd-loc-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Utah: single card in the band */
+.rd-loc-solo { margin-top: 24px; max-width: 460px; }
+.rd-band .rd-loc-card p.rd-home-loc__addr { color: var(--c-ink-soft); }
+.rd-band .rd-loc-card p.rd-home-hrs { color: var(--c-teal-deep); }
+.rd-band .rd-loc-card p.rd-loc-card__sub { color: var(--c-coral); }
+.rd-band .rd-loc-card .rd-textlink { color: var(--c-coral); }
 
 /* Close band: two text links side by side, wrapping on phones */
 .rd-loc-links { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 12px; }
