@@ -36,10 +36,10 @@
 .rd-band .rd-about-dot { background: radial-gradient(circle, var(--c-coral-bright) 0 26%, transparent 27% 48%, var(--c-sun) 49% 64%, transparent 65%); }
 
 /* Founder monogram inside the ring disk */
-.rd-about-founder { width: 220px; }
+.rd-about-founder { width: 128px; justify-self: start; }
 .rd-about-mono {
   position: absolute; inset: 14%; border-radius: 50%; display: grid; place-items: center;
-  font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 4rem; line-height: 1;
+  font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 2.3rem; line-height: 1;
   letter-spacing: -0.03em; color: var(--c-teal-deep);
 }
 
@@ -58,14 +58,48 @@
 .rd-about-center { text-align: left; }
 
 /* Closing band secondary links */
-.rd-about-links { display: flex; flex-wrap: wrap; column-gap: 24px; }
+.rd-about-links { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 24px; }
+.rd-about-links .rd-textlink { color: var(--c-teal-deep); }
+.rd-about-nl { display: block; }
+
+/* Mission rings: top right corner, clear of the heading and the three cards */
+.rd-about-mission .rd-close__rings { width: 210px; height: 210px; right: -125px; top: -125px; bottom: auto; }
+
+/* Founder: warm glows and the name in the display face */
+.rd-about-glow { position: relative; overflow: hidden; }
+.rd-about-glow > .rd-wrap { position: relative; z-index: 1; }
+.rd-about-glow__a { width: 380px; height: 380px; right: -140px; top: 40px; opacity: .3; }
+.rd-about-glow__b { width: 300px; height: 300px; left: -120px; bottom: -80px; opacity: .22; }
+.rd-about-name { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; letter-spacing: -0.02em; }
+.rd-about-name em { font-style: italic; color: var(--c-coral); }
+
+/* Phones: every card visible, stacked as compact rows */
+@media (max-width: 767px) {
+  .rd-about-stack {
+    grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); gap: 10px;
+    overflow: visible; scroll-snap-type: none; margin-inline: 0; padding: 0;
+  }
+  .rd-about-stack > .rd-svc { padding: 16px 18px; gap: 4px; }
+  .rd-about-stack > a.rd-svc { padding-bottom: 6px; }
+  .rd-page .rd-about-stack > .rd-about-static, .rd-page .rd-about-stack > .rd-about-svc--dark {
+    display: grid; grid-template-columns: 26px minmax(0, 1fr); column-gap: 14px; row-gap: 2px; padding-bottom: 16px;
+  }
+  .rd-about-stack .rd-about-dot { grid-row: 1 / span 2; margin-top: 1px; }
+  .rd-about-stack > .rd-about-person {
+    display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 16px; row-gap: 2px; align-content: center;
+    padding: 16px; text-align: left;
+  }
+  .rd-about-stack .rd-about-person img { grid-row: 1 / span 3; align-self: center; width: 84px; height: 84px; margin: 0; }
+}
 
 @media (min-width: 768px) {
+  .rd-about-mission .rd-close__rings { width: 560px; height: 560px; right: -190px; top: -250px; }
+  .rd-about-name { font-size: 2.25rem; }
   .rd-about-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .rd-about-kids { max-width: 560px; }
   .rd-about-quote { font-size: 2.1rem; }
-  .rd-about-founder { width: 100%; max-width: 420px; }
-  .rd-about-mono { font-size: 6rem; }
+  .rd-about-founder { width: 100%; max-width: 300px; justify-self: center; }
+  .rd-about-mono { font-size: 4.5rem; }
   .rd-about-team { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-columns: auto; max-width: 1000px; margin-inline: auto; }
   .rd-about-person img { width: 200px; height: 200px; }
   .rd-about-review { margin-inline: auto; }

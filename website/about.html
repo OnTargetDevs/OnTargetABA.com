@@ -458,7 +458,7 @@
 
 <link rel="stylesheet" href="/assets/css/rd/pages/about.css">
 
-<main class="rd-page">
+<main class="rd-page" data-cta-label="Start intake" data-cta-href="pre-intake-form.html">
 
 <!-- ============ HERO ============ -->
 <section id="main-content" class="rd-hero">
@@ -504,7 +504,7 @@
 </section>
 
 <!-- ============ MISSION + COMMITMENTS ============ -->
-<section class="rd-sec rd-band rd-close">
+<section class="rd-sec rd-band rd-close rd-about-mission">
   <svg class="rd-close__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
     <circle cx="50" cy="50" r="12" fill="#F55050"/>
     <circle cx="50" cy="50" r="22" fill="none" stroke="#F2C50C" stroke-width="3"/>
@@ -515,7 +515,7 @@
     <h2 class="rd-h2 reveal">What is our mission?</h2>
     <blockquote data-editable="intro-paragraph" class="rd-about-quote reveal">The highest quality ABA therapy, in a fun, collaborative place, with <span class="text-sun">individualized services</span> and support for the whole family.</blockquote>
     <p class="rd-lede reveal">Three commitments shape everything we do.</p>
-    <div class="rd-rail rd-about-rail--3 mt-6">
+    <div class="rd-rail rd-about-stack rd-about-rail--3 mt-6">
       <div class="rd-svc rd-about-svc--dark reveal">
         <span class="rd-about-dot" aria-hidden="true"></span>
         <h3 class="rd-h3">Making space for your child.</h3>
@@ -532,7 +532,6 @@
         <p>Goals you can see, reviewed with you.</p>
       </div>
     </div>
-    <p class="rd-rail__hint reveal" aria-hidden="true">Swipe for more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></p>
   </div>
 </section>
 
@@ -544,7 +543,7 @@
       <p class="rd-lede reveal">Success at home, at school, and with friends: socially, emotionally, verbally and functionally.</p>
       <p class="rd-body mt-3 reveal">Ages 2&ndash;7. Older children up to 12, case by case.</p>
     </div>
-    <div class="rd-rail rd-rail--4 mt-8">
+    <div class="rd-rail rd-about-stack rd-rail--4 mt-8">
       <a href="center-based-aba-therapy.html" class="rd-svc reveal">
         <span class="rd-svc__tag">At our centers</span>
         <h3 class="rd-h3">Center-based ABA therapy</h3>
@@ -570,7 +569,6 @@
         <span class="rd-textlink">Early intervention <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
       </a>
     </div>
-    <p class="rd-rail__hint reveal" aria-hidden="true">Swipe for more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></p>
   </div>
 </section>
 
@@ -607,7 +605,7 @@
       <h2 class="rd-h2 reveal">What do we value?</h2>
       <p class="rd-lede reveal">Our values aren&rsquo;t perks. They&rsquo;re how we show up for your child.</p>
     </div>
-    <div class="rd-rail rd-rail--4 mt-8">
+    <div class="rd-rail rd-about-stack rd-rail--4 mt-8">
       <div class="rd-svc rd-about-static reveal">
         <span class="rd-about-dot" aria-hidden="true"></span>
         <h3 class="rd-h3">Compassion</h3>
@@ -629,12 +627,13 @@
         <p>Updates before you ask. Calls returned fast.</p>
       </div>
     </div>
-    <p class="rd-rail__hint reveal" aria-hidden="true">Swipe for more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></p>
   </div>
 </section>
 
 <!-- ============ FOUNDER ============ -->
-<section class="rd-sec rd-sec--paper">
+<section class="rd-sec rd-sec--paper rd-about-glow">
+  <div class="blob blob-teal rd-about-glow__a" aria-hidden="true"></div>
+  <div class="blob blob-coral rd-about-glow__b" aria-hidden="true"></div>
   <div class="rd-wrap rd-split">
     <div class="rd-split__media rd-about-founder reveal">
       <div class="rd-ring reveal">
@@ -649,7 +648,7 @@
     </div>
     <div>
       <h2 class="rd-h2 reveal">Who founded On Target ABA?</h2>
-      <h3 class="rd-h3 reveal">Ilana Gross, BCBA</h3>
+      <h3 class="rd-h3 rd-about-name reveal">Ilana Gross, <em>BCBA</em></h3>
       <p class="rd-small reveal">Founder and Clinical Director</p>
       <p class="rd-lede mt-3 reveal">Over a decade in special education and ABA.</p>
       <div class="rd-skills">
@@ -669,7 +668,7 @@
       <h2 class="rd-h2 reveal">Who will be rooting for my child?</h2>
       <p class="rd-lede reveal">Meet the leaders behind your child&rsquo;s care.</p>
     </div>
-    <div class="rd-rail rd-about-team mt-8">
+    <div class="rd-rail rd-about-stack rd-about-team mt-8">
       <article class="rd-about-person reveal">
         <img src="assets/images/redesign/pages/meet-the-team/brittany-baird-320.webp" srcset="assets/images/redesign/pages/meet-the-team/brittany-baird-320.webp 320w, assets/images/redesign/pages/meet-the-team/brittany-baird-534.webp 534w" sizes="(min-width: 768px) 200px, 160px" width="320" height="320" loading="lazy" decoding="async" alt="Brittany Baird, Director of Operations at On Target ABA">
         <h3 class="rd-h3">Brittany Baird</h3>
@@ -689,7 +688,6 @@
         <p>BCBA since 2020. Licensed Ohio intervention specialist.</p>
       </article>
     </div>
-    <p class="rd-rail__hint reveal" aria-hidden="true">Swipe for more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></p>
     <a href="meet-the-team.html" class="rd-textlink mt-4">Meet the whole team <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
   </div>
 </section>
@@ -756,18 +754,13 @@
 </section>
 
 <!-- ============ CLOSING CALL BAND ============ -->
-<section class="rd-sec rd-band rd-close">
-  <svg class="rd-close__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-    <circle cx="50" cy="50" r="12" fill="#F55050"/>
-    <circle cx="50" cy="50" r="22" fill="none" stroke="#F2C50C" stroke-width="3"/>
-    <circle cx="50" cy="50" r="33" fill="none" stroke="#6CBCAF" stroke-width="3"/>
-    <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(251,250,234,.18)" stroke-width="3"/>
-  </svg>
-  <div class="rd-wrap">
-    <div class="max-w-2xl">
-      <h2 class="rd-h2 reveal">Ready to get started? We&rsquo;re here to help.</h2>
-      <p class="rd-lede reveal">Friendly staff, ready for any question.</p>
-      <div class="rd-actions mt-8 reveal">
+<section class="rd-sec rd-warmclose">
+  <div class="blob blob-sun rd-warmclose__glow" aria-hidden="true"></div>
+  <div class="rd-wrap rd-warmclose__inner">
+    <div>
+      <h2 class="rd-warmclose__title font-display reveal">Ready to <em>get started?</em> <span class="rd-about-nl">We&rsquo;re here to help.</span></h2>
+      <p class="rd-warmclose__body reveal">Friendly staff, ready for any question.</p>
+      <div class="rd-warmclose__actions reveal">
         <a href="pre-intake-form.html" class="btn btn-coral">Start intake</a>
         <a href="tel:8889895011" class="btn btn-ghost" aria-label="Call On Target ABA at (888) 989-5011">(888) 989-5011</a>
       </div>

@@ -76,7 +76,6 @@
 .rd-mtt-more[open] ul { animation: rd-panel-in .35s cubic-bezier(.16,1,.3,1); }
 
 /* ---- Rails ---- */
-@media (min-width: 768px) { .rd-mtt-rail--2 { max-width: 860px; } }
 @media (min-width: 1024px) { .rd-mtt-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* ---- Founder ---- */
@@ -110,5 +109,38 @@
 /* ---- Careers photo ---- */
 .rd-mtt-expo { display: block; width: 100%; height: auto; border-radius: 24px; box-shadow: var(--shadow-soft); }
 
-/* ---- Two reviews: side by side on desktop ---- */
-@media (min-width: 1100px) { .rd-mtt-reviews { columns: 2; max-width: 900px; } }
+/* ---- Two reviews: equal cards across the full width on desktop ---- */
+@media (min-width: 768px) {
+  .rd-mtt-reviews { display: grid; columns: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+  .rd-mtt-reviews .review-card { height: 100%; margin-bottom: 0; padding: 1.75rem; }
+  .rd-mtt-reviews .review-quote { font-size: 1.05rem; line-height: 1.6; }
+}
+
+/* ---- Founder name: the loudest line after the heading; a smaller monogram until there is a portrait ---- */
+.rd-mtt-name { font-size: 2rem; line-height: 1.15; margin: 0 0 4px; }
+.rd-mtt-name em { font-style: italic; color: var(--c-coral); }
+.rd-mtt-role { margin-bottom: 8px; }
+@media (max-width: 767px) {
+  .rd-mtt-founder { gap: 18px; }
+  .rd-mtt-founder__media { justify-self: start; width: 100%; display: flex; align-items: center; gap: 16px; }
+  .rd-mtt-founder__media .rd-ring { width: 104px; flex: none; }
+  .rd-mtt-founder__media figcaption { margin-top: 0; text-align: left; }
+  .rd-ring .rd-mtt-mono--ring { font-size: 1.9rem; }
+}
+@media (min-width: 768px) {
+  .rd-mtt-name { font-size: 2.6rem; }
+  .rd-mtt-founder__media { max-width: 300px; }
+  .rd-ring .rd-mtt-mono--ring { font-size: 4.5rem; }
+}
+
+/* ---- Phones: regional and center leaders stacked as compact rows, no swipe ---- */
+@media (max-width: 767px) {
+  .rd-mtt-stack {
+    grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); gap: 12px;
+    overflow: visible; scroll-snap-type: none; margin-inline: 0; padding: 0;
+  }
+  .rd-mtt-stack .rd-mtt-person { position: relative; gap: 4px; padding: 18px 18px 18px 104px; min-height: 108px; }
+  .rd-mtt-stack .rd-mtt-mono { position: absolute; left: 22px; top: 22px; width: 60px; height: 60px; margin: 0; font-size: 1.3rem; }
+  .rd-mtt-stack .rd-mtt-city { margin-bottom: 4px; }
+  .rd-mtt-stack .rd-call { margin-top: 8px; }
+}

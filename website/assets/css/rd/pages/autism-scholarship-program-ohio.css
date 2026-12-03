@@ -58,3 +58,37 @@
 @media (max-width: 400px) {
   .rd-asp-centers .rd-center { flex-wrap: wrap; }
 }
+.rd-asp-centers .rd-center__addr { text-wrap: pretty; }
+.rd-warmclose__body { text-wrap: balance; }
+.rd-warmclose .rd-small { color: var(--c-ink-soft); }
+
+/* Three equal review cards on desktop */
+@media (min-width: 1100px) {
+  .rd-reviews { display: grid; columns: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+  .rd-reviews .review-card { height: 100%; margin-bottom: 0; }
+}
+
+/* Thinner photo rings and a larger photo, so faces come first (solid: the shared dash shows as dots at this width) */
+.rd-ring__r { stroke-width: 1.1; stroke-dasharray: none; }
+.rd-ring__img { left: 12%; top: 12%; width: 76%; height: 76%; }
+
+/* Paperwork band: warm glows, yellow button, italic accent */
+.rd-asp-paper { position: relative; overflow: hidden; }
+.rd-asp-paper > .rd-wrap { position: relative; z-index: 1; }
+.rd-asp-paper em { font-style: italic; color: var(--c-sun); }
+.rd-asp-paper__a { width: 420px; height: 420px; right: -130px; top: -60px; opacity: .3; }
+.rd-asp-paper__b { width: 340px; height: 340px; left: -160px; bottom: -160px; opacity: .35; }
+
+/* Quiet secondary link under the closing buttons */
+.rd-asp-quiet { color: var(--c-teal-deep); font-weight: 600; font-size: .95rem; }
+
+@media (max-width: 767px) {
+  .rd-asp-stack {
+    grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); gap: 10px;
+    overflow: visible; scroll-snap-type: none; margin-inline: 0; padding: 0;
+  }
+  .rd-asp-stack > .rd-svc { padding: 16px 18px; gap: 4px; }
+  .rd-asp-actions { grid-template-columns: minmax(0, 1fr); }
+  .rd-asp-hero .rd-actions { grid-template-columns: auto auto; gap: 8px; }
+  .rd-asp-hero .rd-actions .btn { white-space: nowrap; padding-inline: .5rem; font-size: .95rem; gap: .4rem; }
+}
