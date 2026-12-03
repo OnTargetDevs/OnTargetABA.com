@@ -1,0 +1,89 @@
+/* signs-of-autism-in-girls.html: page-only additions to the rd-* system in app.css. Prefix rd-girls-. */
+
+/* Hero: ring photo capped on desktop */
+@media (min-width: 768px) {
+  .rd-girls-hero .rd-hero__art { max-width: 420px; justify-self: center; }
+}
+
+/* Hero fact pills */
+.rd-girls-facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.rd-girls-facts li {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 40px; padding: 0 .95rem;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 999px;
+  font-size: .95rem; font-weight: 600; color: var(--c-ink);
+}
+.rd-girls-facts li::before {
+  content: ""; width: 14px; height: 14px; border-radius: 50%; flex: none;
+  background: radial-gradient(circle, var(--c-coral-bright) 0 30%, transparent 31% 55%, var(--c-sun) 56% 100%);
+}
+
+/* Numbered signs 01-06: the number replaces the target dot */
+.rd-girls-num { counter-reset: rd-girls; }
+.rd-girls-num .rd-skill { counter-increment: rd-girls; grid-template-columns: 40px minmax(0, 1fr); }
+.rd-girls-num .rd-skill::before {
+  content: counter(rd-girls, decimal-leading-zero);
+  width: auto; height: auto; margin-top: -2px; border-radius: 0; background: none;
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.5rem; line-height: 1.1; color: var(--c-coral);
+}
+
+/* Age cards are not links: no hover lift */
+div.rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+div.rd-svc.rd-svc--ink:hover { border-color: var(--c-ink); }
+
+/* Age card bullet lists */
+.rd-girls-ages { list-style: none; margin: 6px 0 10px; padding: 0; display: grid; gap: 6px; }
+.rd-girls-ages li { position: relative; padding-left: 18px; font-size: .95rem; line-height: 1.5; color: var(--c-ink-soft); }
+.rd-girls-ages li::before {
+  content: ""; position: absolute; left: 0; top: .55em; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--c-teal-bright);
+}
+.rd-svc--ink .rd-girls-ages li { color: #D8E7E3; }
+.rd-svc--ink .rd-girls-ages li::before { background: var(--c-sun); }
+
+/* A lone button spans the phone grid instead of sitting in half of it */
+.rd-actions > .btn:only-child { grid-column: 1 / -1; }
+
+/* ---- 12/03 polish ---- */
+/* Phone: the main button keeps its label on one line; a lone button fills the row */
+@media (max-width: 767.98px) {
+  .rd-actions { grid-template-columns: minmax(0, max-content) minmax(0, 1fr); }
+  .rd-actions > .btn:only-child { grid-column: 1 / -1; }
+}
+
+/* Old-beta warmth: italic accent words */
+.rd-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-band .rd-h2 em { color: var(--c-sun); }
+
+/* Warm close: small line under the buttons */
+.rd-warmclose__inner > .rd-small { margin-top: 18px; }
+
+/* Reviews: stacked at their own height on phones, three equal cards on desktop */
+@media (max-width: 767.98px) {
+  .rd-rail.rd-reviews { grid-auto-flow: row; grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding: 0; }
+  .rd-reviews .review-card { height: auto; }
+}
+@media (min-width: 768px) {
+  .rd-rail.rd-reviews { display: grid; columns: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 20px; }
+  .rd-reviews .review-card { height: 100%; margin-bottom: 0; }
+}
+
+/* Second photo: plain rounded frame, so the target rings stay special */
+.rd-girls-plain .rd-ring { aspect-ratio: 4 / 3; }
+.rd-girls-plain .rd-ring__rings { display: none; }
+.rd-girls-plain .rd-ring__img { left: 0; top: 0; width: 100%; height: 100%; border-radius: 28px; }
+@media (max-width: 767.98px) { .rd-girls-plain { width: 100%; } }
+
+/* Age groups: one color each, all four in the normal phone scroll */
+.rd-girls-agecards .rd-svc { padding-bottom: 20px; }
+.rd-girls-agecards .rd-svc__tag { align-self: flex-start; padding: 5px 14px; border-radius: 999px; font-weight: 700; color: var(--c-ink); }
+.rd-girls-agecards .rd-svc:nth-child(1) { background: var(--c-coral-soft); border-color: #F8D3D0; }
+.rd-girls-agecards .rd-svc:nth-child(1) .rd-svc__tag { background: #FBCBC7; }
+.rd-girls-agecards .rd-svc:nth-child(2) { background: var(--c-sun-soft); border-color: #F0DC92; }
+.rd-girls-agecards .rd-svc:nth-child(2) .rd-svc__tag { background: var(--c-sun); }
+.rd-girls-agecards .rd-svc:nth-child(3) { background: var(--c-paper); border-color: var(--c-teal-bright); }
+.rd-girls-agecards .rd-svc:nth-child(3) .rd-svc__tag { background: var(--c-teal-bright); }
+.rd-girls-agecards .rd-svc--ink .rd-svc__tag { background: var(--c-cream); color: var(--c-ink); }
+@media (max-width: 767.98px) {
+  .rd-rail.rd-girls-agecards { grid-auto-flow: row; grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding: 0; }
+  .rd-girls-agecards .rd-svc { height: auto; }
+}

@@ -1,0 +1,146 @@
+/* meet-the-team.html: page components on top of the rd-* system in app.css. */
+
+/* ---- Hero: title, lede, team ring, then actions on phones; copy left / ring right on desktop ---- */
+.rd-mtt-hero .rd-hero__grid { grid-template-areas: "title" "lede" "art" "cta"; padding-top: 32px; }
+.rd-mtt-hero .rd-hero__art { width: min(64vw, 260px); margin-top: 4px; }
+.rd-mtt-kicker {
+  font-family: 'Fraunces', Georgia, serif; font-style: italic; font-weight: 500;
+  font-size: 1.25rem; line-height: 1.3; color: var(--c-coral); margin-bottom: 6px;
+}
+.rd-mtt-stats { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.rd-mtt-stat {
+  display: inline-flex; align-items: center; min-height: 34px; padding: 0 14px; border-radius: 999px;
+  background: var(--c-teal-soft); color: var(--c-teal-deep); font-weight: 700; font-size: .92rem;
+}
+@media (min-width: 768px) {
+  .rd-mtt-hero .rd-hero__grid {
+    grid-template-areas: "title art" "lede art" "cta art";
+    grid-template-rows: auto auto 1fr;
+    padding-block: 72px 96px;
+  }
+  .rd-mtt-hero .rd-hero__art { width: 100%; max-width: 420px; margin-top: 0; }
+  .rd-mtt-kicker { font-size: 1.5rem; }
+}
+
+/* ---- Monogram: initials in a ringed disk, for people without a photo ---- */
+.rd-mtt-mono {
+  width: 80px; height: 80px; flex: none; border-radius: 50%;
+  display: grid; place-items: center; margin: 6px 0 8px 6px;
+  background: var(--c-teal-soft); color: var(--c-teal-deep);
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; letter-spacing: -0.02em; line-height: 1;
+  box-shadow: 0 0 0 3px var(--c-paper), 0 0 0 6px var(--c-teal-bright);
+}
+.rd-ring .rd-mtt-mono--ring {
+  position: absolute; left: 14%; top: 14%; width: 72%; height: 72%; margin: 0;
+  font-size: clamp(3rem, 14vw, 5.5rem); box-shadow: none; background: var(--c-teal-soft);
+}
+
+/* ---- Person card ---- */
+.rd-mtt-person {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px; height: 100%;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; padding: 20px;
+  color: var(--c-ink);
+}
+.rd-mtt-person p { color: var(--c-ink-soft); line-height: 1.55; }
+.rd-mtt-person .rd-call { margin-top: auto; }
+.rd-mtt-person .rd-mtt-hours { font-size: .92rem; font-weight: 600; color: var(--c-ink); line-height: 1.4; }
+.rd-mtt-photo { width: 112px; height: 112px; border-radius: 50%; margin-bottom: 4px; }
+.rd-mtt-city {
+  display: inline-flex; align-items: center; min-height: 30px; padding: 0 12px; border-radius: 999px;
+  border: 1.5px solid rgba(8,66,76,.25); font-weight: 700; font-size: .85rem; color: var(--c-ink);
+}
+.rd-mtt-person--dark { background: rgba(251,250,234,.06); border-color: rgba(251,250,234,.18); color: var(--c-cream); }
+.rd-mtt-person--dark .rd-svc__tag { color: var(--c-sun); }
+.rd-mtt-person--dark .rd-mtt-mono { background: var(--c-teal-soft); box-shadow: 0 0 0 3px var(--c-ink), 0 0 0 6px var(--c-sun); }
+@media (min-width: 768px) {
+  .rd-mtt-person { padding: 24px; }
+  .rd-mtt-photo { width: 136px; height: 136px; }
+  .rd-mtt-mono { width: 96px; height: 96px; font-size: 2rem; }
+}
+
+/* ---- "More about" disclosure inside a card ---- */
+.rd-mtt-more { width: 100%; margin-top: auto; border-top: 1px solid var(--c-line); }
+.rd-mtt-more > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+  min-height: 44px; padding-top: 4px; font-weight: 700; color: var(--c-coral);
+}
+.rd-mtt-more > summary::-webkit-details-marker { display: none; }
+.rd-mtt-more__icon {
+  flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--c-coral-soft); transition: transform .3s cubic-bezier(.16,1,.3,1);
+}
+.rd-mtt-more[open] .rd-mtt-more__icon { transform: rotate(45deg); }
+.rd-mtt-more ul { display: grid; gap: 6px; padding: 2px 0 6px; font-size: .95rem; color: var(--c-ink-soft); line-height: 1.5; }
+.rd-mtt-more li { position: relative; padding-left: 16px; }
+.rd-mtt-more li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--c-teal-bright); }
+.rd-mtt-more[open] ul { animation: rd-panel-in .35s cubic-bezier(.16,1,.3,1); }
+
+/* ---- Rails ---- */
+@media (min-width: 1024px) { .rd-mtt-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---- Founder ---- */
+.rd-mtt-founder { margin-top: 8px; }
+.rd-mtt-founder__media { width: min(56vw, 220px); }
+.rd-mtt-role { display: block; font-size: .92rem; font-weight: 700; color: var(--c-teal-deep); }
+.rd-mtt-name { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.6rem; letter-spacing: -0.02em; margin: 2px 0 6px; }
+.rd-mtt-creds { display: grid; gap: 10px; margin-top: 18px; }
+.rd-mtt-creds li { display: flex; align-items: flex-start; gap: 10px; color: var(--c-ink-soft); line-height: 1.5; }
+.rd-mtt-check { flex: none; margin-top: 3px; color: var(--c-teal); }
+.rd-mtt-quote { margin-top: 24px; padding-left: 18px; border-left: 3px solid var(--c-coral-bright); }
+.rd-mtt-quote blockquote { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 1.25rem; line-height: 1.4; color: var(--c-ink); text-wrap: pretty; }
+.rd-mtt-quote figcaption { margin-top: 8px; font-size: .95rem; font-weight: 600; color: var(--c-mute); }
+@media (min-width: 768px) {
+  .rd-mtt-founder { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .rd-mtt-founder__media { width: 100%; max-width: 400px; }
+  .rd-mtt-name { font-size: 2rem; }
+  .rd-mtt-quote blockquote { font-size: 1.45rem; }
+}
+
+/* ---- Community band ---- */
+.rd-mtt-community { align-items: start; }
+.rd-mtt-skills--dark { margin-top: 0; border-top-color: rgba(251,250,234,.18); }
+.rd-mtt-skills--dark .rd-skill { border-bottom-color: rgba(251,250,234,.18); }
+.rd-mtt-person--dark p, .rd-mtt-skills--dark .rd-skill p { color: #D8E7E3; }
+.rd-mtt-links { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 12px; }
+
+/* ---- Steps: three across on desktop ---- */
+@media (min-width: 768px) { .rd-mtt-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---- Careers photo ---- */
+.rd-mtt-expo { display: block; width: 100%; height: auto; border-radius: 24px; box-shadow: var(--shadow-soft); }
+
+/* ---- Two reviews: equal cards across the full width on desktop ---- */
+@media (min-width: 768px) {
+  .rd-mtt-reviews { display: grid; columns: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+  .rd-mtt-reviews .review-card { height: 100%; margin-bottom: 0; padding: 1.75rem; }
+  .rd-mtt-reviews .review-quote { font-size: 1.05rem; line-height: 1.6; }
+}
+
+/* ---- Founder name: the loudest line after the heading; a smaller monogram until there is a portrait ---- */
+.rd-mtt-name { font-size: 2rem; line-height: 1.15; margin: 0 0 4px; }
+.rd-mtt-name em { font-style: italic; color: var(--c-coral); }
+.rd-mtt-role { margin-bottom: 8px; }
+@media (max-width: 767px) {
+  .rd-mtt-founder { gap: 18px; }
+  .rd-mtt-founder__media { justify-self: start; width: 100%; display: flex; align-items: center; gap: 16px; }
+  .rd-mtt-founder__media .rd-ring { width: 104px; flex: none; }
+  .rd-mtt-founder__media figcaption { margin-top: 0; text-align: left; }
+  .rd-ring .rd-mtt-mono--ring { font-size: 1.9rem; }
+}
+@media (min-width: 768px) {
+  .rd-mtt-name { font-size: 2.6rem; }
+  .rd-mtt-founder__media { max-width: 300px; }
+  .rd-ring .rd-mtt-mono--ring { font-size: 4.5rem; }
+}
+
+/* ---- Phones: regional and center leaders stacked as compact rows, no swipe ---- */
+@media (max-width: 767px) {
+  .rd-mtt-stack {
+    grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); gap: 12px;
+    overflow: visible; scroll-snap-type: none; margin-inline: 0; padding: 0;
+  }
+  .rd-mtt-stack .rd-mtt-person { position: relative; gap: 4px; padding: 18px 18px 18px 104px; min-height: 108px; }
+  .rd-mtt-stack .rd-mtt-mono { position: absolute; left: 22px; top: 22px; width: 60px; height: 60px; margin: 0; font-size: 1.3rem; }
+  .rd-mtt-stack .rd-mtt-city { margin-bottom: 4px; }
+  .rd-mtt-stack .rd-call { margin-top: 8px; }
+}

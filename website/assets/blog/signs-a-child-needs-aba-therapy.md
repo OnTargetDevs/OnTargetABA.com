@@ -1,10 +1,10 @@
 ---
-title: "Signs a Child Might Need ABA Therapy"
+title: Signs a Child Might Need ABA Therapy
 date: 2025-11-06
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/signs-a-child-needs-aba-therapy/child-lining-up-pencils.jpg"
-excerpt: "Every child develops at their own pace, with some hitting milestones later than others. Though this should mitigate concerns for some, others will notice behaviors or developmental patterns that make them wonder whether additional support would be helpful. For a parent who loves their child and."
+hero_image: /assets/blog/images/signs-a-child-needs-aba-therapy/child-lining-up-pencils.jpg
+excerpt: Every child develops at their own pace, with some hitting milestones later than others. Though this should mitigate concerns for some, others will notice behaviors or developmental patterns that make them wonder whether additional support would be helpful. For a parent who loves their child and.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2025/11/06/signs-a-child-needs-aba-therapy/"
 draft: false

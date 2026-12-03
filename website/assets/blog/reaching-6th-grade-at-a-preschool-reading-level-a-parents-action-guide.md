@@ -3,7 +3,7 @@ title: "Reaching 6th Grade at a Preschool Reading Level: A Parent’s Action Gui
 date: 2026-08-19
 category: Getting Started with ABA
 author: On Target ABA Team
-hero_image: "/assets/blog/images/reaching-6th-grade-at-a-preschool-reading-level-a-parents-action-guide/pexels-anastasia-shuraeva-8466786-scaled.jpg"
+hero_image: /assets/blog/images/reaching-6th-grade-at-a-preschool-reading-level-a-parents-action-guide/pexels-anastasia-shuraeva-8466786-scaled.jpg
 excerpt: "The Baseline Reality: A significant discrepancy between an adolescent’s chronological grade (e.g., 6th grade) and their reading level (e.g., preschool level) indicates a profound neurodevelopmental processing bottleneck that standard classroom instruction cannot bridge.The Clinical Culprits: Severe."
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/08/19/reaching-6th-grade-at-a-preschool-reading-level-a-parents-action-guide/"

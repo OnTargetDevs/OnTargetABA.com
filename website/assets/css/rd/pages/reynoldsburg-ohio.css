@@ -1,0 +1,49 @@
+/* Reynoldsburg center page (reynoldsburg-ohio.html). Page-only additions to the rd-* system in app.css. */
+
+.rd-ry-hero .rd-hero__art { width: min(62vw, 240px); }
+@media (min-width: 768px) { .rd-ry-hero .rd-hero__art { width: 100%; max-width: 420px; } }
+
+.rd-ry-card {
+  max-width: 520px; padding: 14px 16px; border-radius: 18px;
+  background: #fff; border: 1px solid var(--c-line); box-shadow: var(--shadow-soft);
+}
+.rd-ry-card__addr { margin-top: 2px; line-height: 1.45; color: var(--c-ink-soft); }
+.rd-ry-card__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--c-line); }
+.rd-ry-card .rd-chips__hours { padding: 0; border-top: 0; }
+
+.rd-ry-hero { position: relative; }
+.rd-ry-hero .rd-hero__grid { position: relative; z-index: 1; }
+.rd-ry-glow { width: 320px; height: 320px; opacity: .28; }
+.rd-ry-glow--sun { right: -80px; top: 20px; }
+.rd-ry-glow--coral { left: -160px; bottom: -120px; opacity: .18; }
+
+/* Quieter photo rings on this page */
+.rd-page .rd-ring__r--1 { stroke: var(--c-sun-soft); }
+.rd-page .rd-ring__r--2, .rd-page .rd-ring__r--3 { display: none; }
+
+.rd-ry-family { max-width: 420px; margin-inline: auto; padding: 24px 20px 0; border-radius: 28px; overflow: hidden; background: var(--c-sun-soft); }
+.rd-ry-family img { display: block; width: 100%; height: auto; }
+
+.rd-ry-dir { align-self: flex-start; margin: -10px 0 8px; }
+
+.rd-ry-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 64rem; margin: 28px auto 0; padding: 0; list-style: none; }
+.rd-ry-plans li { display: grid; place-items: center; min-height: 52px; padding: 12px; border-radius: 12px; background: rgba(255,255,255,.1); color: #fff; font-weight: 600; text-align: center; }
+.rd-ry-plans .rd-ry-plans__sun { background: var(--c-sun); color: var(--c-ink); font-weight: 700; }
+@media (min-width: 640px) { .rd-ry-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .rd-ry-plans { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+
+.rd-ry-reviews { display: grid; gap: 16px; }
+.rd-ry-reviews .review-card { width: auto; min-width: 0; }
+@media (min-width: 768px) { .rd-ry-reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+
+@media (min-width: 768px) {
+  .rd-ry-split--left .rd-split__media { order: -1; }
+}
+
+.rd-ry-towns { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+.rd-ry-towns li {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 8px 14px; border-radius: 999px;
+  background: #fff; border: 1px solid var(--c-line); color: var(--c-teal-deep); font-weight: 600; line-height: 1.2;
+}
+
+.rd-ry-inline { display: inline-block; padding-block: 10px; margin-block: -10px; color: var(--c-coral); font-weight: 700; text-decoration: underline; }

@@ -3,8 +3,8 @@ title: "ASD Inclusive Practices: Supporting Autism & Neurodivergence"
 date: 2026-09-04
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/asd-inclusive-practices-supporting-autism-neurodivergence/pexels-pavel-danilyuk-8422250-scaled.jpg"
-excerpt: "This guide explains what it means to create ASD inclusive, neurodivergent-friendly environments at home, in schools, and in the community. It covers practical strategies for sensory-friendly spaces, communication support, and collaboration with ABA providers, helping parents and caregivers build."
+hero_image: /assets/blog/images/asd-inclusive-practices-supporting-autism-neurodivergence/pexels-pavel-danilyuk-8422250-scaled.jpg
+excerpt: This guide explains what it means to create ASD inclusive, neurodivergent-friendly environments at home, in schools, and in the community. It covers practical strategies for sensory-friendly spaces, communication support, and collaboration with ABA providers, helping parents and caregivers build.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/09/04/asd-inclusive-practices-supporting-autism-neurodivergence/"
 draft: false

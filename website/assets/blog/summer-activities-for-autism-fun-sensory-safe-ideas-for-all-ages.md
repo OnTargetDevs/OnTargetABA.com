@@ -3,8 +3,8 @@ title: "Summer Activities for Autism: Fun & Sensory-Safe Ideas for All Ages"
 date: 2026-08-04
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/summer-activities-for-autism-fun-sensory-safe-ideas-for-all-ages/pexels-alittleimagery-1712854-scaled.jpg"
-excerpt: "The shift from a structured school or work routine to the open-ended days of summer can be incredibly dysregulating for neurodivergent individuals. This comprehensive guide provides practical summer activity ideas tailored for both children and adults on the autism spectrum. Learn how to maintain."
+hero_image: /assets/blog/images/summer-activities-for-autism-fun-sensory-safe-ideas-for-all-ages/pexels-alittleimagery-1712854-scaled.jpg
+excerpt: The shift from a structured school or work routine to the open-ended days of summer can be incredibly dysregulating for neurodivergent individuals. This comprehensive guide provides practical summer activity ideas tailored for both children and adults on the autism spectrum. Learn how to maintain.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/08/04/summer-activities-for-autism-fun-sensory-safe-ideas-for-all-ages/"
 draft: false

@@ -3,8 +3,8 @@ title: "The Sensory-Friendly 4th of July Playbook: Strategic Holiday Support Mos
 date: 2026-07-03
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/the-sensory-friendly-4th-of-july-playbook-strategic-holiday-support-most-families-have-never-tried/pexels-violetta-b-1460865357-27530286-scaled-e1783014642607.jpg"
-excerpt: "This clinical guide provides actionable “parenting hacks” to transform a high-stimulus 4th of July into a predictable, sensory-friendly celebration for autistic and neurodivergent children. Rather than avoiding festivities, it outlines structural environmental modifications and sensory management."
+hero_image: /assets/blog/images/the-sensory-friendly-4th-of-july-playbook-strategic-holiday-support-most-families-have-never-tried/pexels-violetta-b-1460865357-27530286-scaled-e1783014642607.jpg
+excerpt: This clinical guide provides actionable “parenting hacks” to transform a high-stimulus 4th of July into a predictable, sensory-friendly celebration for autistic and neurodivergent children. Rather than avoiding festivities, it outlines structural environmental modifications and sensory management.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/07/03/the-sensory-friendly-4th-of-july-playbook-strategic-holiday-support-most-families-have-never-tried/"
 draft: false

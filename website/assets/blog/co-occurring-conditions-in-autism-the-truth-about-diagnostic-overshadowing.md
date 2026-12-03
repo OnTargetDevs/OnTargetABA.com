@@ -3,8 +3,8 @@ title: "Co-Occurring Conditions in Autism: The Truth About Diagnostic Overshadow
 date: 2026-07-07
 category: ABA Therapy Basics
 author: On Target ABA Team
-hero_image: "/assets/blog/images/co-occurring-conditions-in-autism-the-truth-about-diagnostic-overshadowing/pexels-mikhail-nilov-7929420-scaled.jpg"
-excerpt: "It is highly rare for Autism Spectrum Disorder (ASD) to exist in a completely isolated vacuum. This article breaks down the prominent statistics surrounding secondary diagnoses—such as ADHD, clinical anxiety, and depression—while exploring how social masking and diagnostic overshadowing complicate."
+hero_image: /assets/blog/images/co-occurring-conditions-in-autism-the-truth-about-diagnostic-overshadowing/pexels-mikhail-nilov-7929420-scaled.jpg
+excerpt: It is highly rare for Autism Spectrum Disorder (ASD) to exist in a completely isolated vacuum. This article breaks down the prominent statistics surrounding secondary diagnoses—such as ADHD, clinical anxiety, and depression—while exploring how social masking and diagnostic overshadowing complicate.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/07/07/co-occurring-conditions-in-autism-the-truth-about-diagnostic-overshadowing/"
 draft: false

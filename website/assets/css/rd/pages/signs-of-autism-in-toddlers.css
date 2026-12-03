@@ -1,0 +1,94 @@
+/* Signs of autism in toddlers: page components on top of the rd-* system in app.css. */
+
+.rd-hero__title em { font-style: italic; color: var(--c-coral); }
+
+/* Hero age chips: four links that jump to the age cards */
+.rd-sat-ages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.rd-sat-ages .rd-chip { text-decoration: none; padding: 0 .25rem; white-space: nowrap; }
+.rd-sat-ages .rd-chip:focus-visible { outline: 3px solid var(--c-sun); outline-offset: 2px; }
+
+/* Age cards: plain cards (not links), so no hover lift; anchor targets clear the sticky header */
+.rd-sat-ages-rail .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-svc[id^="age-"] { scroll-margin-top: 96px; padding-bottom: 22px; }
+.rd-sat-list { display: grid; gap: 6px; margin-top: 4px; }
+.rd-sat-list li { position: relative; padding-left: 18px; font-size: 15px; line-height: 1.45; color: var(--c-ink-soft); }
+.rd-sat-list li::before {
+  content: ""; position: absolute; left: 0; top: 8px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--c-coral-bright);
+}
+
+/* Reality-check card under the joint attention split */
+.rd-sat-check {
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px;
+  padding: 20px; margin-top: 32px;
+}
+.rd-sat-check ul { display: grid; gap: 10px; margin-top: 14px; }
+.rd-sat-check li { display: flex; align-items: flex-start; gap: 12px; color: var(--c-ink-soft); line-height: 1.5; }
+.rd-sat-check li svg { flex-shrink: 0; margin-top: 3px; color: var(--c-teal); }
+.rd-sat-check__foot { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--c-line); font-weight: 700; color: var(--c-ink); }
+
+/* Six steps: a numbered line on phones, three across two rows on desktop */
+.rd-sat-head__media { width: 100%; max-width: 240px; flex-shrink: 0; }
+
+/* Closing band: two related-page links */
+.rd-sat-links { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 8px; }
+
+@media (min-width: 768px) {
+  .rd-sat-check { padding: 28px; }
+  .rd-sat-check ul { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+
+  .rd-sat-head { display: flex; align-items: center; justify-content: space-between; gap: 48px; }
+
+  .rd-sat-steps6 { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 36px; }
+  .rd-sat-steps6 .rd-step:nth-child(3n)::after { display: none; }
+}
+
+/* ---- 12/03 polish ---- */
+/* Phone: the main button keeps its label on one line; a lone button fills the row */
+@media (max-width: 767.98px) {
+  .rd-actions { grid-template-columns: minmax(0, max-content) minmax(0, 1fr); }
+  .rd-actions > .btn:only-child { grid-column: 1 / -1; }
+}
+
+/* Old-beta warmth: italic accent words */
+.rd-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-band .rd-h2 em { color: var(--c-sun); }
+
+/* Warm close: small line under the buttons */
+.rd-warmclose__inner > .rd-small { margin-top: 18px; }
+
+/* Reviews: stacked at their own height on phones, three equal cards on desktop */
+@media (max-width: 767.98px) {
+  .rd-rail.rd-reviews { grid-auto-flow: row; grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding: 0; }
+  .rd-reviews .review-card { height: auto; }
+}
+@media (min-width: 768px) {
+  .rd-rail.rd-reviews { display: grid; columns: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 20px; }
+  .rd-reviews .review-card { height: 100%; margin-bottom: 0; }
+}
+
+/* Cost and wait line under the first buttons */
+.rd-sat-facts { margin-top: 12px; font-size: .95rem; font-weight: 600; line-height: 1.5; color: var(--c-teal-deep); }
+
+/* Age cards: the old beta's colored month badges, all four in the normal phone scroll */
+.rd-sat-ages-rail .rd-svc { position: relative; }
+.rd-sat-badge {
+  position: absolute; left: 20px; top: 20px; width: 52px; height: 52px; border-radius: 16px;
+  display: grid; place-items: center; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 1.45rem; color: var(--c-ink);
+}
+#age-12 .rd-sat-badge { background: var(--c-coral-btn); color: #fff; }
+#age-18 .rd-sat-badge { background: var(--c-sun); }
+#age-24 .rd-sat-badge { background: var(--c-teal-bright); }
+#age-36 .rd-sat-badge { background: var(--c-ink); color: #fff; }
+.rd-sat-ages-rail .rd-svc__tag, .rd-sat-ages-rail .rd-h3 { padding-left: 64px; }
+.rd-sat-ages-rail .rd-h3 { margin-top: -4px; }
+.rd-sat-ages-rail .rd-sat-list { margin-top: 10px; }
+@media (max-width: 767.98px) {
+  .rd-rail.rd-sat-ages-rail { grid-auto-flow: row; grid-auto-columns: auto; overflow: visible; margin-inline: 0; padding: 0; }
+  .rd-sat-ages-rail .rd-svc { height: auto; }
+}
+
+/* Short answers sit at the top of their cell */
+.rd-skills--grid .rd-skill { align-content: start; }
+
+.rd-warmclose .rd-sat-links { justify-content: center; }

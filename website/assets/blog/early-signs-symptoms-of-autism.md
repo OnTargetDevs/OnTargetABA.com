@@ -1,10 +1,10 @@
 ---
-title: "Early Signs and Symptoms of Autism in Infants"
+title: Early Signs and Symptoms of Autism in Infants
 date: 2026-03-26
 category: ABA Therapy Basics
 author: On Target ABA Team
-hero_image: "/assets/blog/images/early-signs-symptoms-of-autism/young-girl-holding-sign-that-says-autism.png"
-excerpt: "As a parent, it can be difficult to know whether certain behaviors are simply part of normal development or possible early signs of autism. Because of this, understanding how to recognize the early signs of autism is important, especially since earlier diagnosis and support are associated with."
+hero_image: /assets/blog/images/early-signs-symptoms-of-autism/young-girl-holding-sign-that-says-autism.png
+excerpt: As a parent, it can be difficult to know whether certain behaviors are simply part of normal development or possible early signs of autism. Because of this, understanding how to recognize the early signs of autism is important, especially since earlier diagnosis and support are associated with.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/03/26/early-signs-symptoms-of-autism/"
 draft: false

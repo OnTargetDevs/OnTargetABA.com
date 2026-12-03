@@ -1,0 +1,158 @@
+/* insurance.html: page-only additions to the rd-* system in app.css */
+
+/* Hero: no chips row, smaller photo on phones */
+.rd-ins-hero { grid-template-areas: "title" "lede" "cta" "art"; padding-bottom: 28px; }
+.rd-ins-hero .rd-hero__art { width: min(52vw, 210px); }
+@media (min-width: 768px) {
+  .rd-ins-hero {
+    grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+    grid-template-areas: "title art" "lede art" "cta art";
+    grid-template-rows: auto auto 1fr; padding-block: 56px 72px;
+  }
+  .rd-ins-hero .rd-hero__art { width: 100%; max-width: 440px; }
+  .rd-ins-hero .rd-h1 { font-size: clamp(2.6rem, 5vw, 4rem); }
+}
+
+/* Plans: logos on a dark teal strip (the logos are white), then plan names per state */
+.rd-ins-strip {
+  margin-top: 20px; background: var(--c-ink); border-radius: 20px;
+  padding: 16px 0 18px; overflow: hidden;
+}
+.rd-ins-strip__label {
+  color: #fff; font-weight: 700; font-size: .95rem; line-height: 1.35;
+  text-align: center; padding-inline: 16px;
+}
+.rd-ins-strip .rd-ticker { margin-top: 12px; }
+a.rd-textlink[href="#verify"] { margin-top: 16px; }
+.rd-ins-strip .rd-ticker__track img { height: 34px; }
+
+.rd-ins-states { display: grid; gap: 12px; margin-top: 20px; }
+.rd-ins-state {
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 20px; padding: 16px 16px 18px;
+}
+.rd-ins-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 10px; margin: 12px 0 0; padding: 0; list-style: none; }
+.rd-ins-plans > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.rd-ins-plate {
+  display: grid; place-items: center; height: 64px; padding: 10px 14px; border-radius: 14px; background: var(--c-ink); color: #fff;
+}
+.rd-ins-plate img { width: auto; height: auto; min-width: 0; max-width: 100%; max-height: 42px; object-fit: contain; }
+.rd-ins-plate img[src$=".svg"] { width: 100%; height: 36px; }
+.rd-ins-word { font-size: 1.1rem; font-weight: 700; }
+.rd-ins-name { display: block; margin-top: 6px; font-size: .92rem; font-weight: 700; line-height: 1.3; color: var(--c-ink); overflow-wrap: anywhere; }
+.rd-ins-name small { display: block; font-size: .82rem; font-weight: 500; color: var(--c-mute); }
+
+/* Plans with conditions: dark card, yellow call button */
+.rd-ins-ask { margin-top: 12px; padding: 20px 18px; border-radius: 20px; background: var(--c-ink); color: var(--c-cream); }
+.rd-ins-ask ul { display: grid; gap: 10px; margin: 12px 0 18px; padding: 0; list-style: none; line-height: 1.5; color: #D8E7E3; }
+.rd-ins-ask strong { color: var(--c-sun); }
+.rd-ins-ask .btn { min-height: 48px; justify-content: center; }
+@media (max-width: 767.98px) { .rd-ins-ask .btn { width: 100%; } }
+
+/* Old beta warmth: pills, italic coral accents, soft glows */
+.rd-ins-pill { margin-bottom: 14px; }
+.rd-page .rd-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-ins-glow { position: relative; overflow: hidden; }
+.rd-ins-glow > .rd-wrap { position: relative; z-index: 1; }
+.rd-ins-glow__blob { width: 340px; height: 340px; right: -140px; top: -60px; opacity: .3; }
+
+@media (min-width: 768px) {
+  .rd-ins-strip { margin-top: 28px; padding: 22px 0 24px; }
+  .rd-ins-strip__label { font-size: 1.05rem; }
+  .rd-ins-strip .rd-ticker__track img { height: 40px; }
+  .rd-ins-states { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 28px; }
+  .rd-ins-state { padding: 22px 24px 24px; }
+  .rd-ins-ask { margin-top: 20px; padding: 26px 28px; }
+}
+
+/* How coverage works: three vertical steps beside the covered checklist */
+.rd-ins-how { display: grid; gap: 20px; margin-top: 8px; }
+.rd-ins-covered {
+  background: var(--c-cream); border: 1px solid var(--c-line); border-radius: 20px; padding: 18px 18px 20px;
+}
+.rd-ins-covered .rd-skills { margin-top: 10px; list-style: none; padding: 0; }
+.rd-ins-covered .rd-skill { padding: 11px 0; }
+.rd-ins-covered .rd-skill::before { grid-row: auto; }
+.rd-ins-covered .rd-skill p { margin-top: 0; }
+.rd-ins-covered .rd-skill strong { color: var(--c-ink); }
+@media (min-width: 768px) {
+  .rd-ins-how { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 72px); align-items: start; margin-top: 24px; }
+  .rd-ins-how .rd-steps { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 0; }
+  .rd-ins-how .rd-step { grid-template-columns: 52px minmax(0, 1fr); row-gap: 0; padding-bottom: 28px; }
+  .rd-ins-how .rd-step::before { grid-row: span 2; }
+  .rd-ins-how .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 8px; width: 2px; height: auto; }
+  .rd-ins-how .rd-step .rd-h3 { padding-top: 13px; }
+  .rd-ins-covered { padding: 24px 26px 26px; }
+}
+
+/* Verify: text and call rows beside the intake form */
+.rd-ins-verify { align-items: start; }
+.rd-ins-calls {
+  margin-top: 20px; max-width: 520px; background: var(--c-paper);
+  border: 1px solid var(--c-line); border-radius: 20px; box-shadow: var(--shadow-soft); padding: 4px 16px;
+}
+.rd-ins-intake { margin-top: 16px; min-height: 48px; justify-content: center; }
+@media (max-width: 767.98px) { .rd-ins-intake { width: 100%; } }
+.rd-ins-formcard { min-width: 0; }
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .rd-ins-verify { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 1024px) {
+  .rd-ins-verify { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .rd-ins-verify__text { position: sticky; top: 96px; }
+}
+
+/* No insurance: three equal information cards (no hover lift) with fold-out detail */
+.rd-ins-pay { display: grid; gap: 12px; margin-top: 20px; }
+.rd-page .rd-ins-card { padding-bottom: 12px; }
+.rd-page .rd-ins-card:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-svc .rd-ins-price {
+  font-family: 'Fraunces', Georgia, serif; font-size: 1.9rem; font-weight: 600; line-height: 1.1;
+  letter-spacing: -0.02em; color: var(--c-teal-deep);
+}
+.rd-ins-price span { font-family: inherit; font-size: 1rem; font-weight: 500; color: var(--c-mute); }
+.rd-ins-card > .rd-textlink { margin-top: auto; }
+.rd-ins-ico { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 4px; border-radius: 16px; }
+.rd-ins-ico--teal { background: var(--c-teal-soft); color: var(--c-teal-deep); }
+.rd-ins-ico--coral { background: var(--c-coral-soft); color: var(--c-coral); }
+.rd-ins-ico--sun { background: var(--c-sun-soft); color: var(--c-ink); }
+@media (min-width: 768px) {
+  .rd-ins-pay { gap: 20px; margin-top: 28px; align-items: stretch; }
+  .rd-page .rd-ins-card { padding: 26px 24px 16px; }
+}
+@media (min-width: 1024px) { .rd-ins-pay { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.rd-ins-more { border-top: 1px solid var(--c-line); }
+.rd-ins-more > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 48px; font-weight: 700; color: var(--c-ink);
+}
+.rd-ins-more > summary::-webkit-details-marker { display: none; }
+.rd-ins-more .rd-plus { width: 30px; height: 30px; }
+.rd-ins-more[open] > summary ~ * { animation: rd-panel-in .35s cubic-bezier(.16,1,.3,1); }
+.rd-ins-more ul, .rd-ins-more ol { display: grid; gap: 6px; margin: 0 0 12px; padding: 0; list-style: none; }
+.rd-ins-more ul li { position: relative; padding-left: 18px; line-height: 1.5; color: var(--c-ink-soft); }
+.rd-ins-more ul li::before {
+  content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--c-coral-bright);
+}
+.rd-ins-more li a { color: var(--c-coral); font-weight: 600; text-decoration: underline; }
+.rd-ins-more ol { counter-reset: rd-ins-ol; }
+.rd-ins-more ol li { counter-increment: rd-ins-ol; position: relative; padding-left: 28px; line-height: 1.5; color: var(--c-ink-soft); }
+.rd-ins-more ol li::before {
+  content: counter(rd-ins-ol); position: absolute; left: 0; top: .1em;
+  width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center;
+  font-size: .78rem; font-weight: 700; background: var(--c-sun); color: var(--c-ink);
+}
+.rd-ins-more .rd-small { margin-bottom: 12px; }
+.rd-ins-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-bottom: 4px; }
+
+.rd-ins-utah {
+  margin-top: 12px; background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 20px; padding: 4px 18px;
+}
+@media (min-width: 768px) { .rd-ins-utah { margin-top: 20px; padding: 6px 28px; } }
+@media (max-width: 767.98px) { .rd-ins-hero .rd-actions { grid-template-columns: minmax(0, 1fr); } }
+
+/* FAQ: five answers first, the rest under "More questions" */
+.rd-ins-morefaq > summary { font-weight: 700; color: var(--c-coral); }
+.rd-ins-morefaq > div { border-top: 1px solid var(--c-line); padding-left: 14px; }
+.rd-ins-morefaq > div > details:last-child { border-bottom: 0; }

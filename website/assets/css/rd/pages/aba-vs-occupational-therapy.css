@@ -1,0 +1,110 @@
+/* aba-vs-occupational-therapy.html: page-only components (rd-ot-*). Shared rd-* lives in app.css. */
+
+/* Hero: eyebrow above the title, ring photo instead of the cutout */
+.rd-ot-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "cta" "art"; }
+.rd-ot-eyebrow { grid-area: eyebrow; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-teal-deep); }
+.rd-ot-hero .rd-hero__art { width: min(70vw, 280px); }
+@media (min-width: 768px) {
+  .rd-ot-hero .rd-hero__grid {
+    grid-template-areas: "eyebrow art" "title art" "lede art" "cta art";
+    grid-template-rows: auto auto auto 1fr;
+  }
+  .rd-ot-hero .rd-hero__art { width: 100%; max-width: 440px; }
+}
+
+/* Info cards are not links: no hover lift */
+.rd-ot-pair .rd-svc, .rd-ot-cards .rd-svc { cursor: default; padding-bottom: 22px; min-width: 0; }
+.rd-ot-pair .rd-svc:hover, .rd-ot-cards .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-ot-pair .rd-svc--ink:hover { border-color: var(--c-ink); }
+.rd-ot-cards .rd-svc p strong { color: var(--c-ink); }
+
+/* ABA / OT pair and the "start with" pair: stacked on phones, 2 columns on desktop */
+.rd-ot-pair, .rd-ot-pick { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+@media (min-width: 768px) { .rd-ot-pair, .rd-ot-pick { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+
+.rd-ot-ticks { display: grid; gap: 8px; margin-top: 8px; font-size: 15px; line-height: 1.45; }
+.rd-ot-ticks li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; }
+.rd-ot-ticks li::before {
+  content: ""; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; background-color: var(--c-teal-soft);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B5961' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E");
+  background-size: 12px 12px; background-position: center; background-repeat: no-repeat;
+}
+.rd-svc--ink .rd-ot-ticks li::before {
+  background-color: rgba(251,250,234,.12);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F2C50C' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E");
+}
+
+/* Side-by-side: stacked cards on phones, a 3-column table on desktop */
+.rd-ot-vs { display: grid; gap: 12px; }
+.rd-ot-vs__head { display: none; }
+.rd-ot-vs__row {
+  display: grid; gap: 8px; min-width: 0;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 20px; padding: 18px;
+}
+.rd-ot-vs__row p { color: var(--c-ink-soft); line-height: 1.55; }
+.rd-ot-pill {
+  display: inline-block; font-size: 12px; font-weight: 700; line-height: 1.5; letter-spacing: .03em;
+  padding: 2px 10px; border-radius: 99px; margin-right: 6px; vertical-align: 1px;
+}
+.rd-ot-pill--aba { background: var(--c-coral-soft); color: var(--c-coral); }
+.rd-ot-pill--ot { background: var(--c-teal-soft); color: var(--c-teal-deep); }
+@media (min-width: 768px) {
+  .rd-ot-vs { gap: 0; }
+  .rd-ot-vs__head, .rd-ot-vs__row { grid-template-columns: 200px minmax(0, 1fr) minmax(0, 1fr); column-gap: 28px; }
+  .rd-ot-vs__head { display: grid; padding: 0 24px 12px; font-weight: 700; font-size: .95rem; }
+  .rd-ot-vs__head span:nth-child(2) { color: var(--c-coral); }
+  .rd-ot-vs__head span:nth-child(3) { color: var(--c-teal-deep); }
+  .rd-ot-vs__row { border-radius: 0; border-top-width: 0; padding: 22px 24px; align-items: start; }
+  .rd-ot-vs__head + .rd-ot-vs__row { border-top-width: 1px; border-radius: 20px 20px 0 0; }
+  .rd-ot-vs__row:last-child { border-radius: 0 0 20px 20px; }
+  .rd-ot-vs__row .rd-h3 { font-size: 1.1rem; }
+  .rd-ot-pill { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+}
+
+/* The headline is long: one size down so it takes fewer lines */
+.rd-ot-hero .rd-h1 { font-size: 2.05rem; line-height: 1.08; }
+@media (min-width: 768px) { .rd-ot-hero .rd-h1 { font-size: clamp(2.5rem, 4.1vw, 3.6rem); line-height: 1.05; } }
+
+/* Everyday examples and reviews stack on phones, so nothing hides behind a swipe */
+@media (max-width: 767.98px) {
+  .rd-page .rd-rail { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); overflow: visible; margin-inline: 0; padding: 0; gap: 12px; }
+  .rd-ot-cards .rd-svc { height: auto; gap: 4px; padding: 16px 18px; border-radius: 20px; }
+  .rd-ot-cards .rd-h3 { margin-bottom: 2px; }
+  .rd-page .rd-reviews .review-card { height: auto; }
+  .rd-ot-stack { grid-template-columns: minmax(0, 1fr); }
+  .rd-page .rd-steps { margin-top: 28px; }
+}
+/* Two reviews: two equal cards on desktop */
+@media (min-width: 768px) {
+  .rd-page .rd-reviews { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+  .rd-page .rd-reviews .review-card { height: 100%; margin-bottom: 0; padding: 28px; }
+  .rd-reviews .review-quote { font-size: 1.1rem; }
+}
+
+/* Desktop-only photo under the overlap cards: a low strip, smaller than the cards it illustrates */
+.rd-ot-photo { margin: 20px 0 0; }
+.rd-ot-photo img { display: block; width: 100%; height: 260px; object-fit: cover; object-position: 50% 38%; border-radius: 24px; }
+
+/* A typical week: white card, coral day badge, bold line and a short note */
+.rd-ot-weekcard { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; padding: 22px 20px; margin-top: 28px; box-shadow: var(--shadow-soft); }
+.rd-ot-weekcard__tag { margin-bottom: 4px; font-size: .88rem; font-weight: 600; color: var(--c-teal-deep); }
+.rd-ot-week { display: grid; gap: 14px; margin-top: 16px; }
+.rd-ot-week li { display: grid; grid-template-columns: 40px minmax(0, 1fr); align-items: center; gap: 14px; font-size: 15px; line-height: 1.45; color: var(--c-ink-soft); }
+.rd-ot-week b { display: block; font-weight: 700; font-size: 1rem; color: var(--c-ink); }
+.rd-ot-week__day {
+  width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--c-coral); color: #fff; font-weight: 700; font-size: .95rem;
+}
+@media (min-width: 768px) { .rd-ot-weekcard { padding: 28px; } }
+.rd-sec--sage .rd-split__media { width: min(60vw, 216px); }
+@media (min-width: 768px) { .rd-sec--sage .rd-split__media { width: 100%; max-width: 420px; } }
+
+/* "Start with" cards on the dark band */
+.rd-ot-pick__card { min-width: 0; background: rgba(251,250,234,.06); border: 1px solid rgba(251,250,234,.15); border-radius: 24px; padding: 24px; }
+.rd-ot-pick__card .rd-h3 { color: var(--c-sun); font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.45rem; }
+.rd-ot-pick__card ul { display: grid; gap: 10px; margin-top: 14px; }
+.rd-ot-pick__card li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; color: #D8E7E3; line-height: 1.5; }
+.rd-ot-pick__card li::before { content: "\2192"; color: var(--c-coral-bright); font-weight: 700; }
+
+/* Closing line: no single word left on its own row */
+.rd-warmclose__body, .rd-warmclose .rd-small { text-wrap: balance; }

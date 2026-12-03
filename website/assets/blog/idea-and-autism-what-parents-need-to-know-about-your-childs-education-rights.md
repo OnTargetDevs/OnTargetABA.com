@@ -3,8 +3,8 @@ title: "IDEA and Autism: What Parents Need to Know About Your Child’s Educatio
 date: 2026-06-09
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights/pexels-kseniachernaya-8535629-scaled.jpg"
-excerpt: "The Individuals with Disabilities Education Act (IDEA) guarantees children with disabilities, including autism, the right to a Free Appropriate Public Education (FAPE) in the Least Restrictive Environment (LRE). Every eligible child is entitled to an Individualized Education Program (IEP), and."
+hero_image: /assets/blog/images/idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights/pexels-kseniachernaya-8535629-scaled.jpg
+excerpt: The Individuals with Disabilities Education Act (IDEA) guarantees children with disabilities, including autism, the right to a Free Appropriate Public Education (FAPE) in the Least Restrictive Environment (LRE). Every eligible child is entitled to an Individualized Education Program (IEP), and.
 read_time: 12 min read
 source_url: "https://ontargetaba.com/2026/06/09/idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights/"
 draft: false

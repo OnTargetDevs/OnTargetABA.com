@@ -3,8 +3,8 @@ title: "Questioned Autism Diagnosis for DSPD Eligibility: Navigating the Re-Eval
 date: 2026-07-30
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/questioned-autism-diagnosis-for-dspd-eligibility-navigating-the-re-evaluation-fear/pexels-marcial-comeron-177639337-11497633-scaled.jpg"
-excerpt: "Navigating state-funded programs like the Division of Services for People with Disabilities (DSPD) can be a deeply stressful process, especially when a child’s existing autism diagnosis is questioned during intake. For parents of high-functioning girls, the fear of losing an hard-fought diagnosis."
+hero_image: /assets/blog/images/questioned-autism-diagnosis-for-dspd-eligibility-navigating-the-re-evaluation-fear/pexels-marcial-comeron-177639337-11497633-scaled.jpg
+excerpt: Navigating state-funded programs like the Division of Services for People with Disabilities (DSPD) can be a deeply stressful process, especially when a child’s existing autism diagnosis is questioned during intake. For parents of high-functioning girls, the fear of losing an hard-fought diagnosis.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/07/30/questioned-autism-diagnosis-for-dspd-eligibility-navigating-the-re-evaluation-fear/"
 draft: false

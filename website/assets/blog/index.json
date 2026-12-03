@@ -1,14 +1,14 @@
 {
   "generated_at": null,
-  "post_count": 245,
+  "post_count": 266,
   "categories": [
+    {
+      "name": "ABA Therapy Basics",
+      "count": 46
+    },
     {
       "name": "Parent Resources",
       "count": 41
-    },
-    {
-      "name": "ABA Therapy Basics",
-      "count": 33
     },
     {
       "name": "Developmental Milestones",
@@ -16,15 +16,15 @@
     },
     {
       "name": "Getting Started with ABA",
-      "count": 22
+      "count": 29
     },
     {
       "name": "Community & Events",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Life at On Target ABA",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Developmental Milestones, Parent Resources",
@@ -99,10 +99,6 @@
       "count": 1
     },
     {
-      "name": "ABA Therapy Basics, Life at On Target ABA",
-      "count": 1
-    },
-    {
       "name": "Clinic Updates",
       "count": 1
     },
@@ -125,6 +121,182 @@
   ],
   "posts": [
     {
+      "title": "ABA Therapy for Down Syndrome: Is It Effective?",
+      "date": "2026-11-17",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/aba-therapy-for-down-syndrome/Argo-frame-2-8.webp",
+      "excerpt": "If your child has Down syndrome, you probably know about speech and occupational therapy. ABA comes up less often. When it does, the questions start.",
+      "read_time": "14 min read",
+      "source_url": "https://ontargetaba.com/blog/aba-therapy-for-down-syndrome/",
+      "slug": "aba-therapy-for-down-syndrome"
+    },
+    {
+      "title": "Does ABA Therapy Replace School?",
+      "date": "2026-11-17",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/does-aba-therapy-replace-school/Argo-frame-2-3-2.webp",
+      "excerpt": "A BCBA has recommended forty hours a week of ABA, your kid is struggling in school and the classroom setting seems counterproductive to their growth,",
+      "read_time": "7 min read",
+      "source_url": "https://ontargetaba.com/blog/does-aba-therapy-replace-school/",
+      "slug": "does-aba-therapy-replace-school"
+    },
+    {
+      "title": "ABA Therapy and Apraxia: Can ABA Help With Speech Deficits?",
+      "date": "2026-11-15",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/aba-therapy-and-apraxia/Argo-frame-2-5.webp",
+      "excerpt": "If your child has childhood apraxia of speech (CAS), you may be wondering whether ABA therapy can help. While speech therapy is the primary treatment",
+      "read_time": "7 min read",
+      "source_url": "https://ontargetaba.com/blog/aba-therapy-and-apraxia/",
+      "slug": "aba-therapy-and-apraxia"
+    },
+    {
+      "title": "ABA Interventions for Elopement",
+      "date": "2026-11-14",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/aba-interventions-for-elopement/Argo-frame-2-3-1.webp",
+      "excerpt": "Your child slips out the door while you’re answering the phone. Or they bolt across a parking lot the second you let go of their",
+      "read_time": "9 min read",
+      "source_url": "https://ontargetaba.com/blog/aba-interventions-for-elopement/",
+      "slug": "aba-interventions-for-elopement"
+    },
+    {
+      "title": "Functional Communication Training: Giving Kids a Voice",
+      "date": "2026-11-14",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/functional-communication-training/Argo-frame-2-3.webp",
+      "excerpt": "Screentime ends, and Leo has a meltdown. Whenever Emma is told to wash hands, she starts hitting. Trips to the store end with Noah either",
+      "read_time": "13 min read",
+      "source_url": "https://ontargetaba.com/blog/functional-communication-training/",
+      "slug": "functional-communication-training"
+    },
+    {
+      "title": "ABA Therapy for ADHD",
+      "date": "2026-11-09",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/aba-for-adhd/Argo-frame-2-1.webp",
+      "excerpt": "Your child can’t finish a task. They blurt out answers before thinking. They may leave their seat during an activity or lose track halfway through",
+      "read_time": "9 min read",
+      "source_url": "https://ontargetaba.com/blog/aba-for-adhd/",
+      "slug": "aba-for-adhd"
+    },
+    {
+      "title": "ABA Therapy for Anxiety",
+      "date": "2026-11-09",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/aba-therapy-for-anxiety/Argo-frame-2.webp",
+      "excerpt": "Anxiety is common among children and young adults with autism, and it often gets expressed in meltdowns, refusal, rigid routines, or trouble with transitions. ABA",
+      "read_time": "8 min read",
+      "source_url": "https://ontargetaba.com/blog/aba-therapy-for-anxiety/",
+      "slug": "aba-therapy-for-anxiety"
+    },
+    {
+      "title": "ABA Therapy vs CBT: Key Differences Explained",
+      "date": "2026-10-29",
+      "category": "Life at On Target ABA",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/aba-therapy-vs-cbt/Picture1-1.webp",
+      "excerpt": "Providing your child with the right autism therapy can involve big decisions, and two names keep coming up: ABA therapy vs CBT. Caregivers often assume",
+      "read_time": "10 min read",
+      "source_url": "https://ontargetaba.com/blog/aba-therapy-vs-cbt/",
+      "slug": "aba-therapy-vs-cbt"
+    },
+    {
+      "title": "ABA Therapy vs Play Therapy: Key Differences Explained",
+      "date": "2026-10-29",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/aba-therapy-vs-play-therapy/Picture5.webp",
+      "excerpt": "If you’re looking into therapy for your child, there are two approaches you’ll likely encounter: ABA therapy and play therapy. Both approaches involve toys, games,",
+      "read_time": "9 min read",
+      "source_url": "https://ontargetaba.com/blog/aba-therapy-vs-play-therapy/",
+      "slug": "aba-therapy-vs-play-therapy"
+    },
+    {
+      "title": "ABA vs OT: Which Therapy Works Best for Autism?",
+      "date": "2026-10-29",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/occupational-therapy-vs-aba/ABA-vs-OT.webp",
+      "excerpt": "After your child receives an autism diagnosis, their treatment plan may include Applied Behavior Analysis (ABA) therapy, occupational therapy (OT), or both.…",
+      "read_time": "8 min read",
+      "source_url": "https://ontargetaba.com/blog/occupational-therapy-vs-aba/",
+      "slug": "occupational-therapy-vs-aba"
+    },
+    {
+      "title": "Understand the Different Types of Therapy for Autism and The Alternatives to ABA",
+      "date": "2026-10-29",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/types-of-therapy-for-autism/Pix-1.webp",
+      "excerpt": "An autism diagnosis often comes with a list of recommended therapies and raises questions for parents about the types of therapy for autism available. What",
+      "read_time": "14 min read",
+      "source_url": "https://ontargetaba.com/blog/types-of-therapy-for-autism/",
+      "slug": "types-of-therapy-for-autism"
+    },
+    {
+      "title": "What Is ABA Therapy?",
+      "date": "2026-10-29",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/what-is-aba-therapy/1-1.webp",
+      "excerpt": "If your child has been diagnosed with autism, you’ve likely come across the term “ABA therapy”, whether from a pediatrician or diagnostic evaluation. ABA Therapy",
+      "read_time": "9 min read",
+      "source_url": "https://ontargetaba.com/blog/what-is-aba-therapy/",
+      "slug": "what-is-aba-therapy"
+    },
+    {
+      "title": "Floortime vs ABA: Which Therapy Works Best for Autism",
+      "date": "2026-10-18",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/floortime-vs-aba/Picture1-2.webp",
+      "excerpt": "ABA and Floortime therapy take different approaches to autism treatment. In ABA, the therapist chooses a skill or behavior to work on and divides",
+      "read_time": "11 min read",
+      "source_url": "https://ontargetaba.com/blog/floortime-vs-aba/",
+      "slug": "floortime-vs-aba"
+    },
+    {
+      "title": "Functional Behavior Assessment (FBA): A Parent’s Guide",
+      "date": "2026-10-18",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/functional-behavior-assessment/Functional-Behavior-Assessment.webp",
+      "excerpt": "When a child bites, throws objects, refuses instructions, or engages in other behaviors that interfere with daily activities, the first question is often how to",
+      "read_time": "10 min read",
+      "source_url": "https://ontargetaba.com/blog/functional-behavior-assessment/",
+      "slug": "functional-behavior-assessment"
+    },
+    {
+      "title": "Preference Assessments in ABA: What Motivates Your Child?",
+      "date": "2026-10-18",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/preference-assessment-aba/Picture3-2.webp",
+      "excerpt": "For children receiving ABA therapy, understanding what they respond well to can help therapists create a more personalized approach. A preference assessment in ABA",
+      "read_time": "9 min read",
+      "source_url": "https://ontargetaba.com/blog/preference-assessment-aba/",
+      "slug": "preference-assessment-aba"
+    },
+    {
+      "title": "What Does a BCBA Do With My Child?",
+      "date": "2026-10-18",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/what-does-a-bcba-do/Picture6-1.webp",
+      "excerpt": "When your child starts Applied Behavior Analysis (ABA) therapy, they’ll be working alongside a Board Certified Behavior Analyst (BCBA). While Registered…",
+      "read_time": "5 min read",
+      "source_url": "https://ontargetaba.com/blog/what-does-a-bcba-do/",
+      "slug": "what-does-a-bcba-do"
+    },
+    {
       "title": "Being an Autistic Parent: Strengths, Challenges, and Support",
       "date": "2026-10-16",
       "category": "Developmental Milestones",
@@ -134,6 +306,17 @@
       "read_time": "9 min read",
       "source_url": "https://ontargetaba.com/2026/10/16/being-an-autistic-parent-strengths-challenges-and-support/",
       "slug": "being-an-autistic-parent-strengths-challenges-and-support"
+    },
+    {
+      "title": "ABA Assessments: What Are They Used For?",
+      "date": "2026-10-15",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/aba-assessments-what-are-they-used-for/1.webp",
+      "excerpt": "When your child is referred for ABA therapy, one of the first steps is an ABA assessment. But why is an assessment needed before therapy",
+      "read_time": "8 min read",
+      "source_url": "https://ontargetaba.com/blog/aba-assessments-what-are-they-used-for/",
+      "slug": "aba-assessments-what-are-they-used-for"
     },
     {
       "title": "Neurodivergence and Coffee: What Caffeine Really Does for ADHD and Autistic Brains",
@@ -873,6 +1056,17 @@
       "slug": "why-does-my-child-with-autism-throw-things-understanding-and-addressing-throwing-behavior"
     },
     {
+      "title": "Throwing Toys in Autism: Why Does My Child With Autism Throw Things?",
+      "date": "2026-06-08",
+      "category": "Parent Resources",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/why-does-my-child-with-autism-throw-things/Child-tipping-out-toys-1.webp",
+      "excerpt": "Throwing behavior is one of the most common and confusing challenges families of children with autism face. If your child or toddler with autism throws",
+      "read_time": "10 min read",
+      "source_url": "https://ontargetaba.com/blog/why-does-my-child-with-autism-throw-things/",
+      "slug": "why-does-my-child-with-autism-throw-things"
+    },
+    {
       "title": "Autism and Nutrition: Understanding Feeding Challenges and How to Help Your Child Thrive",
       "date": "2026-06-05",
       "category": "Parent Resources",
@@ -1115,7 +1309,7 @@
       "slug": "how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide"
     },
     {
-      "title": "\\\\\\\"If My Child Can Talk, They Don't Need ABA\\\\\\\" — Why This Myth Is Holding Families Back",
+      "title": "\\\\\\\\\\\\\\\"If My Child Can Talk, They Don't Need ABA\\\\\\\\\\\\\\\" — Why This Myth Is Holding Families Back",
       "date": "2026-05-06",
       "category": "Getting Started with ABA",
       "author": "On Target ABA Team",
@@ -1212,6 +1406,28 @@
       "read_time": "6 min read",
       "source_url": "https://ontargetaba.com/2026/04/24/bubble-music-party-how-on-target-abas-gahanna-el-center-kicked-off-autism-acceptance-month/",
       "slug": "bubble-music-party-how-on-target-abas-gahanna-el-center-kicked-off-autism-acceptance-month"
+    },
+    {
+      "title": "Early Autism Screening: Why It Matters and How to Get Started",
+      "date": "2026-04-23",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/early-autism-screening-why-it-matters-and-how-to-get-started/pexels-marina-abrosimova-3319804-8397971-scaled-3.jpg",
+      "excerpt": "🧠 Summary: One of the most important things a parent can do for a child showing developmental differences is act early. Autism can be reliably",
+      "read_time": "12 min read",
+      "source_url": "https://ontargetaba.com/blog/early-autism-screening-why-it-matters-and-how-to-get-started/",
+      "slug": "early-autism-screening-why-it-matters-and-how-to-get-started"
+    },
+    {
+      "title": "Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressedby the Numbers: What the Latest Data Means for Families",
+      "date": "2026-04-22",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed/pexels-artempodrez-8088104-scaled-1.jpg",
+      "excerpt": "🧠 Summary: One of the most misunderstood behaviors in autism is stimming — the repetitive movements, sounds, and actions that many autistic children use to",
+      "read_time": "11 min read",
+      "source_url": "https://ontargetaba.com/blog/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed/",
+      "slug": "stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed"
     },
     {
       "title": "Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressed",
@@ -1470,11 +1686,11 @@
       "title": "What Is a BCBA and Why Does Their Caseload Size Actually Matter?",
       "date": "2026-03-23",
       "category": "Getting Started with ABA",
-      "author": "On Target ABA Team",
-      "hero_image": "/assets/images/wp/2026/03/pexels-cottonbro-6333743-1024x683.jpg",
-      "excerpt": "The post explains how BCBA caseload size directly impacts the quality of ABA therapy for children with autism, emphasizing that smaller caseloads enable better supervision, personalization, and parent communication.",
-      "read_time": "3 min read",
-      "source_url": "https://ontargetaba.com/2026/03/23/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/pexels-cottonbro-6333743-scaled-1.jpg",
+      "excerpt": "🧠 Summary: Not all ABA therapy is created equal — and one of the biggest factors most parents never think to ask about is BCBA",
+      "read_time": "5 min read",
+      "source_url": "https://ontargetaba.com/blog/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/",
       "slug": "what-is-a-bcba-and-why-does-their-caseload-size-actually-matter"
     },
     {
@@ -1535,12 +1751,12 @@
     {
       "title": "Antecedent-Behavior-Consequence: The ABCs of Behavior in ABA Therapy",
       "date": "2026-03-14",
-      "category": "Parent Resources",
-      "author": "On Target ABA Team",
-      "hero_image": "/assets/blog/images/antecedent-behavior-consequence/pexels-pavel-danilyuk-8422205-scaled.jpg",
-      "excerpt": "The ABCs of behavior in ABA therapy refer to three steps used to understand behavior: Antecedent (what happens before the behavior), Behavior (the action itself), and Consequence (what happens after the behavior). ABA therapists use this framework to identify behavior triggers and determine what.",
-      "read_time": "7 min read",
-      "source_url": "https://ontargetaba.com/2026/03/14/antecedent-behavior-consequence/",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/antecedent-behavior-consequence/pexels-pavel-danilyuk-8422205-scaled-1.jpg",
+      "excerpt": "Ever wonder why your child reacts a certain way in certain moments? The ABCs of behavior —Antecedent, Behavior, and Consequence – can help you understand",
+      "read_time": "11 min read",
+      "source_url": "https://ontargetaba.com/blog/antecedent-behavior-consequence/",
       "slug": "antecedent-behavior-consequence"
     },
     {
@@ -1808,14 +2024,14 @@
       "slug": "aba-therapy-sensory-play-how-it-works-and-how-to-tell-your-child-is-making-progress"
     },
     {
-      "title": "How to Become a Certified RBT: Steps, Requirements & Career Benefits",
+      "title": "How to Become a Certified RBT",
       "date": "2026-02-02",
-      "category": "ABA Therapy Basics, Life at On Target ABA",
-      "author": "On Target ABA Team",
-      "hero_image": "/assets/images/wp/2026/02/RBT-Blog-1024x576.png",
-      "excerpt": "This guide walks prospective Registered Behavior Technicians through each step—from initial training through certification—explaining what the role entails and why the credential enables meaningful work with children with autism.",
-      "read_time": "3 min read",
-      "source_url": "https://ontargetaba.com/2026/02/02/how-to-become-a-certified-rbt/",
+      "category": "ABA Therapy Basics",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/how-to-become-a-certified-rbt/RBT-Blog.png",
+      "excerpt": "If you’re thinking about a career in behavioral science and wondering how to become a Registered Behavior Technician (RBT), this guide walks you through every",
+      "read_time": "7 min read",
+      "source_url": "https://ontargetaba.com/blog/how-to-become-a-certified-rbt/",
       "slug": "how-to-become-a-certified-rbt"
     },
     {
@@ -2598,6 +2814,17 @@
       "read_time": "4 min read",
       "source_url": "https://ontargetaba.com/2025/10/29/spirit-week-at-worthington-building-confidence-and-community-through-dress-up-fun/",
       "slug": "spirit-week-at-worthington-building-confidence-and-community-through-dress-up-fun"
+    },
+    {
+      "title": "🎃Spirit Week at Reynoldsburg: Building Confidence and Community Through Dress-Up Fun",
+      "date": "2025-10-29",
+      "category": "Community & Events",
+      "author": "On Target ABA",
+      "hero_image": "/assets/blog/images/spirit-week-building-confidence-and-community-through-dress-up-fun/1000026026-e1761753214334.jpeg",
+      "excerpt": "🧠 Summary: This blog highlights Spirit Week at On Target ABA’s Reynoldsburg center, where themed dress-up days — like Pumpkin Day and Wacky Wednesday —",
+      "read_time": "3 min read",
+      "source_url": "https://ontargetaba.com/blog/spirit-week-building-confidence-and-community-through-dress-up-fun/",
+      "slug": "spirit-week-building-confidence-and-community-through-dress-up-fun"
     },
     {
       "title": "ABA vs Speech Therapy for Autism: Understanding the Difference and Working Together",

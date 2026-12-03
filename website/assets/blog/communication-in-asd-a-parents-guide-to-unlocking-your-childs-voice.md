@@ -3,8 +3,8 @@ title: "Communication in ASD: A Parent’s Guide to Unlocking Your Child’s Voi
 date: 2026-07-27
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/communication-in-asd-a-parents-guide-to-unlocking-your-childs-voice/pexels-anete-lusina-5240500-scaled.jpg"
-excerpt: "Communication differences are a core characteristic of Autism Spectrum Disorder (ASD). For parents and caregivers, understanding how a child processes language is the first step to reducing frustration and meltdowns. This guide outlines the spectrum of neurodivergent communication, explains how to."
+hero_image: /assets/blog/images/communication-in-asd-a-parents-guide-to-unlocking-your-childs-voice/pexels-anete-lusina-5240500-scaled.jpg
+excerpt: Communication differences are a core characteristic of Autism Spectrum Disorder (ASD). For parents and caregivers, understanding how a child processes language is the first step to reducing frustration and meltdowns. This guide outlines the spectrum of neurodivergent communication, explains how to.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/07/27/communication-in-asd-a-parents-guide-to-unlocking-your-childs-voice/"
 draft: false

@@ -410,407 +410,329 @@
 </nav>
 <!-- auto-crumb-end -->
 
-<main>
+<link rel="stylesheet" href="/assets/css/rd/pages/locations.css">
+<main class="rd-page" data-cta-label="Start intake" data-cta-href="pre-intake-form.html">
 
-<!-- ============ HERO ============ -->
-<section id="main-content" class="hero-bg relative overflow-hidden">
-  <div class="blob blob-coral w-[420px] h-[420px] -left-32 top-40"></div>
-  <div class="blob blob-sun w-[380px] h-[380px] -right-32 -top-10"></div>
-  <div class="blob blob-teal w-[280px] h-[280px] right-1/4 bottom-0 opacity-30"></div>
+<!-- ============ HERO: find your nearest center ============ -->
+<section id="main-content" class="rd-hero rd-loc-hero">
+  <div class="blob blob-coral rd-loc-blob--coral" aria-hidden="true"></div>
+  <div class="blob blob-sun rd-loc-blob--sun" aria-hidden="true"></div>
+  <div class="rd-wrap rd-hero__grid">
+    <h1 data-editable="hero-headline" class="rd-h1 rd-hero__title">Find your nearest ABA therapy center in Ohio and Utah</h1>
 
-  <div class="max-w-7xl mx-auto px-5 pt-16 pb-20 lg:pt-24 lg:pb-28 relative">
-    <div class="grid lg:grid-cols-12 gap-12 items-center">
+    <p data-editable="hero-subhead" class="rd-lede rd-hero__lede">Six centers in Cleveland, Columbus and the Salt Lake Valley. In-home and school ABA in Ohio, too.</p>
 
-      <div class="lg:col-span-7 relative z-10">
-        <div class="reveal eyebrow"><span class="dot"></span> Ohio &amp; Utah &middot; Cleveland &middot; Columbus &middot; Salt Lake City</div>
-
-        <h1 data-editable="hero-headline" class="reveal reveal-delay-1 mt-5 font-display text-[44px] sm:text-[58px] lg:text-[72px] leading-[1.02] font-700 tracking-tight">
-          <span class="relative inline-block">
-            <span class="relative z-10">New Salt Lake City location</span>
-            <svg class="absolute -bottom-2 left-0 w-full" height="14" viewBox="0 0 200 14" preserveAspectRatio="none">
-              <path d="M2 9 C 50 1, 150 1, 198 8" stroke="#F55050" stroke-width="4" stroke-linecap="round" fill="none"/>
-            </svg>
-          </span>
-          <em class="italic font-600 text-coral">now open!</em>
-        </h1>
-
-        <p data-editable="hero-subhead" class="reveal reveal-delay-2 mt-6 text-lg text-ink-soft max-w-xl">
-          Cleveland &amp; Columbus ABA Therapy &mdash; plus our brand-new Murray, Utah clinic. Center-based care in both states, plus in-home ABA in Ohio.
-        </p>
-
-        <div class="reveal reveal-delay-3 mt-8 flex flex-wrap gap-3">
-          <a href="contact.html" class="btn btn-coral">
-            <span data-editable="primary-cta">Contact Us Today to Get Started</span>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-          </a>
-          <a href="murray-utah.html" class="btn btn-ghost">See more about Utah</a>
-        </div>
+    <div class="rd-hero__chips">
+      <p class="rd-chips__label" id="city-jump-label">Jump to your city</p>
+      <div class="rd-chips__row" role="group" aria-labelledby="city-jump-label">
+        <a class="rd-chip" href="#cleveland">Cleveland <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+        <a class="rd-chip" href="#columbus">Columbus <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+        <a class="rd-chip" href="#salt-lake">Salt Lake <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
       </div>
+    </div>
 
-      <div class="lg:col-span-5 relative reveal reveal-delay-2">
-        <div class="grid grid-cols-3 gap-3">
-          <div class="col-span-2 bg-white rounded-3xl p-5 ring-1 ring-line shadow-soft">
-            <div class="text-[11px] uppercase tracking-widest text-mute font-semibold">Utah</div>
-            <div class="font-display text-2xl font-700 mt-1">Murray, UT</div>
-            <div class="mt-2 inline-flex items-center gap-1 text-[10px] font-bold bg-sun text-ink rounded-full px-2 py-0.5">NEW &middot; 10,000+ SQ FT</div>
-          </div>
-          <div class="bg-coral text-white rounded-3xl p-5 grid place-items-center text-center">
-            <div>
-              <div class="font-display text-3xl font-700 leading-none">2</div>
-              <div class="text-[11px] uppercase tracking-widest mt-1 opacity-90">states</div>
-            </div>
-          </div>
-          <div class="bg-teal text-white rounded-3xl p-5 grid place-items-center text-center">
-            <div>
-              <div class="font-display text-3xl font-700 leading-none">6</div>
-              <div class="text-[11px] uppercase tracking-widest mt-1 opacity-90">clinics</div>
-            </div>
-          </div>
-          <div class="col-span-2 bg-white rounded-3xl p-5 ring-1 ring-line shadow-soft">
-            <div class="text-[11px] uppercase tracking-widest text-mute font-semibold">Ohio</div>
-            <div class="font-display text-lg font-700 mt-1 leading-tight">Cleveland &amp; Columbus</div>
-            <div class="text-xs text-ink-soft mt-1">Mayfield &middot; Nela Park &middot; Columbus</div>
-          </div>
-        </div>
+    <div class="rd-hero__cta">
+      <div class="rd-actions reveal">
+        <a href="pre-intake-form.html" class="btn btn-coral"><span data-editable="primary-cta">Start intake</span></a>
+        <a href="tel:8889895011" class="btn btn-ghost" aria-label="Call On Target ABA at (888) 989-5011">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          <span class="only-phone">Call us</span><span class="only-desktop">(888) 989-5011</span>
+        </a>
       </div>
+      <ul class="rd-loc-facts reveal reveal-delay-3" aria-label="At a glance">
+        <li>Open Mon&ndash;Fri</li>
+        <li>We check your insurance</li>
+      </ul>
+    </div>
 
+    <div class="rd-hero__art">
+      <img class="rd-hero__cutout rd-loc-hero-img" src="assets/images/redesign/pages/locations/hero-toddler-running-420.webp" srcset="assets/images/redesign/pages/locations/hero-toddler-running-420.webp 420w, assets/images/redesign/pages/locations/hero-toddler-running-700.webp 700w" sizes="(min-width: 768px) 460px, 70vw" width="700" height="538" fetchpriority="high" decoding="async" alt="A smiling toddler running, framed by yellow target rings">
     </div>
   </div>
 </section>
 
-<!-- ============ THE THREE LOCATIONS ============ -->
-<section class="py-20 lg:py-28 bg-white border-y border-line relative overflow-hidden">
-  <div class="absolute inset-0 grid-bg opacity-60"></div>
-  <div class="max-w-7xl mx-auto px-5 relative">
-    <div class="max-w-2xl mb-14">
-      <div class="reveal eyebrow"><span class="dot"></span> Our locations</div>
-      <h2 data-editable="section-1-headline" class="reveal reveal-delay-1 mt-4 font-display text-4xl sm:text-5xl font-700 tracking-tight">Center-based and in-home ABA &mdash; wherever you are.</h2>
+<!-- ============ AT A GLANCE: answer-first summary + table ============ -->
+<section class="rd-sec rd-sec--paper rd-loc-glance">
+  <div class="rd-wrap">
+    <div class="max-w-3xl">
+      <h2 class="rd-h2 reveal">Where are On Target ABA&rsquo;s centers?</h2>
+      <p class="rd-loc-answer reveal">On Target ABA has six ABA therapy centers for children with autism: two in Cleveland, Ohio (Mayfield Village and Nela Park in East Cleveland), three in Columbus, Ohio (Airport Early Learners, Airport School Age and Reynoldsburg) and one in Murray, Utah, serving the Salt Lake Valley. Every center is open Monday to Friday, from 8 or 9 AM to 5 PM. In Ohio we also offer in-home, school and daycare ABA.</p>
     </div>
 
-    <div class="grid lg:grid-cols-3 gap-6">
-
-      <!-- UTAH CARD -->
-      <article class="reveal lift relative overflow-hidden bg-gradient-to-br from-teal to-teal-deep text-white rounded-[28px] p-8 shadow-soft">
-        <div class="absolute -right-12 -top-12 w-72 h-72 rounded-full bg-white/10 blur-2xl"></div>
-        <div class="relative">
-          <div class="flex items-center justify-between gap-2">
-            <div class="text-[11px] uppercase tracking-widest font-semibold opacity-80">Utah</div>
-            <span class="text-[10px] font-bold bg-sun text-ink rounded-full px-2 py-0.5">NEW</span>
-          </div>
-          <h3 class="mt-3 font-display text-3xl font-700">Salt Lake City</h3>
-          <div class="text-sm opacity-80 mt-1">Murray, UT &mdash; Salt Lake Valley</div>
-
-          <div class="mt-7 grid gap-4">
-            <div>
-              <div class="text-[11px] uppercase tracking-wider text-white/60 font-semibold mb-1 flex items-center gap-2">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Address
-              </div>
-              <div class="text-sm leading-tight">5444 South Green Street<br/>Murray, UT 84123</div>
-            </div>
-
-            <div>
-              <div class="text-[11px] uppercase tracking-wider text-white/60 font-semibold mb-1 flex items-center gap-2">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-                Phone
-              </div>
-              <a href="tel:3855503500" class="text-base font-semibold">(385) 550-3500</a>
-            </div>
-
-            <div>
-              <div class="text-[11px] uppercase tracking-wider text-white/60 font-semibold mb-1 flex items-center gap-2">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                Hours
-              </div>
-              <div class="text-sm">Monday &ndash; Friday, 8:00 AM &ndash; 5:00 PM</div>
-            </div>
-          </div>
-
-          <div class="mt-7 pt-5 border-t border-white/15 flex flex-wrap gap-2">
-            <a href="https://www.google.com/maps?q=5444+South+Green+Street,+Murray,+UT+84123" target="_blank" rel="noopener" class="btn btn-sun text-sm">Get directions &rarr;</a>
-            <a href="murray-utah.html" class="btn btn-ghost text-white border-white/30 hover:bg-white/10 text-sm">See more</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- CLEVELAND/MAYFIELD CARD -->
-      <article class="reveal reveal-delay-1 lift bg-cream rounded-[28px] p-8 ring-1 ring-line shadow-soft">
-        <div class="flex items-center justify-between gap-2">
-          <div class="text-[11px] uppercase tracking-widest font-semibold text-mute">Ohio</div>
-          <span class="text-[10px] font-bold bg-coral text-white rounded-full px-2 py-0.5">EXPANDED</span>
-        </div>
-        <h3 class="mt-3 font-display text-3xl font-700">Cleveland / Akron</h3>
-        <div class="text-sm text-ink-soft mt-1">Expanded ABA clinic &mdash; Mayfield</div>
-
-        <div class="mt-7 grid gap-4">
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              Address
-            </div>
-            <div class="text-sm leading-tight text-ink">767 Beta Dr, Suite C<br/>Mayfield Village, OH 44143</div>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-              Phone
-            </div>
-            <a href="tel:2163431198" class="block text-base font-semibold text-ink">(216) 343-1198</a>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              Hours
-            </div>
-            <div class="text-sm text-ink">Monday &ndash; Friday, 8:00 AM &ndash; 5:00 PM</div>
-          </div>
-        </div>
-
-        <div class="mt-7 pt-5 border-t border-line flex flex-wrap gap-2">
-          <a href="https://www.google.com/maps/search/?api=1&query=767+Beta+Dr+Suite+C+Mayfield+Village+OH+44143" target="_blank" rel="noopener" class="btn btn-coral text-sm">Get directions &rarr;</a>
-          <a href="mayfield-ohio.html" class="btn btn-ghost text-sm">View clinic &rarr;</a>
-        </div>
-      </article>
-
-      <!-- COLUMBUS / AIRPORT SCHOOL AGE CARD -->
-      <article class="reveal reveal-delay-2 lift bg-cream rounded-[28px] p-8 ring-1 ring-line shadow-soft">
-        <div class="text-[11px] uppercase tracking-widest font-semibold text-mute">Ohio</div>
-        <h3 class="mt-3 font-display text-3xl font-700">Columbus / Airport School Age</h3>
-        <div class="text-sm text-ink-soft mt-1">Airport-area ABA center</div>
-
-        <div class="mt-7 grid gap-4">
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              Address
-            </div>
-            <div class="text-sm leading-tight text-ink">2760 Airport Dr, Suite 110<br/>Columbus, OH 43219</div>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-              Phone
-            </div>
-            <a href="tel:6146811030" class="block text-base font-semibold text-ink">(614) 681-1030</a>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              Hours
-            </div>
-            <div class="text-sm text-ink">Monday &ndash; Friday, 8:00 AM &ndash; 5:00 PM</div>
-          </div>
-        </div>
-
-        <div class="mt-7 pt-5 border-t border-line flex flex-wrap gap-2">
-          <a href="https://www.google.com/maps/search/?api=1&query=2760+Airport+Dr+Suite+110+Columbus+OH+43219" target="_blank" rel="noopener" class="btn btn-coral text-sm">Get directions &rarr;</a>
-          <a href="gahanna-ohio.html" class="btn btn-ghost text-sm">View clinic &rarr;</a>
-        </div>
-      </article>
-
-    </div>
-
-    <!-- Second row: Airport Early Learners, Reynoldsburg, Nela Park -->
-    <div class="grid lg:grid-cols-3 gap-6 mt-6">
-
-      <!-- COLUMBUS / AIRPORT EARLY LEARNERS CARD -->
-      <article class="reveal lift bg-cream rounded-[28px] p-8 ring-1 ring-line shadow-soft">
-        <div class="text-[11px] uppercase tracking-widest font-semibold text-mute">Ohio</div>
-        <h3 class="mt-3 font-display text-3xl font-700">Columbus / Airport Early Learners</h3>
-        <div class="text-sm text-ink-soft mt-1">Airport-area early learning center</div>
-
-        <div class="mt-7 grid gap-4">
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              Address
-            </div>
-            <div class="text-sm leading-tight text-ink">2740 Airport Dr, Suite 240<br/>Columbus, OH 43219</div>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-              Phone
-            </div>
-            <a href="tel:6146811030" class="block text-base font-semibold text-ink">(614) 681-1030</a>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              Hours
-            </div>
-            <div class="text-sm text-ink">Monday &ndash; Friday, 8:00 AM &ndash; 5:00 PM</div>
-          </div>
-        </div>
-
-        <div class="mt-7 pt-5 border-t border-line flex flex-wrap gap-2">
-          <a href="https://www.google.com/maps/search/?api=1&query=2740+Airport+Dr+Suite+240+Columbus+OH+43219" target="_blank" rel="noopener" class="btn btn-coral text-sm">Get directions &rarr;</a>
-          <a href="gahanna-ohio.html" class="btn btn-ghost text-sm">View clinic &rarr;</a>
-        </div>
-      </article>
-
-      <!-- COLUMBUS / REYNOLDSBURG CARD -->
-      <article class="reveal reveal-delay-1 lift bg-cream rounded-[28px] p-8 ring-1 ring-line shadow-soft">
-        <div class="flex items-center justify-between gap-2">
-          <div class="text-[11px] uppercase tracking-widest font-semibold text-mute">Ohio</div>
-          <span class="text-[10px] font-bold bg-sun text-ink rounded-full px-2 py-0.5">NEW</span>
-        </div>
-        <h3 class="mt-3 font-display text-3xl font-700">Columbus / Reynoldsburg</h3>
-        <div class="text-sm text-ink-soft mt-1">East Columbus ABA center</div>
-
-        <div class="mt-7 grid gap-4">
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              Address
-            </div>
-            <div class="text-sm leading-tight text-ink">4707 Hilton Corporate Dr<br/>Columbus, OH 43232</div>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-              Phone
-            </div>
-            <a href="tel:6146811030" class="block text-base font-semibold text-ink">(614) 681-1030</a>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              Hours
-            </div>
-            <div class="text-sm text-ink">Monday &ndash; Friday, 8:00 AM &ndash; 5:00 PM</div>
-          </div>
-        </div>
-
-        <div class="mt-7 pt-5 border-t border-line flex flex-wrap gap-2">
-          <a href="https://www.google.com/maps/search/?api=1&query=4707+Hilton+Corporate+Dr+Columbus+OH+43232" target="_blank" rel="noopener" class="btn btn-coral text-sm">Get directions &rarr;</a>
-          <a href="reynoldsburg-ohio.html" class="btn btn-ghost text-sm">View clinic &rarr;</a>
-        </div>
-      </article>
-
-      <!-- CLEVELAND / NELA PARK CARD -->
-      <article class="reveal reveal-delay-2 lift bg-cream rounded-[28px] p-8 ring-1 ring-line shadow-soft">
-        <div class="flex items-center justify-between gap-2">
-          <div class="text-[11px] uppercase tracking-widest font-semibold text-mute">Ohio</div>
-          <span class="text-[10px] font-bold bg-coral text-white rounded-full px-2 py-0.5">NOW OPEN</span>
-        </div>
-        <h3 class="mt-3 font-display text-3xl font-700">Cleveland / Nela Park</h3>
-        <div class="text-sm text-ink-soft mt-1">East Cleveland ABA center</div>
-
-        <div class="mt-7 grid gap-4">
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              Address
-            </div>
-            <div class="text-sm leading-tight text-ink">1975 Noble Rd, Bldg 329<br/>Cleveland, OH 44112</div>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-              Phone
-            </div>
-            <a href="tel:2163431198" class="block text-base font-semibold text-ink">(216) 343-1198</a>
-          </div>
-
-          <div>
-            <div class="text-[11px] uppercase tracking-wider text-mute font-semibold mb-1 flex items-center gap-2">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F55050" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              Hours
-            </div>
-            <div class="text-sm text-ink">Monday &ndash; Friday, 8:00 AM &ndash; 5:00 PM</div>
-          </div>
-        </div>
-
-        <div class="mt-7 pt-5 border-t border-line flex flex-wrap gap-2">
-          <a href="https://www.google.com/maps/search/?api=1&query=1975+Noble+Rd+Bldg+329+Cleveland+OH+44112" target="_blank" rel="noopener" class="btn btn-coral text-sm">Get directions &rarr;</a>
-          <a href="cleveland.html" class="btn btn-ghost text-sm">View clinic &rarr;</a>
-        </div>
-      </article>
-
+    <div class="rd-loc-tablewrap reveal">
+      <table class="rd-loc-table">
+        <caption>Centers at a glance: city, phone and hours</caption>
+        <thead>
+          <tr><th scope="col">Center</th><th scope="col">City</th><th scope="col">Phone</th><th scope="col">Hours</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" data-label="Center"><a href="#mayfield-village">Mayfield Village</a></th>
+            <td data-label="City">Mayfield Village, OH (Cleveland)</td>
+            <td data-label="Phone"><a href="tel:2163431198">(216) 343-1198</a></td>
+            <td data-label="Hours">Mon&ndash;Fri, 8 AM&ndash;5 PM</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Center"><a href="#nela-park">Nela Park</a></th>
+            <td data-label="City">East Cleveland, OH</td>
+            <td data-label="Phone"><a href="tel:2163431198">(216) 343-1198</a></td>
+            <td data-label="Hours">Mon&ndash;Fri, 9 AM&ndash;5 PM</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Center"><a href="#airport-early-learners">Airport Early Learners</a></th>
+            <td data-label="City">Columbus, OH</td>
+            <td data-label="Phone"><a href="tel:6146811030">(614) 681-1030</a></td>
+            <td data-label="Hours">Mon&ndash;Fri, 9 AM&ndash;5 PM</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Center"><a href="#airport-school-age">Airport School Age</a></th>
+            <td data-label="City">Columbus, OH</td>
+            <td data-label="Phone"><a href="tel:6146811030">(614) 681-1030</a></td>
+            <td data-label="Hours">Mon&ndash;Fri, 8 AM&ndash;5 PM</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Center"><a href="#reynoldsburg">Reynoldsburg</a></th>
+            <td data-label="City">Columbus, OH (east side)</td>
+            <td data-label="Phone"><a href="tel:6146811030">(614) 681-1030</a></td>
+            <td data-label="Hours">Mon&ndash;Fri, 8 AM&ndash;5 PM</td>
+          </tr>
+          <tr>
+            <th scope="row" data-label="Center"><a href="#murray">Murray</a></th>
+            <td data-label="City">Murray, UT (Salt Lake Valley)</td>
+            <td data-label="Phone"><a href="tel:3855503500">(385) 550-3500</a></td>
+            <td data-label="Hours">Mon&ndash;Fri, 9 AM&ndash;5 PM</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
 
-<!-- ============ COVERAGE AREA ============ -->
-<section class="py-20 lg:py-28">
-  <div class="max-w-7xl mx-auto px-5">
-    <div class="grid lg:grid-cols-12 gap-12 items-start">
-      <div class="lg:col-span-5">
-        <div class="reveal eyebrow"><span class="dot"></span> Our coverage area</div>
-        <h2 data-editable="section-2-headline" class="reveal reveal-delay-1 mt-4 font-display text-4xl sm:text-5xl font-700 tracking-tight">In-home ABA across Ohio, center-based in Utah.</h2>
-        <p class="reveal reveal-delay-2 mt-5 text-ink-soft text-lg">
-          From our center-based clinics, our therapists travel to the communities we serve &mdash; bringing skills practice right into the rooms where life happens.
-        </p>
-        <div class="reveal reveal-delay-3 mt-8">
-          <a href="contact.html" class="btn btn-coral">Check if we serve your area &rarr;</a>
+<!-- ============ CLEVELAND ============ -->
+<section class="rd-sec rd-loc-cream" id="cleveland">
+  <div class="rd-wrap">
+    <div class="max-w-3xl">
+      <h2 class="rd-h2 reveal">ABA therapy centers in <em>Cleveland, Ohio</em></h2>
+      <p class="rd-lede reveal">Two centers on the east side, plus in-home and school ABA across Greater Cleveland and Akron.</p>
+    </div>
+
+    <div class="rd-home-locs rd-loc-locs">
+      <div class="rd-home-loc rd-loc-card lift reveal" id="mayfield-village">
+        <div class="rd-home-loc__state">Cleveland, Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="mayfield-ohio.html">Mayfield Village</a></h3>
+        <p class="rd-loc-card__sub">Cleveland and Akron families</p>
+        <p class="rd-home-loc__addr rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><span class="rd-loc-row__label">Address</span>767 Beta Dr, Suite C, Mayfield Village, OH 44143</span></p>
+        <a class="rd-loc-row rd-loc-row--call" href="tel:2163431198" aria-label="Call Mayfield Village, (216) 343-1198"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span><span class="rd-loc-row__label">Phone</span>(216) 343-1198</span></a>
+        <p class="rd-home-hrs rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><span class="rd-loc-row__label">Hours</span>Monday to Friday, 8 AM to 5 PM</span></p>
+        <ul class="rd-loc-card__svc"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Center-based, in-home, school and daycare ABA</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ohio Autism Scholarship accepted</span></li></ul>
+        <div class="rd-loc-card__links">
+          <a class="rd-loc-dir" href="https://www.google.com/maps/search/?api=1&amp;query=767+Beta+Dr%2C+Suite+C%2C+Mayfield+Village%2C+OH+44143" target="_blank" rel="noopener" aria-label="Get directions to Mayfield Village (opens in a new tab)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get directions</a>
+          <a class="rd-loc-view" href="mayfield-ohio.html" aria-label="View the Mayfield Village center page">View center</a>
         </div>
       </div>
 
-      <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
-        <article class="reveal lift bg-white rounded-3xl p-7 ring-1 ring-line">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 grid place-items-center rounded-xl bg-coral text-white">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <h3 class="font-display text-xl font-700">Greater Cleveland / Akron</h3>
-          </div>
-          <p class="mt-3 text-ink-soft text-sm leading-relaxed">Providing in-home and community-based ABA therapy to <strong class="text-ink">Cuyahoga County</strong>, <strong class="text-ink">Summit County</strong>, and parts of <strong class="text-ink">Lake</strong> and <strong class="text-ink">Geauga Counties</strong> &mdash; serving Greater Cleveland, Akron, and nearby areas.</p>
-        </article>
+      <div class="rd-home-loc rd-loc-card lift reveal reveal-delay-1" id="nela-park">
+        <div class="rd-home-loc__state">Cleveland, Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="cleveland.html">Nela Park</a></h3>
+        <p class="rd-loc-card__sub">East Cleveland</p>
+        <p class="rd-home-loc__addr rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><span class="rd-loc-row__label">Address</span>1975 Noble Rd, Bldg 329, East Cleveland, OH 44112</span></p>
+        <a class="rd-loc-row rd-loc-row--call" href="tel:2163431198" aria-label="Call Nela Park, (216) 343-1198"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span><span class="rd-loc-row__label">Phone</span>(216) 343-1198</span></a>
+        <p class="rd-home-hrs rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><span class="rd-loc-row__label">Hours</span>Monday to Friday, 9 AM to 5 PM</span></p>
+        <ul class="rd-loc-card__svc"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Center-based, in-home, school and daycare ABA</span></li></ul>
+        <div class="rd-loc-card__links">
+          <a class="rd-loc-dir" href="https://www.google.com/maps/search/?api=1&amp;query=1975+Noble+Rd%2C+Bldg+329%2C+East+Cleveland%2C+OH+44112" target="_blank" rel="noopener" aria-label="Get directions to Nela Park (opens in a new tab)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get directions</a>
+          <a class="rd-loc-view" href="cleveland.html" aria-label="View the Nela Park center page">View center</a>
+        </div>
+      </div>
 
-        <article class="reveal reveal-delay-1 lift bg-white rounded-3xl p-7 ring-1 ring-line">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 grid place-items-center rounded-xl bg-teal text-white">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <h3 class="font-display text-xl font-700">Greater Columbus</h3>
-          </div>
-          <p class="mt-3 text-ink-soft text-sm leading-relaxed">Providing in-home and community-based ABA therapy to <strong class="text-ink">Franklin</strong>, <strong class="text-ink">Union</strong>, <strong class="text-ink">Delaware</strong>, <strong class="text-ink">Newark</strong>, and <strong class="text-ink">Licking counties</strong> &mdash; serving Greater Columbus and nearby areas.</p>
-        </article>
+      <figure class="rd-loc-photo reveal reveal-delay-2">
+        <img src="assets/images/redesign/pages/locations/center-play-gym-300.webp" srcset="assets/images/redesign/pages/locations/center-play-gym-300.webp 300w, assets/images/redesign/pages/locations/center-play-gym-442.webp 442w" sizes="(min-width: 1100px) 360px, (min-width: 768px) 700px, 100vw" width="442" height="216" loading="lazy" decoding="async" alt="The indoor play gym at an On Target ABA center, with a slide, climbing wall and monkey bars">
+        <figcaption class="rd-small">Every Ohio center has a play gym.</figcaption>
+      </figure>
+    </div>
 
-        <article class="reveal reveal-delay-2 lift bg-white rounded-3xl p-7 ring-1 ring-line sm:col-span-2">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 grid place-items-center rounded-xl bg-sun text-ink">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <h3 class="font-display text-xl font-700">Salt Lake Valley, Utah</h3>
-            <span class="ml-auto text-[10px] font-bold bg-sun text-ink rounded-full px-2 py-0.5">NEW</span>
-          </div>
-          <p class="mt-3 text-ink-soft text-sm leading-relaxed">Center-based ABA at our brand-new 10,000+ sq ft clinic in Murray, UT &mdash; families come in from Salt Lake City, Sandy, Taylorsville, West Valley, South Jordan, and beyond.</p>
-        </article>
+    <div class="rd-loc-areas reveal">
+      <p class="rd-loc-areas__label">Areas we serve near Cleveland</p>
+      <ul class="rd-loc-towns">
+        <li>Cleveland</li>
+        <li>Mayfield Village</li>
+        <li>East Cleveland</li>
+        <li>Solon</li>
+        <li>Akron (in-home)</li>
+      </ul>
+      <p class="rd-small">In-home ABA covers Cuyahoga and Summit counties, plus parts of Lake and Geauga counties.</p>
+      <div class="rd-loc-areas__go">
+        <a class="btn btn-coral" href="contact.html">Check if we serve your area</a>
+        <a class="rd-textlink" href="cleveland.html">ABA therapy in Cleveland <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ FINAL CTA ============ -->
-<section class="py-20 lg:py-28 bg-cream relative overflow-hidden">
-  <div class="blob blob-sun w-[420px] h-[420px] left-1/2 -translate-x-1/2 top-0"></div>
-  <div class="blob blob-coral w-[300px] h-[300px] -left-20 bottom-0 opacity-50"></div>
-
-  <div class="max-w-4xl mx-auto px-5 text-center relative">
-    <div class="reveal mx-auto w-24 h-24 mb-6">
-      <div class="target-mark w-full h-full float"></div>
+<!-- ============ COLUMBUS ============ -->
+<section class="rd-sec rd-loc-blush" id="columbus">
+  <div class="rd-wrap">
+    <div class="max-w-3xl">
+      <h2 class="rd-h2 reveal">ABA therapy centers in <em>Columbus, Ohio</em></h2>
+      <p class="rd-lede reveal">Three centers: two by the airport and one in Reynoldsburg. In-home and school ABA across Greater Columbus, too.</p>
     </div>
-    <div class="reveal eyebrow inline-flex"><span class="dot"></span> Get started</div>
-    <h2 class="reveal reveal-delay-1 mt-5 font-display text-4xl sm:text-6xl font-700 tracking-tight leading-tight">
-      Improve your child's life today with <em class="italic text-coral">ABA therapy.</em>
-    </h2>
-    <p class="reveal reveal-delay-2 mt-5 text-ink-soft text-lg max-w-2xl mx-auto">
-      Friendly, knowledgeable staff ready to answer any question. We'd love to hear from you.
-    </p>
-    <div class="reveal reveal-delay-3 mt-8 flex flex-wrap gap-3 justify-center">
-      <a href="contact.html" class="btn btn-coral">Contact Us Today to Get Started</a>
-      <a href="autism-testing.html" class="btn btn-ghost">Schedule Autism Testing</a>
+
+    <div class="rd-home-locs rd-loc-locs">
+      <div class="rd-home-loc rd-loc-card lift reveal" id="airport-early-learners">
+        <div class="rd-home-loc__state">Columbus, Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="gahanna-ohio.html">Airport Early Learners</a></h3>
+        <p class="rd-loc-card__sub">Ages 2.5&ndash;5</p>
+        <p class="rd-home-loc__addr rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><span class="rd-loc-row__label">Address</span>2740 Airport Dr, Suite 240, Columbus, OH 43219</span></p>
+        <a class="rd-loc-row rd-loc-row--call" href="tel:6146811030" aria-label="Call Airport Early Learners, (614) 681-1030"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span><span class="rd-loc-row__label">Phone</span>(614) 681-1030</span></a>
+        <p class="rd-home-hrs rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><span class="rd-loc-row__label">Hours</span>Monday to Friday, 9 AM to 5 PM</span></p>
+        <ul class="rd-loc-card__svc"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Center-based ABA, plus in-home and school support</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ohio Autism Scholarship accepted</span></li></ul>
+        <div class="rd-loc-card__links">
+          <a class="rd-loc-dir" href="https://www.google.com/maps/search/?api=1&amp;query=2740+Airport+Dr%2C+Suite+240%2C+Columbus%2C+OH+43219" target="_blank" rel="noopener" aria-label="Get directions to Airport Early Learners (opens in a new tab)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get directions</a>
+          <a class="rd-loc-view" href="gahanna-ohio.html" aria-label="View the Airport Early Learners center page">View center</a>
+        </div>
+      </div>
+
+      <div class="rd-home-loc rd-loc-card lift reveal reveal-delay-1" id="airport-school-age">
+        <div class="rd-home-loc__state">Columbus, Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="gahanna-ohio.html">Airport School Age</a></h3>
+        <p class="rd-loc-card__sub">School-age children</p>
+        <p class="rd-home-loc__addr rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><span class="rd-loc-row__label">Address</span>2760 Airport Dr, Suite 110, Columbus, OH 43219</span></p>
+        <a class="rd-loc-row rd-loc-row--call" href="tel:6146811030" aria-label="Call Airport School Age, (614) 681-1030"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span><span class="rd-loc-row__label">Phone</span>(614) 681-1030</span></a>
+        <p class="rd-home-hrs rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><span class="rd-loc-row__label">Hours</span>Monday to Friday, 8 AM to 5 PM</span></p>
+        <ul class="rd-loc-card__svc"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Center-based ABA</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ohio Autism Scholarship accepted</span></li></ul>
+        <div class="rd-loc-card__links">
+          <a class="rd-loc-dir" href="https://www.google.com/maps/search/?api=1&amp;query=2760+Airport+Dr%2C+Suite+110%2C+Columbus%2C+OH+43219" target="_blank" rel="noopener" aria-label="Get directions to Airport School Age (opens in a new tab)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get directions</a>
+          <a class="rd-loc-view" href="gahanna-ohio.html" aria-label="View the Airport School Age center page">View center</a>
+        </div>
+      </div>
+
+      <div class="rd-home-loc rd-loc-card lift reveal reveal-delay-2" id="reynoldsburg">
+        <div class="rd-home-loc__state">Columbus, Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="reynoldsburg-ohio.html">Reynoldsburg</a></h3>
+        <p class="rd-loc-card__sub">East Columbus</p>
+        <p class="rd-home-loc__addr rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><span class="rd-loc-row__label">Address</span>4707 Hilton Corporate Dr, Columbus, OH 43232</span></p>
+        <a class="rd-loc-row rd-loc-row--call" href="tel:6146811030" aria-label="Call Reynoldsburg, (614) 681-1030"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span><span class="rd-loc-row__label">Phone</span>(614) 681-1030</span></a>
+        <p class="rd-home-hrs rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><span class="rd-loc-row__label">Hours</span>Monday to Friday, 8 AM to 5 PM</span></p>
+        <ul class="rd-loc-card__svc"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Center-based, in-home, school and daycare ABA</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ohio Autism Scholarship accepted</span></li></ul>
+        <div class="rd-loc-card__links">
+          <a class="rd-loc-dir" href="https://www.google.com/maps/search/?api=1&amp;query=4707+Hilton+Corporate+Dr%2C+Columbus%2C+OH+43232" target="_blank" rel="noopener" aria-label="Get directions to Reynoldsburg (opens in a new tab)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get directions</a>
+          <a class="rd-loc-view" href="reynoldsburg-ohio.html" aria-label="View the Reynoldsburg center page">View center</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="rd-loc-areas reveal">
+      <p class="rd-loc-areas__label">Areas we serve near Columbus</p>
+      <ul class="rd-loc-towns">
+        <li>Columbus</li>
+        <li>Reynoldsburg</li>
+        <li>Newark (in-home)</li>
+      </ul>
+      <p class="rd-small">In-home ABA covers Franklin, Union, Delaware and Licking counties.</p>
+      <div class="rd-loc-areas__go">
+        <a class="btn btn-coral" href="contact.html">Check if we serve your area</a>
+        <a class="rd-textlink" href="columbus.html">ABA therapy in Columbus <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ UTAH ============ -->
+<section class="rd-sec rd-band" id="salt-lake">
+  <div class="rd-wrap rd-split rd-split--flip">
+    <div>
+      <h2 class="rd-h2 reveal">ABA therapy center in the <em>Salt Lake Valley, Utah</em></h2>
+      <p class="rd-lede reveal">Our Murray center serves families across the Salt Lake Valley. Utah care is center-based.</p>
+      <div class="rd-loc-solo">
+        <div class="rd-home-loc rd-loc-card lift reveal" id="murray">
+        <div class="rd-home-loc__state">Salt Lake Valley, Utah</div>
+        <h3 class="rd-home-loc__name"><a href="murray-utah.html">Murray</a></h3>
+        <p class="rd-loc-card__sub">Salt Lake City area</p>
+        <p class="rd-home-loc__addr rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><span class="rd-loc-row__label">Address</span>5444 South Green Street, Murray, UT 84123</span></p>
+        <a class="rd-loc-row rd-loc-row--call" href="tel:3855503500" aria-label="Call Murray, (385) 550-3500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg><span><span class="rd-loc-row__label">Phone</span>(385) 550-3500</span></a>
+        <p class="rd-home-hrs rd-loc-row"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span><span class="rd-loc-row__label">Hours</span>Monday to Friday, 9 AM to 5 PM</span></p>
+        <ul class="rd-loc-card__svc"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Center-based ABA, social-skills groups and parent training</span></li></ul>
+        <div class="rd-loc-card__links">
+          <a class="rd-loc-dir" href="https://www.google.com/maps/search/?api=1&amp;query=5444+South+Green+Street%2C+Murray%2C+UT+84123" target="_blank" rel="noopener" aria-label="Get directions to Murray (opens in a new tab)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get directions</a>
+          <a class="rd-loc-view" href="murray-utah.html" aria-label="View the Murray center page">View center</a>
+        </div>
+      </div>
+      </div>
+      <div class="rd-loc-areas reveal">
+        <p class="rd-loc-areas__label">Areas we serve in the Salt Lake Valley</p>
+        <ul class="rd-loc-towns">
+          <li>Murray</li>
+          <li>Salt Lake City</li>
+          <li>Sandy</li>
+          <li>Taylorsville</li>
+          <li>West Valley</li>
+          <li>South Jordan</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="rd-split__media reveal">
+      <div class="rd-ring reveal">
+        <svg class="rd-ring__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <circle class="rd-ring__disk" cx="50" cy="50" r="36"/>
+          <circle class="rd-ring__r rd-ring__r--1" cx="50" cy="50" r="39.5"/>
+          <circle class="rd-ring__r rd-ring__r--2" cx="50" cy="50" r="43.5"/>
+          <circle class="rd-ring__r rd-ring__r--3" cx="50" cy="50" r="47.5"/>
+        </svg>
+        <img class="rd-ring__img" src="assets/images/redesign/pages/locations/team-family-expo-300.webp" srcset="assets/images/redesign/pages/locations/team-family-expo-300.webp 300w, assets/images/redesign/pages/locations/team-family-expo-440.webp 440w" sizes="(min-width: 768px) 345px, 216px" width="440" height="440" loading="lazy" decoding="async" alt="A smiling On Target ABA team member at our booth at a family expo">
+      </div>
+      <figcaption class="rd-small text-center mt-3">Our team at a family expo.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ QUESTIONS ============ -->
+<section class="rd-sec rd-sec--paper">
+  <div class="rd-wrap rd-faqgrid">
+    <div>
+      <h2 class="rd-h2 reveal">Not sure which center fits your family?</h2>
+      <p class="rd-lede reveal">Call us. We&rsquo;ll find the closest one for your child.</p>
+      <a class="rd-call mt-2" href="tel:8889895011" aria-label="Call On Target ABA at (888) 989-5011">(888) 989-5011</a>
+    </div>
+    <div class="rd-faq">
+      <details>
+        <summary><h3 class="rd-h3">Which center is closest to me?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="rd-faq__a">In Cleveland, Mayfield Village or Nela Park in East Cleveland. In Columbus, our two Airport centers or Reynoldsburg on the east side. In Utah, Murray, for the Salt Lake Valley. Not sure? Call (888) 989-5011 with your ZIP code and we&rsquo;ll match you.</div>
+      </details>
+      <details>
+        <summary><h3 class="rd-h3">What are your hours?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="rd-faq__a">Every center is open Monday to Friday. Mayfield Village, Reynoldsburg and Airport School Age: 8 AM to 5 PM. Airport Early Learners, Murray and Nela Park: 9 AM to 5 PM.</div>
+      </details>
+      <details>
+        <summary><h3 class="rd-h3">Do you offer in-home ABA near me?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="rd-faq__a">Yes, in Ohio. Our therapists come to homes, schools and daycares across Greater Cleveland, Akron and Greater Columbus. In Utah, care is center-based at Murray. <a href="in-home-aba-therapy.html">In-home ABA therapy</a>.</div>
+      </details>
+      <details>
+        <summary><h3 class="rd-h3">Which centers accept the Ohio Autism Scholarship?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="rd-faq__a">Our Columbus Airport, Reynoldsburg and Mayfield centers, with more coming soon. <a href="autism-scholarship-program-ohio.html">How the Ohio Autism Scholarship works</a>.</div>
+      </details>
+      <details>
+        <summary><h3 class="rd-h3">Do you offer autism testing at these centers?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="rd-faq__a">Yes, in Ohio and Utah. Evaluations are done by licensed psychologists, and most families pay $0 for testing. <a href="autism-testing.html">Autism testing</a>.</div>
+      </details>
+      <details>
+        <summary><h3 class="rd-h3">Do you take my insurance?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="rd-faq__a">Most major plans, including many Medicaid plans. We check your benefits. <a href="insurance.html">Insurance we accept</a>.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WARM CLOSE ============ -->
+<section class="rd-sec rd-warmclose">
+  <div class="blob blob-sun rd-warmclose__glow" aria-hidden="true"></div>
+  <div class="rd-wrap rd-warmclose__inner">
+    <div class="reveal eyebrow"><span class="dot"></span> Get started</div>
+    <h2 class="rd-warmclose__title font-display reveal reveal-delay-1">Ready to visit a center <em>near you?</em></h2>
+    <p class="rd-warmclose__body reveal reveal-delay-2">Call us or send the form. We&rsquo;ll check your insurance.</p>
+    <div class="rd-warmclose__actions reveal reveal-delay-3">
+      <a href="pre-intake-form.html" class="btn btn-coral">Start intake</a>
+      <a href="tel:8889895011" class="btn btn-ink" aria-label="Call On Target ABA at (888) 989-5011">Call (888) 989-5011</a>
+      <a href="autism-testing.html" class="btn btn-ghost">Schedule autism testing</a>
     </div>
   </div>
 </section>
@@ -823,5 +745,6 @@
 <script src="/assets/js/header.js?v=01dd1709" defer></script>
 <script src="/assets/js/footer.js?v=01dd1709" defer></script>
 <script src="/assets/js/app.js?v=aa91bf35" defer></script>
+<script src="/assets/js/rd/pages/cta-after-hero.js" defer></script>
 </body>
 </html>

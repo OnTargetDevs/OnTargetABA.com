@@ -1,0 +1,132 @@
+/* Salt Lake City location page: extras on top of the rd-* system in app.css */
+.rd-hero__title em { color: var(--c-coral); font-style: italic; }
+.rd-hero__chips .rd-chips__panel { max-width: 520px; }
+.rd-hero__chips .rd-center__name a { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-teal-bright); }
+.rd-hero__art { width: min(56vw, 230px); }
+
+.rd-slc-towns {
+  list-style: none; margin: 28px 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
+}
+.rd-slc-town {
+  min-width: 0; min-height: 64px; padding: 12px 14px;
+  background: var(--c-cream); border: 1px solid var(--c-line); border-radius: 18px;
+  font-weight: 700; line-height: 1.3; color: var(--c-ink); overflow-wrap: anywhere;
+}
+.rd-slc-town__time { display: block; margin-top: 3px; font-size: .88rem; font-weight: 500; color: var(--c-mute); }
+.rd-slc-more { margin-top: 18px; }
+.rd-slc-more a { color: var(--c-coral); font-weight: 700; text-decoration: underline; display: inline-block; padding-block: 10px; }
+
+@media (min-width: 768px) {
+  .rd-hero__art { width: 100%; max-width: 420px; }
+  .rd-slc-towns { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .rd-slc-town { padding: 18px 20px; font-size: 1.05rem; }
+  .rd-slc-more { margin-top: 22px; }
+}
+
+/* Warm accents (old beta look): italic accent words, blobs, pills */
+.rd-page .rd-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-band.rd-slc-why .rd-h2 em { color: var(--c-sun); }
+.rd-slc-warm, .rd-slc-why { position: relative; overflow: hidden; }
+.rd-slc-rel { position: relative; z-index: 1; }
+.rd-slc-blob { width: 340px; height: 340px; opacity: .45; }
+.rd-slc-blob--l { left: -120px; top: 120px; }
+.rd-slc-blob--r { right: -120px; bottom: 40px; }
+.rd-slc-blob--tl { left: -140px; top: -140px; opacity: .4; }
+.rd-slc-blob--br { right: -120px; bottom: -120px; opacity: .25; }
+.rd-slc-eyebrow--dark { background: rgba(255,255,255,.12); color: var(--c-sun); }
+.rd-slc-eyebrow--dark .dot { background: var(--c-sun); }
+
+/* Neighborhood call card: its own high-contrast button */
+.rd-slc-callcard {
+  margin-top: 28px; padding: 22px; border-radius: 24px;
+  background: var(--c-ink); color: var(--c-cream);
+  display: flex; flex-direction: column; align-items: flex-start; gap: 16px;
+}
+.rd-slc-callcard p { font-size: 1.08rem; line-height: 1.5; max-width: 40rem; }
+.rd-slc-callcard em { font-style: italic; color: var(--c-sun); }
+.rd-slc-callcard .btn { min-height: 44px; }
+
+/* Services: stacked cards on phones, no sideways swipe */
+.rd-slc-feature {
+  display: flex; flex-direction: column; gap: 10px; margin-top: 32px;
+  padding: 26px; border-radius: 28px; background: var(--c-cream);
+  border: 1px solid var(--c-line); color: var(--c-ink); text-decoration: none;
+}
+.rd-slc-feature p { color: var(--c-ink-soft); line-height: 1.55; }
+.rd-slc-feature__title { font-size: 1.75rem; font-weight: 600; line-height: 1.15; }
+.rd-slc-pill {
+  align-self: flex-start; padding: 4px 12px; border-radius: 999px;
+  background: var(--c-coral); color: #fff;
+  font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+}
+.rd-slc-tiles { display: grid; gap: 14px; margin-top: 16px; }
+.rd-slc-tile {
+  display: flex; flex-direction: column; gap: 8px; padding: 22px;
+  border-radius: 20px; background: #fff; border: 1px solid var(--c-line);
+  color: var(--c-ink); text-decoration: none;
+}
+.rd-slc-tile p { color: var(--c-ink-soft); line-height: 1.55; }
+.rd-slc-tile .rd-textlink { margin-top: auto; }
+.rd-slc-tag {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px; border-radius: 999px; background: var(--c-sage-soft); color: var(--c-teal-deep);
+  font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+}
+.rd-slc-tag__dot { width: 6px; height: 6px; border-radius: 999px; background: var(--c-teal); }
+.rd-slc-tag--coral { background: var(--c-coral-soft); color: var(--c-coral); }
+.rd-slc-tag--coral .rd-slc-tag__dot { background: var(--c-coral); }
+
+/* Wait times: big yellow words on the dark band */
+.rd-slc-why .btn-sun { min-height: 44px; }
+.rd-slc-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 36px; }
+.rd-slc-stat {
+  min-width: 0; padding: 18px; border-radius: 20px;
+  background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1);
+}
+.rd-slc-stat__big { font-size: 2.4rem; font-weight: 700; line-height: 1; color: var(--c-sun); }
+.rd-slc-stat__label { margin-top: 10px; font-weight: 700; font-size: 1.02rem; color: var(--c-cream); }
+.rd-band .rd-slc-stat p { margin-top: 6px; font-size: .9rem; line-height: 1.5; }
+
+/* Reviews: all four visible, 2x2 on desktop */
+.rd-slc-reviews { display: grid; gap: 14px; }
+.rd-slc-reviews .review-card { width: auto; max-width: none; height: 100%; }
+
+/* Insurance names as text, Utah Medicaid highlighted */
+.rd-slc-plans {
+  list-style: none; padding: 0; margin: 24px 0 0;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
+}
+.rd-slc-plan {
+  min-width: 0; padding: 12px 10px; border-radius: 14px; text-align: center;
+  background: var(--c-cream); border: 1px solid var(--c-line);
+  font-size: .92rem; font-weight: 600; color: var(--c-ink); overflow-wrap: anywhere;
+}
+.rd-slc-plan--hi { background: var(--c-sun); border-color: var(--c-sun); font-weight: 700; }
+.rd-slc-center { text-align: center; }
+.rd-slc-center .btn { min-height: 44px; }
+
+/* Single Murray location card */
+.rd-slc-locs { max-width: 440px; }
+@media (min-width: 768px) { .rd-slc-locs { grid-template-columns: minmax(0, 1fr); } }
+
+/* Closing: Wasatch peaks */
+.rd-slc-peaks { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 90px; color: var(--c-teal-soft); opacity: .6; pointer-events: none; }
+
+@media (min-width: 640px) {
+  .rd-slc-reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .rd-slc-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-slc-callcard { flex-direction: row; align-items: center; justify-content: space-between; padding: 30px; }
+  .rd-slc-callcard .btn { flex-shrink: 0; }
+}
+@media (min-width: 768px) {
+  .rd-slc-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+  .rd-slc-feature { padding: 36px; }
+  .rd-slc-feature__title { font-size: 2.2rem; }
+  .rd-slc-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .rd-slc-stat { padding: 24px; }
+  .rd-slc-stat__big { font-size: 3rem; }
+}
+@media (min-width: 1024px) {
+  .rd-slc-plans { max-width: 64rem; }
+}

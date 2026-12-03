@@ -1,10 +1,10 @@
 ---
-title: "How ABA Therapy Supports Reading Skills in Children with Autism"
+title: How ABA Therapy Supports Reading Skills in Children with Autism
 date: 2026-09-17
 category: Life at On Target ABA
 author: On Target ABA Team
-hero_image: "/assets/blog/images/how-aba-therapy-supports-reading-skills-in-children-with-autism/pexels-artempodrez-7494552-scaled.jpg"
-excerpt: "ABA therapy supports reading development in children with autism by breaking literacy into small, teachable steps — from phonemic awareness to comprehension — using reinforcement, visual supports, and individualized pacing. This post explains why reading can be challenging for some children with."
+hero_image: /assets/blog/images/how-aba-therapy-supports-reading-skills-in-children-with-autism/pexels-artempodrez-7494552-scaled.jpg
+excerpt: ABA therapy supports reading development in children with autism by breaking literacy into small, teachable steps — from phonemic awareness to comprehension — using reinforcement, visual supports, and individualized pacing. This post explains why reading can be challenging for some children with.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/09/17/how-aba-therapy-supports-reading-skills-in-children-with-autism/"
 draft: false

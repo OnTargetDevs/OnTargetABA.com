@@ -1,0 +1,74 @@
+/* cost-of-autism-evaluation.html: page-only components (rd-cost-*). Shared rd-* lives in app.css. */
+
+/* Warm glows (old beta .blob look) behind a section's content */
+.rd-cost-glow { position: relative; overflow: hidden; }
+.rd-cost-glow > .rd-wrap { position: relative; z-index: 1; }
+.rd-cost-blob { width: 300px; height: 300px; }
+.rd-cost-blob--hero-coral { left: -140px; top: 220px; }
+.rd-cost-blob--hero-sun { right: -120px; top: -60px; }
+.rd-cost-blob--band-sun { right: -140px; top: -100px; opacity: .3; }
+.rd-cost-blob--band-coral { left: -120px; bottom: -80px; opacity: .3; }
+.rd-cost-blob--close-coral { left: -120px; bottom: -60px; opacity: .35; }
+@media (min-width: 768px) {
+  .rd-cost-blob { width: 440px; height: 440px; }
+}
+
+/* Italic accent words in headings */
+.rd-hero__title em, .rd-cost-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-cost-h2--sun em { color: var(--c-sun); }
+.rd-cost-h2 { margin-top: 14px; }
+
+/* Pills on tinted and dark backgrounds */
+.rd-cost-pill--paper { background: var(--c-paper); }
+.rd-cost-pill--dark { background: rgba(251,250,234,.12); color: var(--c-sun); }
+
+/* Hero: pill on top, the two price cards take the chips slot */
+.rd-hero__grid { grid-template-areas: "pill" "title" "lede" "stats" "cta" "art"; }
+.rd-cost-pill { grid-area: pill; justify-self: start; }
+.rd-hero__lede strong { color: var(--c-ink); font-weight: 700; }
+.rd-cost-stats { grid-area: stats; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 460px; }
+.rd-cost-stat { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 16px; padding: 12px 14px; box-shadow: var(--shadow-soft); min-width: 0; }
+.rd-cost-stat__value {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 700; letter-spacing: -0.02em; line-height: 1;
+  font-size: 2rem; color: var(--c-teal-deep); white-space: nowrap;
+}
+.rd-cost-stat__value--coral { color: var(--c-coral); }
+.rd-cost-stat__label { font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--c-ink-soft); margin-top: 6px; line-height: 1.3; }
+.rd-cost-stat__label--strong { color: var(--c-ink); font-weight: 800; font-size: .84rem; }
+@media (min-width: 768px) {
+  .rd-hero__grid {
+    grid-template-areas: "pill art" "title art" "lede art" "stats art" "cta art";
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+  .rd-cost-stat { padding: 16px 20px; }
+  .rd-cost-stat__value { font-size: 2.5rem; }
+}
+
+/* Equal icon cards, stacked on phones (old beta coverage + estimate cards) */
+.rd-cost-cards { display: grid; gap: 16px; }
+.rd-cost-card { background: var(--c-cream); border: 1px solid var(--c-line); border-radius: 24px; padding: 24px; }
+.rd-cost-card .rd-h3 { margin-top: 16px; }
+.rd-cost-card p { margin-top: 6px; color: var(--c-ink-soft); line-height: 1.55; }
+.rd-cost-card__icon { width: 48px; height: 48px; border-radius: 16px; display: grid; place-items: center; }
+.rd-cost-card__icon--coral { background: var(--c-coral-bright); color: #fff; }
+.rd-cost-card__icon--teal { background: var(--c-teal-deep); color: #fff; }
+.rd-cost-card__icon--sun { background: var(--c-sun); color: var(--c-ink); }
+@media (min-width: 640px) { .rd-cost-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+@media (min-width: 1024px) { .rd-cost-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } .rd-cost-card { padding: 28px; } }
+.rd-cost-note { margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; }
+
+/* Five steps: vertical on phones, 3 then 2 on tablets, one row on desktop */
+@media (min-width: 768px) {
+  .rd-cost-steps5 { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 40px; }
+  .rd-cost-steps5 .rd-step:nth-child(3)::after { display: none; }
+}
+@media (min-width: 1100px) {
+  .rd-cost-steps5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+  .rd-cost-steps5 .rd-step:nth-child(3)::after { display: block; }
+}
+
+/* Dark benefits panel: a phone button that reads clearly on dark teal */
+.rd-band .rd-cost-tel-dark { color: #fff; font-weight: 700; border-color: rgba(251,250,234,.8); }
+.rd-band .rd-cost-tel-dark:hover { background: rgba(251,250,234,.14); }
+
+.rd-cost-tel { color: var(--c-coral); font-weight: 700; text-decoration: underline; white-space: nowrap; }

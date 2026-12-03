@@ -3,8 +3,8 @@ title: "Gross Motor Skills in ASD: Uncovering the Hidden Coordination Bottleneck
 date: 2026-08-20
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck/pexels-karola-g-7296459-scaled.jpg"
-excerpt: "While Autism Spectrum Disorder (ASD) is primarily defined by social and communication criteria, objective clinical tracking reveals that up to 87% of individuals on the spectrum present with significant, co-occurring gross motor skills deficits. These physical hurdles are driven by underlying."
+hero_image: /assets/blog/images/gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck/pexels-karola-g-7296459-scaled.jpg
+excerpt: While Autism Spectrum Disorder (ASD) is primarily defined by social and communication criteria, objective clinical tracking reveals that up to 87% of individuals on the spectrum present with significant, co-occurring gross motor skills deficits. These physical hurdles are driven by underlying.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/08/20/gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck/"
 draft: false

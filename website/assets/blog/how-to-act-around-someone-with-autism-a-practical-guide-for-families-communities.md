@@ -3,8 +3,8 @@ title: "How to Act Around Someone With Autism: A Practical Guide for Families & 
 date: 2026-09-09
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/how-to-act-around-someone-with-autism-a-practical-guide-for-families-communities/pexels-kampus-8813544-scaled.jpg"
-excerpt: "This guide explains how to interact respectfully and effectively with autistic individuals, covering communication style, sensory sensitivity, social cues, patience, and everyday etiquette. It offers concrete do’s and don’ts for parents, teachers, coworkers, and community members, emphasizing."
+hero_image: /assets/blog/images/how-to-act-around-someone-with-autism-a-practical-guide-for-families-communities/pexels-kampus-8813544-scaled.jpg
+excerpt: This guide explains how to interact respectfully and effectively with autistic individuals, covering communication style, sensory sensitivity, social cues, patience, and everyday etiquette. It offers concrete do’s and don’ts for parents, teachers, coworkers, and community members, emphasizing.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/09/09/how-to-act-around-someone-with-autism-a-practical-guide-for-families-communities/"
 draft: false

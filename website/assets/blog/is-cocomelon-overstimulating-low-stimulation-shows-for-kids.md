@@ -1,10 +1,10 @@
 ---
-title: "Is Cocomelon Overstimulating? Low Stimulation Shows for Kids"
+title: Is Cocomelon Overstimulating? Low Stimulation Shows for Kids
 date: 2026-10-13
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/is-cocomelon-overstimulating-low-stimulation-shows-for-kids/pexels-vika-glitter-392079-4089658-scaled-e1791911339810.jpg"
-excerpt: "Cocomelon is one of the most-watched kids’ shows in the world, but its fast cuts, neon colors, layered music, and constant motion make it highly stimulating for young brains. Research on fast-paced cartoons shows short-term dips in focus and self-control, and heavier preschool screen use has been."
+hero_image: /assets/blog/images/is-cocomelon-overstimulating-low-stimulation-shows-for-kids/pexels-vika-glitter-392079-4089658-scaled-e1791911339810.jpg
+excerpt: Cocomelon is one of the most-watched kids’ shows in the world, but its fast cuts, neon colors, layered music, and constant motion make it highly stimulating for young brains. Research on fast-paced cartoons shows short-term dips in focus and self-control, and heavier preschool screen use has been.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/10/13/is-cocomelon-overstimulating-low-stimulation-shows-for-kids/"
 draft: false

@@ -1,0 +1,68 @@
+/* why-work-at-on-target-aba.html: page-only components (prefix rd-why-) on top of the rd-* system in app.css */
+
+/* Hero: italic coral accent in the H1 */
+.rd-hero__title em { font-style: italic; color: var(--c-coral); }
+
+/* Section pills sit above their heading */
+.eyebrow + .rd-h2 { margin-top: 14px; }
+
+/* Hero fact pills */
+.rd-why-facts { display: flex; flex-wrap: wrap; gap: 8px; }
+.rd-why-facts li {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px;
+  background: var(--c-paper); border: 1.5px solid rgba(8,66,76,.2); color: var(--c-ink);
+  font-weight: 700; font-size: .95rem;
+}
+.rd-why-facts li:first-child { background: var(--c-coral-soft); border-color: transparent; color: var(--c-coral); }
+
+/* Founder quote beside the therapist photo */
+.rd-why-media { width: 100%; max-width: 480px; display: grid; gap: 28px; justify-items: center; }
+.rd-why-photo { width: min(76vw, 300px); margin: 0; }
+.rd-why-quote {
+  position: relative; margin: 0; width: 100%; background: #fff; border-radius: 28px; padding: 24px 22px;
+  box-shadow: 0 0 0 1px var(--c-line), var(--shadow-soft, 0 10px 30px -12px rgba(8,66,76,.25));
+}
+.rd-why-quote__text { margin-top: 14px; font-size: 1.35rem; font-weight: 600; line-height: 1.35; color: var(--c-ink); }
+.rd-why-quote__text em { font-style: italic; color: var(--c-coral); }
+.rd-why-quote__who { margin-top: 12px; font-size: .9rem; color: var(--c-mute); }
+@media (min-width: 768px) {
+  .rd-why-photo { width: 100%; max-width: 345px; }
+  .rd-why-quote { padding: 28px; transform: rotate(1deg); }
+  .rd-why-quote__text { font-size: 1.5rem; }
+}
+
+/* Work settings: compact rows on phones, a grid on wider screens; tiles are not links */
+.rd-why-settings { display: grid; gap: 10px; }
+.rd-why-settings .rd-svc { gap: 4px; padding: 14px 18px; border-radius: 18px; }
+.rd-why-settings .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-why-settings .rd-svc--ink:hover { border-color: var(--c-ink); }
+@media (min-width: 640px) { .rd-why-settings { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } .rd-why-settings .rd-svc { padding: 22px 22px 18px; border-radius: 24px; gap: 8px; } }
+@media (min-width: 1100px) { .rd-why-settings { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; } }
+
+/* Growth steps on the dark band */
+.rd-band .rd-step:not(:last-child)::after { background: rgba(251,250,234,.25); }
+.rd-band .rd-step p { color: #D8E7E3; }
+.rd-band .rd-small { color: #B9CFCA; }
+
+/* A day in the life: rows on phones, a timeline on desktop */
+.rd-why-day { display: grid; margin-top: 20px; border-top: 1px solid rgba(8,66,76,.15); }
+.rd-why-day li {
+  display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 12px;
+  padding: 14px 0; border-bottom: 1px solid rgba(8,66,76,.15);
+}
+.rd-why-day__time { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.35rem; line-height: 1.2; color: var(--c-coral); }
+.rd-why-day__label { font-weight: 700; color: var(--c-ink); line-height: 1.35; }
+.rd-why-day__line { color: var(--c-ink-soft); line-height: 1.55; margin-top: 2px; }
+@media (min-width: 768px) {
+  .rd-why-day { position: relative; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; margin-top: 36px; border-top: 0; }
+  .rd-why-day::before { content: ""; position: absolute; left: 0; right: 0; top: 5px; height: 2px; background: rgba(8,66,76,.18); }
+  .rd-why-day li { position: relative; grid-template-columns: 1fr; row-gap: 6px; padding: 30px 0 0; border-bottom: 0; align-content: start; }
+  .rd-why-day li::before {
+    content: ""; position: absolute; left: 0; top: 0; width: 12px; height: 12px; border-radius: 50%;
+    background: var(--c-coral); box-shadow: 0 0 0 4px var(--c-sage-soft);
+  }
+}
+
+/* Warm close: phone line and the family intake link */
+.rd-warmclose .rd-small a { color: var(--c-coral); font-weight: 700; }
+.rd-why-intake { justify-content: center; min-height: 44px; }

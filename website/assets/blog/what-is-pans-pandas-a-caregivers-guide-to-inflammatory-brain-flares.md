@@ -1,10 +1,10 @@
 ---
-title: "What is PANS/PANDAS? A Caregiver’s Guide to Inflammatory Brain Flares"
+title: What is PANS/PANDAS? A Caregiver’s Guide to Inflammatory Brain Flares
 date: 2026-08-03
 category: Specialized Programs
 author: On Target ABA Team
-hero_image: "/assets/blog/images/what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares/pexels-shvetsa-3771638-scaled.jpg"
-excerpt: "PANS and PANDAS are complex, post-infectious neuroimmune disorders that cause a sudden, severe onset of neuropsychiatric symptoms—such as intense obsessive-compulsive behaviors, motor tics, and emotional regression—in children. This overview breaks down the biological mechanisms behind these."
+hero_image: /assets/blog/images/what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares/pexels-shvetsa-3771638-scaled.jpg
+excerpt: PANS and PANDAS are complex, post-infectious neuroimmune disorders that cause a sudden, severe onset of neuropsychiatric symptoms—such as intense obsessive-compulsive behaviors, motor tics, and emotional regression—in children. This overview breaks down the biological mechanisms behind these.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/08/03/what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares/"
 draft: false

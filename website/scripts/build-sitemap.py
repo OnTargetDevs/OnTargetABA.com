@@ -49,6 +49,8 @@ STATIC_PAGES = [
     ("/aba-therapy-guide",                "0.7",  "monthly"),
     ("/careers",                          "0.7",  "monthly"),
     ("/become-an-rbt",                    "0.65", "monthly"),
+    ("/rbt-jobs",                         "0.65", "monthly"),
+    ("/bcba-jobs",                        "0.65", "monthly"),
     ("/why-work-at-on-target-aba",        "0.6",  "monthly"),
     ("/clinical-philosophy",              "0.65", "monthly"),
     ("/meet-the-team",                    "0.7",  "monthly"),
@@ -81,6 +83,7 @@ STATIC_PAGES = [
     ("/aba-for-school-age", "0.8", "monthly"),
     ("/aba-for-teenagers", "0.75", "monthly"),
     ("/aba-for-nonverbal-children", "0.75", "monthly"),
+    ("/salt-lake-city-aba-therapy/", "0.8", "monthly"),
 ]
 
 # noindex'd pages — omit from sitemap entirely

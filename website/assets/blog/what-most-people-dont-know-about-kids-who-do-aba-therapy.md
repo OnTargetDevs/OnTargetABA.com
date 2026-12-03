@@ -1,10 +1,10 @@
 ---
-title: "What Most People Don’t Know About Kids Who Do ABA Therapy"
+title: What Most People Don’t Know About Kids Who Do ABA Therapy
 date: 2026-06-17
 category: Getting Started with ABA
 author: On Target ABA Team
-hero_image: "/assets/blog/images/what-most-people-dont-know-about-kids-who-do-aba-therapy/pexels-sarahpictures-10412820-scaled.jpg"
-excerpt: "This blog explores the lesser-known truths about children who participate in ABA therapy, debunking common myths and shedding light on the remarkable progress, unique strengths, and deeply personal journeys of kids in ABA programs. Parents, educators, and the general public will gain a deeper."
+hero_image: /assets/blog/images/what-most-people-dont-know-about-kids-who-do-aba-therapy/pexels-sarahpictures-10412820-scaled.jpg
+excerpt: This blog explores the lesser-known truths about children who participate in ABA therapy, debunking common myths and shedding light on the remarkable progress, unique strengths, and deeply personal journeys of kids in ABA programs. Parents, educators, and the general public will gain a deeper.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/06/17/what-most-people-dont-know-about-kids-who-do-aba-therapy/"
 draft: false

@@ -3,8 +3,8 @@ title: "The Hidden Barriers to ABA Therapy: What Families Are Really Up Against"
 date: 2026-06-18
 category: ABA Therapy Basics
 author: On Target ABA Team
-hero_image: "/assets/blog/images/the-hidden-barriers-to-aba-therapy-what-families-are-really-up-against/pexels-pavel-danilyuk-7938003-scaled-e1781799157283.jpg"
-excerpt: "This article examines the socioeconomic and cultural challenges families face when trying to access ABA (Applied Behavior Analysis) therapy for children with autism. It covers the high annual costs of intensive ABA, the reality of therapy deserts in rural and underserved areas, insurance."
+hero_image: /assets/blog/images/the-hidden-barriers-to-aba-therapy-what-families-are-really-up-against/pexels-pavel-danilyuk-7938003-scaled-e1781799157283.jpg
+excerpt: This article examines the socioeconomic and cultural challenges families face when trying to access ABA (Applied Behavior Analysis) therapy for children with autism. It covers the high annual costs of intensive ABA, the reality of therapy deserts in rural and underserved areas, insurance.
 read_time: 10 min read
 source_url: "https://ontargetaba.com/2026/06/18/the-hidden-barriers-to-aba-therapy-what-families-are-really-up-against/"
 draft: false

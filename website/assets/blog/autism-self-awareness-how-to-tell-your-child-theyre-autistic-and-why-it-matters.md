@@ -3,8 +3,8 @@ title: "Autism Self-Awareness: How to Tell Your Child They’re Autistic (and Wh
 date: 2026-09-29
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/autism-self-awareness-how-to-tell-your-child-theyre-autistic-and-why-it-matters/pexels-rdne-6182912-scaled.jpg"
-excerpt: "Autism self-awareness means a child understands that they are autistic, what that means for how their brain works, and how to use that knowledge to ask for what they need. Research suggests that autistic people who learn about their diagnosis earlier tend to report better quality of life and a more."
+hero_image: /assets/blog/images/autism-self-awareness-how-to-tell-your-child-theyre-autistic-and-why-it-matters/pexels-rdne-6182912-scaled.jpg
+excerpt: Autism self-awareness means a child understands that they are autistic, what that means for how their brain works, and how to use that knowledge to ask for what they need. Research suggests that autistic people who learn about their diagnosis earlier tend to report better quality of life and a more.
 read_time: 11 min read
 source_url: "https://ontargetaba.com/2026/09/29/autism-self-awareness-how-to-tell-your-child-theyre-autistic-and-why-it-matters/"
 draft: false

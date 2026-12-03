@@ -3,8 +3,8 @@ title: "Doctor Visits for Children with Autism: A Reassuring Guide for Parents"
 date: 2026-06-19
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/doctor-visits-for-children-with-autism-a-reassuring-guide-for-parents/pexels-tima-miroshnichenko-8376229-scaled-e1781885887804.jpg"
-excerpt: "This guide helps parents and guardians of children with autism prepare for medical appointments with confidence. It covers finding the right doctor, requesting sensory accommodations, building predictability through visual schedules and social stories, and packing a sensory toolbox for the visit."
+hero_image: /assets/blog/images/doctor-visits-for-children-with-autism-a-reassuring-guide-for-parents/pexels-tima-miroshnichenko-8376229-scaled-e1781885887804.jpg
+excerpt: This guide helps parents and guardians of children with autism prepare for medical appointments with confidence. It covers finding the right doctor, requesting sensory accommodations, building predictability through visual schedules and social stories, and packing a sensory toolbox for the visit.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/06/19/doctor-visits-for-children-with-autism-a-reassuring-guide-for-parents/"
 draft: false

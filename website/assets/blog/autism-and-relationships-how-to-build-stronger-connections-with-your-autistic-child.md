@@ -3,8 +3,8 @@ title: "Autism and Relationships: How to Build Stronger Connections With Your Au
 date: 2026-09-24
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/autism-and-relationships-how-to-build-stronger-connections-with-your-autistic-child/pexels-gustavo-fring-4971775-scaled.jpg"
-excerpt: "Autistic children want connection, but they often show and receive it differently than neurotypical peers. This blog explains how autism and relationships intersect across parents, siblings, and friendships. It covers why connection may look different, practical strategies families can use at home."
+hero_image: /assets/blog/images/autism-and-relationships-how-to-build-stronger-connections-with-your-autistic-child/pexels-gustavo-fring-4971775-scaled.jpg
+excerpt: Autistic children want connection, but they often show and receive it differently than neurotypical peers. This blog explains how autism and relationships intersect across parents, siblings, and friendships. It covers why connection may look different, practical strategies families can use at home.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/09/24/autism-and-relationships-how-to-build-stronger-connections-with-your-autistic-child/"
 draft: false

@@ -1,10 +1,10 @@
 ---
-title: "What Is Autism, Really? Answering the Most Common Questions About ASD & Neurodivergence"
+title: What Is Autism, Really? Answering the Most Common Questions About ASD & Neurodivergence
 date: 2026-09-11
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence/pexels-yankrukov-8613085-scaled-e1789138642891.jpg"
-excerpt: "This blog answers the most common questions people have about autism spectrum disorder (ASD) and neurodivergence — what it is, what causes it, how it’s diagnosed, and how it shows up differently in each person. It explains the difference between “high-functioning” and support needs, addresses myths."
+hero_image: /assets/blog/images/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence/pexels-yankrukov-8613085-scaled-e1789138642891.jpg
+excerpt: This blog answers the most common questions people have about autism spectrum disorder (ASD) and neurodivergence — what it is, what causes it, how it’s diagnosed, and how it shows up differently in each person. It explains the difference between “high-functioning” and support needs, addresses myths.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/09/11/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence/"
 draft: false

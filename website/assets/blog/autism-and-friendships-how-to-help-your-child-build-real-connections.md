@@ -3,8 +3,8 @@ title: "Autism and Friendships: How to Help Your Child Build Real Connections"
 date: 2026-10-09
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/autism-and-friendships-how-to-help-your-child-build-real-connections/pexels-norma-mortenson-8457805-scaled.jpg"
-excerpt: "Autistic children want friendships too — they often just experience and express connection differently. This guide explains what friendship can look like for autistic kids, the social challenges they may face, and practical, play-based ways parents and ABA therapy teams can help children build."
+hero_image: /assets/blog/images/autism-and-friendships-how-to-help-your-child-build-real-connections/pexels-norma-mortenson-8457805-scaled.jpg
+excerpt: Autistic children want friendships too — they often just experience and express connection differently. This guide explains what friendship can look like for autistic kids, the social challenges they may face, and practical, play-based ways parents and ABA therapy teams can help children build.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/10/09/autism-and-friendships-how-to-help-your-child-build-real-connections/"
 draft: false

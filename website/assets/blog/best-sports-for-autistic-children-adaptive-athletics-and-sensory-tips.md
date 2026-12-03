@@ -3,8 +3,8 @@ title: "Best Sports for Autistic Children: Adaptive Athletics and Sensory Tips"
 date: 2026-06-29
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/best-sports-for-autistic-children-adaptive-athletics-and-sensory-tips/pexels-goumbik-296302-scaled.jpg"
-excerpt: "This post explores how to choose the right sports for autistic children, contrasting the unique developmental benefits of individual versus team environments. It provides field-tested athletic accommodations—such as visual processing rules, sensory modifications, and coaching adjustments—designed."
+hero_image: /assets/blog/images/best-sports-for-autistic-children-adaptive-athletics-and-sensory-tips/pexels-goumbik-296302-scaled.jpg
+excerpt: This post explores how to choose the right sports for autistic children, contrasting the unique developmental benefits of individual versus team environments. It provides field-tested athletic accommodations—such as visual processing rules, sensory modifications, and coaching adjustments—designed.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/06/29/best-sports-for-autistic-children-adaptive-athletics-and-sensory-tips/"
 draft: false

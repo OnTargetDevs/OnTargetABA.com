@@ -3,7 +3,7 @@ title: "Grief and Autism: Supporting Autistic Children and Adults Through Loss"
 date: 2026-08-18
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/grief-and-autism-supporting-autistic-children-and-adults-through-loss/pexels-pavel-danilyuk-7317738-scaled.jpg"
+hero_image: /assets/blog/images/grief-and-autism-supporting-autistic-children-and-adults-through-loss/pexels-pavel-danilyuk-7317738-scaled.jpg
 excerpt: "The Baseline Reality: Individuals on the autism spectrum experience deep, profound grief, but their outward expression of loss rarely aligns with neurotypical expectations.The Clinical Culprits: Concrete thinking, communication barriers, high vulnerabilities to routine changes, and intense social."
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/08/18/grief-and-autism-supporting-autistic-children-and-adults-through-loss/"

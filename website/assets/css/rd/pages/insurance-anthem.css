@@ -1,0 +1,28 @@
+/* insurance-anthem.html: page-only components (prefix rd-anthem-) */
+.rd-anthem-facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.rd-anthem-facts li {
+  padding: .45rem .9rem; border-radius: 999px; background: var(--c-paper); border: 1px solid var(--c-line);
+  font-weight: 600; font-size: .92rem; line-height: 1.3; color: var(--c-ink);
+}
+
+.rd-anthem-hero em, .rd-sec:not(.rd-band) .rd-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-band .rd-h2 em { font-style: italic; color: var(--c-sun); }
+
+/* Accepted plans: equal cards */
+.rd-anthem-plans { display: grid; gap: 16px; }
+.rd-anthem-plan { background: #fff; border: 1px solid var(--c-line); border-radius: 20px; padding: 22px 20px; }
+.rd-anthem-plan ul { list-style: none; margin: 12px 0 0; padding: 0; }
+.rd-anthem-plan li { padding: 10px 0; border-top: 1px solid var(--c-line); color: var(--c-ink-soft); font-weight: 600; line-height: 1.4; }
+
+/* Reviews: full-width cards, stacked on phones */
+.rd-anthem-reviews { display: grid; gap: 20px; }
+.rd-anthem-reviews .review-card { width: auto; max-width: none; height: 100%; }
+
+/* Three steps: vertical list on phones, one row from 768px */
+@media (min-width: 768px) {
+  .rd-anthem-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-anthem-plan { padding: 26px 24px; }
+  .rd-anthem-reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-steps.rd-anthem-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-anthem-band .rd-split__media { order: -1; }
+}

@@ -3,8 +3,8 @@ title: "Neurodiversity at Work: How to Build an Inclusive, High-Performing Workp
 date: 2026-08-13
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/neurodiversity-at-work-how-to-build-an-inclusive-high-performing-workplace/pexels-divinetechygirl-1181738-scaled.jpg"
-excerpt: "Neurodiversity at work is shifting from a standard human resources compliance checklist to a powerful competitive advantage. This comprehensive guide breaks down the professional strengths associated with neurodivergent brains—including autism, ADHD, and dyslexia—while offering practical, low-cost."
+hero_image: /assets/blog/images/neurodiversity-at-work-how-to-build-an-inclusive-high-performing-workplace/pexels-divinetechygirl-1181738-scaled.jpg
+excerpt: Neurodiversity at work is shifting from a standard human resources compliance checklist to a powerful competitive advantage. This comprehensive guide breaks down the professional strengths associated with neurodivergent brains—including autism, ADHD, and dyslexia—while offering practical, low-cost.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/08/13/neurodiversity-at-work-how-to-build-an-inclusive-high-performing-workplace/"
 draft: false

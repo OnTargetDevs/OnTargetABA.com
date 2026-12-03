@@ -3,8 +3,8 @@ title: "Autism Barbie: What Advocacy Groups Are Saying and Why It Matters for Yo
 date: 2026-06-15
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/autism-barbie-what-advocacy-groups-are-saying-and-why-it-matters-for-your-child/pexels-reshma-mallecha-97608126-9646343-scaled.jpg"
-excerpt: "Following Mattel’s announcement of the first-ever autistic Barbie doll, autism advocacy groups and experts have responded with widespread praise — calling the doll a meaningful step toward inclusion, representation, and positive identity-building for autistic children. This is Part 2 of our."
+hero_image: /assets/blog/images/autism-barbie-what-advocacy-groups-are-saying-and-why-it-matters-for-your-child/pexels-reshma-mallecha-97608126-9646343-scaled.jpg
+excerpt: Following Mattel’s announcement of the first-ever autistic Barbie doll, autism advocacy groups and experts have responded with widespread praise — calling the doll a meaningful step toward inclusion, representation, and positive identity-building for autistic children. This is Part 2 of our.
 read_time: 12 min read
 source_url: "https://ontargetaba.com/2026/06/15/autism-barbie-what-advocacy-groups-are-saying-and-why-it-matters-for-your-child/"
 draft: false

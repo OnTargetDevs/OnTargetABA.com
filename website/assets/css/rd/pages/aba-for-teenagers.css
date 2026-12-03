@@ -1,0 +1,82 @@
+/* ABA for older kids (aba-for-teenagers.html). Page-only additions to the rd-* system in app.css. */
+
+/* Hero: eyebrow row above the H1; ring photo instead of the home cutout */
+.rd-teen-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "cta" "chips" "art"; }
+.rd-teen-eyebrow { grid-area: eyebrow; font-weight: 700; color: var(--c-teal-deep); margin-bottom: -6px; }
+.rd-teen-hero-ring { width: min(72vw, 300px); margin: 8px auto 0; }
+@media (min-width: 768px) {
+  .rd-teen-hero .rd-hero__grid {
+    grid-template-areas: "eyebrow art" "title art" "lede art" "cta art" "chips art";
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+  .rd-teen-hero-ring { width: 440px; max-width: 100%; margin: 0; align-self: center; justify-self: end; }
+}
+
+/* Age answer: call button + text link, stacked on phones */
+.rd-teen-actions { grid-template-columns: 1fr; justify-items: start; }
+.rd-teen-actions .btn { width: 100%; }
+@media (min-width: 768px) {
+  .rd-teen-actions { align-items: center; }
+  .rd-teen-actions .btn { width: auto; }
+}
+
+/* Skill areas: the old beta's color cards, all four stacked on phones. Not links, so no hover lift */
+.rd-teen-areas { display: grid; gap: 12px; }
+.rd-teen-areas .rd-svc { padding: 20px 22px; gap: 6px; }
+.rd-teen-areas .rd-svc:hover { box-shadow: none; transform: none; }
+.rd-teen-areas .rd-svc:nth-child(1), .rd-teen-areas .rd-svc:nth-child(1):hover { background: linear-gradient(135deg, var(--c-teal), var(--c-teal-deep)); border-color: transparent; color: #fff; }
+.rd-teen-areas .rd-svc:nth-child(2), .rd-teen-areas .rd-svc:nth-child(2):hover { background: var(--c-coral); border-color: transparent; color: #fff; }
+.rd-teen-areas .rd-svc:nth-child(3), .rd-teen-areas .rd-svc:nth-child(3):hover { background: var(--c-sun); border-color: transparent; color: var(--c-ink); }
+.rd-teen-areas .rd-svc:nth-child(4):hover { border-color: var(--c-line); }
+.rd-teen-areas .rd-svc .rd-svc__tag { color: inherit; font-family: 'Fraunces', Georgia, serif; font-size: 1.4rem; font-weight: 600; line-height: 1; }
+.rd-teen-areas .rd-svc p { color: inherit; }
+@media (min-width: 768px) { .rd-teen-areas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+@media (min-width: 1100px) { .rd-teen-areas { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Not too late: the old beta's dark band with yellow and coral glows and a yellow button */
+.rd-teen-window { position: relative; overflow: hidden; }
+.rd-teen-window .rd-wrap { position: relative; z-index: 1; }
+.rd-band .rd-teen-window__line {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.5rem; line-height: 1.25;
+  color: var(--c-sun); margin-bottom: 12px;
+}
+@media (min-width: 768px) { .rd-band .rd-teen-window__line { font-size: 2rem; } }
+.rd-teen-glow { width: 340px; height: 340px; opacity: .4; }
+.rd-teen-glow--r { right: -120px; top: -60px; }
+.rd-teen-glow--l { left: -120px; bottom: -80px; }
+.rd-teen-glow--tl { left: -100px; top: -30px; }
+.rd-teen-glow--br { right: -80px; bottom: -50px; }
+
+/* A week: where each session happens, above its heading */
+.rd-teen-week .rd-step::before { grid-row: span 3; }
+.rd-step .rd-teen-where {
+  font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--c-coral); line-height: 1.2; margin: 0; padding-top: 10px;
+}
+.rd-teen-week .rd-step .rd-h3 { padding-top: 4px; }
+@media (min-width: 768px) {
+  .rd-teen-week .rd-step::before { grid-row: auto; }
+  .rd-step .rd-teen-where { padding-top: 0; margin-bottom: -10px; }
+  .rd-teen-week .rd-step .rd-h3 { padding-top: 0; }
+}
+
+/* FAQ follow-on link */
+.rd-teen-more { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+/* Intake form + call card */
+.rd-teen-form .rd-teen-form__grid { display: grid; gap: 20px; }
+.rd-teen-form .rd-teen-form__main { min-width: 0; }
+.rd-teen-form [data-jotform-wrap] {
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px;
+  padding: 12px; box-shadow: none; overflow: hidden;
+}
+.rd-teen-call { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; padding: 24px; order: -1; }
+.rd-teen-call__list { display: grid; gap: 8px; margin-top: 16px; font-size: 15px; color: var(--c-ink-soft); }
+.rd-teen-call__list li { display: flex; align-items: baseline; gap: 10px; }
+.rd-teen-call__list li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c-coral-bright); flex-shrink: 0; transform: translateY(-1px); }
+.rd-teen-call__btn { width: 100%; justify-content: center; min-height: 48px; margin-top: 20px; }
+@media (min-width: 768px) {
+  .rd-teen-form .rd-teen-form__grid { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+  .rd-teen-form [data-jotform-wrap] { padding: 24px; }
+  .rd-teen-call { order: 0; position: sticky; top: 96px; }
+}

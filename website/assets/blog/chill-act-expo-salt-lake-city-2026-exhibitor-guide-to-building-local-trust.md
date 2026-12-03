@@ -3,8 +3,8 @@ title: "CHILL ACT Expo Salt Lake City 2026: Exhibitor Guide to Building Local Tr
 date: 2026-07-29
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/chill-act-expo-salt-lake-city-2026-exhibitor-guide-to-building-local-trust/chill-expo.png"
-excerpt: "The CHILL ACT Expo is heading to the Salt Palace Convention Center in Salt Lake City on Saturday, August 8, 2026. For autism therapy centers, neurodivergent schools, and special needs providers, choosing the right exhibitor booth tier is the ultimate way to get your brand directly in front of."
+hero_image: /assets/blog/images/chill-act-expo-salt-lake-city-2026-exhibitor-guide-to-building-local-trust/chill-expo.png
+excerpt: The CHILL ACT Expo is heading to the Salt Palace Convention Center in Salt Lake City on Saturday, August 8, 2026. For autism therapy centers, neurodivergent schools, and special needs providers, choosing the right exhibitor booth tier is the ultimate way to get your brand directly in front of.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/07/29/chill-act-expo-salt-lake-city-2026-exhibitor-guide-to-building-local-trust/"
 draft: false
