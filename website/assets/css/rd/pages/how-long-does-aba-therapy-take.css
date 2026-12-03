@@ -1,0 +1,37 @@
+/* how-long-does-aba-therapy-take.html: page-only components (rd-howlong-*). Shared rd-* lives in app.css. */
+
+/* Hero: three stat tiles take the chips slot, one row even at 360px */
+.rd-howlong-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 18px 0 6px; max-width: 520px; }
+.rd-howlong-stats > div { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 16px; padding: 12px 10px; text-align: left; min-width: 0; box-shadow: var(--shadow-soft); }
+.rd-howlong-stats dt { font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: -0.02em; font-size: clamp(1.2rem, 5.4vw, 1.5rem); line-height: 1; color: var(--c-teal-deep); white-space: nowrap; }
+.rd-howlong-stats dd { margin: 6px 0 0; font-size: .82rem; line-height: 1.3; color: var(--c-ink-soft); }
+@media (min-width: 768px) {
+  .rd-howlong-stats { gap: 16px; }
+  .rd-howlong-stats > div { padding: 16px 16px; }
+  .rd-howlong-stats dt { font-size: 2rem; }
+}
+
+/* Two schedule cards: stacked on phones, side by side from 768px */
+.rd-howlong-duo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; margin-top: 24px; }
+.rd-howlong-duo .rd-svc { padding-bottom: 22px; cursor: default; }
+.rd-howlong-duo .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-howlong-duo .rd-svc--ink:hover { border-color: var(--c-ink); }
+@media (min-width: 768px) { .rd-howlong-duo { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
+
+.rd-howlong-ticks { display: grid; gap: 6px; margin-top: 6px; }
+.rd-howlong-ticks li { display: flex; align-items: flex-start; gap: 10px; font-size: .95rem; line-height: 1.45; }
+.rd-howlong-ticks svg { flex-shrink: 0; margin-top: 2px; color: var(--c-teal-bright); }
+.rd-svc--ink .rd-howlong-ticks li { color: #D8E7E3; }
+.rd-svc--ink .rd-howlong-ticks svg { color: var(--c-sun); }
+
+.rd-howlong-note { margin-top: 20px; max-width: 640px; }
+
+/* Progress wins on the dark band */
+.rd-howlong-wins { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 20px; }
+.rd-howlong-wins li { display: flex; align-items: flex-start; gap: 12px; font-size: 1.05rem; line-height: 1.45; }
+.rd-howlong-wins svg { flex-shrink: 0; margin-top: 3px; color: var(--c-sun); }
+@media (min-width: 768px) { .rd-howlong-wins { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; } }
+
+/* Single review card */
+.rd-howlong-quote { max-width: 640px; margin: 24px 0 0; }
+.rd-howlong-quote .review-card { height: auto; }

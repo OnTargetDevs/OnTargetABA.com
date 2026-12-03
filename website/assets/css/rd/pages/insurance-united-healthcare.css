@@ -1,0 +1,39 @@
+/* insurance-united-healthcare.html: page-only components (rd-uhc-*). Shared rd-* lives in app.css. */
+
+/* Hero: the stats row takes the chips slot */
+.rd-uhc-hero .rd-hero__grid { grid-template-areas: "title" "lede" "stats" "cta" "art"; }
+.rd-uhc-hero .rd-hero__title em { font-style: italic; color: var(--c-coral); }
+.rd-uhc-stats { grid-area: stats; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; max-width: 560px; }
+.rd-uhc-stat {
+  display: flex; flex-direction: column; justify-content: center; min-width: 0;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 16px; padding: 12px;
+  box-shadow: var(--shadow-soft);
+}
+.rd-uhc-stat__value {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1;
+  font-size: clamp(16px, 4.6vw, 30px); color: var(--c-teal-deep); text-wrap: balance;
+}
+.rd-uhc-stat:first-child .rd-uhc-stat__value { color: var(--c-coral); }
+.rd-uhc-stat__label { font-size: 13px; line-height: 1.35; color: var(--c-ink-soft); margin-top: 4px; }
+@media (min-width: 768px) {
+  .rd-uhc-hero .rd-hero__grid { grid-template-areas: "title art" "lede art" "stats art" "cta art"; }
+  .rd-uhc-stats { gap: 16px; }
+  .rd-uhc-stat { padding: 14px 16px; }
+  .rd-uhc-stat__value { font-size: clamp(18px, 2.2vw, 30px); }
+}
+
+/* Plan cards are not links: no hover lift */
+.rd-uhc-cards .rd-svc { cursor: default; padding-bottom: 22px; }
+.rd-uhc-cards .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-uhc-cards .rd-svc--ink:hover { border-color: var(--c-ink); }
+
+/* Headline accents */
+.rd-uhc-band .rd-h2 em { font-style: italic; color: var(--c-sun); }
+
+/* White UHC logo, dark band only */
+.rd-uhc-logo { display: block; height: 32px; width: auto; margin: 0 0 20px; opacity: .9; }
+
+/* Single evaluation card */
+.rd-uhc-single { width: 100%; max-width: 560px; }
+
+.rd-uhc-tel { color: var(--c-coral); font-weight: 700; text-decoration: underline; white-space: nowrap; }

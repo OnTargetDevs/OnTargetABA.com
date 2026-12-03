@@ -1,0 +1,15 @@
+/* mayfield-ohio.html: page-only additions to the rd-* redesign classes in app.css */
+.rd-mayfield-map { border-radius: 24px; overflow: hidden; border: 1px solid var(--c-line); box-shadow: var(--shadow-soft); aspect-ratio: 4 / 3; background: var(--c-paper); }
+.rd-mayfield-map iframe { width: 100%; height: 100%; display: block; }
+.rd-mayfield-cities { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; max-width: 56rem; }
+.rd-mayfield-city { padding: 6px 12px; border: 1px solid var(--c-line); border-radius: 999px; background: #fff; font-size: .92rem; font-weight: 600; color: var(--c-ink); }
+.rd-split .rd-chips__panel .rd-h3 { padding-top: 14px; }
+.rd-mayfield-place .rd-chips__panel { margin-top: 20px; }
+@media (min-width: 768px) {
+  .rd-mayfield-map { aspect-ratio: 1 / 1; max-width: 520px; width: 100%; justify-self: end; }
+  .rd-mayfield-hero .rd-hero__art { max-width: 440px; }
+}
+@media (min-width: 1100px) {
+  .rd-mayfield-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-mayfield-rail > .rd-svc--ink { grid-column: span 2; }
+}

@@ -1,0 +1,50 @@
+/* ABA for preschoolers: page components on top of the rd-* system in app.css. */
+
+/* Hero: an "Ages 3-5" eyebrow above the H1, and a wide (landscape) group cutout */
+.rd-pre-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "chips" "cta" "art"; }
+.rd-pre-eyebrow {
+  grid-area: eyebrow; margin-bottom: -8px;
+  font-size: .9rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-teal-deep);
+}
+.rd-pre-hero .rd-hero__art { width: min(100%, 400px); }
+.rd-pre-hero .rd-hero__cutout { max-height: 260px; object-fit: contain; }
+@media (min-width: 768px) {
+  .rd-pre-hero .rd-hero__grid {
+    grid-template-areas: "eyebrow art" "title art" "lede art" "chips art" "cta art";
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+  .rd-pre-eyebrow { margin-bottom: -10px; }
+  .rd-pre-hero .rd-hero__art { width: 100%; max-width: 560px; align-self: end; }
+  .rd-pre-hero .rd-hero__cutout { max-height: none; }
+}
+
+/* Skills section: ring on the left on desktop, text first on phones */
+@media (min-width: 768px) {
+  .rd-pre-mediafirst .rd-split__media { order: -1; }
+}
+
+/* A preschool day: five steps stay a vertical list beside the ring on desktop */
+.rd-pre-day .rd-step::before {
+  box-shadow: inset 0 0 0 3px var(--c-sun), 0 0 0 4px var(--c-sage-soft), 0 0 0 6px var(--c-teal-bright);
+}
+.rd-pre-day .rd-body { margin-top: 4px; }
+@media (min-width: 768px) {
+  .rd-pre-day .rd-steps { grid-template-columns: 1fr; gap: 0; margin-top: 20px; }
+  .rd-pre-day .rd-step { grid-template-columns: 52px minmax(0, 1fr); row-gap: 0; padding-bottom: 22px; }
+  .rd-pre-day .rd-step::before { grid-row: span 2; }
+  .rd-pre-day .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 6px; width: 2px; height: auto; }
+  .rd-pre-day .rd-step .rd-h3 { padding-top: 13px; }
+}
+
+/* Center or home: three cards across on wide screens */
+@media (min-width: 1024px) {
+  .rd-pre-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Mid-page band: stacked full-width buttons on phones */
+@media (max-width: 767.98px) {
+  .rd-band .rd-actions { grid-template-columns: 1fr; }
+}
+
+/* FAQ: links to the younger and older age pages */
+.rd-pre-more { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 24px; }

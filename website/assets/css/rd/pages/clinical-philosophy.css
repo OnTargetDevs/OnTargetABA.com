@@ -1,0 +1,60 @@
+/* clinical-philosophy.html: page components on top of the rd-* system in app.css */
+
+/* Hero: byline above the H1, ring photo instead of the home cutout */
+.rd-cp-hero .rd-hero__grid { grid-template-areas: "byline" "title" "lede" "cta" "art"; }
+.rd-cp-byline { grid-area: byline; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-teal-deep); }
+.rd-cp-hero .rd-hero__art { width: min(76vw, 300px); }
+@media (min-width: 768px) {
+  .rd-cp-hero .rd-hero__grid {
+    grid-template-areas: "byline art" "title art" "lede art" "cta art";
+    grid-template-rows: auto auto auto 1fr;
+  }
+  .rd-cp-hero .rd-hero__art { max-width: 440px; }
+}
+
+/* Method cards are not links: no hover lift */
+.rd-cp-rail--3 .rd-svc { padding-bottom: 22px; }
+.rd-cp-rail--3 .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-cp-rail--3 .rd-svc--ink:hover { border-color: var(--c-ink); }
+@media (min-width: 1024px) { .rd-cp-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* What we don't work on */
+.rd-cp-dont {
+  margin-top: 32px; background: var(--c-paper); border: 1px solid var(--c-line);
+  border-top: 4px solid var(--c-coral-bright); border-radius: 24px; padding: 24px;
+}
+.rd-cp-dont ul { display: grid; gap: 10px; margin-top: 12px; }
+.rd-cp-dont li { position: relative; padding-left: 26px; font-size: 15px; line-height: 1.5; color: var(--c-ink-soft); }
+.rd-cp-dont li::before { content: "\00D7"; position: absolute; left: 0; top: -2px; font-size: 1.35rem; font-weight: 700; line-height: 1; color: var(--c-coral); }
+@media (min-width: 768px) { .rd-cp-dont { max-width: 640px; } }
+
+/* Centered single-question section */
+.rd-cp-center { text-align: center; }
+.rd-cp-center .rd-wrap { max-width: 640px; }
+.rd-cp-center .rd-lede, .rd-cp-center .rd-body { margin-inline: auto; }
+
+/* Founder quote */
+.rd-cp-quote {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.6rem; line-height: 1.2;
+  letter-spacing: -0.015em; color: var(--c-ink); text-wrap: balance;
+  border-left: 4px solid var(--c-coral-bright); padding-left: 16px; margin-top: 20px;
+}
+.rd-cp-quote span { font-style: italic; color: var(--c-coral); }
+@media (min-width: 768px) {
+  .rd-cp-quote { font-size: 2.3rem; border-left: 0; padding-left: 0; position: relative; padding-top: 44px; }
+  .rd-cp-quote::before {
+    content: "\201C"; position: absolute; top: -18px; left: -4px;
+    font-size: 6rem; line-height: 1; color: var(--c-coral-bright);
+  }
+}
+.rd-cp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.rd-cp-tags li { padding: 6px 12px; border-radius: 999px; background: var(--c-teal-soft); color: var(--c-teal-deep); font-size: .85rem; font-weight: 700; }
+.rd-cp-tags li:nth-child(3n+2) { background: var(--c-coral-soft); color: var(--c-coral); }
+.rd-cp-tags li:nth-child(3n) { background: var(--c-sun-soft); color: var(--c-ink); }
+
+/* One review card beside the quote, never split into columns */
+.rd-reviews.rd-cp-review { display: block; columns: auto; max-width: 440px; }
+.rd-reviews.rd-cp-review .review-card { margin-bottom: 0; }
+
+/* Closing band secondary links */
+.rd-cp-links { display: flex; flex-wrap: wrap; column-gap: 20px; margin-top: 8px; }

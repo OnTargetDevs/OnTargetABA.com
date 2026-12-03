@@ -1,0 +1,111 @@
+/* insurance.html: page-only additions to the rd-* system in app.css */
+
+/* Hero proof pills */
+.rd-ins-proof { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.rd-ins-proof li {
+  display: inline-flex; align-items: center; gap: .5rem;
+  min-height: 36px; padding: 0 14px; border-radius: 999px;
+  background: var(--c-paper); border: 1.5px solid rgba(8,66,76,.18);
+  font-weight: 700; font-size: .92rem; color: var(--c-ink); white-space: nowrap;
+}
+.rd-ins-proof li::before {
+  content: ""; width: 9px; height: 5px; flex-shrink: 0; margin-top: -3px;
+  border-left: 2.5px solid var(--c-teal-deep); border-bottom: 2.5px solid var(--c-teal-deep);
+  transform: rotate(-45deg);
+}
+
+/* Plan grid: logos, named plans, and a full-row "don't see yours" tile */
+.rd-ins-logos { list-style: none; padding: 0; }
+.rd-ins-logos li { position: relative; height: auto; min-height: 68px; }
+.rd-ins-name { font-weight: 700; font-size: .8rem; line-height: 1.2; text-align: center; color: var(--c-ink); }
+.rd-ins-tag {
+  position: absolute; top: 5px; right: 7px;
+  font-size: .66rem; font-weight: 700; letter-spacing: .02em; line-height: 1;
+  color: var(--c-teal-deep); background: var(--c-teal-soft); border-radius: 999px; padding: 3px 6px;
+}
+.rd-ins-logos li.rd-ins-more {
+  grid-column: 1 / -1; padding: 14px 16px; text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  background: var(--c-coral-soft); border-color: transparent;
+  font-weight: 600; color: var(--c-ink);
+}
+@media (min-width: 768px) {
+  .rd-ins-logos li { min-height: 88px; }
+  .rd-ins-name { font-size: .92rem; }
+  .rd-ins-logos li.rd-ins-more { flex-direction: row; justify-content: center; gap: 16px; }
+}
+
+/* Five steps, each with a small sub-label above its heading */
+.rd-ins-steps5 { list-style: none; padding: 0; }
+.rd-ins-steps5 .rd-step::before { grid-row: span 3; }
+.rd-ins-steps5 .rd-svc__tag { display: block; padding-top: 4px; font-size: .82rem; }
+.rd-ins-steps5 .rd-step .rd-h3 { padding-top: 2px; }
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .rd-ins-steps5 { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: 560px; }
+  .rd-ins-steps5 .rd-step { grid-template-columns: 52px minmax(0, 1fr); row-gap: 0; padding-bottom: 26px; }
+  .rd-ins-steps5 .rd-step::before { grid-row: span 3; }
+  .rd-ins-steps5 .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 8px; width: 2px; height: auto; }
+}
+@media (min-width: 1024px) {
+  .rd-ins-steps5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+  .rd-ins-steps5 .rd-step { row-gap: 6px; }
+  .rd-ins-steps5 .rd-step::before { grid-row: auto; margin-bottom: 10px; }
+  .rd-ins-steps5 .rd-svc__tag { padding-top: 0; }
+  .rd-ins-steps5 .rd-step .rd-h3 { padding-top: 0; }
+}
+
+/* Verify: text and call rows beside the intake form */
+.rd-ins-verify { align-items: start; }
+.rd-ins-calls {
+  margin-top: 20px; max-width: 520px; background: var(--c-paper);
+  border: 1px solid var(--c-line); border-radius: 20px; box-shadow: var(--shadow-soft); padding: 4px 16px;
+}
+.rd-ins-formcard { min-width: 0; }
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .rd-ins-verify { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 1024px) {
+  .rd-ins-verify { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .rd-ins-verify__text { position: sticky; top: 96px; }
+}
+
+/* Information cards (not links): no hover lift, short bulleted lines */
+.rd-page .rd-ins-card { padding-bottom: 22px; }
+.rd-page .rd-ins-card:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-page .rd-ins-card.rd-svc--ink:hover { border-color: var(--c-ink); }
+.rd-ins-card ul, .rd-ins-card ol { display: grid; gap: 8px; margin: 4px 0 8px; padding: 0; list-style: none; }
+.rd-ins-card ul li { position: relative; padding-left: 18px; line-height: 1.5; color: var(--c-ink-soft); }
+.rd-ins-card ul li::before {
+  content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--c-coral-bright);
+}
+.rd-ins-card ul li a { color: var(--c-coral); font-weight: 600; text-decoration: underline; }
+.rd-ins-card ol { counter-reset: rd-ins-ol; }
+.rd-ins-card ol li { counter-increment: rd-ins-ol; position: relative; padding-left: 28px; line-height: 1.5; }
+.rd-ins-card ol li::before {
+  content: counter(rd-ins-ol); position: absolute; left: 0; top: .1em;
+  width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center;
+  font-size: .78rem; font-weight: 700; background: var(--c-sun); color: var(--c-ink);
+}
+.rd-svc--ink.rd-ins-card ol li { color: #D8E7E3; }
+.rd-ins-card .btn { margin-top: auto; min-height: 52px; justify-content: center; white-space: normal; text-align: center; }
+.rd-ins-card .rd-textlink { margin-top: auto; }
+
+.rd-ins-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 12px; }
+@media (min-width: 768px) { .rd-ins-links { margin-top: 24px; } }
+
+/* Cost: three price cards, then two short lists */
+.rd-ins-prices { display: grid; gap: 12px; }
+.rd-svc .rd-ins-price {
+  font-family: 'Fraunces', Georgia, serif; font-size: 2rem; font-weight: 600; line-height: 1.1;
+  letter-spacing: -0.02em; color: var(--c-teal-deep);
+}
+.rd-ins-price span { font-family: inherit; font-size: 1rem; font-weight: 500; color: var(--c-mute); }
+.rd-ins-lists { display: grid; gap: 32px; margin-top: 40px; }
+.rd-ins-lists .rd-skills { list-style: none; padding: 0; margin-top: 12px; }
+.rd-ins-lists .rd-skill p { margin-top: 0; color: var(--c-ink); }
+.rd-ins-pricecta { grid-template-columns: minmax(0, 1fr); max-width: 28rem; }
+@media (min-width: 768px) {
+  .rd-ins-prices { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .rd-ins-lists { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 56px; }
+}

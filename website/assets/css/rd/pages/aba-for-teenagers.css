@@ -1,0 +1,50 @@
+/* ABA for older kids (aba-for-teenagers.html). Page-only additions to the rd-* system in app.css. */
+
+/* Hero: eyebrow row above the H1; ring photo instead of the home cutout */
+.rd-teen-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "chips" "cta" "art"; }
+.rd-teen-eyebrow { grid-area: eyebrow; font-weight: 700; color: var(--c-teal-deep); margin-bottom: -6px; }
+.rd-teen-hero-ring { width: min(72vw, 300px); margin: 8px auto 0; }
+@media (min-width: 768px) {
+  .rd-teen-hero .rd-hero__grid {
+    grid-template-areas: "eyebrow art" "title art" "lede art" "chips art" "cta art";
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+  .rd-teen-hero-ring { width: 440px; max-width: 100%; margin: 0; align-self: center; justify-self: end; }
+}
+
+/* Age answer: call button + text link, stacked on phones */
+.rd-teen-actions { grid-template-columns: 1fr; justify-items: start; }
+.rd-teen-actions .btn { width: 100%; }
+@media (min-width: 768px) {
+  .rd-teen-actions { align-items: center; }
+  .rd-teen-actions .btn { width: auto; }
+}
+
+/* Skill areas on the dark band: cards, not links */
+.rd-band .rd-svc { background: rgba(251,250,234,.06); border: 1px solid rgba(251,250,234,.18); color: var(--c-cream); padding-bottom: 22px; }
+.rd-band .rd-svc:hover { border-color: rgba(251,250,234,.18); box-shadow: none; transform: none; }
+.rd-band .rd-svc .rd-h3 { color: var(--c-cream); }
+.rd-band .rd-svc p { color: #D8E7E3; }
+.rd-band .rd-svc__tag { color: var(--c-sun); font-family: 'Fraunces', Georgia, serif; font-size: 1.4rem; font-weight: 600; line-height: 1; }
+.rd-band .rd-rail__hint { color: #D8E7E3; }
+
+/* FAQ follow-on link */
+.rd-teen-more { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
+/* Intake form + call card */
+.rd-teen-form .rd-teen-form__grid { display: grid; gap: 20px; }
+.rd-teen-form .rd-teen-form__main { min-width: 0; }
+.rd-teen-form [data-jotform-wrap] {
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px;
+  padding: 12px; box-shadow: none; overflow: hidden;
+}
+.rd-teen-call { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; padding: 24px; order: -1; }
+.rd-teen-call__list { display: grid; gap: 8px; margin-top: 16px; font-size: 15px; color: var(--c-ink-soft); }
+.rd-teen-call__list li { display: flex; align-items: baseline; gap: 10px; }
+.rd-teen-call__list li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c-coral-bright); flex-shrink: 0; transform: translateY(-1px); }
+.rd-teen-call__btn { width: 100%; justify-content: center; min-height: 48px; margin-top: 20px; }
+@media (min-width: 768px) {
+  .rd-teen-form .rd-teen-form__grid { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+  .rd-teen-form [data-jotform-wrap] { padding: 24px; }
+  .rd-teen-call { order: 0; position: sticky; top: 96px; }
+}

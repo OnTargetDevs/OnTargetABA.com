@@ -1,0 +1,28 @@
+/* In-home ABA therapy page: additions to the shared rd-* design language. */
+
+/* Hero: area chips are links to #areas, not the city chooser */
+.rd-inhome-chiprow { display: flex; flex-wrap: wrap; gap: 8px; }
+.rd-inhome-chiprow .rd-chip { text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; padding: 0 1rem; }
+.rd-hero__art .rd-inhome-heroring { max-width: 300px; margin-inline: auto; }
+
+/* Session cards: three across from tablet up, no orphan card */
+@media (min-width: 768px) {
+  .rd-hero__art .rd-inhome-heroring { max-width: 460px; }
+  .rd-inhome-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-inhome-split--mediafirst .rd-split__media { order: -1; }
+}
+
+/* Parents: phone reads text, photo, quote; desktop puts the quote under the text */
+@media (min-width: 768px) {
+  .rd-inhome-parents { grid-template-areas: "text media" "quote media"; align-items: start; row-gap: 0; }
+  .rd-inhome-parents > .rd-inhome-parents__text { grid-area: text; }
+  .rd-inhome-parents > .rd-split__media { grid-area: media; align-self: center; }
+  .rd-inhome-parents > .rd-inhome-quote { grid-area: quote; }
+}
+
+.rd-inhome-quote { margin-top: 28px; border-left: 4px solid var(--c-coral); padding-left: 16px; }
+.rd-inhome-quote blockquote { font-family: 'Fraunces', Georgia, serif; font-size: 1.35rem; line-height: 1.35; color: var(--c-ink); }
+.rd-inhome-quote figcaption { margin-top: 8px; font-size: .9rem; color: var(--c-mute); }
+@media (min-width: 768px) { .rd-inhome-quote blockquote { font-size: 1.6rem; } }
+
+.rd-city .rd-center__addr { color: var(--c-ink-soft); }

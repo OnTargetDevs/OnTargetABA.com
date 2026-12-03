@@ -1,0 +1,35 @@
+/* Utah Medicaid insurance page: extras on top of the rd-* system in app.css */
+.rd-hero__title em { color: var(--c-coral); font-style: italic; }
+.rd-hero__art { width: min(60vw, 240px); }
+
+.rd-imu-card {
+  max-width: 520px; background: #fff; border: 1px solid var(--c-line);
+  border-radius: 18px; box-shadow: var(--shadow-soft); padding: 6px 16px 10px;
+}
+.rd-imu-card .rd-center__name a { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-teal-bright); }
+
+.rd-imu-plan:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-imu-plan.rd-svc--ink:hover { border-color: var(--c-ink); }
+
+.rd-imu-two .rd-skill p a,
+.rd-imu-tel { color: var(--c-coral); font-weight: 600; text-decoration: underline; }
+
+@media (min-width: 768px) {
+  .rd-hero__art { width: 100%; max-width: 420px; }
+  .rd-imu-two { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+}
+@media (min-width: 1100px) {
+  .rd-imu-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Five steps: keep the vertical timeline until there is room for five across */
+@media (min-width: 768px) and (max-width: 1099.98px) {
+  .rd-imu-steps5 { grid-template-columns: 1fr; gap: 0; margin-top: 12px; max-width: 640px; }
+  .rd-imu-steps5 .rd-step { grid-template-columns: 52px minmax(0, 1fr); row-gap: 0; padding-bottom: 26px; }
+  .rd-imu-steps5 .rd-step::before { grid-row: span 2; }
+  .rd-imu-steps5 .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 8px; width: 2px; height: auto; }
+  .rd-imu-steps5 .rd-step .rd-h3 { padding-top: 13px; }
+}
+@media (min-width: 1100px) {
+  .rd-imu-steps5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+}

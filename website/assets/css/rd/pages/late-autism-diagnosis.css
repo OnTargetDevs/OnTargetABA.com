@@ -1,0 +1,44 @@
+/* late-autism-diagnosis.html: page-only additions to the rd-* system in app.css. Prefix rd-lad-. */
+
+/* Hero: a ring photo, not a tall cutout */
+@media (min-width: 768px) {
+  .rd-lad-hero-art { max-width: 460px; justify-self: center; }
+}
+
+/* Hero fact pills */
+.rd-lad-facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.rd-lad-facts li {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 40px; padding: 0 .95rem; max-width: 100%;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 999px;
+  font-size: .95rem; font-weight: 600; color: var(--c-ink); line-height: 1.25;
+}
+.rd-lad-facts li::before {
+  content: ""; width: 14px; height: 14px; border-radius: 50%; flex: none;
+  background: radial-gradient(circle, var(--c-coral-bright) 0 30%, transparent 31% 55%, var(--c-sun) 56% 100%);
+}
+
+/* Six reason cards: swipe rail on phones, 2 then 3 columns on desktop */
+@media (min-width: 1024px) {
+  .rd-rail.rd-lad-rail6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Info cards that are not links */
+div.rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+
+/* Four-item lists stay two columns on wide screens */
+@media (min-width: 1024px) {
+  .rd-lad-grid2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Reassurance line */
+.rd-lad-note { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 1.15rem; line-height: 1.4; color: var(--c-ink); margin-top: 20px; }
+
+/* Text-only section */
+.rd-lad-narrow { max-width: 720px; }
+
+/* Dark bands: centered, narrow */
+.rd-lad-band .rd-wrap > div { max-width: 760px; margin-inline: auto; text-align: center; }
+.rd-lad-band .rd-lede { margin-inline: auto; }
+@media (min-width: 768px) {
+  .rd-lad-band .rd-actions { justify-content: center; }
+}

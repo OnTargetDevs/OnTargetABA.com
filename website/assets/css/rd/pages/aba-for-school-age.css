@@ -1,0 +1,34 @@
+/* ABA for school-age page (redesign 2026-12). Builds on the rd-* classes in app.css. */
+
+/* Hero: ring photo frame instead of the home page cutout */
+.rd-sa-heroring { max-width: 300px; margin-inline: auto; }
+.rd-hero a.rd-chip { text-decoration: none; min-height: 48px; display: inline-flex; align-items: center; }
+@media (min-width: 768px) { .rd-sa-heroring { max-width: 460px; margin-inline: auto 0; } }
+
+/* Inline link inside small print */
+.rd-sa-inline { color: var(--c-coral); font-weight: 600; text-decoration: underline; }
+
+/* School-team steps sit in half a split: keep them vertical on desktop too */
+@media (min-width: 768px) {
+  .rd-sa-steps { grid-template-columns: 1fr; gap: 0; margin-top: 20px; }
+  .rd-sa-steps .rd-step { grid-template-columns: 52px minmax(0, 1fr); column-gap: 16px; row-gap: 0; padding-bottom: 26px; }
+  .rd-sa-steps .rd-step::before { grid-row: span 2; }
+  .rd-sa-steps .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 8px; width: 2px; height: auto; }
+  .rd-sa-steps .rd-step .rd-h3 { padding-top: 13px; }
+}
+
+/* Two reviews: two columns on every desktop width */
+@media (min-width: 1100px) { .rd-sa-reviews { columns: 2; } }
+
+/* Centered actions in the mid band */
+@media (min-width: 768px) { .rd-sa-center-actions { justify-content: center; } }
+
+/* Per-center hours and the school-age tag */
+.rd-sa-hours { font-size: .85rem; color: var(--c-mute); margin-top: 2px; line-height: 1.4; }
+.rd-sa-tag { display: inline-block; margin-top: 4px; padding: 2px 10px; border-radius: 99px; background: var(--c-sun-soft); color: var(--c-ink); font-size: .8rem; font-weight: 600; }
+
+/* Related programs: three across once there is room */
+@media (min-width: 900px) { .rd-sa-related { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Small print on dark bands */
+.rd-band .rd-small, .rd-close .rd-small { color: #D8E7E3; }

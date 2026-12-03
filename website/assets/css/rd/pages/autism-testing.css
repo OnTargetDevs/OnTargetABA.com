@@ -1,0 +1,57 @@
+/* autism-testing.html: page-only additions to the rd-* system in app.css. Prefix rd-at-. */
+
+/* Hero: tall cutout, so cap it on desktop */
+@media (min-width: 768px) {
+  .rd-hero__art { max-width: 420px; justify-self: center; }
+}
+
+/* Hero fact pills */
+.rd-at-facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.rd-at-facts li {
+  display: inline-flex; align-items: center; gap: .5rem; min-height: 40px; padding: 0 .95rem;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 999px;
+  font-size: .95rem; font-weight: 600; color: var(--c-ink);
+}
+.rd-at-facts li::before {
+  content: ""; width: 14px; height: 14px; border-radius: 50%; flex: none;
+  background: radial-gradient(circle, var(--c-coral-bright) 0 30%, transparent 31% 55%, var(--c-sun) 56% 100%);
+}
+
+/* Reassurance line under the signs list */
+.rd-at-note { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 1.2rem; line-height: 1.4; color: var(--c-ink); margin-top: 20px; }
+
+/* Five steps: vertical list until there is room for five columns */
+@media (min-width: 768px) and (max-width: 1099.98px) {
+  .rd-at-steps5 { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: 640px; }
+  .rd-at-steps5 .rd-step { grid-template-columns: 52px minmax(0, 1fr); row-gap: 0; padding-bottom: 26px; }
+  .rd-at-steps5 .rd-step::before { grid-row: span 2; }
+  .rd-at-steps5 .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 8px; width: 2px; height: auto; }
+  .rd-at-steps5 .rd-step .rd-h3 { padding-top: 13px; }
+}
+@media (min-width: 1100px) {
+  .rd-at-steps5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+  .rd-at-steps5 .rd-step:not(:last-child)::after { right: -12px; }
+}
+
+/* Skill list on the dark band */
+.rd-band .rd-skills { border-top-color: rgba(251,250,234,.18); }
+.rd-band .rd-skill { border-bottom-color: rgba(251,250,234,.18); }
+.rd-band .rd-skill p { color: #D8E7E3; }
+.rd-at-band { align-items: start; }
+
+/* Info cards that are not links */
+div.rd-svc:hover { transform: none; box-shadow: none; }
+div.rd-svc:not(.rd-svc--ink):hover { border-color: var(--c-line); }
+
+/* Communities served */
+.rd-at-townsets { display: grid; gap: 20px; margin-top: 16px; }
+.rd-at-townset__label { font-size: .9rem; font-weight: 600; color: var(--c-mute); margin-bottom: 8px; }
+.rd-at-towns { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.rd-at-towns li {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0 .8rem;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 999px;
+  font-size: .9rem; color: var(--c-ink-soft); max-width: 100%;
+}
+@media (min-width: 768px) {
+  .rd-at-townsets { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 40px; }
+}

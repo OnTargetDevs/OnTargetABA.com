@@ -1,0 +1,6 @@
+/* our-services.html: page-only additions to the rd-* system in app.css */
+.rd-services-svc__img { width: 96px; height: 96px; border-radius: 50%; margin-bottom: 6px; }
+.rd-services-static:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-services-kicker { font-weight: 700; color: var(--c-teal-deep); margin-bottom: .4rem; }
+.rd-band .rd-services-kicker { color: var(--c-sun); }
+@media (min-width: 1100px) { .rd-services-reviews { columns: 2; } }

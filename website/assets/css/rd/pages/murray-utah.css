@@ -1,0 +1,51 @@
+/* Murray, Utah clinic page: extras on top of the rd-* system in app.css */
+.rd-hero__title em { color: var(--c-coral); font-style: italic; }
+.rd-hero__chips .rd-chips__panel { max-width: 520px; margin-top: 0; }
+.rd-hero__art { width: min(56vw, 240px); }
+
+.rd-murray-addr { display: flex; align-items: flex-start; gap: 8px; margin-top: 20px; }
+.rd-murray-addr svg { flex-shrink: 0; margin-top: 2px; color: var(--c-coral); }
+
+div.rd-svc { cursor: default; }
+div.rd-svc:hover { border-color: var(--c-line); box-shadow: none; transform: none; }
+
+.rd-murray-links { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 8px; }
+
+.rd-murray-area { display: grid; gap: 32px; }
+.rd-murray-area > * { min-width: 0; }
+
+.rd-murray-towns { list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.rd-murray-towns li {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 999px;
+  font-weight: 700; font-size: .95rem; color: var(--c-ink); line-height: 1.2;
+}
+.rd-murray-more { margin-top: 18px; }
+.rd-murray-more a { color: var(--c-coral); font-weight: 700; text-decoration: underline; display: inline-block; padding-block: 10px; }
+
+.rd-murray-visit {
+  background: #fff; border-radius: 24px; box-shadow: 0 0 0 1px var(--c-line); overflow: hidden;
+}
+.rd-murray-visit iframe { display: block; width: 100%; height: 220px; border: 0; }
+.rd-murray-visit__body { padding: 20px; }
+.rd-murray-visit__row {
+  display: flex; align-items: center; min-height: 44px; color: var(--c-ink); font-weight: 600; line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.rd-murray-visit__row + .rd-murray-visit__row { border-top: 1px solid var(--c-line); }
+a.rd-murray-visit__row { text-decoration: underline; text-decoration-color: var(--c-teal-bright); }
+a.rd-murray-visit__row:hover { color: var(--c-coral); }
+.rd-murray-visit .rd-h3 { margin-bottom: 6px; }
+
+@media (min-width: 768px) {
+  .rd-hero__art { width: 100%; max-width: 420px; }
+  .rd-murray-rail { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-murray-rail > :last-child { grid-column: 1 / -1; }
+  .rd-murray-area { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+  .rd-murray-visit iframe { height: 280px; }
+}
+@media (min-width: 1100px) {
+  .rd-murray-rail.rd-rail--4 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .rd-murray-rail > * { grid-column: span 2; }
+  .rd-murray-rail > :nth-child(n+4) { grid-column: span 3; }
+}

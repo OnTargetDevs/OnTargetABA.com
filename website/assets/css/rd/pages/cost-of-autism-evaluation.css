@@ -1,0 +1,38 @@
+/* cost-of-autism-evaluation.html: page-only components (rd-cost-*). Shared rd-* lives in app.css. */
+
+/* Hero: the stats row takes the chips slot */
+.rd-hero__grid { grid-template-areas: "title" "lede" "stats" "cta" "art"; }
+.rd-cost-stats { grid-area: stats; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; max-width: 560px; }
+.rd-cost-stat { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 16px; padding: 12px 14px; box-shadow: var(--shadow-soft); min-width: 0; }
+.rd-cost-stat:first-child { grid-column: 1 / -1; }
+.rd-cost-stat__value {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1;
+  font-size: clamp(1.35rem, 5.6vw, 1.75rem); color: var(--c-teal-deep); white-space: nowrap;
+}
+.rd-cost-stat__value--coral { color: var(--c-coral); }
+.rd-cost-stat__label { font-size: .82rem; color: var(--c-ink-soft); margin-top: 4px; line-height: 1.35; }
+@media (min-width: 768px) {
+  .rd-hero__grid { grid-template-areas: "title art" "lede art" "stats art" "cta art"; }
+  .rd-cost-stats { gap: 12px; }
+  .rd-cost-stat { padding: 14px 18px; }
+  .rd-cost-stat__value { font-size: 1.75rem; }
+}
+
+/* Coverage cards are not links: no hover lift */
+.rd-cost-rail3 .rd-svc { cursor: default; padding-bottom: 22px; }
+.rd-cost-rail3 .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-cost-rail3 .rd-svc--ink:hover { border-color: var(--c-ink); }
+@media (min-width: 1024px) { .rd-cost-rail3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.rd-cost-note { margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; column-gap: 10px; }
+
+/* Five steps: vertical on phones, 3 then 2 on tablets, one row on desktop */
+@media (min-width: 768px) {
+  .rd-cost-steps5 { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 40px; }
+  .rd-cost-steps5 .rd-step:nth-child(3)::after { display: none; }
+}
+@media (min-width: 1100px) {
+  .rd-cost-steps5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+  .rd-cost-steps5 .rd-step:nth-child(3)::after { display: block; }
+}
+
+.rd-cost-tel { color: var(--c-coral); font-weight: 700; text-decoration: underline; white-space: nowrap; }

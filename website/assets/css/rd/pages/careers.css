@@ -1,0 +1,27 @@
+/* careers.html: page-only additions to the rd-* system in app.css */
+
+.rd-careers-facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.rd-careers-facts li {
+  display: inline-flex; align-items: center; gap: .5rem;
+  min-height: 40px; padding: 0 14px; border-radius: 999px;
+  background: var(--c-paper); border: 1.5px solid rgba(8,66,76,.25);
+  font-weight: 700; font-size: .95rem; color: var(--c-ink); white-space: nowrap;
+}
+.rd-careers-facts li::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--c-coral); flex-shrink: 0; }
+
+.rd-careers-kicker {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.35rem; line-height: 1.25;
+  letter-spacing: -0.015em; text-wrap: balance; margin-top: 16px;
+}
+.rd-band .rd-careers-kicker { color: var(--c-sun); }
+
+.rd-page article.rd-svc { padding-bottom: 22px; }
+.rd-page article.rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-page article.rd-svc--ink:hover { border-color: var(--c-ink); }
+
+.rd-careers-checks li { color: var(--c-ink); }
+
+@media (min-width: 768px) {
+  .rd-careers-kicker { font-size: 1.6rem; }
+  .rd-careers-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

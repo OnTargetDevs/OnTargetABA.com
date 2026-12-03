@@ -1,0 +1,44 @@
+/* Early intervention autism program: page components on top of the rd-* system in app.css. */
+
+/* Hero: the toddler cutout is portrait, so it runs narrower than the home page's photo */
+.rd-eip-hero-art { width: min(64vw, 250px); }
+@media (min-width: 768px) {
+  .rd-eip-hero-art { width: 100%; max-width: 420px; }
+}
+
+/* Stat tiles on the dark band: rows on phones, three across on desktop */
+.rd-eip-stats { display: grid; gap: 10px; margin-top: 24px; }
+.rd-eip-stat {
+  display: grid; grid-template-columns: 104px minmax(0, 1fr); align-items: center; column-gap: 14px;
+  border: 1px solid rgba(251,250,234,.18); border-radius: 20px; padding: 14px 16px;
+}
+.rd-eip-stat__num {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 34px; line-height: 1;
+  letter-spacing: -0.02em; color: var(--c-sun); white-space: nowrap;
+}
+.rd-band .rd-eip-stat__label, .rd-eip-stat__label { font-size: 14px; line-height: 1.4; color: #D8E7E3; }
+@media (min-width: 768px) {
+  .rd-eip-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+  .rd-eip-stat { grid-template-columns: 1fr; row-gap: 10px; padding: 24px; }
+  .rd-eip-stat__num { font-size: 52px; }
+}
+
+/* Skill list on the dark band: light rules, light text */
+.rd-band .rd-eip-dark-skills { margin-top: 32px; border-top-color: rgba(251,250,234,.18); }
+.rd-band .rd-eip-dark-skills .rd-skill { border-bottom-color: rgba(251,250,234,.18); }
+.rd-band .rd-eip-dark-skills .rd-skill p { color: #D8E7E3; }
+@media (min-width: 768px) {
+  .rd-band .rd-eip-dark-skills { margin-top: 48px; }
+}
+
+/* A day in the program: 2 x 4 tiles on phones, 4 x 2 on desktop */
+.rd-eip-day { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 24px; }
+.rd-eip-tile { background: #fff; border: 1px solid var(--c-line); border-radius: 18px; padding: 16px; }
+.rd-eip-tile .rd-h3 { font-size: 16px; }
+.rd-eip-tile p { font-size: 14px; line-height: 1.45; color: var(--c-ink-soft); margin-top: 4px; }
+@media (min-width: 768px) {
+  .rd-eip-day { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+  .rd-eip-tile { padding: 20px; }
+  .rd-eip-tile .rd-h3 { font-size: 1.1rem; }
+  .rd-eip-tile p { font-size: 15px; }
+}

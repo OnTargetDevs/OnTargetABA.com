@@ -1,0 +1,44 @@
+/* Signs of autism in toddlers: page components on top of the rd-* system in app.css. */
+
+.rd-hero__title em { font-style: italic; color: var(--c-coral); }
+
+/* Hero age chips: four links that jump to the age cards */
+.rd-sat-ages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.rd-sat-ages .rd-chip { text-decoration: none; padding: 0 .25rem; white-space: nowrap; }
+.rd-sat-ages .rd-chip:focus-visible { outline: 3px solid var(--c-sun); outline-offset: 2px; }
+
+/* Age cards: plain cards (not links), so no hover lift; anchor targets clear the sticky header */
+.rd-sat-ages-rail .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+.rd-svc[id^="age-"] { scroll-margin-top: 96px; padding-bottom: 22px; }
+.rd-sat-list { display: grid; gap: 6px; margin-top: 4px; }
+.rd-sat-list li { position: relative; padding-left: 18px; font-size: 15px; line-height: 1.45; color: var(--c-ink-soft); }
+.rd-sat-list li::before {
+  content: ""; position: absolute; left: 0; top: 8px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--c-coral-bright);
+}
+
+/* Reality-check card under the joint attention split */
+.rd-sat-check {
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px;
+  padding: 20px; margin-top: 32px;
+}
+.rd-sat-check ul { display: grid; gap: 10px; margin-top: 14px; }
+.rd-sat-check li { display: flex; align-items: flex-start; gap: 12px; color: var(--c-ink-soft); line-height: 1.5; }
+.rd-sat-check li svg { flex-shrink: 0; margin-top: 3px; color: var(--c-teal); }
+.rd-sat-check__foot { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--c-line); font-weight: 700; color: var(--c-ink); }
+
+/* Six steps: a numbered line on phones, three across two rows on desktop */
+.rd-sat-head__media { width: 100%; max-width: 240px; flex-shrink: 0; }
+
+/* Closing band: two related-page links */
+.rd-sat-links { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 8px; }
+
+@media (min-width: 768px) {
+  .rd-sat-check { padding: 28px; }
+  .rd-sat-check ul { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+
+  .rd-sat-head { display: flex; align-items: center; justify-content: space-between; gap: 48px; }
+
+  .rd-sat-steps6 { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 36px; }
+  .rd-sat-steps6 .rd-step:nth-child(3n)::after { display: none; }
+}

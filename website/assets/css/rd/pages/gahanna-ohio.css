@@ -1,0 +1,39 @@
+/* gahanna-ohio.html: page-only additions to the rd-* redesign classes in app.css */
+.rd-gah-hero__centers { max-width: 520px; margin-top: 0; }
+
+.rd-gah-centers { display: grid; gap: 12px; }
+.rd-gah-center { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 20px; padding: 20px; }
+.rd-gah-center__addr { color: var(--c-ink-soft); margin-top: 4px; line-height: 1.5; }
+.rd-gah-center__note { font-size: .95rem; color: var(--c-mute); margin-top: 2px; line-height: 1.5; }
+.rd-gah-center__links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 12px; }
+
+.rd-gah-map { border-radius: 20px; overflow: hidden; border: 1px solid var(--c-line); background: var(--c-paper); }
+.rd-gah-map iframe { display: block; width: 100%; height: 220px; border: 0; }
+
+.rd-gah-area { max-width: 720px; }
+.rd-gah-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.rd-gah-chips li {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem;
+  border-radius: 999px; background: var(--c-paper); border: 1.5px solid rgba(8,66,76,.25);
+  font-weight: 600; font-size: .98rem; color: var(--c-ink);
+}
+.rd-gah-inline { color: var(--c-coral); font-weight: 600; text-decoration: underline; }
+
+.rd-gah-start .rd-steps { margin-top: 8px; }
+.rd-gah-start .rd-small { margin-bottom: 4px; }
+
+@media (min-width: 768px) {
+  .rd-gah-hero__art { width: 100%; max-width: 420px; }
+  .rd-gah-map iframe { height: 320px; }
+  .rd-gah-rail--5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  /* Steps sit beside a photo here, so keep the vertical phone layout */
+  .rd-gah-start .rd-steps { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 12px; }
+  .rd-gah-start .rd-step { grid-template-columns: 52px minmax(0, 1fr); row-gap: 0; padding-bottom: 26px; }
+  .rd-gah-start .rd-step::before { grid-row: span 2; }
+  .rd-gah-start .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 8px; width: 2px; height: auto; }
+  .rd-gah-start .rd-step .rd-h3 { padding-top: 13px; }
+}
+@media (min-width: 1100px) {
+  .rd-gah-rail--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}

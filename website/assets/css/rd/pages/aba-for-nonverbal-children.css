@@ -1,0 +1,62 @@
+/* ABA for nonverbal children: page components on top of the rd-* system in app.css. */
+
+/* Hero: eyebrow above the H1; the balloon cutout is portrait, so it runs narrower than the home photo */
+.rd-nv-eyebrow {
+  font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--c-teal-deep); margin-bottom: 10px;
+}
+.rd-nv-hero-art { width: min(56vw, 232px); }
+.rd-nv-hero-art .rd-hero__cutout { max-height: 300px; object-fit: contain; }
+@media (min-width: 768px) {
+  .rd-nv-hero-art { width: 100%; max-width: 400px; }
+  .rd-nv-hero-art .rd-hero__cutout { max-height: none; }
+}
+
+/* Communication paths: cards are not links, so no hover lift */
+.rd-nv-paths .rd-svc { padding-bottom: 22px; }
+.rd-nv-paths .rd-svc:hover { border-color: var(--c-line); box-shadow: none; transform: none; }
+.rd-nv-paths .rd-svc--ink:hover { border-color: var(--c-ink); }
+.rd-svc .rd-nv-best { margin-top: auto; padding-top: 12px; font-size: .92rem; font-weight: 700; color: var(--c-teal-deep); }
+.rd-svc--ink .rd-nv-best { color: var(--c-sun); }
+
+/* Band: copy then ring on phones, ring left on desktop */
+@media (max-width: 767.98px) {
+  .rd-nv-split-left .rd-split__media { width: min(60vw, 240px); }
+}
+@media (min-width: 768px) {
+  .rd-nv-split-left .rd-split__media { order: -1; }
+}
+
+/* First three months: three steps, each with a week label above its heading */
+.rd-nv-steps .rd-step::before { grid-row: span 3; }
+.rd-step .rd-nv-week {
+  font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--c-teal-deep); line-height: 1.2; margin: 0; padding-top: 10px;
+}
+.rd-nv-steps .rd-step .rd-h3 { padding-top: 4px; }
+@media (min-width: 768px) {
+  .rd-nv-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-nv-steps .rd-step::before { grid-row: auto; }
+  .rd-step .rd-nv-week { padding-top: 0; margin-bottom: -10px; }
+  .rd-nv-steps .rd-step .rd-h3 { padding-top: 0; }
+}
+
+/* Worries: a small coral tag over a quoted worry */
+.rd-nv-myths .rd-skill::before { grid-row: span 3; }
+.rd-nv-tag {
+  display: block; margin-bottom: 6px;
+  font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--c-coral);
+}
+.rd-nv-myths .rd-h3 {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-style: normal;
+  font-size: 1.15rem; letter-spacing: -0.01em;
+}
+@media (min-width: 768px) {
+  .rd-nv-myths .rd-h3 { font-size: 1.3rem; }
+}
+@media (min-width: 1024px) {
+  .rd-nv-myths { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* FAQ side links */
+.rd-nv-more { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 16px; }

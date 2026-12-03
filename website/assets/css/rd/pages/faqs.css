@@ -1,0 +1,44 @@
+/* faqs.html: page-only additions to the rd-* system in app.css */
+
+/* Topic chips: one swipe row on phones, wrapping on desktop */
+.rd-faqs-topics {
+  display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory;
+  margin-inline: -20px; padding: 2px 20px 8px; scroll-padding-inline: 20px; scrollbar-width: none;
+}
+.rd-faqs-topics::-webkit-scrollbar { display: none; }
+.rd-faqs-topics .rd-chip { flex: none; padding-inline: 1rem; scroll-snap-align: start; text-decoration: none; }
+@media (min-width: 768px) {
+  .rd-faqs-topics { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; max-width: 560px; }
+}
+
+/* Hero cutout: small on phones so the buttons stay near the fold */
+.rd-faqs-hero .rd-hero__art { width: min(52vw, 200px); }
+@media (min-width: 768px) {
+  .rd-faqs-hero .rd-hero__art { width: 100%; max-width: 420px; }
+}
+
+/* First-things list: four across on wide screens */
+@media (min-width: 1024px) {
+  .rd-faqs-quick { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* Provider checklist cards are not links: no hover lift */
+.rd-faqs-rail .rd-svc { padding-bottom: 22px; }
+.rd-faqs-rail .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
+@media (min-width: 1024px) {
+  .rd-faqs-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Photo ring under a FAQ group's heading (desktop only) */
+.rd-faqs-ring { max-width: 340px; margin-top: 32px; }
+
+/* FAQ on the dark band */
+.rd-band .rd-faq, .rd-band .rd-faq details { border-color: rgba(251,250,234,.18); }
+.rd-band .rd-faq__a { color: #D8E7E3; }
+.rd-band .rd-faq__a a { color: var(--c-sun); }
+
+/* Center phone pills in the closing band */
+.rd-faqs-phones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+
+/* Anchored groups clear the sticky header */
+.rd-page [id].rd-sec { scroll-margin-top: 96px; }

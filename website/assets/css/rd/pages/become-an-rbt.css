@@ -1,0 +1,91 @@
+/* become-an-rbt.html: page components on top of the rd-* system in app.css. Phone < 768px, desktop >= 768px. */
+
+/* Hero: eyebrow + facts strip added to the home hero grid */
+.rd-rbt-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "facts" "cta" "art"; }
+.rd-rbt-eyebrow { grid-area: eyebrow; font-weight: 700; color: var(--c-teal-deep); margin-bottom: -6px; }
+.rd-rbt-hero .rd-hero__cta { grid-area: cta; }
+.rd-rbt-hero .rd-hero__art { width: min(72vw, 290px); }
+@media (min-width: 768px) {
+  .rd-rbt-hero .rd-hero__grid {
+    grid-template-areas: "eyebrow art" "title art" "lede art" "facts art" "cta art";
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+  .rd-rbt-hero .rd-hero__art { width: 100%; max-width: 480px; }
+}
+
+.rd-rbt-facts {
+  grid-area: facts; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;
+  border-top: 1px solid var(--c-line); padding-top: 14px; max-width: 560px;
+}
+.rd-rbt-facts dt {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1;
+  font-size: clamp(1.05rem, 4.6vw, 1.375rem); color: var(--c-ink); text-wrap: balance;
+}
+.rd-rbt-facts div:first-child dt { color: var(--c-coral); }
+.rd-rbt-facts dd { margin-top: 4px; font-size: .88rem; line-height: 1.35; color: var(--c-mute); }
+@media (max-width: 359.98px) { .rd-rbt-facts { grid-template-columns: 1fr; } }
+@media (min-width: 768px) {
+  .rd-rbt-facts { gap: 20px; padding-top: 18px; }
+  .rd-rbt-facts dt { font-size: 1.75rem; }
+  .rd-rbt-facts dd { font-size: .95rem; }
+}
+
+/* Requirements checklist */
+.rd-rbt-checks { display: grid; margin-top: 12px; border-top: 1px solid var(--c-line); }
+.rd-rbt-checks li {
+  display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 8px 0;
+  border-bottom: 1px solid var(--c-line); font-size: .95rem; line-height: 1.4; color: var(--c-ink);
+}
+.rd-rbt-checks svg { flex-shrink: 0; }
+@media (min-width: 768px) { .rd-rbt-checks li { font-size: 1.02rem; } }
+@media (min-width: 768px) { .rd-rbt-media-left .rd-split__media { order: -1; } }
+
+/* Training: heading, photo, steps. Phone stacks in that order; desktop puts the photo right, sticky */
+.rd-rbt-train { display: grid; gap: 24px; grid-template-areas: "head" "photo" "steps"; }
+.rd-rbt-train__head { grid-area: head; }
+.rd-rbt-train__steps { grid-area: steps; }
+.rd-rbt-photo { grid-area: photo; margin: 0; }
+.rd-rbt-photo img {
+  display: block; width: 100%; height: auto; border-radius: 24px;
+  border: 1px solid var(--c-line); box-shadow: var(--shadow-soft);
+}
+.rd-rbt-photo figcaption { margin-top: 10px; }
+@media (min-width: 768px) {
+  .rd-rbt-train {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(40px, 6vw, 96px); row-gap: 8px;
+    grid-template-areas: "head photo" "steps photo"; grid-template-rows: auto 1fr;
+  }
+  .rd-rbt-photo { align-self: start; position: sticky; top: 96px; }
+}
+/* Vertical steps inside a half-width column on desktop too */
+@media (min-width: 768px) {
+  .rd-rbt-vsteps { grid-template-columns: 1fr; gap: 0; margin-top: 20px; }
+  .rd-rbt-vsteps .rd-step { grid-template-columns: 52px minmax(0, 1fr); row-gap: 0; padding-bottom: 26px; }
+  .rd-rbt-vsteps .rd-step::before { grid-row: span 2; }
+  .rd-rbt-vsteps .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 8px; width: 2px; height: auto; }
+  .rd-rbt-vsteps .rd-step .rd-h3 { padding-top: 13px; }
+}
+
+/* Career ladder on the dark band */
+.rd-rbt-ladder .rd-step::before { background: var(--c-cream); }
+.rd-rbt-ladder .rd-step:not(:last-child)::after { background: var(--c-sun); opacity: .55; }
+.rd-rbt-ladder .rd-h3 { color: var(--c-cream); }
+.rd-rbt-ladder .rd-step p { color: #D8E7E3; }
+.rd-rbt-ladder .rd-step::before { box-shadow: inset 0 0 0 3px var(--c-sun), 0 0 0 4px var(--c-ink), 0 0 0 6px var(--c-teal-bright); }
+
+/* Pay */
+.rd-rbt-wage {
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: -0.03em;
+  font-size: 3.5rem; line-height: 1; color: var(--c-coral); margin-top: 8px;
+}
+.rd-rbt-wage span { display: block; font-family: inherit; font-size: 1.15rem; letter-spacing: 0; color: var(--c-ink); margin-top: 8px; }
+@media (max-width: 359.98px) { .rd-rbt-wage { font-size: 2.9rem; } }
+@media (min-width: 768px) { .rd-rbt-wage { font-size: 5rem; } .rd-rbt-wage span { font-size: 1.35rem; } }
+
+/* Day-in-the-life rail: 6 cards, 2 then 3 per row on desktop */
+@media (min-width: 1024px) { .rd-rbt-rail6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Open positions: 4 groups */
+@media (min-width: 768px) { .rd-rbt-cities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .rd-rbt-cities { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.rd-rbt-cities .rd-center__hours { display: block; margin-top: 2px; }
