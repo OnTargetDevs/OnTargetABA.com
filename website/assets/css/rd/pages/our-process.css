@@ -1,6 +1,25 @@
 /* our-process.html: page-only additions to the rd-* system in app.css */
 
-/* Hero has no city chips: drop the empty chips row so no gap is left */
+/* Warm glows behind a section (the blob sits under the content) */
+.rd-op-glow { position: relative; overflow: hidden; }
+.rd-op-glow > .rd-wrap { position: relative; z-index: 1; }
+.rd-op-blob { z-index: 0; }
+.rd-op-blob--hero-coral { width: 300px; height: 300px; left: -150px; top: 260px; opacity: .35; }
+.rd-op-blob--hero-sun { width: 300px; height: 300px; right: -140px; top: -60px; opacity: .45; }
+.rd-op-blob--steps { width: 340px; height: 340px; right: -160px; top: -80px; opacity: .3; }
+.rd-op-blob--parents { width: 320px; height: 320px; left: -170px; bottom: -120px; opacity: .25; }
+@media (min-width: 768px) {
+  .rd-op-blob--hero-coral { width: 420px; height: 420px; left: -130px; top: 160px; }
+  .rd-op-blob--hero-sun { width: 380px; height: 380px; right: -130px; top: -40px; }
+  .rd-op-blob--steps { width: 460px; height: 460px; right: -140px; top: -140px; }
+}
+
+/* Italic accent words in headings, pills above headings */
+.rd-op-accent { font-style: italic; font-weight: 600; color: var(--c-coral); }
+.rd-op-eyebrow { margin-bottom: 14px; }
+.rd-op-eyebrow--paper { background: var(--c-paper); }
+
+/* Hero: title block (pill + H1), lede, actions + jump links, photo */
 .rd-our-process-hero { grid-template-areas: "title" "lede" "cta" "art"; }
 .rd-our-process-hero .rd-ring { max-width: 480px; margin-inline: auto; }
 @media (min-width: 768px) {
@@ -10,21 +29,40 @@
   }
   .rd-our-process-hero .rd-hero__art { max-width: 480px; }
 }
+.rd-op-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.rd-op-jump a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px;
+  border-radius: 999px; background: var(--c-paper); border: 1px solid var(--c-line);
+  font-size: .88rem; font-weight: 600; color: var(--c-ink-soft);
+  transition: background .2s, color .2s, border-color .2s;
+}
+.rd-op-jump a:hover, .rd-op-jump a:focus-visible { background: var(--c-coral); border-color: var(--c-coral); color: #fff; }
+.rd-op-target, [id^="step-"] { scroll-margin-top: 96px; }
 
-/* Eight-step overview: vertical on phones, 2 columns on tablets, 4 x 2 on desktop */
-.rd-our-process-steps li { scroll-margin-top: 96px; }
+/* Numbered steps: vertical on phones, 2 columns on tablets, 4 across on desktop */
 @media (min-width: 768px) and (max-width: 1099.98px) {
   .rd-our-process-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
   .rd-our-process-steps .rd-step:nth-child(2n)::after { display: none; }
 }
-@media (min-width: 1100px) {
-  .rd-our-process-steps { row-gap: 48px; }
-  .rd-our-process-steps .rd-step:nth-child(4n)::after { display: none; }
-}
 
-/* Info cards (not links): no hover lift, even bottom padding */
-.rd-our-process-rail .rd-svc { padding-bottom: 22px; }
-.rd-our-process-rail .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
-@media (min-width: 768px) {
-  .rd-our-process-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+/* Ongoing care: unnumbered, equal cards that run alongside the steps */
+.rd-op-ongoing-head { margin-top: 36px; margin-bottom: 14px; }
+.rd-op-pill {
+  display: inline-flex; align-items: center; gap: .5rem; padding: .35rem .8rem;
+  border-radius: 999px; background: var(--c-sun-soft); color: var(--c-ink);
+  font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
 }
+.rd-op-pill .dot { width: .5rem; height: .5rem; border-radius: 999px; background: var(--c-coral-bright); }
+.rd-op-ongoing, .rd-op-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 768px) {
+  .rd-op-ongoing { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .rd-op-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+}
+@media (min-width: 1100px) { .rd-op-ongoing { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.rd-op-card {
+  display: flex; flex-direction: column; gap: 8px; height: 100%;
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; padding: 22px;
+  color: var(--c-ink);
+}
+.rd-op-ongoing .rd-op-card { background: #FFF8F4; border-color: #F6DCD4; }
+.rd-op-card p { color: var(--c-ink-soft); line-height: 1.55; }
