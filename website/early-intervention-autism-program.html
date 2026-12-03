@@ -476,9 +476,14 @@
 <main class="rd-page">
 
 <!-- ============ HERO ============ -->
-<section id="main-content" class="rd-hero">
+<section id="main-content" class="rd-hero rd-eip-hero">
+  <div class="blob blob-sun rd-eip-hero__glow1" aria-hidden="true"></div>
+  <div class="blob blob-coral rd-eip-hero__glow2" aria-hidden="true"></div>
   <div class="rd-wrap rd-hero__grid">
-    <h1 data-editable="hero-headline" class="rd-h1 rd-hero__title">Early intervention autism program in Ohio and Utah</h1>
+    <div class="rd-hero__title">
+      <div class="eyebrow"><span class="dot"></span> Early intervention is key</div>
+      <h1 data-editable="hero-headline" class="rd-h1 rd-eip-hero__h1">Early intervention autism program in <em>Ohio and Utah</em></h1>
+    </div>
 
     <p data-editable="hero-subhead" class="rd-lede rd-hero__lede">The earlier we start, the greater the success. Ages 2&ndash;7, short wait times, most insurance accepted.</p>
 
@@ -515,16 +520,53 @@
     </div>
 
     <div class="rd-hero__art rd-eip-hero-art">
-      <img class="rd-hero__cutout" src="assets/images/redesign/pages/early-intervention-autism-program/toddler-pointing-cutout-480.webp" srcset="assets/images/redesign/pages/early-intervention-autism-program/toddler-pointing-cutout-480.webp 480w, assets/images/redesign/pages/early-intervention-autism-program/toddler-pointing-cutout-800.webp 800w" sizes="(min-width: 768px) 420px, 64vw" width="800" height="1030" fetchpriority="high" decoding="async" alt="Smiling toddler pointing, ready to learn">
+      <div class="rd-eip-photo">
+        <span class="rd-eip-photo__dot rd-eip-photo__dot--sun" aria-hidden="true"></span>
+        <span class="rd-eip-photo__dot rd-eip-photo__dot--coral" aria-hidden="true"></span>
+        <div class="rd-eip-photo__frame">
+          <img src="assets/images/redesign/pages/early-intervention-autism-program/therapist-abacus-boy-473.webp" width="473" height="456" fetchpriority="high" decoding="async" alt="A therapist and a young boy counting beads on an abacus during a one-on-one session">
+        </div>
+        <div class="rd-eip-photo__badge">
+          <span class="rd-eip-photo__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#08424C" stroke-width="2.2"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="10" r="2.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 20c0-2.2 1.3-4 3-4s3 1.8 3 4"/></svg></span>
+          <span><span class="rd-eip-photo__k">One-on-one</span><span class="rd-eip-photo__v">A therapist with your child</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSIDE THE PROGRAM ============ -->
+<section class="rd-sec rd-sec--paper">
+  <div class="rd-wrap rd-split">
+    <figure class="rd-split__media reveal">
+      <div class="rd-ring reveal">
+        <svg class="rd-ring__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <circle class="rd-ring__disk" cx="50" cy="50" r="36"/>
+          <circle class="rd-ring__r rd-ring__r--1" cx="50" cy="50" r="39.5"/>
+          <circle class="rd-ring__r rd-ring__r--2" cx="50" cy="50" r="43.5"/>
+          <circle class="rd-ring__r rd-ring__r--3" cx="50" cy="50" r="47.5"/>
+        </svg>
+        <img class="rd-ring__img" src="assets/images/redesign/pages/early-intervention-autism-program/boy-blocks-mat-440.webp" srcset="assets/images/redesign/pages/early-intervention-autism-program/boy-blocks-mat-440.webp 440w, assets/images/redesign/pages/early-intervention-autism-program/boy-blocks-mat-666.webp 666w" sizes="(min-width: 768px) 345px, 216px" width="440" height="440" loading="lazy" decoding="async" alt="A young boy building with colorful pegs on a therapy mat while his therapist watches">
+      </div>
+    </figure>
+    <div>
+      <h2 class="rd-h2 reveal">What&rsquo;s inside On Target&rsquo;s <em>early intervention program?</em></h2>
+      <p class="rd-lede reveal">Practical life skills, taught through play.</p>
+      <div class="rd-skills">
+        <div class="rd-skill reveal"><h3 class="rd-h3">Personalized plans</h3><p>A BCBA assesses your child, sets goals and adjusts them.</p></div>
+        <div class="rd-skill reveal reveal-delay-1"><h3 class="rd-h3">Play-based therapy</h3><p>Games, songs and the sensory gym, each with a goal.</p></div>
+        <div class="rd-skill reveal reveal-delay-2"><h3 class="rd-h3">Family coaching</h3><p>Strategies for mealtime, bath time and every day.</p></div>
+        <div class="rd-skill reveal reveal-delay-3"><h3 class="rd-h3">Foundational skill building</h3><p>Communicating and daily tasks that shape the future.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ============ SIGNS: is it right for my child ============ -->
-<section class="rd-sec rd-sec--paper">
+<section class="rd-sec">
   <div class="rd-wrap rd-split rd-split--flip">
     <div>
-      <h2 class="rd-h2 reveal">Is early intervention ABA right for my child?</h2>
+      <h2 class="rd-h2 reveal">Is early intervention ABA <em>right for my child?</em></h2>
       <p class="rd-lede reveal">Trust your instinct. Nobody knows your child like you do.</p>
       <div class="rd-skills">
         <div class="rd-skill reveal"><h3 class="rd-h3">Limited eye contact</h3><p>Rarely meets your gaze, even in close moments.</p></div>
@@ -555,45 +597,18 @@
 <section class="rd-sec rd-band">
   <div class="rd-wrap">
     <div class="max-w-3xl">
-      <h2 class="rd-h2 reveal">Why does early intervention for autism matter?</h2>
+      <h2 class="rd-h2 reveal">Why does early intervention for autism <em>matter?</em></h2>
       <p class="rd-lede reveal">A child&rsquo;s brain grows fastest in the first few years.</p>
     </div>
     <div class="rd-eip-stats">
-      <div class="rd-eip-stat reveal"><div class="rd-eip-stat__num">2</div><div class="rd-eip-stat__label">the age autism can be reliably diagnosed</div></div>
-      <div class="rd-eip-stat reveal reveal-delay-1"><div class="rd-eip-stat__num">2&ndash;7</div><div class="rd-eip-stat__label">the ages our program serves</div></div>
-      <div class="rd-eip-stat reveal reveal-delay-2"><div class="rd-eip-stat__num">20&ndash;40</div><div class="rd-eip-stat__label">hours a week most children receive</div></div>
+      <div class="rd-eip-stat reveal"><div class="rd-eip-stat__num">2<span class="rd-eip-stat__unit">years old</span></div><div class="rd-eip-stat__label">when autism can be reliably diagnosed</div></div>
+      <div class="rd-eip-stat reveal reveal-delay-1"><div class="rd-eip-stat__num">2&ndash;7<span class="rd-eip-stat__unit">years old</span></div><div class="rd-eip-stat__label">the ages our program serves</div></div>
+      <div class="rd-eip-stat reveal reveal-delay-2"><div class="rd-eip-stat__num">20&ndash;40<span class="rd-eip-stat__unit">hours a week</span></div><div class="rd-eip-stat__label">what most children receive</div></div>
     </div>
     <div class="rd-skills rd-skills--grid rd-eip-dark-skills">
       <div class="rd-skill reveal"><h3 class="rd-h3">Take advantage of plasticity</h3><p>Skills set in faster while the brain is most flexible.</p></div>
       <div class="rd-skill reveal reveal-delay-1"><h3 class="rd-h3">Real gains in key skills</h3><p>Communication, social skills and behavior.</p></div>
       <div class="rd-skill reveal reveal-delay-2"><h3 class="rd-h3">A more independent future</h3><p>Closing the gap, in and out of the classroom.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ INSIDE THE PROGRAM ============ -->
-<section class="rd-sec">
-  <div class="rd-wrap rd-split">
-    <figure class="rd-split__media reveal">
-      <div class="rd-ring reveal">
-        <svg class="rd-ring__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-          <circle class="rd-ring__disk" cx="50" cy="50" r="36"/>
-          <circle class="rd-ring__r rd-ring__r--1" cx="50" cy="50" r="39.5"/>
-          <circle class="rd-ring__r rd-ring__r--2" cx="50" cy="50" r="43.5"/>
-          <circle class="rd-ring__r rd-ring__r--3" cx="50" cy="50" r="47.5"/>
-        </svg>
-        <img class="rd-ring__img" src="assets/images/redesign/pages/early-intervention-autism-program/boy-blocks-mat-440.webp" srcset="assets/images/redesign/pages/early-intervention-autism-program/boy-blocks-mat-440.webp 440w, assets/images/redesign/pages/early-intervention-autism-program/boy-blocks-mat-666.webp 666w" sizes="(min-width: 768px) 345px, 216px" width="440" height="440" loading="lazy" decoding="async" alt="A young boy building with colorful pegs on a therapy mat while his therapist watches">
-      </div>
-    </figure>
-    <div>
-      <h2 class="rd-h2 reveal">What&rsquo;s inside On Target&rsquo;s early intervention program?</h2>
-      <p class="rd-lede reveal">Practical life skills, taught through play.</p>
-      <div class="rd-skills">
-        <div class="rd-skill reveal"><h3 class="rd-h3">Personalized plans</h3><p>A BCBA assesses your child, sets goals and adjusts them.</p></div>
-        <div class="rd-skill reveal reveal-delay-1"><h3 class="rd-h3">Play-based therapy</h3><p>Games, songs and the sensory gym, each with a goal.</p></div>
-        <div class="rd-skill reveal reveal-delay-2"><h3 class="rd-h3">Family coaching</h3><p>Strategies for mealtime, bath time and every day.</p></div>
-        <div class="rd-skill reveal reveal-delay-3"><h3 class="rd-h3">Foundational skill building</h3><p>Communicating and daily tasks that shape the future.</p></div>
-      </div>
     </div>
   </div>
 </section>
@@ -615,10 +630,35 @@
       <div class="rd-eip-tile reveal reveal-delay-2"><h3 class="rd-h3">Pre-academic skills</h3><p>Colors, shapes, early letters.</p></div>
       <div class="rd-eip-tile reveal reveal-delay-3"><h3 class="rd-h3">Communication &amp; socialization</h3><p>Asking, sharing, playing.</p></div>
     </div>
-    <p class="rd-body mt-8 reveal">We coach you to carry it into home and community.</p>
-    <div class="rd-actions mt-5 max-w-md reveal">
-      <a href="pre-intake-form.html" class="btn btn-coral">Start intake</a>
-      <a href="aba-therapy-guide.html" class="btn btn-ghost">ABA therapy guide</a>
+  </div>
+</section>
+
+<!-- ============ SUPPORT AT HOME ============ -->
+<section class="rd-sec">
+  <div class="rd-wrap">
+    <div class="rd-eip-home">
+      <div class="blob blob-coral rd-eip-home__glow1" aria-hidden="true"></div>
+      <div class="blob blob-sun rd-eip-home__glow2" aria-hidden="true"></div>
+      <div class="rd-eip-home__grid">
+        <div>
+          <div class="reveal eyebrow text-sun"><span class="dot"></span> Beyond therapy hours</div>
+          <h2 class="rd-h2 rd-eip-home__title reveal reveal-delay-1">How do you help us at home? <em>We coach you, too.</em></h2>
+          <p class="rd-eip-home__lede reveal reveal-delay-2">We give you simple strategies to carry what your child learns into home and community.</p>
+          <ul class="rd-eip-home__list reveal reveal-delay-2">
+            <li><strong>Mealtime</strong> Asking for food, sitting with the family.</li>
+            <li><strong>Bath time</strong> Calm routines, step by step.</li>
+            <li><strong>Every day</strong> Getting dressed, out the door, playing together.</li>
+          </ul>
+          <div class="rd-eip-home__actions reveal reveal-delay-3">
+            <a href="pre-intake-form.html" class="btn btn-sun">Start intake</a>
+            <a href="aba-therapy-guide.html" class="btn btn-ghost">ABA therapy guide</a>
+          </div>
+        </div>
+        <div class="rd-eip-home__mark reveal" aria-hidden="true">
+          <div class="target-mark"></div>
+          <div class="rd-eip-home__marktext"><span class="rd-eip-home__num">2&ndash;7</span><span class="rd-eip-home__cap">ages we serve</span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -750,25 +790,52 @@
 <section class="rd-sec" id="locations">
   <div class="rd-wrap">
     <div class="max-w-3xl">
-      <h2 class="rd-h2 reveal">Where can my child get early intervention in Ohio and Utah?</h2>
+      <h2 class="rd-h2 reveal">Where can my child get early intervention in <em>Ohio and Utah?</em></h2>
       <p class="rd-lede reveal">Open Monday to Friday. Every center has a local number.</p>
     </div>
-    <div class="rd-cities mt-8">
-      <details class="rd-city reveal">
-        <summary><div><span class="rd-city__state">Ohio</span><h3>Cleveland</h3></div><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="rd-center"><div><div class="rd-center__name"><a href="mayfield-ohio.html">Mayfield Village</a></div><div class="rd-center__addr">767 Beta Dr, Suite C, Mayfield Village, OH 44143<br>Mon&ndash;Fri, 8 AM&ndash;5 PM</div></div><a class="rd-call" href="tel:2163431198">(216) 343-1198</a></div>
-        <div class="rd-center"><div><div class="rd-center__name"><a href="cleveland.html">Nela Park</a></div><div class="rd-center__addr">1975 Noble Rd, Bldg 329, East Cleveland, OH 44112<br>Mon&ndash;Fri, 9 AM&ndash;5 PM</div></div><a class="rd-call" href="tel:2163431198">(216) 343-1198</a></div>
-      </details>
-      <details class="rd-city reveal reveal-delay-1">
-        <summary><div><span class="rd-city__state">Ohio</span><h3>Columbus</h3></div><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="rd-center"><div><div class="rd-center__name"><a href="gahanna-ohio.html">Airport Early Learners</a></div><div class="rd-center__addr">2740 Airport Dr, Suite 240, Columbus, OH 43219<br>Mon&ndash;Fri, 9 AM&ndash;5 PM</div></div><a class="rd-call" href="tel:6146811030">(614) 681-1030</a></div>
-        <div class="rd-center"><div><div class="rd-center__name"><a href="gahanna-ohio.html">Airport School Age</a></div><div class="rd-center__addr">2760 Airport Dr, Suite 110, Columbus, OH 43219<br>Mon&ndash;Fri, 8 AM&ndash;5 PM</div></div><a class="rd-call" href="tel:6146811030">(614) 681-1030</a></div>
-        <div class="rd-center"><div><div class="rd-center__name"><a href="reynoldsburg-ohio.html">Reynoldsburg</a></div><div class="rd-center__addr">4707 Hilton Corporate Dr, Columbus, OH 43232<br>Mon&ndash;Fri, 8 AM&ndash;5 PM</div></div><a class="rd-call" href="tel:6146811030">(614) 681-1030</a></div>
-      </details>
-      <details class="rd-city reveal reveal-delay-2">
-        <summary><div><span class="rd-city__state">Utah</span><h3>Salt Lake Valley</h3></div><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="rd-center"><div><div class="rd-center__name"><a href="murray-utah.html">Murray</a></div><div class="rd-center__addr">5444 South Green Street, Murray, UT 84123<br>Mon&ndash;Fri, 9 AM&ndash;5 PM</div></div><a class="rd-call" href="tel:3855503500">(385) 550-3500</a></div>
-      </details>
+    <div class="rd-home-locs mt-8">
+      <div class="rd-home-loc lift reveal">
+        <div class="rd-home-loc__state">Utah</div>
+        <h3 class="rd-home-loc__name"><a href="murray-utah.html">Salt Lake City</a></h3>
+        <p class="rd-home-loc__addr">5444 South Green Street, Murray, UT 84123</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 9 AM&ndash;5 PM</p>
+        <a class="rd-home-loc__call" href="tel:3855503500" aria-label="Call Salt Lake City, (385) 550-3500">(385) 550-3500 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="rd-home-loc lift reveal reveal-delay-1">
+        <div class="rd-home-loc__state">Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="mayfield-ohio.html">Cleveland / Mayfield</a></h3>
+        <p class="rd-home-loc__addr">767 Beta Dr, Suite C, Mayfield Village, OH 44143</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 8 AM&ndash;5 PM</p>
+        <a class="rd-home-loc__call" href="tel:2163431198" aria-label="Call Cleveland, Mayfield, (216) 343-1198">(216) 343-1198 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="rd-home-loc lift reveal reveal-delay-2">
+        <div class="rd-home-loc__state">Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="cleveland.html">Cleveland &mdash; Nela Park</a></h3>
+        <p class="rd-home-loc__addr">1975 Noble Rd, Bldg 329, East Cleveland, OH 44112</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 9 AM&ndash;5 PM</p>
+        <a class="rd-home-loc__call" href="tel:2163431198" aria-label="Call Cleveland, Nela Park, (216) 343-1198">(216) 343-1198 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="rd-home-loc lift reveal">
+        <div class="rd-home-loc__state">Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="gahanna-ohio.html">Columbus &mdash; Airport School Age</a></h3>
+        <p class="rd-home-loc__addr">2760 Airport Dr, Suite 110, Columbus, OH 43219</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 8 AM&ndash;5 PM</p>
+        <a class="rd-home-loc__call" href="tel:6146811030" aria-label="Call Columbus, Airport School Age, (614) 681-1030">(614) 681-1030 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="rd-home-loc lift reveal reveal-delay-1">
+        <div class="rd-home-loc__state">Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="gahanna-ohio.html">Columbus &mdash; Airport Early Learners</a></h3>
+        <p class="rd-home-loc__addr">2740 Airport Dr, Suite 240, Columbus, OH 43219</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 9 AM&ndash;5 PM</p>
+        <a class="rd-home-loc__call" href="tel:6146811030" aria-label="Call Columbus, Airport Early Learners, (614) 681-1030">(614) 681-1030 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="rd-home-loc lift reveal reveal-delay-2">
+        <div class="rd-home-loc__state">Ohio</div>
+        <h3 class="rd-home-loc__name"><a href="reynoldsburg-ohio.html">Columbus &mdash; Reynoldsburg</a></h3>
+        <p class="rd-home-loc__addr">4707 Hilton Corporate Dr, Columbus, OH 43232</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 8 AM&ndash;5 PM</p>
+        <a class="rd-home-loc__call" href="tel:6146811030" aria-label="Call Columbus, Reynoldsburg, (614) 681-1030">(614) 681-1030 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
     </div>
     <a href="locations.html" class="rd-textlink mt-4">All locations <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
   </div>
@@ -815,59 +882,67 @@
   </div>
 </section>
 
-<!-- ============ RELATED SERVICES ============ -->
-<section class="rd-sec">
+<!-- ============ RELATED RESOURCES ============ -->
+<section class="rd-sec rd-eip-resources">
   <div class="rd-wrap">
-    <div class="max-w-3xl">
-      <h2 class="rd-h2 reveal">What else might help my child?</h2>
+    <div class="reveal eyebrow"><span class="dot"></span> Related resources</div>
+    <h2 class="rd-h2 mt-3 reveal reveal-delay-1">What else might <em>help my child?</em></h2>
+    <div class="rd-eip-resgrid">
+      <a href="center-based-aba-therapy.html" class="rd-eip-res reveal">
+        <span class="rd-eip-res__tag">Continuum of care</span>
+        <h3 class="rd-eip-res__title">Center-based ABA therapy</h3>
+        <p>As your child grows out of early intervention, center-based ABA keeps the progress going.</p>
+        <span class="rd-eip-res__go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="autism-testing.html" class="rd-eip-res reveal reveal-delay-1">
+        <span class="rd-eip-res__tag">First step</span>
+        <h3 class="rd-eip-res__title">Autism testing and evaluations</h3>
+        <p>Evaluations by licensed psychologists in Ohio and Utah. Most families pay $0 for testing.</p>
+        <span class="rd-eip-res__go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="in-home-aba-therapy.html" class="rd-eip-res reveal reveal-delay-2">
+        <span class="rd-eip-res__tag">Flexible delivery</span>
+        <h3 class="rd-eip-res__title">In-home and school-based ABA</h3>
+        <p>Therapy where your child feels at home, with parent coaching built in. Ohio only.</p>
+        <span class="rd-eip-res__go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="aba-therapy-guide.html" class="rd-eip-res reveal">
+        <span class="rd-eip-res__tag">Read next</span>
+        <h3 class="rd-eip-res__title">Parent&rsquo;s guide to ABA</h3>
+        <p>What ABA is, how it works and how to know if it fits your family.</p>
+        <span class="rd-eip-res__go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="faqs.html" class="rd-eip-res reveal reveal-delay-1">
+        <span class="rd-eip-res__tag">Common questions</span>
+        <h3 class="rd-eip-res__title">ABA therapy FAQs</h3>
+        <p>Insurance, scheduling, what to expect. Answers in one place.</p>
+        <span class="rd-eip-res__go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a href="blog.html" class="rd-eip-res reveal reveal-delay-2">
+        <span class="rd-eip-res__tag">Articles</span>
+        <h3 class="rd-eip-res__title">From our blog</h3>
+        <p>Practical guides from our clinical team for parents and caregivers.</p>
+        <span class="rd-eip-res__go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
     </div>
-    <div class="rd-rail rd-rail--4 mt-8">
-      <a href="center-based-aba-therapy.html" class="rd-svc reveal">
-        <span class="rd-svc__tag">As your child grows</span>
-        <h3 class="rd-h3">Center-based ABA therapy</h3>
-        <p>Structured ABA as your child grows.</p>
-        <span class="rd-textlink">Center-based ABA <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-      </a>
-      <a href="in-home-aba-therapy.html" class="rd-svc reveal reveal-delay-1">
-        <span class="rd-svc__tag">At home</span>
-        <h3 class="rd-h3">In-home ABA therapy</h3>
-        <p>Therapy at home, with parent coaching.</p>
-        <span class="rd-textlink">In-home ABA <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-      </a>
-      <a href="autism-testing.html" class="rd-svc reveal reveal-delay-2">
-        <span class="rd-svc__tag">First step</span>
-        <h3 class="rd-h3">Autism testing</h3>
-        <p>Evaluations with short wait times.</p>
-        <span class="rd-textlink">Autism testing <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-      </a>
-      <a href="aba-therapy-guide.html" class="rd-svc rd-svc--ink reveal reveal-delay-3">
-        <span class="rd-svc__tag">Read next</span>
-        <h3 class="rd-h3">Parent&rsquo;s guide to ABA</h3>
-        <p>What ABA is and if it fits.</p>
-        <span class="rd-textlink">ABA therapy guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
-      </a>
-    </div>
-    <p class="rd-rail__hint reveal" aria-hidden="true">Swipe for more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></p>
   </div>
 </section>
 
-<!-- ============ CLOSING CALL BAND ============ -->
-<section class="rd-sec rd-band rd-close">
-  <svg class="rd-close__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-    <circle cx="50" cy="50" r="12" fill="#F55050"/>
-    <circle cx="50" cy="50" r="22" fill="none" stroke="#F2C50C" stroke-width="3"/>
-    <circle cx="50" cy="50" r="33" fill="none" stroke="#6CBCAF" stroke-width="3"/>
-    <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(251,250,234,.18)" stroke-width="3"/>
-  </svg>
-  <div class="rd-wrap">
-    <div class="max-w-2xl">
-      <h2 class="rd-h2 reveal">The earlier we see your child, the quicker the success.</h2>
-      <p class="rd-lede reveal">Questions? Call us or send the form.</p>
-      <div class="rd-actions mt-8 reveal">
-        <a href="pre-intake-form.html" class="btn btn-coral">Start intake</a>
-        <a href="tel:8889895011" class="btn btn-ghost" aria-label="Call On Target ABA at (888) 989-5011">(888) 989-5011</a>
-      </div>
-      <a href="contact.html" class="rd-textlink mt-3">Contact us <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+<!-- ============ CLOSING ============ -->
+<section class="rd-sec rd-warmclose">
+  <div class="blob blob-sun rd-warmclose__glow" aria-hidden="true"></div>
+  <div class="rd-wrap rd-warmclose__inner">
+    <div class="reveal eyebrow"><span class="dot"></span> Ready to get started?</div>
+    <h2 class="rd-warmclose__title font-display reveal reveal-delay-1">
+      The earlier we see your child, <em>the quicker the success.</em>
+    </h2>
+    <p class="rd-warmclose__body reveal reveal-delay-2">
+      Questions about the program? Call us or send the form.
+    </p>
+    <div class="rd-warmclose__actions reveal reveal-delay-3">
+      <a href="pre-intake-form.html" class="btn btn-coral">Start intake</a>
+      <a href="tel:8889895011" class="btn btn-ink" aria-label="Call On Target ABA at (888) 989-5011">Call (888) 989-5011</a>
+      <a href="contact.html" class="btn btn-ghost">Contact us</a>
     </div>
   </div>
 </section>
@@ -899,14 +974,6 @@
         });
       });
     }
-    var desk = window.matchMedia('(min-width: 768px)');
-    var cities = document.querySelectorAll('.rd-city');
-    function syncCities(){ cities.forEach(function(d){ d.open = desk.matches; }); }
-    syncCities();
-    if (desk.addEventListener) desk.addEventListener('change', syncCities);
-    cities.forEach(function(d){
-      d.querySelector('summary').addEventListener('click', function(e){ if (desk.matches) e.preventDefault(); });
-    });
   })();
 </script>
 <script src="/assets/js/rd/pages/cta-after-hero.js" defer></script>

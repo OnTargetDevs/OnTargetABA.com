@@ -11,4 +11,10 @@ All converted with ffmpeg to WebP, quality 80. Originals are in the WordPress ex
 | cb-early-learner-280/-534.webp | media/2026/10/img21.webp (534x534) | 280w scaled |
 | cb-school-age-280/-300.webp | media/2026/10/CB5a.webp (470x350) | crop 300x300 at 15,10 to drop the coral target graphic |
 
-Reused from `../../home/`: child-thumbs-up-560/-1120.webp (hero), therapist-bead-stringing-center-440/-880.webp (staff photo).
+Reused from `../../home/`: therapist-bead-stringing-center-440/-880.webp (staff photo).
+
+Added 12/03:
+
+| File | Source | Notes |
+|---|---|---|
+| center-play-gym-300/-442.webp | copied from ../locations/ (media/2026/07/on-target-center-based.png, 442x216) | Real On Target center play gym, no people. Hero image (replaces the thumbs-up cutout, verdict 12/03) |

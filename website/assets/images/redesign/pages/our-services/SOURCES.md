@@ -11,3 +11,4 @@ All from the WordPress media export (`D:/Claude/ontargetaba-wp-export/media/`), 
 | svc-evaluation-160/320.webp | 2025/12/service-autism-diagnostic-evaluations.png (stock) | scale, ring alpha kept |
 | toddler-parent-play-440/880.webp | 2026/08/pexels-jonathanborba-19080454-scaled-1.jpg (Pexels) | crop=1707:1707:520:0 |
 | therapist-girl-table-440/620.webp | 2026/10/1-1.webp (stock) | crop=667:667:197:0 |
+| teacher-kids-table-473.webp | assets/images/Preschool-Teachers-1.png (stock, the old beta hero photo) | PIL to WebP q80, size kept |
