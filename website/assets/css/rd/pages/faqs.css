@@ -42,3 +42,54 @@
 
 /* Anchored groups clear the sticky header */
 .rd-page [id].rd-sec { scroll-margin-top: 96px; }
+
+/* ---- 12/03 polish ---- */
+/* Quick answers start at the top of their cell */
+.rd-faqs-quick .rd-skill { align-content: start; }
+
+/* Phone: every topic chip visible, smaller photo, tighter steps */
+@media (max-width: 767.98px) {
+  .rd-faqs-topics { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; }
+  .rd-faqs-topics .rd-chip { min-height: 44px; padding-inline: .8rem; font-size: .9rem; }
+  .rd-faqs-hero { padding-bottom: 0; }
+  .rd-faqs-hero .rd-hero__art { width: 150px; margin-top: 0; }
+  .rd-faqs-first { padding-block: 44px; }
+  .rd-faqs-steps .rd-step { grid-template-columns: 44px minmax(0, 1fr); padding-bottom: 14px; }
+  .rd-faqs-steps .rd-step::before { width: 44px; height: 44px; font-size: 1.25rem; }
+  .rd-faqs-steps .rd-step:not(:last-child)::after { left: 21px; top: 52px; bottom: 4px; }
+  .rd-faqs-steps .rd-step .rd-h3 { padding-top: 9px; }
+
+  /* Provider cards become one compact checklist */
+  .rd-rail.rd-faqs-rail { grid-auto-flow: row; grid-auto-columns: auto; gap: 0; overflow: visible; margin: 20px 0 0; padding: 0; border-top: 1px solid var(--c-line); }
+  .rd-faqs-rail .rd-svc { display: block; position: relative; height: auto; padding: 12px 0 12px 36px; border: 0; border-bottom: 1px solid var(--c-line); border-radius: 0; background: none; }
+  .rd-faqs-rail .rd-svc::before {
+    content: ""; position: absolute; left: 6px; top: 15px; width: 8px; height: 14px;
+    border: solid var(--c-teal); border-width: 0 3px 3px 0; transform: rotate(45deg);
+  }
+}
+
+/* Desktop: local numbers and guides sit beside the questions */
+.rd-faqs-ring { max-width: 240px; margin-top: 20px; }
+.rd-faqs-side { margin-top: 18px; max-width: 360px; padding: 18px 22px 10px; border-radius: 24px; background: var(--c-coral-soft); }
+.rd-faqs-side__title { font-weight: 700; color: var(--c-ink); }
+.rd-faqs-side li { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--c-ink-soft); }
+.rd-faqs-side li + li { border-top: 1px solid rgba(199,54,54,.15); }
+.rd-faqs-side a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--c-coral); }
+.rd-faqs-guides { margin-top: 32px; }
+.rd-faqs-guides ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }
+.rd-faqs-guides a { display: block; height: 100%; padding: 18px; border-radius: 20px; background: var(--c-paper); border: 1px solid var(--c-line); transition: border-color .2s, box-shadow .2s; }
+.rd-page .rd-faqs-guides a { text-decoration: none; }
+.rd-faqs-guides a:hover { border-color: var(--c-teal-bright); box-shadow: var(--shadow-soft); }
+.rd-faqs-guides strong { display: block; color: var(--c-ink); }
+.rd-faqs-guides span { display: block; margin-top: 4px; font-size: .92rem; line-height: 1.45; color: var(--c-ink-soft); }
+
+/* Closing: three equal local numbers above one button */
+.rd-warmclose .rd-faqs-phones { display: grid; gap: 10px; margin-top: 28px; }
+.rd-warmclose .rd-call { justify-content: space-between; min-height: 52px; padding: 0 1.2rem; background: var(--c-paper); border: 1px solid var(--c-line); font-size: 1.02rem; }
+.rd-page .rd-warmclose a.rd-call { text-decoration: none; }
+.rd-warmclose .rd-call span { color: var(--c-ink); }
+.rd-warmclose .rd-warmclose__actions { margin-top: 18px; }
+@media (min-width: 768px) {
+  .rd-warmclose .rd-faqs-phones { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .rd-warmclose .rd-warmclose__actions { margin-top: 24px; }
+}

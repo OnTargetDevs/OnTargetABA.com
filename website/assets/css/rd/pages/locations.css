@@ -99,3 +99,86 @@ a.rd-chip { text-decoration: none; }
 
 /* Close band: two text links side by side, wrapping on phones */
 .rd-loc-links { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 12px; }
+
+/* ---- 12/03 polish ---- */
+/* Old-beta warmth: italic accent words */
+.rd-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-band .rd-h2 em { color: var(--c-sun); }
+
+/* Old-beta warm glows behind the hero */
+.rd-loc-hero { position: relative; isolation: isolate; }
+.rd-loc-hero > .rd-wrap { position: relative; z-index: 1; }
+.rd-loc-blob--coral { width: 300px; height: 300px; left: -170px; top: 220px; opacity: .28; }
+.rd-loc-blob--sun { width: 300px; height: 300px; right: -150px; top: -90px; opacity: .4; }
+
+/* Hero facts read as plain facts, so they can't be mistaken for the city buttons */
+.rd-loc-facts { gap: 4px 18px; }
+.rd-loc-facts li { display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; border-radius: 0; background: none; font-size: .95rem; }
+.rd-loc-facts li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--c-coral-bright); }
+
+/* Directory starts sooner */
+.rd-loc-glance { padding-block: 40px; }
+@media (min-width: 768px) {
+  .rd-loc-hero .rd-hero__grid { padding-block: 48px 56px; }
+  .rd-loc-blob--coral { width: 420px; height: 420px; left: -200px; top: 200px; }
+  .rd-loc-blob--sun { width: 400px; height: 400px; }
+  .rd-loc-glance, #cleveland, #columbus, #salt-lake { padding-block: 72px; }
+}
+
+/* Phone version of the table: name and phone on one line, then city, then hours */
+@media (max-width: 639.98px) {
+  .rd-loc-table caption { display: block; }
+  .rd-loc-table tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; padding: 6px 16px 14px; }
+  .rd-loc-table tbody th, .rd-loc-table td { display: block; min-height: 0; padding: 0; }
+  .rd-loc-table tbody th::before, .rd-loc-table td::before { content: none; }
+  .rd-loc-table td[data-label="City"], .rd-loc-table td[data-label="Hours"] { grid-column: 1 / -1; line-height: 1.5; }
+  .rd-loc-table td[data-label="City"] { order: 1; color: var(--c-ink-soft); }
+  .rd-loc-table td[data-label="Hours"] { order: 2; font-weight: 600; color: var(--c-teal-deep); }
+  .rd-loc-table td[data-label="Phone"] { white-space: nowrap; }
+}
+
+/* Center cards: labelled address, phone and hours, as on the old beta */
+.rd-loc-card__sub { margin-bottom: 14px; }
+.rd-loc-row { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 12px; align-items: start; }
+.rd-loc-row svg { margin-top: 2px; color: var(--c-coral-bright); }
+.rd-loc-row__label { display: block; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--c-mute); line-height: 1.4; }
+.rd-loc-card .rd-home-loc__addr { margin-top: 0; color: var(--c-ink); }
+.rd-loc-card .rd-home-hrs { margin: 0 0 16px; font-size: .95rem; line-height: 1.5; }
+.rd-loc-row--call { position: relative; z-index: 1; min-height: 44px; margin-block: 10px; font-weight: 700; font-size: 1.08rem; line-height: 1.4; color: var(--c-ink); }
+.rd-page a.rd-loc-row--call { text-decoration: none; }
+.rd-loc-row--call:hover { color: var(--c-coral); }
+.rd-loc-card__svc { padding-top: 14px; border-top: 1px solid var(--c-line); }
+.rd-loc-card__links { margin-top: auto; gap: 8px; padding-top: 0; border-top: 0; }
+.rd-loc-dir, .rd-loc-view {
+  flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 46px; padding: 0 14px; border-radius: 999px; font-weight: 700; font-size: .92rem; white-space: nowrap;
+  transition: border-color .2s, background-color .2s;
+}
+.rd-page a.rd-loc-dir, .rd-page a.rd-loc-view { text-decoration: none; }
+.rd-loc-dir { background: var(--c-coral-btn); border: 1px solid var(--c-coral-btn); color: #fff; }
+.rd-loc-dir svg { color: currentColor; }
+.rd-loc-dir:hover { background: var(--c-coral-deep); border-color: var(--c-coral-deep); }
+.rd-loc-view { border: 1px solid rgba(8,66,76,.25); color: var(--c-ink); }
+.rd-loc-view:hover { border-color: var(--c-ink); background: var(--c-cream); }
+
+/* Murray: the old beta's teal card with a yellow button */
+.rd-band .rd-loc-card { background: linear-gradient(135deg, var(--c-teal) 0%, var(--c-teal-deep) 100%); box-shadow: 0 0 0 1px rgba(251,250,234,.16); color: #fff; }
+.rd-band .rd-loc-card .rd-home-loc__state, .rd-band .rd-loc-card .rd-loc-row__label { color: #E6F1EB; }
+.rd-band .rd-loc-card .rd-home-loc__name, .rd-band .rd-loc-card p.rd-home-loc__addr, .rd-band .rd-loc-card p.rd-home-hrs,
+.rd-band .rd-loc-card .rd-loc-row--call, .rd-band .rd-loc-card .rd-loc-card__svc li { color: #fff; }
+.rd-band .rd-loc-card p.rd-loc-card__sub, .rd-band .rd-loc-row svg, .rd-band .rd-loc-card__svc svg { color: var(--c-sun); }
+.rd-band .rd-loc-card__svc { border-color: rgba(251,250,234,.25); }
+.rd-band .rd-loc-dir { background: var(--c-sun); border-color: var(--c-sun); color: var(--c-ink); }
+.rd-band .rd-loc-dir svg { color: var(--c-ink); }
+.rd-band .rd-loc-dir:hover { background: #F6D33F; border-color: #F6D33F; }
+.rd-band .rd-loc-view { border-color: rgba(251,250,234,.5); color: #fff; }
+.rd-band .rd-loc-view:hover { border-color: #fff; background: rgba(251,250,234,.12); }
+.rd-band figcaption.rd-small { color: #D8E7E3; }
+
+/* In-home coverage: white card with a filled button */
+.rd-loc-cream .rd-loc-areas, .rd-loc-blush .rd-loc-areas { background: var(--c-paper); border-radius: 24px; padding: 22px; box-shadow: 0 0 0 1px var(--c-line); }
+.rd-loc-cream .rd-loc-towns li, .rd-loc-blush .rd-loc-towns li { background: var(--c-cream); }
+.rd-loc-areas__go { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; margin-top: 14px; }
+.rd-loc-areas__go .btn { min-height: 48px; }
+@media (max-width: 639.98px) { .rd-loc-areas__go .btn { width: 100%; justify-content: center; } }
+@media (min-width: 768px) { .rd-loc-cream .rd-loc-areas, .rd-loc-blush .rd-loc-areas { padding: 26px; } }
