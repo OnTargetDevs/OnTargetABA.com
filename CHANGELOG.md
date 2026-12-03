@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- blog posts 404 on beta - put static redirects above dynamic ones
+
+
+## [Unreleased] &mdash; 2026-12-03
+
+### Fixed
+
 - live WordPress pages that 404 on the new site now exist or forward
 
 
