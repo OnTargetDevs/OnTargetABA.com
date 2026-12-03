@@ -39,7 +39,7 @@ README.md                    This file
 
 - HTML + **Tailwind CSS** via CDN, configured inline per page.
 - Custom CSS in `assets/css/app.css` for design tokens, scroll animations, marquee, accordion, target/bullseye mark, lead-bot widget styles.
-- Vanilla JS, no framework. Header + footer injected into `<div id="site-header">` / `<div id="site-footer">` placeholders.
+- Vanilla JS, no framework. The header is baked into each page at build time from `assets/data/header.json` (`website/scripts/bake-header.py`); `header.js` wires its menu and renders it only on a page that still has the `<div id="site-header">` placeholder. The footer is injected into `<div id="site-footer">`.
 - Fonts self-hosted (Plus Jakarta Sans + Fraunces, woff2, Latin subset).
 - Runtime markdown rendering for blog posts via `marked.min.js` + `DOMPurify` (CDN).
 

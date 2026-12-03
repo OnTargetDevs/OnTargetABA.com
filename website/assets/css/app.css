@@ -463,6 +463,24 @@ body {
   border-color: var(--c-line);
   box-shadow: var(--shadow-soft);
 }
+/* Header row + logo (Nate 2026-12-03: logo further left and bigger).
+   The logo link may shrink (min-width:0) so narrow phones and the
+   tightest desktop width never scroll sideways or push the menu out;
+   width/height attributes on the <img> keep its aspect with no shift. */
+.ota-hdr-row { max-width: 1440px; padding-left: 12px; padding-right: 20px; column-gap: 24px; }
+.ota-logo-link { flex: 0 1 auto; min-width: 0; }
+.ota-logo { display: block; width: 270px; max-width: 100%; height: auto; }
+.ota-hdr-nav { column-gap: 12px; }
+@media (min-width: 640px) { .ota-logo { width: 300px; } }
+@media (min-width: 1280px) {
+  .ota-hdr-row { padding-left: 16px; padding-right: 16px; column-gap: 16px; }
+  .ota-logo { width: 236px; }
+}
+@media (min-width: 1440px) {
+  .ota-hdr-row { column-gap: 24px; }
+  .ota-hdr-nav { column-gap: 16px; }
+  .ota-logo { width: 260px; }
+}
 
 /* =========== Mobile nav slide =========== */
 .mnav {
