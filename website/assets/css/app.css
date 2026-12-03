@@ -1272,3 +1272,13 @@ p a[href^="tel:"], li a[href^="tel:"], .rd-nobr { white-space: nowrap; }
 
 /* Plan strip note: the strip mixes Ohio and Utah plans */
 .rd-ticker__note { margin: 10px 0 0; font-size: .82rem; line-height: 1.4; opacity: .8; text-align: center; }
+
+/* Tour invitation (Nate 12/03): secondary next step above the closing */
+.rd-tour { padding-top: 0; }
+.rd-tour__card { display: grid; gap: 20px; padding: 28px 22px; border-radius: 24px; background: #fff; border: 1px solid var(--c-line); box-shadow: var(--shadow-soft); }
+.rd-tour__card .rd-h2 { margin-top: 0; }
+.rd-tour__card .rd-lede { margin-top: 10px; max-width: 56ch; }
+.rd-tour__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.rd-tour__actions .btn { min-height: 44px; }
+@media (max-width: 479.98px) { .rd-tour__actions .btn { flex: 1 1 100%; justify-content: center; } }
+@media (min-width: 900px) { .rd-tour__card { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 40px 44px; } }
