@@ -1241,3 +1241,19 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 .rd-staff-review__who { margin-top: 24px; font-style: italic; color: #08424C; line-height: 1.5; }
 .rd-staff-review__mark { position: absolute; right: 8%; bottom: -46px; font-family: 'Fraunces', Georgia, serif; font-size: 10rem; line-height: 1; color: #08424C; pointer-events: none; }
 @media (min-width: 768px) { .rd-staff-review { padding: 56px 64px 72px; } .rd-staff-review__body { font-size: 1.12rem; } }
+
+/* Shared warm closing section (old beta 'Apply today' style; Nate 12/03 preferred it over the dark band) */
+.rd-warmclose { position: relative; overflow: hidden; background: var(--c-cream); }
+.rd-warmclose__glow { width: 420px; height: 420px; left: 50%; top: 0; transform: translateX(-50%); }
+.rd-warmclose__inner { position: relative; z-index: 1; max-width: 56rem; text-align: center; }
+.rd-warmclose__title { margin-top: 20px; font-size: 2.25rem; font-weight: 700; line-height: 1.12; letter-spacing: -0.02em; color: var(--c-ink); text-wrap: balance; }
+.rd-warmclose__title em { font-style: italic; color: var(--c-coral); }
+.rd-warmclose__body { margin: 20px auto 0; max-width: 42rem; font-size: 1.125rem; line-height: 1.6; color: var(--c-ink-soft); }
+.rd-warmclose__actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.rd-warmclose__actions .btn { min-height: 44px; justify-content: center; text-align: center; }
+@media (max-width: 639px) {
+  .rd-warmclose__actions { flex-direction: column; align-items: stretch; }
+}
+@media (min-width: 640px) {
+  .rd-warmclose__title { font-size: 3.75rem; }
+}
