@@ -100,7 +100,7 @@
               '</svg>' +
             '</a>' +
 
-            '<div class="flex gap-5 text-white/60">' + legal + '</div>' +
+            '<div class="flex flex-wrap gap-x-5 gap-y-2 text-white/60">' + legal + '</div>' +
           '</div>' +
         '</div>' +
       '</footer>'
