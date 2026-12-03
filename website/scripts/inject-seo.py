@@ -623,6 +623,27 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("Legal", None), ("Icon Attribution", None)],
         "primary_type": "WebPage",
     },
+    "notice-of-privacy-practices.html": {
+        "title": "Notice of Privacy Practices | On Target ABA",
+        "desc": "How On Target ABA may use and disclose protected health information, your rights, and how to contact our Privacy Officer.",
+        "keywords": "On Target ABA notice of privacy practices, HIPAA notice",
+        "crumbs": [("Home", "index.html"), ("Legal", None), ("Notice of Privacy Practices", None)],
+        "primary_type": "WebPage",
+    },
+    "nondiscrimination-notice.html": {
+        "title": "Nondiscrimination Notice | On Target ABA",
+        "desc": "On Target ABA's notice of nondiscrimination, free language assistance and auxiliary aids, and how to file a grievance.",
+        "keywords": "On Target ABA nondiscrimination notice, language assistance",
+        "crumbs": [("Home", "index.html"), ("Legal", None), ("Nondiscrimination Notice", None)],
+        "primary_type": "WebPage",
+    },
+    "school-based-aba-therapy.html": {
+        "title": "School-Based ABA Therapy in Ohio | On Target ABA",
+        "desc": "School-based ABA therapy in Ohio. An On Target therapist works beside your child at school, with your child's teachers and IEP team. Ages 2 to 7.",
+        "keywords": "school-based ABA therapy Ohio, ABA therapy in schools, IEP ABA, daycare ABA Ohio",
+        "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("School-Based ABA", None)],
+        "primary_type": "Service",
+    },
     "salt-lake-city.html": {
         "title": 'ABA Therapy in Salt Lake City — On Target ABA',
         "desc": 'ABA therapy and autism testing serving Salt Lake City, Sandy, West Jordan, South Jordan, Draper, and the Salt Lake Valley. Family-focused care from our Murray clinic.',
@@ -867,6 +888,7 @@ def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
             "center-based-aba-therapy.html": ("Center-Based ABA Therapy", "Structured 1-on-1 and group ABA sessions in a dedicated, kid-friendly clinic environment."),
             "in-home-aba-therapy.html": ("In-Home &amp; School-Based ABA Therapy", "ABA therapy delivered in the home or school setting with built-in parent coaching."),
             "early-intervention-autism-program.html": ("Early Intervention Autism Program", "Specialized day program for young children with autism focused on maximal early gains."),
+            "school-based-aba-therapy.html": ("School-Based ABA Therapy", "ABA therapy delivered at your child's school in Ohio, coordinated with teachers and the IEP team."),
             "our-services.html": ("ABA Therapy Services", "Comprehensive ABA therapy programs including center-based, in-home, school-based, early intervention, and autism testing."),
         }
         info = services.get(slug)

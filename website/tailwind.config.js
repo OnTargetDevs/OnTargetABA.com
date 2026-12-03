@@ -44,6 +44,8 @@ module.exports = {
   content: [
     './*.html',
     './blog/*.html',
+    './locations/**/*.html',
+    './blog/wp_mapit_map/**/*.html',
     './assets/js/*.js',
     './assets/templates/**/*.html',
   ],

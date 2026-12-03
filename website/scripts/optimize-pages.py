@@ -279,6 +279,9 @@ def process_tailwind_only(html_file: Path) -> bool:
 def main() -> int:
     pages = list(ROOT.glob("*.html"))
     pages += list((ROOT / "blog").glob("*.html"))
+    # Public pages kept at nested legacy WordPress paths.
+    pages += list((ROOT / "locations").rglob("*.html"))
+    pages += list((ROOT / "blog" / "wp_mapit_map").rglob("*.html"))
     admin_pages = list((ROOT / "admin").glob("*.html"))
 
     touched = 0
