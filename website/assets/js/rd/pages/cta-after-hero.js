@@ -9,3 +9,20 @@
     root.classList.toggle('rd-bar-off', entries[0].isIntersecting);
   }, { rootMargin: '0px 0px -40% 0px' }).observe(hero);
 })();
+/* Pages can relabel the sticky bar's main button: <main data-cta-label="Apply now" data-cta-href="job-application.html"> */
+(function () {
+  var m = document.querySelector('[data-cta-label]');
+  if (!m) return;
+  var label = m.getAttribute('data-cta-label'), href = m.getAttribute('data-cta-href');
+  function relabel() {
+    var a = document.querySelector('[data-mobile-cta] a.btn-coral');
+    if (!a) return false;
+    a.textContent = label;
+    if (href) a.setAttribute('href', href);
+    return true;
+  }
+  if (!relabel()) {
+    var o = new MutationObserver(function () { if (relabel()) o.disconnect(); });
+    o.observe(document.body, { childList: true, subtree: true });
+  }
+})();
