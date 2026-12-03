@@ -1166,3 +1166,14 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
   .rd-close__rings { width: 300px; height: 300px; right: -150px; bottom: auto; top: -150px; opacity: .8; }
 }
 .rd-band .btn-coral { box-shadow: 0 10px 24px rgba(0,0,0,.28); }
+
+/* Hero cutout (boy with toy car, transparent background) */
+.rd-hero__cutout { display: block; width: 100%; height: auto; }
+
+/* Insurance logo ticker: one row scrolling left, pauses on hover, still under reduced motion */
+.rd-ticker { overflow: hidden; margin-top: 28px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.rd-ticker__track { display: flex; align-items: center; width: max-content; gap: 56px; animation: rd-ticker 60s linear infinite; }
+.rd-ticker__track img { height: 40px; width: auto; max-width: 150px; object-fit: contain; flex: none; }
+.rd-ticker:hover .rd-ticker__track { animation-play-state: paused; }
+@keyframes rd-ticker { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 28px)); } }
+@media (prefers-reduced-motion: reduce) { .rd-ticker__track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; } .rd-ticker__track img[aria-hidden="true"] { display: none; } .rd-ticker { -webkit-mask-image: none; mask-image: none; } }
