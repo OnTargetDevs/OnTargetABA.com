@@ -131,8 +131,16 @@ jobs:
 
           # Same-job reference: the gated pages on main's production build, so the
           # performance comparison runs on the same runner at the same time.
+          # A page that is new in this PR has no production copy yet; auditing its
+          # 404 aborts the whole Lighthouse step. Only reference pages that exist.
           for p in / $(echo "${CHANGED_PATHS}" | tr ',' ' '); do
-            echo "https://ontargetaba.pages.dev${p}"
+            ref="https://ontargetaba.pages.dev${p}"
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$ref" || echo 000)
+            if [ "$code" = "200" ]; then
+              echo "$ref"
+            else
+              echo "Skipping reference $ref (HTTP $code): new page, scored but not compared" >&2
+            fi
           done | sort -u >> /tmp/urls.txt
 
           {
