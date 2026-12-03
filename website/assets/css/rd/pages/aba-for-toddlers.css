@@ -6,6 +6,26 @@
   .rd-tod-hero-art { width: 100%; max-width: 420px; }
 }
 
+/* Hero: intake and call come before the optional city chooser */
+.rd-hero .rd-hero__grid { grid-template-areas: "title" "lede" "cta" "chips" "art"; }
+@media (min-width: 768px) {
+  .rd-hero .rd-hero__grid { grid-template-areas: "title art" "lede art" "cta art" "chips art"; }
+}
+
+/* Reviews: all three in the normal scroll on phones; two equal cards over the long one on desktop */
+.rd-reviews.rd-tod-reviews { display: grid; gap: 12px; align-items: stretch; }
+.rd-reviews.rd-tod-reviews .review-card { margin-bottom: 0; height: auto; }
+.rd-tod-reviews .review-meta { margin-top: auto; }
+@media (min-width: 768px) {
+  .rd-reviews.rd-tod-reviews { columns: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .rd-tod-reviews .review-card:last-child { grid-column: 1 / -1; }
+}
+
+/* Closing: the old beta's coral and yellow glows */
+.rd-tod-glow { width: 320px; height: 320px; }
+.rd-tod-glow--l { left: -80px; top: 40px; }
+.rd-tod-glow--r { right: -80px; bottom: 40px; }
+
 /* What it looks like: text then ring on phones, ring left on desktop */
 @media (min-width: 768px) {
   .rd-tod-split .rd-split__media { order: -1; }

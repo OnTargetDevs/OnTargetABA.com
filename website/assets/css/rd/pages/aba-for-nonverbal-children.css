@@ -12,12 +12,36 @@
   .rd-nv-hero-art .rd-hero__cutout { max-height: none; }
 }
 
-/* Communication paths: cards are not links, so no hover lift */
-.rd-nv-paths .rd-svc { padding-bottom: 22px; }
-.rd-nv-paths .rd-svc:hover { border-color: var(--c-line); box-shadow: none; transform: none; }
-.rd-nv-paths .rd-svc--ink:hover { border-color: var(--c-ink); }
-.rd-svc .rd-nv-best { margin-top: auto; padding-top: 12px; font-size: .92rem; font-weight: 700; color: var(--c-teal-deep); }
-.rd-svc--ink .rd-nv-best { color: var(--c-sun); }
+/* Hero: intake and call come before the optional city chooser; a long H1, so a smaller size */
+.rd-hero .rd-hero__grid { grid-template-areas: "title" "lede" "cta" "chips" "art"; }
+.rd-hero .rd-h1 { font-size: 2.1rem; line-height: 1.08; }
+@media (min-width: 768px) {
+  .rd-hero .rd-hero__grid { grid-template-areas: "title art" "lede art" "cta art" "chips art"; }
+  .rd-hero .rd-h1 { font-size: clamp(2.5rem, 4.1vw, 3.6rem); line-height: 1.05; }
+}
+
+/* Photo frames: a larger photo inside thinner rings, so the faces come first */
+.rd-ring__img { left: 9%; top: 9%; width: 82%; height: 82%; }
+.rd-ring__r { stroke-width: 1.2; stroke-dasharray: none; }
+.rd-ring__r--1 { r: 43px; }
+.rd-ring__r--2 { r: 45.8px; }
+.rd-ring__r--3 { r: 48.6px; }
+
+/* Communication paths: the old beta's color cards, all four stacked on phones. Not links, so no hover lift */
+.rd-nv-paths { display: grid; gap: 12px; }
+.rd-nv-paths .rd-svc { padding: 20px 22px; gap: 6px; }
+.rd-nv-paths .rd-svc:hover { box-shadow: none; transform: none; }
+.rd-nv-paths .rd-svc:nth-child(1), .rd-nv-paths .rd-svc:nth-child(1):hover { background: linear-gradient(135deg, var(--c-teal), var(--c-teal-deep)); border-color: transparent; color: #fff; }
+.rd-nv-paths .rd-svc:nth-child(2), .rd-nv-paths .rd-svc:nth-child(2):hover { background: var(--c-coral); border-color: transparent; color: #fff; }
+.rd-nv-paths .rd-svc:nth-child(3), .rd-nv-paths .rd-svc:nth-child(3):hover { background: var(--c-sun); border-color: transparent; color: var(--c-ink); }
+.rd-nv-paths .rd-svc:nth-child(4):hover { border-color: var(--c-line); }
+.rd-nv-paths .rd-svc .rd-svc__tag, .rd-nv-paths .rd-svc p { color: inherit; }
+.rd-nv-paths .rd-svc .rd-nv-best { margin-top: auto; padding-top: 8px; font-size: .92rem; font-weight: 700; }
+@media (min-width: 768px) { .rd-nv-paths { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; } }
+@media (min-width: 1100px) { .rd-nv-paths { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Closing: the old beta's coral glow beside the shared yellow one */
+.rd-nv-glow { width: 300px; height: 300px; left: -80px; bottom: 0; opacity: .5; }
 
 /* Band: copy then ring on phones, ring left on desktop */
 @media (max-width: 767.98px) {

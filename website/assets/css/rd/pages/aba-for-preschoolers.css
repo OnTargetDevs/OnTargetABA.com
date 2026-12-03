@@ -1,7 +1,7 @@
 /* ABA for preschoolers: page components on top of the rd-* system in app.css. */
 
 /* Hero: an "Ages 3-5" eyebrow above the H1, and a wide (landscape) group cutout */
-.rd-pre-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "chips" "cta" "art"; }
+.rd-pre-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "cta" "chips" "art"; }
 .rd-pre-eyebrow {
   grid-area: eyebrow; margin-bottom: -8px;
   font-size: .9rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--c-teal-deep);
@@ -10,11 +10,14 @@
 .rd-pre-hero .rd-hero__cutout { max-height: 260px; object-fit: contain; }
 @media (min-width: 768px) {
   .rd-pre-hero .rd-hero__grid {
-    grid-template-areas: "eyebrow art" "title art" "lede art" "chips art" "cta art";
+    grid-template-areas: "eyebrow art" "title art" "lede art" "cta art" "chips art";
     grid-template-rows: auto auto auto auto 1fr;
   }
   .rd-pre-eyebrow { margin-bottom: -10px; }
-  .rd-pre-hero .rd-hero__art { width: 100%; max-width: 560px; align-self: end; }
+  .rd-pre-hero .rd-hero__art { width: 100%; max-width: 640px; align-self: center; }
+}
+@media (min-width: 1024px) {
+  .rd-pre-hero .rd-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); column-gap: clamp(24px, 3vw, 48px); }
   .rd-pre-hero .rd-hero__cutout { max-height: none; }
 }
 
@@ -36,10 +39,33 @@
   .rd-pre-day .rd-step .rd-h3 { padding-top: 13px; }
 }
 
-/* Center or home: three cards across on wide screens */
+/* Center or home: the old beta's color cards, stacked on phones, three across on wide screens */
+.rd-pre-rail { display: grid; gap: 12px; }
+.rd-pre-rail .rd-svc { border-color: transparent; }
+.rd-pre-rail .rd-svc:nth-child(1) { background: linear-gradient(135deg, var(--c-teal), var(--c-teal-deep)); color: #fff; }
+.rd-pre-rail .rd-svc:nth-child(2) { background: var(--c-coral); color: #fff; }
+.rd-pre-rail .rd-svc:nth-child(3) { background: var(--c-sun); color: var(--c-ink); }
+.rd-pre-rail .rd-svc .rd-svc__tag, .rd-pre-rail .rd-svc p, .rd-pre-rail .rd-svc .rd-textlink { color: inherit; }
+.rd-pre-rail .rd-svc .rd-h3 { font-family: 'Fraunces', Georgia, serif; font-size: 1.5rem; line-height: 1.15; }
+@media (min-width: 768px) { .rd-pre-rail { gap: 20px; } }
 @media (min-width: 1024px) {
   .rd-pre-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-pre-rail .rd-svc { padding: 28px 28px 18px; }
 }
+
+/* Reviews: all three in the normal scroll on phones; two equal cards over the long one on desktop */
+.rd-reviews.rd-pre-reviews { display: grid; gap: 12px; align-items: stretch; }
+.rd-reviews.rd-pre-reviews .review-card { margin-bottom: 0; height: auto; }
+.rd-pre-reviews .review-meta { margin-top: auto; }
+@media (min-width: 768px) {
+  .rd-reviews.rd-pre-reviews { columns: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .rd-pre-reviews .review-card:last-child { grid-column: 1 / -1; }
+}
+
+/* Closing: the old beta's coral and yellow glows */
+.rd-pre-glow { width: 320px; height: 320px; }
+.rd-pre-glow--l { left: -80px; top: 40px; }
+.rd-pre-glow--r { right: -80px; bottom: 40px; }
 
 /* Mid-page band: stacked full-width buttons on phones */
 @media (max-width: 767.98px) {
