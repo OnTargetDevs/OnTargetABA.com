@@ -8,11 +8,6 @@
 }
 .rd-columbus-facts li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--c-coral-bright); flex-shrink: 0; }
 
-.rd-svc .rd-call { align-self: flex-start; margin-top: 4px; }
-.rd-svc .rd-columbus-addr { font-weight: 600; color: var(--c-ink); }
-.rd-svc .rd-columbus-hours { font-size: .92rem; color: var(--c-mute); margin-top: -4px; }
-@media (min-width: 1100px) { .rd-columbus-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-
 .rd-columbus-areasplit { margin-top: 8px; align-items: start; }
 .rd-columbus-areas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .rd-columbus-areas li {
@@ -43,3 +38,40 @@
 .rd-columbus-signs { display: grid; gap: 8px; margin-top: 12px; max-width: 36rem; }
 .rd-columbus-signs li { display: flex; align-items: flex-start; gap: 12px; color: #D8E7E3; }
 @media (min-width: 768px) { .rd-columbus-signs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Old-beta warmth (Nate 12/03): italic accent words, cream/blush tint, soft glows */
+.rd-columbus-accent { font-style: italic; color: var(--c-coral); }
+.rd-columbus-accent--sun { color: var(--c-sun); }
+.rd-columbus-lift { position: relative; z-index: 1; }
+.rd-columbus-blob { z-index: 0; }
+.rd-columbus-warm { position: relative; overflow: hidden; isolation: isolate; background: linear-gradient(180deg, var(--c-cream) 0%, #FFF8F3 100%); }
+.rd-columbus-blob--ins { width: 320px; height: 320px; left: -160px; bottom: -80px; opacity: .3; }
+@media (min-width: 768px) { .rd-columbus-blob--ins { width: 400px; height: 400px; left: -120px; } }
+
+/* Cost takeaway cards */
+.rd-columbus-cost { display: grid; gap: 14px; }
+.rd-columbus-cost__card { background: var(--c-paper); border-radius: 24px; padding: 22px 22px 20px; box-shadow: 0 0 0 1px var(--c-line); }
+.rd-columbus-cost__big { font-size: 2.1rem; font-weight: 700; line-height: 1; color: var(--c-coral); letter-spacing: -0.02em; }
+.rd-columbus-cost__card .rd-h3 { margin-top: 8px; }
+.rd-columbus-cost__card p { margin-top: 6px; font-size: .95rem; line-height: 1.5; color: var(--c-ink-soft); }
+@media (min-width: 768px) { .rd-columbus-cost { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } .rd-columbus-cost__big { font-size: 2.6rem; } }
+
+/* Mid-page call band (old beta: dark, centered, yellow local-number button) */
+.rd-columbus-callband { position: relative; overflow: hidden; isolation: isolate; }
+.rd-columbus-callband__inner { text-align: center; }
+.rd-columbus-callband__inner .rd-lede { margin-inline: auto; max-width: 40rem; }
+.rd-columbus-callband__actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.rd-columbus-callband__actions .btn { min-height: 52px; justify-content: center; }
+@media (max-width: 639px) { .rd-columbus-callband__actions { flex-direction: column; align-items: stretch; } }
+.rd-columbus-blob--call-sun { width: 300px; height: 300px; right: -150px; top: -120px; opacity: .35; }
+.rd-columbus-blob--call-coral { width: 260px; height: 260px; left: -140px; bottom: -120px; opacity: .3; }
+@media (min-width: 768px) {
+  .rd-columbus-blob--call-sun { width: 420px; height: 420px; right: -130px; top: -100px; }
+  .rd-columbus-blob--call-coral { width: 320px; height: 320px; left: -80px; bottom: -100px; }
+}
+
+/* $0 autism testing badge on the dark diagnosis panel */
+.rd-columbus-zero { display: inline-flex; align-items: center; gap: 12px; margin-top: 14px; padding: 8px 16px 8px 8px; border-radius: 999px; background: rgba(251,250,234,.1); font-weight: 600; }
+.rd-columbus-zero strong { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--c-sun); color: var(--c-ink); font-size: 1.1rem; font-weight: 700; flex-shrink: 0; }
+
+.rd-columbus-caption { margin-top: 10px; text-align: center; font-size: .9rem; font-weight: 600; color: var(--c-mute); }
