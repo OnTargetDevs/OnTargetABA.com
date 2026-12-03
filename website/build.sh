@@ -9,7 +9,8 @@
 # Steps:
 #   1. Re-scan assets/blog/*.md and rebuild assets/blog/index.json
 #   2. Generate per-page Open Graph SVGs into assets/og/ (Node, no deps)
-#   3. Re-inject schema.org JSON-LD + OG/Twitter meta into every HTML page
+#   3. Re-inject schema.org JSON-LD + OG/Twitter meta into every HTML page,
+#      then bake the header (header.json) into every page that uses header.js
 #   4. Fetch self-hosted webfonts (idempotent) and sweep HTML to remove
 #      Google Fonts requests + inject the preload tag.
 #   5. Sweep HTML for the skip-to-content accessibility link.
@@ -32,6 +33,9 @@ node scripts/gen-og-images.mjs
 
 echo "==> Re-injecting SEO meta + JSON-LD..."
 python3 scripts/inject-seo.py
+
+echo "==> Baking the site header into every page..."
+python3 scripts/bake-header.py
 
 echo "==> Ensuring self-hosted fonts..."
 bash scripts/setup-fonts.sh

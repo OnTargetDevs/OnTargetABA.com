@@ -9,12 +9,18 @@
    Falls back silently (no markup, console.warn) if the fetch fails.
    Note: per-page SEO metadata is not managed by this admin; static
    pages own their <title>/<meta> tags directly in HTML.
+
+   Build-time bake: scripts/bake-header.py renders this same markup into
+   every page (header[data-ota-baked]), so the logo paints with the HTML.
+   On a baked page this script only wires behaviour; keep the markup
+   here and in bake-header.py identical.
    ============================================================ */
 (() => {
   'use strict';
 
   const slot = document.getElementById('site-header');
-  if (!slot) return;
+  const baked = document.querySelector('header[data-ota-baked]');
+  if (!slot && !baked) return;
 
   // Normalize current URL into a comparison slug.
   //   /                            -> "/"
@@ -147,11 +153,11 @@
     const primary = cta.primary || {};
     return (
       '<header class="nav-bar sticky top-0 z-40 border-b border-transparent transition">' +
-        '<div class="max-w-7xl mx-auto px-5 py-3.5 flex items-center justify-between gap-6">' +
-          '<a href="' + esc(logo.href || '/') + '" class="flex items-center group shrink-0" aria-label="' + esc(logo.alt || 'On Target ABA') + ' &mdash; home">' +
-              '<img src="' + esc(logo.src) + '" alt="' + esc(logo.alt) + '" width="734" height="120" class="h-9 xl:h-8 w-auto object-contain transition-transform group-hover:scale-[1.02]" />' +
+        '<div class="ota-hdr-row mx-auto py-3.5 flex items-center justify-between">' +
+          '<a href="' + esc(logo.href || '/') + '" class="ota-logo-link flex items-center group" aria-label="' + esc(logo.alt || 'On Target ABA') + ' &mdash; home">' +
+              '<img src="' + esc(logo.src) + '" alt="' + esc(logo.alt) + '" width="734" height="120" fetchpriority="high" class="ota-logo transition-transform group-hover:scale-[1.02]" />' +
           '</a>' +
-          '<nav class="hidden xl:flex items-center gap-4 text-[14px] whitespace-nowrap text-ink/85" aria-label="Primary">' +
+          '<nav class="ota-hdr-nav hidden xl:flex items-center text-[14px] whitespace-nowrap text-ink/85" aria-label="Primary">' +
             navLinks.map((l) => navLinkHtml(l, activeSection)).join('') +
           '</nav>' +
           '<div class="hidden xl:flex items-center gap-2">' +
@@ -287,6 +293,31 @@
     obs.observe(panel, { attributes: true, attributeFilter: ['class'] });
   }
 
+  function mountMobileCta(headerData) {
+    // Sticky mobile CTA: append once, after the rest of the body's
+    // already-rendered footer/leadbot, so it floats above them.
+    if (document.querySelector('[data-mobile-cta]')) return;
+    const stick = document.createElement('div');
+    stick.innerHTML = renderMobileCta(headerData);
+    document.body.appendChild(stick.firstElementChild);
+    // Add bottom padding to clear the sticky bar on mobile only.
+    const style = document.createElement('style');
+    style.textContent = '@media (max-width: 1279.98px) { body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); } }';
+    document.head.appendChild(style);
+  }
+
+  if (baked && !slot) {
+    // Header markup is already in the HTML: no fetch, no re-render.
+    let data = {};
+    const inline = document.getElementById('ota-header-data');
+    if (inline) {
+      try { data = JSON.parse(inline.textContent) || {}; } catch (e) { /* defaults */ }
+    }
+    wireMobileNavFocus();
+    mountMobileCta(data);
+    return;
+  }
+
   loadHeaderData()
     .then((headerData) => {
       const navLinks = headerData.navLinks || [];
@@ -296,17 +327,7 @@
         renderCrumbs(headerData);
       slot.outerHTML = html;
       wireMobileNavFocus();
-      // Sticky mobile CTA: append once, after the rest of the body's
-      // already-rendered footer/leadbot, so it floats above them.
-      if (!document.querySelector('[data-mobile-cta]')) {
-        const stick = document.createElement('div');
-        stick.innerHTML = renderMobileCta(headerData);
-        document.body.appendChild(stick.firstElementChild);
-        // Add bottom padding to clear the sticky bar on mobile only.
-        const style = document.createElement('style');
-        style.textContent = '@media (max-width: 1279.98px) { body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); } }';
-        document.head.appendChild(style);
-      }
+      mountMobileCta(headerData);
     })
     .catch((err) => {
       console.warn('[header] failed to load header data:', err);

@@ -59,8 +59,8 @@ The site uses the **2026 wordmark** (navy bullseye "On", coral "Target", teal "A
 
 | File | What it is | Used by |
 |---|---|---|
-| `assets/images/logo-2026.png` | Wordmark, 734x120 | Header (`header.json` / `ota-header-data`, rendered by `header.js` at `h-9 lg:h-8`), JSON-LD `logo`/`image`, team placeholders |
-| `assets/images/logo-2026-mark.png` | The bullseye alone, transparent, 120x120 | Header between 1024 and 1279 px, where the nav and CTAs leave no room for the wordmark (`<picture>` in `header.js`) |
+| `assets/images/logo-2026.png` | Wordmark, 734x120 | Header (`header.json`, baked into each page by `scripts/bake-header.py`; same markup as `header.js`). Sized by `.ota-logo` in `app.css` (Nate 2026-12-03: further left, bigger): 270 px wide on phones, 300 px 640-1279, 236 px at 1280, 260 px from 1440; it may shrink, never scroll sideways. JSON-LD `logo`/`image`, team placeholders |
+| `assets/images/logo-2026-mark.png` | The bullseye alone, transparent, 120x120 | Not used by the header any more (the wordmark shows at every width) |
 | `assets/images/logo-2026-on-dark.png` | Same wordmark with the navy recoloured white | Footer (`bg-ink`) via `footer.json` / `ota-footer-data` |
 | `lp-assets/uploads__2026__02__Logo1.svg` | SVG wrapper around a 489x80 PNG of the wordmark (no true vector source exists) | Google Ads landing pages + thank-you-confirmation |
 | `assets/images/og-default-2026.png` | 1200x630 social card, wordmark on cream `#FAF5E6` | Default `og:image` / `twitter:image` |
@@ -177,6 +177,7 @@ the CF dashboard) to ping every URL after a large content change.
 | `sync-tailwind-config.ps1` | Rewrites the inline `<script>tailwind.config = {...}</script>` block in every page to match the current palette. |
 | `qa-check.ps1` | Sweeps for broken local links, missing image references, leftover old palette hex. |
 | `inject-seo.py` | Re-injects schema.org JSON-LD `@graph` + OpenGraph + Twitter + canonical meta into every page. Idempotent (uses `<!-- auto-seo-start -->` / `<!-- auto-seo-end -->` markers). Visual breadcrumbs are now rendered by `assets/js/header.js` and no longer injected here. |
+| `bake-header.py` | Runs in `build.sh` right after `inject-seo.py`. Renders the header `header.js` would draw (announcement bar, nav with the page's active link, mobile panel, breadcrumb when the page has no static one) from `assets/data/header.json` into every page that loads `header.js`, replacing `<div id="site-header"></div>`. Idempotent (`<!-- ota-header-baked-start -->` / `-end -->`); moves an `auto-crumb` block that `inject-seo.py` dropped inside the baked block back out. `header.js` sees `header[data-ota-baked]` and only wires the menu and the sticky call bar. Admin header edits (a PR to `header.json`) are baked by the next deploy; re-run it locally after editing `header.json` or the markup in `header.js` (keep the two in step). |
 | `build-blog-index.py` | Generates `assets/blog/index.json` from `assets/blog/*.md` frontmatter. |
 | `build-sitemap.py` | Reads `index.json` + the static-page registry → emits `sitemap.xml` and `robots.txt`. |
 | `indexnow-ping.py` | Submits recent (last 14d) URLs from `sitemap.xml` to api.indexnow.org. `--all` pings every URL. |
