@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-03
 
+### Fixed
+
+- live WordPress pages that 404 on the new site now exist or forward
+
+
+## [Unreleased] &mdash; 2026-12-03
+
 ### Added
 
 - add Salt Lake City ABA therapy landing page (Utah adaptation of Cleveland page)
