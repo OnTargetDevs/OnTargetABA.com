@@ -516,6 +516,20 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("Careers", "careers.html"), ("Why Work Here", None)],
         "primary_type": "WebPage",
     },
+    "rbt-jobs.html": {
+        "title": "RBT Jobs in Ohio &amp; Utah | On Target ABA",
+        "desc": "Start your RBT career at On Target ABA. No experience needed: we'll train you and help you get certified. RBT jobs across Ohio and Utah. Apply today!",
+        "keywords": "RBT jobs, RBT jobs Ohio, RBT jobs Utah, registered behavior technician jobs, ABA therapist jobs",
+        "crumbs": [("Home", "index.html"), ("Careers", "careers.html"), ("RBT Jobs", None)],
+        "primary_type": "WebPage",
+    },
+    "bcba-jobs.html": {
+        "title": "BCBA Jobs in Ohio &amp; Utah | On Target ABA",
+        "desc": "Explore BCBA jobs at On Target ABA. Enjoy good pay, low caseloads and a supportive team that puts the kids first. Hiring across Ohio and Utah. Apply today!",
+        "keywords": "BCBA jobs, BCBA jobs Ohio, BCBA jobs Utah, board certified behavior analyst jobs, ABA careers",
+        "crumbs": [("Home", "index.html"), ("Careers", "careers.html"), ("BCBA Jobs", None)],
+        "primary_type": "WebPage",
+    },
     "contact.html": {
         "title": "Contact On Target ABA — We'd Love to Hear From You",
         "desc": "Contact On Target ABA for ABA therapy and autism testing. Call (888) 989-5011 or message our friendly team.",
