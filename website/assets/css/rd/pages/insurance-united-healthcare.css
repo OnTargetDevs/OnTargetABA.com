@@ -22,18 +22,38 @@
   .rd-uhc-stat__value { font-size: clamp(18px, 2.2vw, 30px); }
 }
 
-/* Plan cards are not links: no hover lift */
-.rd-uhc-cards .rd-svc { cursor: default; padding-bottom: 22px; }
-.rd-uhc-cards .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
-.rd-uhc-cards .rd-svc--ink:hover { border-color: var(--c-ink); }
+/* Plan cards: equal, stacked on phones so every plan name shows */
+.rd-uhc-plans { display: grid; gap: 12px; }
+.rd-uhc-plan { background: #fff; border: 1px solid var(--c-line); border-radius: 20px; padding: 18px 20px; }
+.rd-uhc-plan p { color: var(--c-ink-soft); line-height: 1.5; margin-top: 6px; }
+.rd-uhc-plan ul { list-style: none; margin: 12px 0 0; padding: 0; }
+.rd-uhc-plan li { padding: 10px 0; border-top: 1px solid var(--c-line); color: var(--c-ink-soft); font-weight: 600; line-height: 1.4; }
+.rd-uhc-link { color: var(--c-coral); font-weight: 600; text-decoration: underline; }
 
 /* Headline accents */
+.rd-sec:not(.rd-band) .rd-h2 em { font-style: italic; color: var(--c-coral); }
 .rd-uhc-band .rd-h2 em { font-style: italic; color: var(--c-sun); }
 
-/* White UHC logo, dark band only */
-.rd-uhc-logo { display: block; height: 32px; width: auto; margin: 0 0 20px; opacity: .9; }
+/* Testing card (teal, yellow button) */
+.rd-uhc-test { background: linear-gradient(135deg, var(--c-teal), var(--c-teal-deep)); color: #fff; border-radius: 28px; padding: 28px 24px; }
+.rd-uhc-test__pill { display: inline-block; padding: .35rem .8rem; border-radius: 999px; background: rgba(255,255,255,.15); font-size: .85rem; font-weight: 600; }
+.rd-uhc-test .rd-h3 { margin-top: 16px; font-size: 1.6rem; line-height: 1.2; color: #fff; }
+.rd-uhc-test p { margin-top: 12px; line-height: 1.6; color: #fff; }
+.rd-uhc-test .btn { margin-top: 22px; min-height: 48px; }
 
-/* Single evaluation card */
-.rd-uhc-single { width: 100%; max-width: 560px; }
+/* Reviews: full-width cards, stacked on phones */
+.rd-uhc-reviews { display: grid; gap: 20px; }
+.rd-uhc-reviews .review-card { width: auto; max-width: none; height: 100%; }
+
+@media (min-width: 768px) {
+  .rd-uhc-plans { gap: 16px; }
+  .rd-uhc-plan { padding: 26px 24px; }
+  .rd-uhc-plans--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-uhc-plans--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-steps.rd-uhc-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-uhc-reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-uhc-test { padding: 40px; }
+}
+@media (min-width: 1100px) { .rd-uhc-plans--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 .rd-uhc-tel { color: var(--c-coral); font-weight: 700; text-decoration: underline; white-space: nowrap; }

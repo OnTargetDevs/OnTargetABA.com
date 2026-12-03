@@ -128,5 +128,5 @@
   .rd-slc-stat__big { font-size: 3rem; }
 }
 @media (min-width: 1024px) {
-  .rd-slc-plans { grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: 64rem; }
+  .rd-slc-plans { max-width: 64rem; }
 }

@@ -1017,7 +1017,7 @@ body {
   background: var(--c-coral-soft); color: var(--c-coral); font-weight: 700; font-size: .95rem;
   white-space: nowrap;
 }
-.rd-call:hover { background: #FADCDA; }
+.rd-call:hover { background: #FADCDA; color: var(--c-coral-deep); }
 .rd-chips__hours { font-size: .88rem; color: var(--c-mute); padding: 4px 0 10px; border-top: 1px solid var(--c-line); }
 
 /* ---- Photo + text split ---- */

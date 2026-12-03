@@ -5,35 +5,24 @@
   font-weight: 600; font-size: .92rem; line-height: 1.3; color: var(--c-ink);
 }
 
-.rd-anthem-one { grid-template-columns: 1fr; max-width: 420px; }
+.rd-anthem-hero em, .rd-sec:not(.rd-band) .rd-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-band .rd-h2 em { font-style: italic; color: var(--c-sun); }
 
-.rd-anthem-codes .rd-svc { cursor: default; }
-.rd-anthem-codes .rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
-.rd-anthem-codes .rd-svc--ink:hover { border-color: var(--c-ink); }
-.rd-anthem-codes .rd-h3 { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+/* Accepted plans: equal cards */
+.rd-anthem-plans { display: grid; gap: 16px; }
+.rd-anthem-plan { background: #fff; border: 1px solid var(--c-line); border-radius: 20px; padding: 22px 20px; }
+.rd-anthem-plan ul { list-style: none; margin: 12px 0 0; padding: 0; }
+.rd-anthem-plan li { padding: 10px 0; border-top: 1px solid var(--c-line); color: var(--c-ink-soft); font-weight: 600; line-height: 1.4; }
 
-.rd-anthem-states { display: grid; gap: 20px; margin-top: 32px; }
-.rd-anthem-state { background: #fff; border: 1px solid var(--c-line); border-radius: 20px; padding: 22px 20px 8px; }
-.rd-anthem-state .rd-h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.5rem; letter-spacing: -0.02em; margin: 4px 0 6px; }
-.rd-anthem-state .rd-center { border-top: 1px solid var(--c-line); }
-.rd-anthem-state .rd-center__addr + .rd-center__addr { font-weight: 600; color: var(--c-teal-deep); }
+/* Reviews: full-width cards, stacked on phones */
+.rd-anthem-reviews { display: grid; gap: 20px; }
+.rd-anthem-reviews .review-card { width: auto; max-width: none; height: 100%; }
 
-.rd-close .rd-small { color: #D8E7E3; }
-
-/* Five steps: vertical list on phones and tablets, one row from 1024px */
-@media (min-width: 768px) and (max-width: 1023.98px) {
-  .rd-steps.rd-anthem-steps { grid-template-columns: 1fr; gap: 0; max-width: 640px; }
-  .rd-anthem-steps .rd-step { grid-template-columns: 52px minmax(0, 1fr); row-gap: 0; padding-bottom: 26px; }
-  .rd-anthem-steps .rd-step::before { grid-row: span 2; }
-  .rd-anthem-steps .rd-step:not(:last-child)::after { left: 25px; right: auto; top: 62px; bottom: 8px; width: 2px; height: auto; }
-  .rd-anthem-steps .rd-step .rd-h3 { padding-top: 13px; }
-}
+/* Three steps: vertical list on phones, one row from 768px */
 @media (min-width: 768px) {
-  .rd-anthem-states { grid-template-columns: 1fr 1fr; align-items: start; }
-  .rd-anthem-state { padding: 28px 28px 12px; }
+  .rd-anthem-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-anthem-plan { padding: 26px 24px; }
+  .rd-anthem-reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-steps.rd-anthem-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-anthem-band .rd-split__media { order: -1; }
 }
-@media (min-width: 1024px) {
-  .rd-steps.rd-anthem-steps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
-  .rd-anthem-steps .rd-step:not(:last-child)::after { right: -12px; }
-}
-@media (min-width: 768px) { .rd-anthem-band .rd-split__media { order: -1; } }
