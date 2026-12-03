@@ -637,20 +637,6 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("Insurance", "insurance.html"), ("Aetna", None)],
         "primary_type": "WebPage",
     },
-    "insurance-anthem.html": {
-        "title": 'Anthem Blue Cross Coverage for ABA Therapy — On Target ABA',
-        "desc": 'Anthem Blue Cross Blue Shield covers ABA therapy in Utah and Ohio. Prior auth, diagnosis codes, and how we handle the paperwork for you.',
-        "keywords": "",
-        "crumbs": [("Home", "index.html"), ("Insurance", "insurance.html"), ("Anthem", None)],
-        "primary_type": "WebPage",
-    },
-    "insurance-united-healthcare.html": {
-        "title": 'UnitedHealthcare ABA Therapy Coverage — On Target ABA',
-        "desc": 'UnitedHealthcare and Optum cover ABA therapy for autism. What plans accept ABA, how to verify benefits, and what to expect for co-pay.',
-        "keywords": "",
-        "crumbs": [("Home", "index.html"), ("Insurance", "insurance.html"), ("UnitedHealthcare", None)],
-        "primary_type": "WebPage",
-    },
     "insurance-medicaid-utah.html": {
         "title": 'Utah Medicaid ABA Therapy: How to Qualify and Get Started — On Target ABA',
         "desc": 'Utah Medicaid and CHIP cover ABA therapy for children under 21 with an autism diagnosis. How to qualify, get evaluated, and start services.',

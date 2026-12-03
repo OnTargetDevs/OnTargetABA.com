@@ -43,6 +43,14 @@
 /blogs/                                            /blog                       301
 /blogs                                             /blog                       301
 
+# Payer pages taken down (2026-12-03). 302, not 301, so it can be reversed.
+/insurance-anthem                                  /insurance                  302
+/insurance-anthem/                                 /insurance                  302
+/insurance-anthem.html                             /insurance                  302
+/insurance-united-healthcare                       /insurance                  302
+/insurance-united-healthcare/                      /insurance                  302
+/insurance-united-healthcare.html                  /insurance                  302
+
 # =============================================================
 # Legacy PPC landing pages -> new equivalents
 # =============================================================

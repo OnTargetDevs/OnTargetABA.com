@@ -515,34 +515,6 @@
         null
       ]
     ],
-    "/insurance-anthem": [
-      [
-        "Home",
-        "/"
-      ],
-      [
-        "Insurance",
-        "/insurance"
-      ],
-      [
-        "Anthem",
-        null
-      ]
-    ],
-    "/insurance-united-healthcare": [
-      [
-        "Home",
-        "/"
-      ],
-      [
-        "Insurance",
-        "/insurance"
-      ],
-      [
-        "UnitedHealthcare",
-        null
-      ]
-    ],
     "/insurance-medicaid-utah": [
       [
         "Home",
@@ -794,8 +766,6 @@
     "/cleveland": "Locations",
     "/columbus": "Locations",
     "/insurance-aetna": "Insurance",
-    "/insurance-anthem": "Insurance",
-    "/insurance-united-healthcare": "Insurance",
     "/insurance-medicaid-utah": "Insurance",
     "/insurance-medicaid-ohio": "Insurance",
     "/autism-scholarship-program-ohio": "Autism Scholarship",
