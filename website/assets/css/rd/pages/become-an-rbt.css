@@ -1,14 +1,15 @@
 /* become-an-rbt.html: page components on top of the rd-* system in app.css. Phone < 768px, desktop >= 768px. */
 
 /* Hero: eyebrow + facts strip added to the home hero grid */
-.rd-rbt-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "facts" "cta" "art"; }
+.rd-rbt-hero .rd-hero__grid { grid-template-areas: "eyebrow" "title" "lede" "intro" "facts" "cta" "art"; }
 .rd-rbt-eyebrow { grid-area: eyebrow; font-weight: 700; color: var(--c-teal-deep); margin-bottom: -6px; }
 .rd-rbt-hero .rd-hero__cta { grid-area: cta; }
 .rd-rbt-hero .rd-hero__art { width: min(72vw, 290px); }
+.rd-rbt-intro { grid-area: intro; font-size: 1rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 60ch; text-wrap: pretty; }
 @media (min-width: 768px) {
   .rd-rbt-hero .rd-hero__grid {
-    grid-template-areas: "eyebrow art" "title art" "lede art" "facts art" "cta art";
-    grid-template-rows: auto auto auto auto 1fr;
+    grid-template-areas: "eyebrow art" "title art" "lede art" "intro art" "facts art" "cta art";
+    grid-template-rows: auto auto auto auto auto 1fr;
   }
   .rd-rbt-hero .rd-hero__art { width: 100%; max-width: 480px; }
 }
@@ -38,7 +39,6 @@
 }
 .rd-rbt-checks svg { flex-shrink: 0; }
 @media (min-width: 768px) { .rd-rbt-checks li { font-size: 1.02rem; } }
-@media (min-width: 768px) { .rd-rbt-media-left .rd-split__media { order: -1; } }
 
 /* Training: heading, photo, steps. Phone stacks in that order; desktop puts the photo right, sticky */
 .rd-rbt-train { display: grid; gap: 24px; grid-template-areas: "head" "photo" "steps"; }
@@ -82,10 +82,38 @@
 @media (max-width: 359.98px) { .rd-rbt-wage { font-size: 2.9rem; } }
 @media (min-width: 768px) { .rd-rbt-wage { font-size: 5rem; } .rd-rbt-wage span { font-size: 1.35rem; } }
 
-/* Day-in-the-life rail: 6 cards, 2 then 3 per row on desktop */
-@media (min-width: 1024px) { .rd-rbt-rail6 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* A day as an RBT: phone = head, photo, compact rows; desktop = head beside photo, cards below */
+.rd-rbt-day { display: grid; gap: 24px; grid-template-areas: "head" "photo" "list"; }
+.rd-rbt-day__head { grid-area: head; max-width: 48rem; }
+.rd-rbt-day__photo { grid-area: photo; width: min(60vw, 216px); margin: 0; }
+.rd-rbt-duties { grid-area: list; display: grid; border-top: 1px solid var(--c-line); }
+.rd-rbt-duty { display: grid; gap: 2px; padding: 14px 0; border-bottom: 1px solid var(--c-line); }
+.rd-rbt-duty p { color: var(--c-ink-soft); line-height: 1.5; font-size: .95rem; }
+@media (min-width: 768px) {
+  .rd-rbt-day {
+    grid-template-columns: minmax(0, 1fr) auto; column-gap: clamp(32px, 5vw, 80px); row-gap: 32px; align-items: center;
+    grid-template-areas: "head photo" "list list";
+  }
+  .rd-rbt-day__photo { width: 260px; max-width: none; }
+  .rd-rbt-duties { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; border-top: 0; }
+  .rd-rbt-duty {
+    gap: 8px; align-content: start; padding: 22px; border: 1px solid var(--c-line); border-radius: 24px;
+    background: var(--c-paper); color: var(--c-ink);
+  }
+  .rd-rbt-duty p { font-size: 1rem; line-height: 1.55; }
+  .rd-rbt-duty--ink { background: var(--c-ink); border-color: var(--c-ink); color: var(--c-cream); }
+  .rd-rbt-duty--ink p { color: #D8E7E3; }
+  .rd-rbt-duty--ink .rd-svc__tag { color: var(--c-sun); }
+}
+@media (min-width: 1024px) {
+  .rd-rbt-day__photo { width: 300px; }
+  .rd-rbt-duties { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 
 /* Open positions: 4 groups */
 @media (min-width: 768px) { .rd-rbt-cities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1100px) { .rd-rbt-cities { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .rd-rbt-cities .rd-center__hours { display: block; margin-top: 2px; }
+
+/* Closing: apply button, phone and calling hours as one block */
+.rd-band .rd-rbt-close__hours { margin-top: 12px; font-size: .95rem; font-weight: 600; color: var(--c-cream); }
