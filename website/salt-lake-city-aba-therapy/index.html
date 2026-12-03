@@ -6,7 +6,7 @@
 <title>ABA Therapy in Salt Lake City | On Target ABA</title>
 <link rel="icon" href="/assets/images/favicon-2026.svg" type="image/svg+xml">
 <meta name="description" content="Compassionate, individualized ABA therapy in Salt Lake City. Center-based ABA at our Murray, Utah center. All Utah Medicaid plans and major insurance accepted.">
-<meta name="robots" content="noindex">
+<link rel="canonical" href="https://ontargetaba.com/salt-lake-city-aba-therapy/">
 <link rel="preload" href="/lp-assets/cleveland-aba-therapy/anybody-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/lp-assets/cleveland-aba-therapy/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://form.jotform.com"><link rel="preconnect" href="https://cdn.jotfor.ms" crossorigin>
@@ -95,7 +95,7 @@ p{margin:0}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 280px 384px;grid-template-areas:"copy photo form";gap:40px;align-items:start}
 .hero-copy{grid-area:copy;min-width:0;padding-top:12px}
 .hero h1{font-size:clamp(2.6rem,4.3vw,3.7rem);font-weight:750;margin-top:16px;font-stretch:88%}
-.hero h1 em{font-style:normal;color:var(--coral);display:block}
+.hero h1 em{font-style:normal;color:#C73636;display:block}
 .hero .lead{margin-top:20px;font-size:1.1rem;max-width:34ch;color:var(--ink)}
 .ticks{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
 .ticks li{display:grid;grid-template-columns:20px 1fr;gap:12px;align-items:start;font-weight:500}
@@ -135,11 +135,18 @@ p{margin:0}
 .logos{width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 24px;list-style:none;margin:0;padding:22px 0;border-block:1px solid var(--rule)}
 .logos li{display:flex;align-items:center;justify-content:center;min-height:56px}
 .logos img{width:auto}
-.lg-molina{height:36px}.lg-champva{height:24px}
-.ins-note{color:#5E7477;font-size:.92rem;max-width:62ch}
-/* text-only insurance plan items */
-.ins-text{flex-direction:column;gap:3px;font-weight:600;font-size:.93rem;line-height:1.3;text-align:center}
-.ins-text small{font-size:.78rem;font-weight:400;color:var(--ink-soft)}
+.ins-note{color:#4F666A;font-size:.92rem;max-width:62ch}
+.ins-note a{color:var(--teal);font-weight:600;white-space:nowrap}
+/* Utah Medicaid first and largest, then its plans, then the other plans */
+.ins-main{width:100%;max-width:760px;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:18px 28px;text-align:left;background:var(--mint-tint);border:1.5px solid var(--mint);border-radius:var(--radius);padding:22px 28px}
+.ins-main img{height:64px;width:auto}
+.ins-main h3{font-size:1.45rem;font-weight:700}
+.ins-main p{margin-top:4px;color:var(--ink-soft);font-size:.95rem}
+.ins-group{width:100%;display:grid;gap:4px}
+.ins-label{font:600 .78rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.ins .logos{justify-content:center;gap:18px 40px}
+.lg-sh{height:44px}.lg-molina{height:36px}.lg-hu{height:30px}.lg-hc{height:40px}.lg-aetna{height:26px}.lg-emi{height:30px}.lg-champva{height:24px}
+.ins-text{font-weight:600;font-size:.95rem;line-height:1.3;color:var(--ink);border:1.5px solid var(--rule);border-radius:999px;padding:12px 20px;min-height:0!important;justify-self:center}
 
 /* ---------- how we help ---------- */
 .help-head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
@@ -156,16 +163,17 @@ p{margin:0}
 .loc{background:var(--teal);color:var(--on-dark)}
 .loc .h2{color:var(--on-dark)}
 .loc .kicker{color:var(--mint)}
-.loc-grid{margin-top:56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px}
-.loc-single{grid-template-columns:minmax(0,480px);column-gap:0}
-.side{font:600 .8rem var(--f-body);letter-spacing:.16em;text-transform:uppercase;color:var(--mint);padding-bottom:14px;border-bottom:1px solid var(--rule-dark)}
-.pl-1{grid-column:1;grid-row:1}
-.place{padding-top:30px;min-width:0}
-.place svg{width:44px;height:44px}
-.place h3{font-size:clamp(1.8rem,2.8vw,2.4rem);font-weight:700;margin-top:18px;color:var(--on-dark)}
-.place address{font-style:normal;margin-top:10px;color:var(--on-dark-soft);line-height:1.6}
-.place .place-link{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:var(--on-dark-soft);font-size:.95rem;text-decoration:underline;text-underline-offset:4px}
-.place .place-link svg{width:16px;height:16px;color:var(--mint)}
+.loc-two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
+.loc-facts{margin:36px 0 0;display:grid;gap:0;border-top:1px solid var(--rule-dark)}
+.loc-facts div{padding-block:18px;border-bottom:1px solid var(--rule-dark)}
+.loc-facts dt{display:flex;align-items:center;gap:10px;font:600 .78rem var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.loc-facts dt svg{width:18px;height:18px;color:var(--sun);flex:none}
+.loc-facts dd{margin:6px 0 0 28px;font-size:1.08rem;color:var(--on-dark)}
+.loc-facts address{font-style:normal}
+.loc-facts a{color:var(--on-dark);font-weight:600;text-decoration:underline;text-decoration-color:var(--mint);text-underline-offset:4px}
+.loc .btn{margin-top:32px}
+.loc-map{display:block;border-radius:var(--radius);overflow:hidden;background:var(--paper);box-shadow:0 24px 48px -28px rgba(0,0,0,.55)}
+.loc-map svg{display:block;width:100%;height:auto}
 
 /* ---------- why choose ---------- */
 .why-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:center}
@@ -265,7 +273,8 @@ details[open] .pm::after{transform:rotate(0)}
 @media (max-width:960px){
   .ins .wrap{grid-template-columns:1fr}
   .ins-note{grid-column:1}
-  .help-head,.why-grid,.svc-grid,.faq-grid{grid-template-columns:1fr;gap:40px}
+  .help-head,.why-grid,.svc-grid,.faq-grid,.loc-two{grid-template-columns:1fr;gap:40px}
+  .loc-map{max-width:560px}
   .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
   .svc-photo{max-width:420px}
   .why .h2{max-width:none}
@@ -273,12 +282,6 @@ details[open] .pm::after{transform:rotate(0)}
 @media (max-width:820px){
   .hero-grid{grid-template-columns:1fr;grid-template-areas:"copy" "photo" "form";gap:32px}
   .hero-photo .arch{aspect-ratio:4/3}
-  .loc-grid{grid-template-columns:1fr;row-gap:0}
-  .pl-1{grid-column:1;grid-row:auto}
-  .place{display:grid;grid-template-columns:44px 1fr;column-gap:18px;padding-top:24px}
-  .place svg{grid-row:span 2;width:40px;height:40px;margin-top:4px}
-  .place h3{margin-top:0}
-  .place address{margin-top:4px}
   .svc-list li{grid-template-columns:1fr}
   .quotes{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:8px;margin-right:calc(-1 * var(--gut-r))}
   .quote{scroll-snap-align:start}
@@ -299,6 +302,12 @@ details[open] .pm::after{transform:rotate(0)}
   .form-card{padding:24px 20px 22px}
   .logos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}
   .logos li{justify-content:center}
+  .ins .logos{gap:20px 16px}
+  .ins .logos img{object-fit:contain}
+  .lg-hu{height:26px}.lg-hc{height:34px}
+  .ins-main{grid-template-columns:1fr;justify-items:center;text-align:center;padding:20px 16px;gap:12px}
+  .ins-main img{height:56px}
+  .loc .btn{width:100%}
   .skills{gap:32px 22px}
   .skills h3{font-size:1.18rem}
   .skills p{font-size:.93rem}
@@ -345,7 +354,6 @@ details[open] .pm::after{transform:rotate(0)}
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow">HELPING YOUR CHILD THRIVE</p>
       <h1 id="hero-title">ABA Therapy in <em>Salt Lake City</em></h1>
       <p class="lead">Compassionate, individualized care that helps your child build communication, social and everyday life skills.</p>
       <ul class="ticks">
@@ -366,8 +374,8 @@ details[open] .pm::after{transform:rotate(0)}
 
     <div class="form-card" id="get-started" role="region" aria-labelledby="form-title">
       <h2 id="form-title">Let's Get Started!</h2>
-      <!-- HIPAA Jotform 252544960929165 (Google Ads - ABA Therapy - Utah SLC). Non-blocking iframe embed, same pattern as the other ad pages: passes the page's query string (gclid, utm_*) and parentURL to the form. -->
-      <div class="jf-wrap"><iframe id="JotFormIFrame-252544960929165" class="jf-frame" title="Let's Get Started!" allow="geolocation; microphone; camera; fullscreen" data-src="https://form.jotform.com/252544960929165" frameborder="0" style="min-width:100%;max-width:100%;height:420px;border:none;" scrolling="no"></iframe><script>(function(f){var p=location.href,i=p.indexOf("?"),q=i>-1?p.slice(i+1).split("&").map(function(x){var v=x.slice(x.indexOf("=")+1),e;try{e=encodeURIComponent(decodeURIComponent(v))}catch(r){e=v}return x.replace(v,e)}).join("&"):"";f.src=f.getAttribute("data-src")+"?"+(q?q+"&":"")+"parentURL="+encodeURIComponent(p)+"&jsForm=true";})(document.currentScript.previousElementSibling);</script></div>
+      <!-- HIPAA Jotform 263365668445065 (Utah short form: name, phone, email + hidden click fields; clone of the Cleveland short form 263295263845163). Non-blocking iframe embed, same pattern as the other ad pages: passes the page's query string (gclid, utm_*) and parentURL to the form. -->
+      <div class="jf-wrap"><iframe id="JotFormIFrame-263365668445065" class="jf-frame" title="Let's Get Started!" allow="geolocation; microphone; camera; fullscreen" data-src="https://form.jotform.com/263365668445065" frameborder="0" style="min-width:100%;max-width:100%;height:420px;border:none;" scrolling="no"></iframe><script>(function(f){var p=location.href,i=p.indexOf("?"),q=i>-1?p.slice(i+1).split("&").map(function(x){var v=x.slice(x.indexOf("=")+1),e;try{e=encodeURIComponent(decodeURIComponent(v))}catch(r){e=v}return x.replace(v,e)}).join("&"):"";f.src=f.getAttribute("data-src")+"?"+(q?q+"&":"")+"parentURL="+encodeURIComponent(p)+"&jsForm=true";})(document.currentScript.previousElementSibling);</script></div>
       <p class="privacy"><svg aria-hidden="true"><use href="#i-lock"/></svg>We respect your privacy.</p>
       <div class="speak">
         <p>Prefer to speak with someone?</p>
@@ -380,15 +388,31 @@ details[open] .pm::after{transform:rotate(0)}
 <!-- INSURANCE -->
 <section class="ins" aria-labelledby="ins-title">
   <div class="wrap">
-    <h2 id="ins-title">Utah Medicaid &amp; Major Insurance Plans Accepted</h2>
-    <ul class="logos">
-      <li><img class="lg-molina" src="/lp-assets/cleveland-aba-therapy/ins-molina.png" width="412" height="120" alt="Molina Healthcare (Utah Medicaid)"></li>
-      <li class="ins-text"><span>Healthy U</span><small>Utah Medicaid</small></li>
-      <li class="ins-text"><span>Health Choice Utah</span><small>Utah Medicaid</small></li>
-      <li class="ins-text"><span>EMI Health</span></li>
-      <li><img class="lg-champva" src="/lp-assets/cleveland-aba-therapy/ins-champva.png" width="240" height="56" alt="CHAMPVA"></li>
-    </ul>
-    <p class="ins-note">Don't see your insurance listed? We may still accept your plan. Contact us, and we'll be happy to verify your coverage.</p>
+    <h2 id="ins-title">Plans We Accept in Utah</h2>
+    <div class="ins-main">
+      <img src="/lp-assets/uploads__2025__12__medicaid-logo-removebg-preview-1.png" width="188" height="60" alt="Utah Medicaid">
+      <div><h3>Utah Medicaid</h3><p>We accept all Utah Medicaid plans.</p></div>
+    </div>
+    <div class="ins-group">
+      <p class="ins-label" id="ins-mcd">Utah Medicaid plans</p>
+      <ul class="logos" aria-labelledby="ins-mcd">
+        <li><img class="lg-sh" src="/lp-assets/uploads__2026__10__selecthealth-logo-cropped.png" width="298" height="125" loading="lazy" alt="Select Health Medicaid"></li>
+        <li><img class="lg-molina" src="/lp-assets/cleveland-aba-therapy/ins-molina.png" width="412" height="120" loading="lazy" alt="Molina Healthcare Medicaid"></li>
+        <li><img class="lg-hu" src="/lp-assets/uploads__2026__10__university-of-utah-health-plans-healthy-u.png" width="422" height="73" loading="lazy" alt="University of Utah Health Plans, Healthy U"></li>
+        <li><img class="lg-hc" src="/lp-assets/uploads__2026__10__HealthChoice_Utah-400.png" width="408" height="85" loading="lazy" alt="Health Choice Utah"></li>
+      </ul>
+    </div>
+    <div class="ins-group">
+      <p class="ins-label" id="ins-other">Other plans we accept</p>
+      <ul class="logos" aria-labelledby="ins-other">
+        <li class="ins-text">Utah CHIP</li>
+        <li><img class="lg-aetna" src="/lp-assets/cleveland-aba-therapy/ins-aetna.png" width="584" height="120" loading="lazy" alt="Aetna"></li>
+        <li><img class="lg-emi" src="/lp-assets/uploads__2026__10__emi-health-logo-400.png" width="408" height="111" loading="lazy" alt="EMI Health"></li>
+        <li><img class="lg-champva" src="/lp-assets/cleveland-aba-therapy/ins-champva.png" width="240" height="56" loading="lazy" alt="CHAMPVA"></li>
+        <li class="ins-text">Cigna</li>
+      </ul>
+    </div>
+    <p class="ins-note">Don't see yours? <a href="tel:+13853418111">Call us</a> and we'll check your plan.</p>
   </div>
 </section>
 
@@ -442,16 +466,35 @@ details[open] .pm::after{transform:rotate(0)}
 
 <!-- LOCATIONS -->
 <section class="sec loc" id="locations" aria-labelledby="loc-title">
-  <div class="wrap">
-    <h2 class="h2" id="loc-title">Our Murray, Utah Center</h2>
-    <p class="kicker">Center-Based ABA Therapy Near Salt Lake City</p>
-    <div class="loc-grid loc-single">
-      <div class="place pl-1">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#F2C50C"/><circle cx="22" cy="22" r="14" fill="#08424C"/><circle cx="22" cy="22" r="6" fill="#F2C50C"/></svg>
-        <h3>Murray</h3>
-        <address>5444 S Green St<br>Murray, UT 84123</address>
-        <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=5444+S+Green+St,+Murray,+UT" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
-      </div>
+  <div class="wrap loc-two">
+    <div>
+      <h2 class="h2" id="loc-title">Our Murray, Utah Center</h2>
+      <p class="kicker">Center-Based ABA Therapy Near Salt Lake City</p>
+      <dl class="loc-facts">
+        <div><dt><svg aria-hidden="true"><use href="#i-pin"/></svg>Address</dt><dd><address>5444 South Green Street<br>Murray, UT 84123</address></dd></div>
+        <div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Hours</dt><dd>Monday to Friday, 9 AM to 5 PM</dd></div>
+        <div><dt><svg aria-hidden="true"><use href="#i-phone"/></svg>Phone</dt><dd><a href="tel:+13853418111">385-341-8111</a></dd></div>
+      </dl>
+      <a class="btn btn-sun" href="https://www.google.com/maps/dir/?api=1&amp;destination=5444+S+Green+St,+Murray,+UT" target="_blank" rel="noopener noreferrer"><svg class="dot" aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
+    </div>
+    <div class="loc-map">
+      <svg viewBox="0 0 560 420" aria-hidden="true" focusable="false">
+        <rect width="560" height="420" fill="#E2F0EC"/>
+        <path d="M-10 300C90 270 150 330 250 300S420 220 570 250" fill="none" stroke="#6CBCAF" stroke-width="22" opacity=".55"/>
+        <rect x="34" y="34" width="150" height="96" rx="10" fill="#C5E0D5"/>
+        <rect x="384" y="300" width="150" height="90" rx="10" fill="#C5E0D5"/>
+        <g fill="none" stroke="#FBFAEA" stroke-linecap="round">
+          <path d="M0 160H560M0 370H560M210 0V420M470 0V420" stroke-width="18"/>
+          <path d="M0 70H560M0 240H560M90 0V420M340 0V420" stroke-width="9"/>
+          <path d="M-20 430L300 -20" stroke-width="12"/>
+        </g>
+        <ellipse cx="280" cy="254" rx="30" ry="7" fill="#08424C" opacity=".18"/>
+        <circle cx="280" cy="190" r="44" fill="#F2C50C"/><circle cx="280" cy="190" r="30" fill="#08424C"/><circle cx="280" cy="190" r="17" fill="#F2C50C"/><circle cx="280" cy="190" r="7" fill="#08424C"/>
+        <path d="M262 228L280 252L298 228Z" fill="#08424C"/>
+        <rect x="190" y="276" width="180" height="62" rx="12" fill="#FFFFFF"/>
+        <text x="280" y="302" text-anchor="middle" font-family="Anybody, Arial Narrow, sans-serif" font-weight="700" font-size="20" fill="#08424C">On Target ABA</text>
+        <text x="280" y="325" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-size="14" fill="#3A5F66">Murray, UT 84123</text>
+      </svg>
     </div>
   </div>
 </section>

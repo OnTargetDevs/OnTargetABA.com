@@ -83,6 +83,7 @@ STATIC_PAGES = [
     ("/aba-for-school-age", "0.8", "monthly"),
     ("/aba-for-teenagers", "0.75", "monthly"),
     ("/aba-for-nonverbal-children", "0.75", "monthly"),
+    ("/salt-lake-city-aba-therapy/", "0.8", "monthly"),
 ]
 
 # noindex'd pages — omit from sitemap entirely
