@@ -12,6 +12,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-03
+
+### Added
+
+- add Salt Lake City ABA therapy landing page (Utah adaptation of Cleveland page)
+
+
 ## [Unreleased] &mdash; 2026-11-26
 
 ### Fixed
