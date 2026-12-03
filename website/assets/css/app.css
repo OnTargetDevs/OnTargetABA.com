@@ -1229,3 +1229,15 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 @media (min-width: 768px) { .rd-home-locs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1100px) { .rd-home-locs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .rd-home-loc.reveal, .rd-home-loc__call svg { transition: none; } }
+
+/* Staff review card (live careers page style): cream card, centered, yellow foot bar, big quote mark */
+.rd-staff-review { position: relative; margin: 0; background: var(--c-cream, #FBFAEA); border-radius: 22px; padding: 44px 22px 56px; text-align: center; overflow: hidden; box-shadow: 0 0 0 1px var(--c-line); }
+.rd-staff-review::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18px; background: #F2C50C; }
+.rd-staff-review__stars { color: #08424C; letter-spacing: .3em; font-size: 1.1rem; }
+.rd-staff-review__title { margin: 14px 0 22px; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.1rem); color: #08424C; }
+.rd-staff-review__body { margin: 0 auto; max-width: 56rem; color: #08424C; font-size: 1.02rem; line-height: 1.7; }
+.rd-staff-review__body p + p { margin-top: 16px; }
+.rd-staff-review__body strong { font-weight: 700; }
+.rd-staff-review__who { margin-top: 24px; font-style: italic; color: #08424C; line-height: 1.5; }
+.rd-staff-review__mark { position: absolute; right: 8%; bottom: -46px; font-family: 'Fraunces', Georgia, serif; font-size: 10rem; line-height: 1; color: #08424C; pointer-events: none; }
+@media (min-width: 768px) { .rd-staff-review { padding: 56px 64px 72px; } .rd-staff-review__body { font-size: 1.12rem; } }
