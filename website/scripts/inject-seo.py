@@ -97,7 +97,7 @@ ORG_LD = {
             "telephone": "+1-385-550-3500",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
-            "openingHours": "Mo-Fr 08:00-17:00",
+            "openingHours": "Mo-Fr 09:00-17:00",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "5444 South Green Street",
@@ -163,7 +163,7 @@ ORG_LD = {
             "telephone": "+1-614-681-1030",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
-            "openingHours": "Mo-Fr 08:00-17:00",
+            "openingHours": "Mo-Fr 09:00-17:00",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "2740 Airport Dr, Suite 240",
@@ -205,11 +205,11 @@ ORG_LD = {
             "telephone": "+1-216-343-1198",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
-            "openingHours": "Mo-Fr 08:00-17:00",
+            "openingHours": "Mo-Fr 09:00-17:00",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "1975 Noble Rd, Bldg 329",
-                "addressLocality": "Cleveland",
+                "addressLocality": "East Cleveland",
                 "addressRegion": "OH",
                 "postalCode": "44112",
                 "addressCountry": "US",
@@ -910,7 +910,7 @@ def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
             "telephone": c["telephone"],
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
-            "openingHours": "Mo-Fr 08:00-17:00",
+            "openingHours": "Mo-Fr 09:00-17:00" if c["streetAddress"].startswith("5444") else "Mo-Fr 08:00-17:00",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": c["streetAddress"],
