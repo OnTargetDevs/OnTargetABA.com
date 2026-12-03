@@ -133,7 +133,7 @@ At On Target ABA, FCT is taught during play and real routines, with a gym in eve
 
 ### Getting Started With FCT at On Target ABA
 
-Imagine your kiddo asking for a snack, telling you they need a break, or saying “all done” in a way that works for them, without the frustration and meltdowns. That’s what functional communication training can unlock. [Reach out to our team](https://ontargetaba.com/contact/) and let’s talk about how we can help your child find their voice. We have centers across Ohio and Utah, and we accept Medicaid, most major insurance plans, and Ohio’s Autism Scholarship, so the first step is just a conversation away.
+Imagine your kiddo asking for a snack, telling you they need a break, or saying “all done” in a way that works for them, without the frustration and meltdowns. That’s what functional communication training can unlock. [Reach out to our team](https://ontargetaba.com/contact/) and let’s talk about how we can help your child find their voice. We have centers across Ohio and Utah, and we accept most major insurance plans, including many Medicaid plans, and Ohio’s Autism Scholarship, so the first step is just a conversation away.
 
 ## FAQs About Functional Communication Training
 

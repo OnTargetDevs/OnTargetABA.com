@@ -86,7 +86,7 @@ When you suppress that behavior — through punishment, through constant redirec
 
 The underlying need doesn’t go away. The child is now overwhelmed AND has no tool to manage it. Their distress increases. Their ability to engage with learning decreases. And they have learned something devastating: that their authentic, instinctive responses to the world are wrong, and that they must perform a version of themselves that is more acceptable to others — regardless of the cost to themselves.
 
-Research on autistic adults who underwent intensive stimming suppression in childhood consistently documents increased anxiety, depression, trauma, and reduced sense of self. The experience of having natural regulatory behaviors trained away is one of the most commonly cited sources of harm in retrospective accounts from autistic adults.
+Research on autistic adults who underwent intensive stimming suppression in childhood reports increased anxiety, depression, trauma, and reduced sense of self. The experience of having natural regulatory behaviors trained away is one of the most commonly cited sources of harm in retrospective accounts from autistic adults.
 
 Suppressing stimming doesn’t make the need go away. It just takes away the tool your child was using to meet it.
 
@@ -147,7 +147,7 @@ This is a case where clinical support is appropriate and important. Contact your
 **Q: My child stims a lot when they’re happy. Is that okay?**  
 Absolutely. Happy stimming — hand flapping at an exciting moment, spinning with delight, vocalizing with joy — is one of the most beautiful expressions of authentic autistic emotion. It is not a problem. It is your child fully alive in a moment of happiness. Celebrate it.
 
-At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2 to 7 (older children up to 12 case by case) across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans, including many Medicaid plans.
 
 [→ Contact us to learn more about our approach to ABA therapy](https://ontargetaba.com/contact/)  
 [→ Read: Meltdowns vs. tantrums — understanding the difference](https://ontargetaba.com/2026/04/06/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/)  

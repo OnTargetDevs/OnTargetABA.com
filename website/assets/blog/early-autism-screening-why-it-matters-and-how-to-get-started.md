@@ -14,7 +14,7 @@ hidden: false
 
 ## 🧠 Summary:
 
-One of the most important things a parent can do for a child showing developmental differences is act early. Autism can be reliably detected as early as 18 months — yet the average age of diagnosis in the United States remains 5 years old. That gap costs children years of early intervention at the most critical window of brain development. This blog explains what early autism screening is, what signs to watch for, how the screening and evaluation process works, why earlier is always better, and how On Target ABA can help families get answers and support faster.
+One of the most important things a parent can do for a child showing developmental differences is act early. Autism can be reliably detected as early as 18 months — yet the average age of diagnosis in the United States is still around 4 to 5 years old, according to CDC surveillance data. That gap costs children years of early intervention at the most critical window of brain development. This blog explains what early autism screening is, what signs to watch for, how the screening and evaluation process works, why earlier is always better, and how On Target ABA can help families get answers and support faster.
 
 ## **The Feeling You Can’t Ignore**
 
@@ -40,7 +40,7 @@ The American Academy of Pediatrics (AAP) recommends that all children be screene
 
 Why the Age Gap Is Costing Children
 
-Here is the number that every autism family needs to understand: autism can be reliably diagnosed by a specialist as early as 18 months to 2 years of age. And yet the average age of autism diagnosis in the United States is approximately 5 years old.
+Here is the number that every autism family needs to understand: autism can be reliably diagnosed by a specialist as early as 18 months to 2 years of age. And yet the average age of autism diagnosis in the United States is around 4 to 5 years old, according to CDC surveillance data.
 
 That is a gap of three or more years between when a diagnosis is possible and when most children actually receive one.
 
@@ -130,9 +130,9 @@ At [On Target ABA](https://ontargetaba.com/about/), we believe that every family
 
 Our evaluation process is thorough, individualized, and conducted by qualified professionals who understand autism across the full spectrum. We work with families from the very first contact to ensure they understand each step of the process, what to expect, and what comes next.
 
-If an autism diagnosis is confirmed, our team can move quickly to begin the ABA therapy intake process — reducing the gap between diagnosis and first session. We accept most major insurance plans and Medicaid, and our intake team helps families navigate coverage so that cost is not a barrier to getting started.
+If an autism diagnosis is confirmed, our team can move quickly to begin the ABA therapy intake process — reducing the gap between diagnosis and first session. We accept most major insurance plans, including many Medicaid plans, and our intake team helps families navigate coverage so that cost is not a barrier to getting started.
 
-We serve children ages 2 to 12 across Ohio and Utah through center-based, home-based, and school-based therapy. If you have a concern about your child’s development — even a vague one, even a feeling you can’t quite name — we encourage you to reach out.
+We serve children ages 2 to 7 (older children up to 12 case by case) across Ohio and Utah through center-based, home-based, and school-based therapy. If you have a concern about your child’s development — even a vague one, even a feeling you can’t quite name — we encourage you to reach out.
 
 The earlier you act, the more you can do.
 
@@ -153,7 +153,7 @@ You will receive a written report with the evaluation findings and recommendatio
 **Q: My child is older than 3 — is it too late for early intervention?**  
 No. While the earliest years offer the greatest neurological plasticity, children of all ages benefit from ABA therapy and other evidence-based interventions. Progress is always possible. If you have concerns about an older child, seek an evaluation now — there is no age at which getting support is no longer worthwhile.
 
-On Target ABA offers on-site autism evaluations and ABA therapy for children ages 2–12 in Ohio and Utah. We accept most major insurance and Medicaid. → Contact us to schedule an evaluation or learn about ABA therapy
+On Target ABA offers autism evaluations and ABA therapy for children ages 2 to 7 (older children up to 12 case by case) in Ohio and Utah. We accept most major insurance plans, including many Medicaid plans. → Contact us to schedule an evaluation or learn about ABA therapy
 
 [→ Read: What to do while you’re on an ABA therapy waitlist](https://ontargetaba.com/2026/03/21/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait/)  
 [→ Read: The Autism Response Team — a free resource for families](https://ontargetaba.com/2026/04/17/the-autism-response-team-a-free-resource-every-autism-family-should-know-about/)  

@@ -66,7 +66,7 @@ You deserve a BCBA who actually has time to talk with you — to explain what th
 
 ## What Does Research Say About Optimal Caseload Size?
 
-The Behavior Analyst Certification Board (BACB) — the organization that oversees BCBA certification — provides ethical guidelines but doesn’t mandate a specific client-to-BCBA ratio. However, clinical best practice and practitioner consensus generally support caseloads of 6–12 active clients per BCBA for high-quality, personalized care.
+The Behavior Analyst Certification Board (BACB) — the organization that oversees BCBA certification — provides ethical guidelines but doesn’t mandate a specific client-to-BCBA ratio. Many practitioners favor small caseloads, so each BCBA has time for close, personalized supervision of every client.
 
 Many large [ABA provider](https://ontargetaba.com/2025/11/04/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider/) networks push BCBAs to manage 15, 20, or even 25+ clients. At those numbers, the math simply doesn’t work for individualized, attentive care.
 
