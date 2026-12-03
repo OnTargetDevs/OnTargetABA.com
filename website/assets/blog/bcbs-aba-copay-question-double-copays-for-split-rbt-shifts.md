@@ -3,8 +3,8 @@ title: "BCBS ABA Copay Question: Double Copays for Split RBT Shifts?"
 date: 2026-08-28
 category: Specialized Programs
 author: On Target ABA Team
-hero_image: "/assets/blog/images/bcbs-aba-copay-question-double-copays-for-split-rbt-shifts/pexels-tima-miroshnichenko-6694571-scaled-e1787934331129.jpg"
-excerpt: "When a child receives full-day Applied Behavior Analysis (ABA) therapy at a single location, but the shift is split between two different Registered Behavior Technicians (RBTs), families often worry they will be charged multiple copays per day. In insurance billing, copay generation is determined."
+hero_image: /assets/blog/images/bcbs-aba-copay-question-double-copays-for-split-rbt-shifts/pexels-tima-miroshnichenko-6694571-scaled-e1787934331129.jpg
+excerpt: When a child receives full-day Applied Behavior Analysis (ABA) therapy at a single location, but the shift is split between two different Registered Behavior Technicians (RBTs), families often worry they will be charged multiple copays per day. In insurance billing, copay generation is determined.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/08/28/bcbs-aba-copay-question-double-copays-for-split-rbt-shifts/"
 draft: false

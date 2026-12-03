@@ -3,8 +3,8 @@ title: "Autism and Art: 6 Practical Creative Hacks for Sensory Regulation & Comm
 date: 2026-07-03
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/autism-and-art-6-practical-creative-hacks-for-sensory-regulation-communication/pexels-yankrukov-8612988-scaled.jpg"
-excerpt: "Art serves as a vital, non-verbal communication tool for autistic individuals, with a focus on sensory process over final product supporting emotional regulation. Key creative hacks, such as using textured tools for sensory input, engaging in mess-free painting, and implementing a “no-correction”."
+hero_image: /assets/blog/images/autism-and-art-6-practical-creative-hacks-for-sensory-regulation-communication/pexels-yankrukov-8612988-scaled.jpg
+excerpt: Art serves as a vital, non-verbal communication tool for autistic individuals, with a focus on sensory process over final product supporting emotional regulation. Key creative hacks, such as using textured tools for sensory input, engaging in mess-free painting, and implementing a “no-correction”.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/07/03/autism-and-art-6-practical-creative-hacks-for-sensory-regulation-communication/"
 draft: false

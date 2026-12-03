@@ -3,8 +3,8 @@ title: "Beyond the Myths: An Educational Guide to Understanding the Autism Spect
 date: 2026-06-30
 category: ABA Therapy Basics
 author: On Target ABA Team
-hero_image: "/assets/blog/images/beyond-the-myths-an-educational-guide-to-understanding-the-autism-spectrum/pexels-ai25studioai-6261886-scaled.jpg"
-excerpt: "This educational guide explores the realities of Autism Spectrum Disorder (ASD), actively breaking down common misconceptions to foster community empathy and inclusion. Rather than a linear scale, the autism spectrum operates as a diverse wheel of individual traits where every child presents a."
+hero_image: /assets/blog/images/beyond-the-myths-an-educational-guide-to-understanding-the-autism-spectrum/pexels-ai25studioai-6261886-scaled.jpg
+excerpt: This educational guide explores the realities of Autism Spectrum Disorder (ASD), actively breaking down common misconceptions to foster community empathy and inclusion. Rather than a linear scale, the autism spectrum operates as a diverse wheel of individual traits where every child presents a.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/06/30/beyond-the-myths-an-educational-guide-to-understanding-the-autism-spectrum/"
 draft: false

@@ -3,8 +3,8 @@ title: "Vaccines and Autism Regression: Navigating Wellness Checkups with Peace 
 date: 2026-08-25
 category: Specialized Programs
 author: On Target ABA Team
-hero_image: "/assets/blog/images/vaccines-and-autism-regression-navigating-wellness-checkups-with-peace-of-mind/pexels-thirdman-5921931-scaled.jpg"
-excerpt: "It is completely natural for parents to feel protective and skeptical about medical appointments following a child’s autism spectrum diagnosis. A common concern among caregivers is whether routine childhood vaccinations can cause developmental regression in children already diagnosed with Level 1."
+hero_image: /assets/blog/images/vaccines-and-autism-regression-navigating-wellness-checkups-with-peace-of-mind/pexels-thirdman-5921931-scaled.jpg
+excerpt: It is completely natural for parents to feel protective and skeptical about medical appointments following a child’s autism spectrum diagnosis. A common concern among caregivers is whether routine childhood vaccinations can cause developmental regression in children already diagnosed with Level 1.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/08/25/vaccines-and-autism-regression-navigating-wellness-checkups-with-peace-of-mind/"
 draft: false

@@ -3,8 +3,8 @@ title: "Special Needs School Placement: Navigating Autism and Epilepsy in Educat
 date: 2026-08-26
 category: Specialized Programs
 author: On Target ABA Team
-hero_image: "/assets/blog/images/special-needs-school-placement-navigating-autism-and-epilepsy-in-education/pexels-olly-4992997-scaled.jpg"
-excerpt: "Securing an appropriate school placement for a child who is dually diagnosed with Autism Spectrum Disorder (ASD) and epilepsy introduces a complex overlap of educational and medical advocacy. School districts frequently look at these diagnoses in isolation, leaving parents to fight for environments."
+hero_image: /assets/blog/images/special-needs-school-placement-navigating-autism-and-epilepsy-in-education/pexels-olly-4992997-scaled.jpg
+excerpt: Securing an appropriate school placement for a child who is dually diagnosed with Autism Spectrum Disorder (ASD) and epilepsy introduces a complex overlap of educational and medical advocacy. School districts frequently look at these diagnoses in isolation, leaving parents to fight for environments.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/08/26/special-needs-school-placement-navigating-autism-and-epilepsy-in-education/"
 draft: false

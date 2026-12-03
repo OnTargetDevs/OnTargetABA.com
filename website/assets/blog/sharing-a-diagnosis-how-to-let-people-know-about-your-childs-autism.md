@@ -3,7 +3,7 @@ title: "Sharing a Diagnosis: How to Let People Know About Your Child’s Autism"
 date: 2026-08-06
 category: Community & Events
 author: On Target ABA Team
-hero_image: "/assets/blog/images/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism/pexels-kampus-8954894-scaled.jpg"
+hero_image: /assets/blog/images/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism/pexels-kampus-8954894-scaled.jpg
 excerpt: "Sharing your child’s autism diagnosis with the world is a deeply personal decision that balances privacy with the need for a strong support system. This guide provides actionable, parent-friendly strategies to handle disclosure across three key social circles: immediate family, school systems, and."
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/08/06/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism/"

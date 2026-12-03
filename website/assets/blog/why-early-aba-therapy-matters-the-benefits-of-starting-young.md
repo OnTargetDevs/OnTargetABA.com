@@ -3,8 +3,8 @@ title: "Why Early ABA Therapy Matters: The Benefits of Starting Young"
 date: 2026-09-18
 category: Getting Started with ABA
 author: On Target ABA Team
-hero_image: "/assets/blog/images/why-early-aba-therapy-matters-the-benefits-of-starting-young/pexels-antonius-ferret-5275817-scaled.jpg"
-excerpt: "Starting Applied Behavior Analysis (ABA) therapy early — ideally between ages 2 and 6 — takes advantage of the brain’s peak neuroplasticity, leading to stronger gains in communication, social skills, and independence. This post breaks down the research behind early intervention, what early ABA."
+hero_image: /assets/blog/images/why-early-aba-therapy-matters-the-benefits-of-starting-young/pexels-antonius-ferret-5275817-scaled.jpg
+excerpt: Starting Applied Behavior Analysis (ABA) therapy early — ideally between ages 2 and 6 — takes advantage of the brain’s peak neuroplasticity, leading to stronger gains in communication, social skills, and independence. This post breaks down the research behind early intervention, what early ABA.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/09/18/why-early-aba-therapy-matters-the-benefits-of-starting-young/"
 draft: false

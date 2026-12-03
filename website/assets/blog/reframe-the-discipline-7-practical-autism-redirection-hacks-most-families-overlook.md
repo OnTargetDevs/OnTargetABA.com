@@ -3,8 +3,8 @@ title: "Reframe the Discipline: 7 Practical Autism Redirection Hacks Most Famili
 date: 2026-06-23
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/reframe-the-discipline-7-practical-autism-redirection-hacks-most-families-overlook/pexels-gabby-k-7114748-scaled-e1782229819467.jpg"
-excerpt: "This post outlines evidence-informed alternatives to traditional punishment when disciplining a child with autism. It focuses on reframing “discipline” as teaching rather than penalizing, highlighting actionable ABA-based strategies like proactive antecedent manipulation, functional communication."
+hero_image: /assets/blog/images/reframe-the-discipline-7-practical-autism-redirection-hacks-most-families-overlook/pexels-gabby-k-7114748-scaled-e1782229819467.jpg
+excerpt: This post outlines evidence-informed alternatives to traditional punishment when disciplining a child with autism. It focuses on reframing “discipline” as teaching rather than penalizing, highlighting actionable ABA-based strategies like proactive antecedent manipulation, functional communication.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/06/23/reframe-the-discipline-7-practical-autism-redirection-hacks-most-families-overlook/"
 draft: false

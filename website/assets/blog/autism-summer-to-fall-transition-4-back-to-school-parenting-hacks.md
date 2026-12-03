@@ -3,8 +3,8 @@ title: "Autism Summer to Fall Transition: 4 Back-to-School Parenting Hacks"
 date: 2026-08-11
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/autism-summer-to-fall-transition-4-back-to-school-parenting-hacks/pexels-polesietoys-31196657-scaled.jpg"
-excerpt: "Shifting from the relaxed days of summer back to the rigid structure of a school classroom can be incredibly dysregulating for children on the autism spectrum. This comprehensive guide outlines four data-driven behavioral strategies to help parents manage the summer-to-fall transition seamlessly."
+hero_image: /assets/blog/images/autism-summer-to-fall-transition-4-back-to-school-parenting-hacks/pexels-polesietoys-31196657-scaled.jpg
+excerpt: Shifting from the relaxed days of summer back to the rigid structure of a school classroom can be incredibly dysregulating for children on the autism spectrum. This comprehensive guide outlines four data-driven behavioral strategies to help parents manage the summer-to-fall transition seamlessly.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/08/11/autism-summer-to-fall-transition-4-back-to-school-parenting-hacks/"
 draft: false

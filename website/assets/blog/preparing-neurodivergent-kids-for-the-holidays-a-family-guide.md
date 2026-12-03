@@ -3,8 +3,8 @@ title: "Preparing Neurodivergent Kids for the Holidays: A Family Guide"
 date: 2026-09-14
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/preparing-neurodivergent-kids-for-the-holidays-a-family-guide/pexels-tima-miroshnichenko-5813804-scaled.jpg"
-excerpt: "The holiday season brings disrupted routines, sensory overload, and unfamiliar social demands that can be especially challenging for neurodivergent children, including many kids with autism or ADHD. This guide offers evidence-informed strategies — visual schedules, sensory tool kits, social."
+hero_image: /assets/blog/images/preparing-neurodivergent-kids-for-the-holidays-a-family-guide/pexels-tima-miroshnichenko-5813804-scaled.jpg
+excerpt: The holiday season brings disrupted routines, sensory overload, and unfamiliar social demands that can be especially challenging for neurodivergent children, including many kids with autism or ADHD. This guide offers evidence-informed strategies — visual schedules, sensory tool kits, social.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/09/14/preparing-neurodivergent-kids-for-the-holidays-a-family-guide/"
 draft: false

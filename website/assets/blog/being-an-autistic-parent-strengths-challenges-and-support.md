@@ -3,8 +3,8 @@ title: "Being an Autistic Parent: Strengths, Challenges, and Support"
 date: 2026-10-16
 category: Developmental Milestones
 author: On Target ABA Team
-hero_image: "/assets/blog/images/being-an-autistic-parent-strengths-challenges-and-support/pexels-689600722-18070132-scaled-e1792173217151.jpg"
-excerpt: "Many autistic parents discover they are autistic only after their child is diagnosed. Research shows autistic parents face real challenges, including sensory overload, executive function demands, and judgement from others, but they also bring distinct strengths such as deep understanding of their."
+hero_image: /assets/blog/images/being-an-autistic-parent-strengths-challenges-and-support/pexels-689600722-18070132-scaled-e1792173217151.jpg
+excerpt: Many autistic parents discover they are autistic only after their child is diagnosed. Research shows autistic parents face real challenges, including sensory overload, executive function demands, and judgement from others, but they also bring distinct strengths such as deep understanding of their.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/10/16/being-an-autistic-parent-strengths-challenges-and-support/"
 draft: false

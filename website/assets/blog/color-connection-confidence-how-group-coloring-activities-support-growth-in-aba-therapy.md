@@ -3,8 +3,8 @@ title: "🖍️ Color, Connection & Confidence: How Group Coloring Activities Su
 date: 2025-11-17
 category: Life at On Target ABA
 author: On Target ABA Team
-hero_image: "/assets/blog/images/color-connection-confidence-how-group-coloring-activities-support-growth-in-aba-therapy/clinic-e1763392094385.jpg"
-excerpt: "This blog explores how group coloring activities in ABA therapy strengthen communication, social interaction, emotional regulation, and fine motor skills. Parents will learn why structured group activities — like the one shown in the photo — are powerful tools for growth, connection, and joyful."
+hero_image: /assets/blog/images/color-connection-confidence-how-group-coloring-activities-support-growth-in-aba-therapy/clinic-e1763392094385.jpg
+excerpt: This blog explores how group coloring activities in ABA therapy strengthen communication, social interaction, emotional regulation, and fine motor skills. Parents will learn why structured group activities — like the one shown in the photo — are powerful tools for growth, connection, and joyful.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2025/11/17/color-connection-confidence-how-group-coloring-activities-support-growth-in-aba-therapy/"
 draft: false

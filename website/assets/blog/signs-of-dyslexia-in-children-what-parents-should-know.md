@@ -3,8 +3,8 @@ title: "Signs of Dyslexia in Children: What Parents Should Know"
 date: 2026-09-08
 category: Specialized Programs
 author: On Target ABA Team
-hero_image: "/assets/blog/images/signs-of-dyslexia-in-children-what-parents-should-know/pexels-karola-g-5877573-scaled.jpg"
-excerpt: "This article explains what dyslexia is, how it affects reading and spelling, the early warning signs parents can watch for at different ages, and the steps families can take to get support — including how ABA-based strategies can help kids build confidence around learning challenges. Signs of."
+hero_image: /assets/blog/images/signs-of-dyslexia-in-children-what-parents-should-know/pexels-karola-g-5877573-scaled.jpg
+excerpt: This article explains what dyslexia is, how it affects reading and spelling, the early warning signs parents can watch for at different ages, and the steps families can take to get support — including how ABA-based strategies can help kids build confidence around learning challenges. Signs of.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/09/08/signs-of-dyslexia-in-children-what-parents-should-know/"
 draft: false

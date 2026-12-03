@@ -1,10 +1,10 @@
 ---
-title: "Why Is Early Intervention in Autism Important?"
+title: Why Is Early Intervention in Autism Important?
 date: 2025-10-27
 category: Parent Resources
 author: On Target ABA Team
-hero_image: "/assets/blog/images/why-is-early-intervention-in-autism-important/children-painting.png"
-excerpt: "Early intervention, which refers to targeted support and therapies provided to children from birth to age 3, is especially important in autism because it helps children develop communication, social, behavioral, and learning skills during the most critical stages of brain development. At On Target."
+hero_image: /assets/blog/images/why-is-early-intervention-in-autism-important/children-painting.png
+excerpt: Early intervention, which refers to targeted support and therapies provided to children from birth to age 3, is especially important in autism because it helps children develop communication, social, behavioral, and learning skills during the most critical stages of brain development. At On Target.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2025/10/27/why-is-early-intervention-in-autism-important/"
 draft: false

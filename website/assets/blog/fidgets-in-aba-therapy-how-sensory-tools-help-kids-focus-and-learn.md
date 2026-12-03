@@ -3,8 +3,8 @@ title: "Fidgets in ABA Therapy: How Sensory Tools Help Kids Focus and Learn"
 date: 2026-10-05
 category: Getting Started with ABA
 author: On Target ABA Team
-hero_image: "/assets/blog/images/fidgets-in-aba-therapy-how-sensory-tools-help-kids-focus-and-learn/pexels-towfiqu-barbhuiya-3440682-12670795-scaled.jpg"
-excerpt: "Fidgets in ABA therapy are sensory tools that help children with autism regulate their bodies, focus on learning, and stay engaged in sessions. Board Certified Behavior Analysts (BCBAs) and Registered Behavior Technicians (RBTs) choose fidgets based on each child’s needs and teach when and how to."
+hero_image: /assets/blog/images/fidgets-in-aba-therapy-how-sensory-tools-help-kids-focus-and-learn/pexels-towfiqu-barbhuiya-3440682-12670795-scaled.jpg
+excerpt: Fidgets in ABA therapy are sensory tools that help children with autism regulate their bodies, focus on learning, and stay engaged in sessions. Board Certified Behavior Analysts (BCBAs) and Registered Behavior Technicians (RBTs) choose fidgets based on each child’s needs and teach when and how to.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/10/05/fidgets-in-aba-therapy-how-sensory-tools-help-kids-focus-and-learn/"
 draft: false
