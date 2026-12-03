@@ -1,15 +1,80 @@
 /* mayfield-ohio.html: page-only additions to the rd-* redesign classes in app.css */
-.rd-mayfield-map { border-radius: 24px; overflow: hidden; border: 1px solid var(--c-line); box-shadow: var(--shadow-soft); aspect-ratio: 4 / 3; background: var(--c-paper); }
+.rd-mayfield-em { font-style: italic; font-weight: 600; color: var(--c-coral); }
+
+.rd-mayfield-hero { position: relative; }
+.rd-mayfield-hero .rd-hero__grid { position: relative; z-index: 1; grid-template-areas: "pill" "title" "lede" "chips" "cta" "art"; }
+.rd-mayfield-hero__pill { grid-area: pill; justify-self: start; }
+.rd-mayfield-hero__glow1 { width: 320px; height: 320px; left: -140px; top: 220px; opacity: .35; }
+.rd-mayfield-hero__glow2 { width: 300px; height: 300px; right: -120px; top: -60px; opacity: .45; }
+.rd-mayfield-photo { margin: 10px auto 0; }
+.rd-mayfield-photo__frame { position: relative; padding: 10px; border-radius: 32px; background: #fff; box-shadow: var(--shadow-pop); transform: rotate(1deg); }
+.rd-mayfield-photo__frame img { display: block; width: 100%; height: auto; aspect-ratio: 372 / 399; object-fit: cover; border-radius: 24px; }
+.rd-mayfield-photo__cap { padding: 12px 8px 6px; font-weight: 600; line-height: 1.35; color: var(--c-ink); }
+.rd-mayfield-photo__cap span { display: block; font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--c-mute); }
+
+.rd-mayfield-svcsec, .rd-mayfield-area, .rd-mayfield-ins { position: relative; overflow: hidden; }
+.rd-mayfield-svcsec { background: var(--c-paper); }
+.rd-mayfield-svcsec__inner, .rd-mayfield-area__inner, .rd-mayfield-ins__inner { position: relative; z-index: 1; }
+.rd-mayfield-svcsec__glow { width: 320px; height: 320px; right: -160px; top: -40px; opacity: .35; }
+.rd-mayfield-svcs { display: grid; gap: 12px; }
+.rd-mayfield-svc { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; border-radius: 24px; text-decoration: none; color: var(--c-ink); }
+.rd-mayfield-svc__tag { font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.rd-mayfield-svc__title { font-size: 1.3rem; font-weight: 700; line-height: 1.2; }
+.rd-mayfield-svc p { font-size: .98rem; line-height: 1.5; }
+.rd-mayfield-svc__more { margin-top: auto; padding-top: 4px; font-weight: 700; }
+.rd-mayfield-svc--teal { background: linear-gradient(135deg, var(--c-teal), var(--c-teal-deep)); color: #fff; }
+.rd-mayfield-svc--coral { background: var(--c-coral); color: #fff; }
+.rd-mayfield-svc--blush { background: var(--c-coral-soft); }
+.rd-mayfield-svc--sage { background: var(--c-sage-soft); }
+.rd-mayfield-svc--sun { background: var(--c-sun); }
+
+.rd-mayfield-dir { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; margin-top: -10px; font-weight: 700; color: var(--c-coral); }
+.rd-mayfield-map { height: 260px; border-radius: 24px; overflow: hidden; border: 1px solid var(--c-line); background: var(--c-teal-soft); }
 .rd-mayfield-map iframe { width: 100%; height: 100%; display: block; }
-.rd-mayfield-cities { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; max-width: 56rem; }
-.rd-mayfield-city { padding: 6px 12px; border: 1px solid var(--c-line); border-radius: 999px; background: #fff; font-size: .92rem; font-weight: 600; color: var(--c-ink); }
-.rd-split .rd-chips__panel .rd-h3 { padding-top: 14px; }
-.rd-mayfield-place .rd-chips__panel { margin-top: 20px; }
+
+.rd-mayfield-area__glow { width: 320px; height: 320px; right: -140px; top: 60px; opacity: .35; }
+.rd-mayfield-area__inner { display: grid; gap: 28px; }
+.rd-mayfield-area__inner > * { min-width: 0; }
+.rd-mayfield-area__card { padding: 22px 20px; border-radius: 24px; background: #fff; border: 1px solid var(--c-line); box-shadow: var(--shadow-soft); }
+.rd-mayfield-area__label { font-weight: 700; font-size: 1.05rem; color: var(--c-ink); }
+.rd-mayfield-cities { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.rd-mayfield-city { padding: 6px 12px; border-radius: 999px; background: var(--c-coral-soft); font-size: .9rem; font-weight: 600; color: var(--c-ink); }
+.rd-mayfield-city:nth-child(4n+2) { background: var(--c-teal-soft); }
+.rd-mayfield-city:nth-child(4n+3) { background: var(--c-sun-soft); }
+.rd-mayfield-city:nth-child(4n) { background: var(--c-sage-soft); }
+
+.rd-mayfield-ins { text-align: center; }
+.rd-mayfield-ins .rd-lede { margin-inline: auto; }
+.rd-mayfield-ins h2 em { font-style: italic; color: var(--c-sun); }
+.rd-mayfield-ins__glow1 { width: 320px; height: 320px; left: -160px; top: -120px; opacity: .35; }
+.rd-mayfield-ins__glow2 { width: 280px; height: 280px; right: -140px; bottom: -120px; opacity: .25; }
+.rd-mayfield-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 62rem; margin: 28px auto 0; }
+.rd-mayfield-plans li { display: grid; place-items: center; min-height: 56px; padding: 10px; border-radius: 14px; background: rgba(255,255,255,.12); font-weight: 600; color: #fff; }
+.rd-mayfield-plans .rd-mayfield-plan--sun { background: var(--c-sun); color: var(--c-ink); }
+
+.rd-mayfield-reviews { display: grid; gap: 14px; }
+.rd-mayfield-reviews .review-card { width: auto; max-width: none; height: 100%; }
+
 @media (min-width: 768px) {
-  .rd-mayfield-map { aspect-ratio: 1 / 1; max-width: 520px; width: 100%; justify-self: end; }
-  .rd-mayfield-hero .rd-hero__art { max-width: 440px; }
+  .rd-mayfield-hero .rd-hero__grid {
+    grid-template-areas: "pill art" "title art" "lede art" "chips art" "cta art";
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+  .rd-mayfield-hero .rd-hero__art { max-width: 420px; margin: 0; }
+  .rd-mayfield-hero__glow1 { width: 460px; height: 460px; left: -160px; top: 160px; }
+  .rd-mayfield-hero__glow2 { width: 420px; height: 420px; right: -120px; top: -40px; }
+  .rd-mayfield-svcs { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; }
+  .rd-mayfield-svc { grid-column: span 3; padding: 28px; min-height: 220px; gap: 8px; }
+  .rd-mayfield-svc:last-child { grid-column: span 6; min-height: 0; }
+  .rd-mayfield-svc__title { font-size: 1.55rem; }
+  .rd-mayfield-map { height: 360px; }
+  .rd-mayfield-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-mayfield-reviews { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 }
 @media (min-width: 1100px) {
-  .rd-mayfield-rail { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .rd-mayfield-rail > .rd-svc--ink { grid-column: span 2; }
+  .rd-mayfield-svc { grid-column: span 2; }
+  .rd-mayfield-svc:nth-child(n+4) { grid-column: span 3; min-height: 190px; }
+  .rd-mayfield-locs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-mayfield-area__inner { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: start; }
+  .rd-mayfield-plans { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }

@@ -474,18 +474,24 @@
 
 <link rel="stylesheet" href="/assets/css/rd/pages/reynoldsburg-ohio.css">
 
-<main class="rd-page">
+<main class="rd-page" data-cta-label="Start intake" data-cta-href="pre-intake-form.html">
 
 <!-- ============ HERO ============ -->
 <section id="main-content" class="rd-hero rd-ry-hero">
+  <div class="blob blob-sun rd-ry-glow rd-ry-glow--sun" aria-hidden="true"></div>
+  <div class="blob blob-coral rd-ry-glow rd-ry-glow--coral" aria-hidden="true"></div>
   <div class="rd-wrap rd-hero__grid">
     <h1 data-editable="hero-headline" class="rd-h1 rd-hero__title">ABA therapy at our Reynoldsburg center, east Columbus</h1>
 
     <p data-editable="hero-subhead" class="rd-lede rd-hero__lede">Short wait times, ages 2&ndash;7, most insurance accepted.</p>
 
     <div class="rd-hero__chips rd-ry-card">
-      <div class="rd-center"><div><div class="rd-center__name">Reynoldsburg center</div><div class="rd-center__addr">4707 Hilton Corporate Dr, Columbus, OH 43232</div></div><a class="rd-call" href="tel:6146811030" aria-label="Call the Reynoldsburg center, (614) 681-1030">(614) 681-1030</a></div>
-      <p class="rd-chips__hours">Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+      <div class="rd-center__name">Reynoldsburg center</div>
+      <div class="rd-ry-card__addr">4707 Hilton Corporate Dr, Columbus, OH 43232</div>
+      <div class="rd-ry-card__row">
+        <p class="rd-chips__hours">Mon&ndash;Fri, 8:00 AM &ndash; 5:00 PM</p>
+        <a class="rd-call" href="tel:6146811030" aria-label="Call the Reynoldsburg center, (614) 681-1030">(614) 681-1030</a>
+      </div>
     </div>
 
     <div class="rd-hero__cta">
@@ -509,7 +515,7 @@
 <section class="rd-sec rd-sec--paper">
   <div class="rd-wrap rd-split rd-split--flip">
     <div>
-      <h2 class="rd-h2 reveal">What&rsquo;s inside the Reynoldsburg center?</h2>
+      <h2 class="rd-h2 reveal">What&rsquo;s inside the <em class="italic text-coral">Reynoldsburg center?</em></h2>
       <p class="rd-lede reveal">A gym and sensory rooms, so therapy feels like play.</p>
       <div class="rd-skills">
         <div class="rd-skill reveal"><h3 class="rd-h3">Gym on-site</h3><p>Swings, slides and room to move.</p></div>
@@ -534,39 +540,68 @@
 </section>
 
 <!-- ============ SERVICES ============ -->
-<section class="rd-sec">
+<section class="rd-sec bg-white border-y border-line">
   <div class="rd-wrap">
-    <div class="max-w-3xl">
-      <h2 data-editable="section-1-headline" class="rd-h2 reveal">What ABA services are offered in Reynoldsburg?</h2>
-      <p data-editable="intro-paragraph" class="rd-lede reveal">At the center, at home, or at school and daycare.</p>
+    <div class="max-w-2xl">
+      <div class="reveal eyebrow"><span class="dot"></span> What we offer in Reynoldsburg</div>
+      <h2 data-editable="section-1-headline" class="rd-h2 reveal reveal-delay-1 mt-4">Four ways we support <em class="italic text-coral">east Columbus</em> families.</h2>
+      <p data-editable="intro-paragraph" class="rd-lede reveal reveal-delay-2">Center-based programming at our Hilton Corporate Dr clinic plus in-home services across east Columbus and Franklin County.</p>
     </div>
-    <div class="rd-rail rd-rail--4 mt-8">
-      <a href="center-based-aba-therapy.html" class="rd-svc reveal">
-        <span class="rd-svc__tag">At the center</span>
-        <h3 class="rd-h3">Center-based ABA therapy</h3>
-        <p>1:1 and small-group sessions on Hilton Corporate Dr.</p>
-        <span class="rd-textlink">Center-based ABA <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+      <a href="center-based-aba-therapy.html" class="reveal lift group relative overflow-hidden rounded-3xl bg-gradient-to-br from-teal to-teal-deep text-white p-7 min-h-[280px] flex flex-col justify-between">
+        <div class="absolute -right-10 -top-10 w-56 h-56 rounded-full bg-white/10 blur-2xl" aria-hidden="true"></div>
+        <div class="relative">
+          <div class="w-11 h-11 grid place-items-center rounded-xl bg-white/15">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+          </div>
+          <h3 class="mt-5 font-display text-2xl font-600 leading-tight">Center-Based ABA</h3>
+          <p class="mt-3 text-white/85 text-sm">Structured 1:1 and small-group ABA sessions at our Reynoldsburg / Hilton Corporate Dr center.</p>
+        </div>
+        <div class="relative mt-5 inline-flex items-center gap-2 font-semibold text-sm">
+          Learn more <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+        </div>
       </a>
-      <a href="in-home-aba-therapy.html" class="rd-svc reveal reveal-delay-1">
-        <span class="rd-svc__tag">At home</span>
-        <h3 class="rd-h3">In-home ABA therapy</h3>
-        <p>Across east Columbus and Franklin County.</p>
-        <span class="rd-textlink">In-home ABA <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+
+      <a href="in-home-aba-therapy.html" class="reveal reveal-delay-1 lift group relative overflow-hidden rounded-3xl bg-cream ring-1 ring-line p-7 min-h-[280px] flex flex-col justify-between">
+        <div>
+          <div class="w-11 h-11 grid place-items-center rounded-xl bg-coral text-white">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 12l2-2 7-7 7 7 2 2"/><path d="M5 10v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V10"/></svg>
+          </div>
+          <h3 class="mt-5 font-display text-2xl font-600 leading-tight">In-Home ABA</h3>
+          <p class="mt-3 text-ink-soft text-sm">Therapists travel to homes across east Columbus and Franklin County.</p>
+        </div>
+        <div class="mt-5 inline-flex items-center gap-2 font-semibold text-coral text-sm">
+          Learn more <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+        </div>
       </a>
-      <a href="our-services.html#school" class="rd-svc reveal reveal-delay-2">
-        <span class="rd-svc__tag">In Ohio</span>
-        <h3 class="rd-h3">School and daycare-based ABA</h3>
-        <p>Support in class, alongside peers.</p>
-        <span class="rd-textlink">School support <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+
+      <a href="our-services.html#school" class="reveal reveal-delay-2 lift group relative overflow-hidden rounded-3xl bg-sun-soft ring-1 ring-line p-7 min-h-[280px] flex flex-col justify-between">
+        <div>
+          <div class="w-11 h-11 grid place-items-center rounded-xl bg-sun text-ink">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+          </div>
+          <h3 class="mt-5 font-display text-2xl font-600 leading-tight">School and Daycare</h3>
+          <p class="mt-3 text-ink-soft text-sm">Support in class, alongside peers. Ohio only.</p>
+        </div>
+        <div class="mt-5 inline-flex items-center gap-2 font-semibold text-coral text-sm">
+          Learn more <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+        </div>
       </a>
-      <a href="early-intervention-autism-program.html" class="rd-svc rd-svc--ink reveal reveal-delay-3">
-        <span class="rd-svc__tag">For young children</span>
-        <h3 class="rd-h3">Early intervention</h3>
-        <p>Programs for toddlers and preschoolers.</p>
-        <span class="rd-textlink">Early intervention <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+
+      <a href="early-intervention-autism-program.html" class="reveal reveal-delay-3 lift group relative overflow-hidden rounded-3xl bg-sage-soft ring-1 ring-line p-7 min-h-[280px] flex flex-col justify-between">
+        <div>
+          <div class="w-11 h-11 grid place-items-center rounded-xl bg-teal-deep text-white">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3 class="mt-5 font-display text-2xl font-600 leading-tight">Early Intervention</h3>
+          <p class="mt-3 text-ink-soft text-sm">Programs for toddlers and preschoolers.</p>
+        </div>
+        <div class="mt-5 inline-flex items-center gap-2 font-semibold text-teal-deep text-sm">
+          Learn more <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+        </div>
       </a>
     </div>
-    <p class="rd-rail__hint reveal" aria-hidden="true">Swipe for more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></p>
   </div>
 </section>
 
@@ -574,14 +609,8 @@
 <section class="rd-sec rd-band">
   <div class="rd-wrap rd-split">
     <div class="rd-split__media reveal">
-      <div class="rd-ring rd-ring--draw reveal">
-        <svg class="rd-ring__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-          <circle class="rd-ring__disk" cx="50" cy="50" r="36"/>
-          <circle class="rd-ring__r rd-ring__r--1" cx="50" cy="50" r="39.5"/>
-          <circle class="rd-ring__r rd-ring__r--2" cx="50" cy="50" r="43.5"/>
-          <circle class="rd-ring__r rd-ring__r--3" cx="50" cy="50" r="47.5"/>
-        </svg>
-        <img class="rd-ring__img" src="assets/images/redesign/home/girl-smiling-evaluation-440.webp" srcset="assets/images/redesign/home/girl-smiling-evaluation-440.webp 440w, assets/images/redesign/home/girl-smiling-evaluation-800.webp 800w" sizes="(min-width: 768px) 345px, 216px" width="440" height="440" loading="lazy" decoding="async" alt="A smiling girl with her hands on her head">
+      <div class="rd-ry-family">
+        <img src="assets/images/redesign/pages/reynoldsburg-ohio/mom-son-thumbs-up-600.webp" srcset="assets/images/redesign/pages/reynoldsburg-ohio/mom-son-thumbs-up-400.webp 400w, assets/images/redesign/pages/reynoldsburg-ohio/mom-son-thumbs-up-600.webp 600w" sizes="(min-width: 768px) 420px, 320px" width="600" height="473" loading="lazy" decoding="async" alt="A smiling mother and son giving a thumbs up">
       </div>
     </div>
     <div>
@@ -602,33 +631,36 @@
       <h2 class="rd-h2 reveal">Where is the Reynoldsburg ABA center?</h2>
       <p class="rd-lede reveal">An easy drive from anywhere east of downtown Columbus.</p>
     </div>
-    <div class="rd-ry-visit mt-8">
-      <div class="rd-ry-visit__card reveal">
-        <div class="rd-ry-visit__row">
-          <p class="rd-small">Address</p>
-          <p class="rd-ry-visit__val">4707 Hilton Corporate Dr<br>Columbus, OH 43232</p>
-          <a href="https://www.google.com/maps/search/?api=1&query=4707+Hilton+Corporate+Dr+Columbus+OH+43232" target="_blank" rel="noopener" class="rd-textlink">Get directions <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-        </div>
-        <div class="rd-ry-visit__row">
-          <p class="rd-small">Phone</p>
-          <a class="rd-call" href="tel:6146811030" aria-label="Call the Reynoldsburg center, (614) 681-1030">(614) 681-1030</a>
-        </div>
-        <div class="rd-ry-visit__row">
-          <p class="rd-small">Hours</p>
-          <p class="rd-ry-visit__val">Monday &ndash; Friday, 8:00 AM &ndash; 5:00 PM</p>
-        </div>
+    <div class="rd-home-locs mt-8">
+      <div class="rd-home-loc lift reveal">
+        <div class="rd-home-loc__state">This center</div>
+        <h3 class="rd-home-loc__name">Columbus &mdash; Reynoldsburg</h3>
+        <p class="rd-home-loc__addr">4707 Hilton Corporate Dr, Columbus, OH 43232</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 8 AM&ndash;5 PM</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=4707+Hilton+Corporate+Dr+Columbus+OH+43232" target="_blank" rel="noopener" class="rd-textlink rd-ry-dir">Get directions <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a class="rd-home-loc__call" href="tel:6146811030" aria-label="Call Columbus, Reynoldsburg, (614) 681-1030">(614) 681-1030 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </div>
-      <div class="rd-ry-visit__map reveal reveal-delay-1">
-            <iframe
-              class="w-full h-full"
-              src="https://www.google.com/maps?q=4707+Hilton+Corporate+Dr+Columbus+OH+43232&output=embed"
-              style="border:0"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Map to On Target ABA Reynoldsburg, Ohio"></iframe>
+      <div class="rd-home-loc lift reveal reveal-delay-1">
+        <div class="rd-home-loc__state">Also in Columbus</div>
+        <h3 class="rd-home-loc__name"><a href="gahanna-ohio.html">Columbus &mdash; Airport School Age</a></h3>
+        <p class="rd-home-loc__addr">2760 Airport Dr, Suite 110, Columbus, OH 43219</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 8 AM&ndash;5 PM</p>
+        <a class="rd-home-loc__call" href="tel:6146811030" aria-label="Call Columbus, Airport School Age, (614) 681-1030">(614) 681-1030 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="rd-home-loc lift reveal reveal-delay-2">
+        <div class="rd-home-loc__state">Also in Columbus</div>
+        <h3 class="rd-home-loc__name"><a href="gahanna-ohio.html">Columbus &mdash; Airport Early Learners</a></h3>
+        <p class="rd-home-loc__addr">2740 Airport Dr, Suite 240, Columbus, OH 43219</p>
+        <p class="rd-home-hrs">Mon&ndash;Fri, 9 AM&ndash;5 PM</p>
+        <a class="rd-home-loc__call" href="tel:6146811030" aria-label="Call Columbus, Airport Early Learners, (614) 681-1030">(614) 681-1030 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </div>
     </div>
-    <p class="rd-small mt-6">Near the airport? See our <a href="gahanna-ohio.html">Airport centers</a> or <a href="columbus.html">all Columbus centers</a>.</p>
+    <div class="rd-locmap mt-6 reveal">
+      <iframe src="https://www.google.com/maps?q=4707+Hilton+Corporate+Dr+Columbus+OH+43232&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to On Target ABA Reynoldsburg, Ohio"></iframe>
+    </div>
+    <div class="mt-6 reveal">
+      <a href="columbus.html" class="rd-textlink">All Columbus centers <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -636,7 +668,7 @@
 <section class="rd-sec rd-sec--sage">
   <div class="rd-wrap">
     <div class="max-w-3xl">
-      <h2 class="rd-h2 reveal">Which areas near Reynoldsburg do you serve?</h2>
+      <h2 class="rd-h2 reveal">Which <em class="italic text-coral">areas near Reynoldsburg</em> do you serve?</h2>
       <p class="rd-lede reveal">Families across east Columbus. In-home across Franklin County.</p>
     </div>
     <ul class="rd-ry-towns mt-6">
@@ -685,7 +717,7 @@
 <section class="rd-sec rd-sec--paper">
   <div class="rd-wrap rd-split rd-split--flip rd-ry-split--left">
     <div>
-      <h2 class="rd-h2 reveal">Why do east Columbus families choose On Target ABA?</h2>
+      <h2 class="rd-h2 reveal">Why do <em class="italic text-coral">east Columbus</em> families choose On Target ABA?</h2>
       <p class="rd-lede reveal">Small caseloads and a team that picks up the phone.</p>
       <div class="rd-skills">
         <div class="rd-skill reveal"><h3 class="rd-h3">Short wait times</h3><p>We get your child started fast.</p></div>
@@ -709,17 +741,29 @@
 </section>
 
 <!-- ============ INSURANCE ============ -->
-<section class="rd-sec">
-  <div class="rd-wrap">
-    <div class="max-w-3xl">
-      <h2 class="rd-h2 reveal">Does the Reynoldsburg center take my insurance?</h2>
-      <p class="rd-lede reveal">Most major plans, including many Medicaid plans. We check your benefits.</p>
+<section class="rd-sec rd-band relative overflow-hidden">
+  <div class="blob blob-coral w-[400px] h-[400px] -left-24 -top-24 opacity-50" aria-hidden="true"></div>
+  <div class="blob blob-sun w-[300px] h-[300px] -right-20 -bottom-20 opacity-30" aria-hidden="true"></div>
+  <div class="rd-wrap relative">
+    <div class="text-center">
+      <div class="reveal eyebrow text-sun"><span class="dot"></span> Coverage</div>
+      <h2 class="rd-h2 reveal reveal-delay-1 mt-4">Does the Reynoldsburg center take <em class="italic text-sun">my insurance?</em></h2>
+      <p class="rd-lede reveal reveal-delay-2 mx-auto">Most major plans, including many Medicaid plans. We check your benefits.</p>
     </div>
+    <ul class="rd-ry-plans reveal reveal-delay-3" aria-label="Ohio plans we take include">
+      <li>Aetna</li>
+      <li>Anthem</li>
+      <li>Molina</li>
+      <li>Buckeye</li>
+      <li>Ambetter</li>
+      <li class="rd-ry-plans__sun">Ohio Medicaid</li>
+    </ul>
     <div class="rd-ticker reveal" role="region" aria-label="Insurance plans we accept">
       <div class="rd-ticker__track"><img src="assets/images/redesign/home/insurance/logo-select-health.svg" alt="Select Health" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-umr.svg" alt="UMR" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-ambetter.svg" alt="Ambetter Health" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-aetna.svg" alt="Aetna" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-buckeye.png" alt="Buckeye Health Plan" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-healthplans.svg" alt="HealthPlans" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-humana.svg" alt="Humana" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-healthchoice.svg" alt="Health Choice" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-medical-mutual.png" alt="Medical Mutual" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-molina.png" alt="Molina" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-medicaid.png" alt="Medicaid" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-emihealth.png" alt="EMI Health" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-champva.png" alt="CHAMPVA" height="40" loading="lazy" decoding="async"><img src="assets/images/redesign/home/insurance/logo-select-health.svg" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-umr.svg" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-ambetter.svg" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-aetna.svg" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-buckeye.png" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-healthplans.svg" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-humana.svg" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-healthchoice.svg" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-medical-mutual.png" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-molina.png" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-medicaid.png" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-emihealth.png" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"><img src="assets/images/redesign/home/insurance/logo-champva.png" alt="" height="40" loading="lazy" decoding="async" aria-hidden="true"></div>
     </div>
-    <p class="rd-body mt-6">In Ohio we take Aetna, Anthem, Molina, Buckeye, Ambetter and Ohio Medicaid, among others.</p>
-    <a href="insurance.html" class="rd-textlink mt-2">Verify your insurance <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    <div class="mt-8 text-center reveal">
+      <a href="insurance.html" class="btn btn-sun">Verify your insurance</a>
+    </div>
   </div>
 </section>
 
@@ -727,11 +771,12 @@
 <section class="rd-sec rd-sec--sage">
   <div class="rd-wrap">
     <div class="max-w-3xl">
-      <h2 class="rd-h2 reveal">What do Columbus parents say about On Target ABA?</h2>
+      <div class="reveal eyebrow"><span class="dot"></span> Real reviews</div>
+      <h2 class="rd-h2 reveal mt-4">What do <em class="italic text-coral">Columbus parents</em> say about On Target ABA?</h2>
       <p class="rd-lede reveal">Real reviews from our families.</p>
     </div>
-    <div class="rd-rail rd-reviews mt-8">
-<article class="review-card">
+    <div class="rd-ry-reviews mt-8">
+      <article class="review-card reveal">
           <div class="review-stars" role="img" aria-label="5 out of 5 stars">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
@@ -748,7 +793,7 @@
             </div>
           </div>
         </article>
-<article class="review-card">
+      <article class="review-card reveal">
           <div class="review-stars" role="img" aria-label="5 out of 5 stars">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
@@ -765,7 +810,7 @@
             </div>
           </div>
         </article>
-<article class="review-card">
+      <article class="review-card reveal">
           <div class="review-stars" role="img" aria-label="5 out of 5 stars">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
@@ -782,7 +827,7 @@
             </div>
           </div>
         </article>
-<article class="review-card">
+      <article class="review-card reveal">
           <div class="review-stars" role="img" aria-label="5 out of 5 stars">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
@@ -800,7 +845,6 @@
           </div>
         </article>
     </div>
-    <p class="rd-rail__hint reveal" aria-hidden="true">Swipe for more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></p>
   </div>
 </section>
 
@@ -845,23 +889,17 @@
   </div>
 </section>
 
-<!-- ============ CLOSING CALL BAND ============ -->
-<section class="rd-sec rd-band rd-close">
-  <svg class="rd-close__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-    <circle cx="50" cy="50" r="12" fill="#F55050"/>
-    <circle cx="50" cy="50" r="22" fill="none" stroke="#F2C50C" stroke-width="3"/>
-    <circle cx="50" cy="50" r="33" fill="none" stroke="#6CBCAF" stroke-width="3"/>
-    <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(251,250,234,.18)" stroke-width="3"/>
-  </svg>
-  <div class="rd-wrap">
-    <div class="max-w-2xl">
-      <h2 class="rd-h2 reveal">Get started in Reynoldsburg.</h2>
-      <p class="rd-lede reveal">Call the Reynoldsburg team or send the form.</p>
-      <div class="rd-actions mt-8 reveal">
-        <a href="pre-intake-form.html" class="btn btn-coral">Start intake</a>
-        <a href="tel:6146811030" class="btn btn-ghost" aria-label="Call the Reynoldsburg center at (614) 681-1030">(614) 681-1030</a>
-      </div>
-      <a href="autism-testing.html" class="rd-textlink mt-3">Schedule autism testing <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+<!-- ============ CLOSING ============ -->
+<section class="rd-sec rd-warmclose">
+  <div class="blob blob-sun rd-warmclose__glow" aria-hidden="true"></div>
+  <div class="rd-wrap rd-warmclose__inner">
+    <div class="reveal eyebrow"><span class="dot"></span> Reynoldsburg families</div>
+    <h2 class="rd-warmclose__title font-display reveal reveal-delay-1">Get started in <em>Reynoldsburg.</em></h2>
+    <p class="rd-warmclose__body reveal reveal-delay-2">Call the Reynoldsburg team or send the form.</p>
+    <div class="rd-warmclose__actions reveal reveal-delay-3">
+      <a href="pre-intake-form.html" class="btn btn-coral">Start intake</a>
+      <a href="tel:6146811030" class="btn btn-ink" aria-label="Call the Reynoldsburg center at (614) 681-1030">Call (614) 681-1030</a>
+      <a href="autism-testing.html" class="btn btn-ghost">Schedule autism testing</a>
     </div>
   </div>
 </section>

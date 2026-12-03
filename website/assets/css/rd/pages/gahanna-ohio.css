@@ -1,14 +1,54 @@
 /* gahanna-ohio.html: page-only additions to the rd-* redesign classes in app.css */
 .rd-gah-hero__centers { max-width: 520px; margin-top: 0; }
 
-.rd-gah-centers { display: grid; gap: 12px; }
-.rd-gah-center { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 20px; padding: 20px; }
-.rd-gah-center__addr { color: var(--c-ink-soft); margin-top: 4px; line-height: 1.5; }
-.rd-gah-center__note { font-size: .95rem; color: var(--c-mute); margin-top: 2px; line-height: 1.5; }
-.rd-gah-center__links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 12px; }
+/* Old-beta warmth: pills, italic accents, soft glows */
+.rd-gah-pill { margin-bottom: 16px; }
+.rd-page .rd-h1 em, .rd-page .rd-h2 em { font-style: italic; color: var(--c-coral); }
+.rd-page .rd-band .rd-h2 em, .rd-gah-pill.text-sun { color: var(--c-sun); }
+.rd-gah-glow { position: relative; overflow: hidden; }
+.rd-gah-glow > .rd-wrap { position: relative; z-index: 1; }
+.rd-gah-blob--l { width: 340px; height: 340px; left: -170px; top: 25%; opacity: .25; }
+.rd-gah-blob--r { width: 340px; height: 340px; right: -150px; top: -90px; opacity: .35; }
 
-.rd-gah-map { border-radius: 20px; overflow: hidden; border: 1px solid var(--c-line); background: var(--c-paper); }
-.rd-gah-map iframe { display: block; width: 100%; height: 220px; border: 0; }
+/* Hero photo: white frame, slight tilt, yellow dot */
+.rd-gah-photo { position: relative; padding: 12px; background: #fff; border-radius: 32px; box-shadow: var(--shadow-pop); transform: rotate(1deg); }
+.rd-gah-hero__art { position: relative; z-index: 0; }
+.rd-gah-hero__art::before { content: ""; position: absolute; z-index: -1; width: 88px; height: 88px; left: -24px; bottom: -22px; border-radius: 50%; background: var(--c-sun); }
+.rd-gah-photo img { display: block; width: 100%; height: auto; aspect-ratio: 372 / 399; object-fit: cover; border-radius: 22px; }
+
+/* Service cards: one color each, stacked on phones */
+.rd-gah-svcs { display: grid; gap: 14px; }
+.rd-gah-svc { display: flex; flex-direction: column; padding: 24px; border-radius: 24px; color: var(--c-ink); text-decoration: none; box-shadow: 0 0 0 1px var(--c-line); }
+.rd-gah-svc p { margin-top: 8px; line-height: 1.55; color: var(--c-ink-soft); }
+.rd-gah-svc__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--c-teal-deep); color: #fff; }
+.rd-gah-svc__name { margin-top: 18px; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.5rem; line-height: 1.2; }
+.rd-gah-svc__more { display: inline-flex; align-items: center; gap: .4rem; margin-top: auto; padding-top: 16px; font-weight: 700; color: var(--c-teal-deep); }
+.rd-gah-svc--teal { background: linear-gradient(135deg, var(--c-teal), var(--c-teal-deep)); color: #fff; }
+.rd-gah-svc--teal p, .rd-gah-svc--teal .rd-gah-svc__more { color: #fff; }
+.rd-gah-svc--teal .rd-gah-svc__icon { background: rgba(255,255,255,.16); }
+.rd-gah-svc--cream { background: var(--c-cream); }
+.rd-gah-svc--cream .rd-gah-svc__icon, .rd-gah-svc--blush .rd-gah-svc__icon { background: var(--c-coral); }
+.rd-gah-svc--sage { background: var(--c-sage-soft); }
+.rd-gah-svc--blush { background: var(--c-coral-soft); }
+.rd-gah-svc--mint { background: var(--c-teal-soft); }
+.rd-gah-svc--sun { background: var(--c-sun-soft); }
+.rd-gah-svc--sun .rd-gah-svc__icon { background: var(--c-sun); color: var(--c-ink); }
+
+/* Two center cards beside the photo */
+.rd-gah-locs .rd-home-hrs { margin-bottom: 4px; }
+.rd-gah-dir { margin-bottom: 8px; }
+
+/* Insurance: readable plan names on the dark band */
+.rd-gah-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 28px; padding: 0; list-style: none; }
+.rd-gah-plans li { padding: 16px 10px; border-radius: 14px; background: rgba(255,255,255,.12); color: #fff; font-weight: 600; text-align: center; }
+.rd-gah-plans li.is-sun { background: var(--c-sun); color: var(--c-ink); font-weight: 700; }
+.rd-gah-ins .rd-ticker { background: rgba(255,255,255,.06); }
+.rd-gah-ins .rd-gah-inline { color: var(--c-sun); }
+.rd-gah-verify { min-height: 52px; justify-content: center; }
+
+/* Reviews: all three in the normal scroll */
+.rd-gah-reviews { display: grid; gap: 16px; }
+.rd-gah-reviews .review-card { background: var(--c-cream); }
 
 .rd-gah-area { max-width: 720px; }
 .rd-gah-chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -22,10 +62,15 @@
 .rd-gah-start .rd-steps { margin-top: 8px; }
 .rd-gah-start .rd-small { margin-bottom: 4px; }
 
+@media (max-width: 767.98px) {
+  .rd-gah-verify { width: 100%; }
+}
 @media (min-width: 768px) {
   .rd-gah-hero__art { width: 100%; max-width: 420px; }
-  .rd-gah-map iframe { height: 320px; }
-  .rd-gah-rail--5 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-gah-svcs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .rd-gah-locs { grid-template-columns: minmax(0, 1fr); }
+  .rd-gah-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-gah-reviews { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 
   /* Steps sit beside a photo here, so keep the vertical phone layout */
   .rd-gah-start .rd-steps { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 12px; }
@@ -35,5 +80,7 @@
   .rd-gah-start .rd-step .rd-h3 { padding-top: 13px; }
 }
 @media (min-width: 1100px) {
-  .rd-gah-rail--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .rd-gah-svcs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rd-gah-locs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rd-gah-plans { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
