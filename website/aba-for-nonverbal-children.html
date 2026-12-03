@@ -805,6 +805,35 @@
 <script src="/assets/js/header.js?v=01dd1709" defer></script>
 <script src="/assets/js/footer.js?v=01dd1709" defer></script>
 <script src="/assets/js/app.js?v=aa91bf35" defer></script>
+<script>
+  (function(){
+    var chooser = document.querySelector('[data-city-chooser]');
+    if (chooser) {
+      var chips = chooser.querySelectorAll('.rd-chip');
+      chips.forEach(function(chip){
+        chip.addEventListener('click', function(){
+          var open = chip.getAttribute('aria-expanded') === 'true';
+          chips.forEach(function(c){
+            c.setAttribute('aria-expanded', 'false');
+            document.getElementById(c.getAttribute('aria-controls')).hidden = true;
+          });
+          if (!open) {
+            chip.setAttribute('aria-expanded', 'true');
+            document.getElementById(chip.getAttribute('aria-controls')).hidden = false;
+          }
+        });
+      });
+    }
+    var desk = window.matchMedia('(min-width: 768px)');
+    var cities = document.querySelectorAll('.rd-city');
+    function syncCities(){ cities.forEach(function(d){ d.open = desk.matches; }); }
+    syncCities();
+    if (desk.addEventListener) desk.addEventListener('change', syncCities);
+    cities.forEach(function(d){
+      d.querySelector('summary').addEventListener('click', function(e){ if (desk.matches) e.preventDefault(); });
+    });
+  })();
+</script>
 <script src="/assets/js/rd/pages/cta-after-hero.js" defer></script>
 </body>
 </html>

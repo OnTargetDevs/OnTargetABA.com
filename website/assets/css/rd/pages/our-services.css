@@ -33,7 +33,7 @@
 .rd-os-photo__cap {
   position: absolute; left: 8px; right: 8px; bottom: 8px; border-radius: 0 0 22px 22px;
   padding: 40px 16px 14px; color: #fff;
-  background: linear-gradient(0deg, rgba(8,66,76,.78) 0%, rgba(8,66,76,0) 100%);
+  background: linear-gradient(0deg, rgba(8,66,76,.94) 0%, rgba(8,66,76,.8) 55%, rgba(8,66,76,0) 100%);
 }
 .rd-os-photo__kicker { font-size: .68rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; opacity: .9; }
 .rd-os-photo__line { margin-top: 2px; font-size: 1.05rem; font-weight: 600; line-height: 1.2; }

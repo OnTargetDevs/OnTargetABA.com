@@ -23,6 +23,7 @@
   text-align: center; padding-inline: 16px;
 }
 .rd-ins-strip .rd-ticker { margin-top: 12px; }
+a.rd-textlink[href="#verify"] { margin-top: 16px; }
 .rd-ins-strip .rd-ticker__track img { height: 34px; }
 
 .rd-ins-states { display: grid; gap: 12px; margin-top: 20px; }

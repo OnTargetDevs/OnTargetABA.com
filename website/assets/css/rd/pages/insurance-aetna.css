@@ -5,11 +5,11 @@
 .rd-aetna-badge {
   grid-area: badge; justify-self: start;
   display: inline-flex; align-items: center; gap: 10px;
-  background: #fff; border: 1px solid var(--c-line); border-radius: 999px;
+  background: #08424C; border: 1px solid #08424C; border-radius: 999px;
   padding: 6px 14px 6px 12px; box-shadow: var(--shadow-soft);
 }
 .rd-aetna-badge img { height: 28px; width: auto; display: block; }
-.rd-aetna-badge span { font-weight: 700; font-size: .85rem; line-height: 1.25; color: var(--c-teal-deep); }
+.rd-aetna-badge span { font-weight: 700; font-size: .85rem; line-height: 1.25; color: #fff; }
 
 .rd-aetna-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; max-width: 520px; }
 .rd-aetna-stats li {
