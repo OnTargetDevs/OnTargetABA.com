@@ -122,7 +122,8 @@
   content: ""; width: 24px; height: 24px; margin-top: .15em; border-radius: 50%;
   background: radial-gradient(circle, var(--c-coral-bright) 0 26%, transparent 27% 48%, var(--c-teal-bright) 49% 64%, transparent 65%);
 }
-.rd-home-needs li > span { font-weight: 400; color: var(--c-teal); }
+.rd-home-needs__t { margin: 0; }
+.rd-home-needs__t > span { font-weight: 400; color: var(--c-teal); }
 .rd-home-needs li.reveal.r-hide:not(.in) { transform: translateX(-18px); }
 @media (min-width: 768px) {
   .rd-home-turn__h { font-size: clamp(2.5rem, 4.2vw, 3.6rem); }
