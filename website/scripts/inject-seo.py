@@ -639,7 +639,7 @@ SEO_PAGES = {
     },
     "insurance-anthem.html": {
         "title": 'Anthem Blue Cross and ABA Therapy — On Target ABA',
-        "desc": 'On Target ABA is out of network with Anthem Blue Cross Blue Shield. If your child also has an accepted Ohio Medicaid plan, call us and we will check.',
+        "desc": 'Have Anthem Blue Cross Blue Shield? Call us first. In Ohio we are out of network with its commercial plans, but a child who also has an accepted Ohio Medicaid plan may still be able to come to us.',
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Insurance", "insurance.html"), ("Anthem", None)],
         "primary_type": "WebPage",
