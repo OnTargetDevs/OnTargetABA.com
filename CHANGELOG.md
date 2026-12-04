@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- 'fully funded by the State', and never call us a school
+
+
+## [Unreleased] &mdash; 2026-12-04
+
+### Fixed
+
 - /insurance says again that we accept other plans beyond the list
 - the Select Health logo in the insurance logo strips says Medicaid
 - insurance pages follow Joshua's rulings: no Cigna, no self-pay card
