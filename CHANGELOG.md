@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- go-live must-fixes: phone overflow, Nela Park hours, Airport School Age phone, blog H1 and canonical
+
+
+## [Unreleased] &mdash; 2026-12-04
+
+### Fixed
+
 - don't promise twelve months a year
 
 
