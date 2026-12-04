@@ -10,6 +10,7 @@ import {
   loadBlogIndex,
   loadPagesJson,
   openPrWithFiles,
+  postBranchPrefix,
   serverError,
   shortUuid,
   slugify,
@@ -126,6 +127,9 @@ export const onRequestPost = async ({ request, env, data }) => {
     // .md is serialized.
     const filesToCommit = [];
     if (body.heroImageUpload) {
+      if (data?.admin?.role === "blog" && extOf(body.heroImageUpload.filename) === "svg") {
+        return badRequest("SVG images are not allowed. Use JPG, PNG or WebP.");
+      }
       try {
         const att = makeAttachmentFile(slug, body.heroImageUpload);
         if (att) {
@@ -149,7 +153,7 @@ export const onRequestPost = async ({ request, env, data }) => {
     );
 
     const pr = await openPrWithFiles({
-      branchPrefix: `admin/post-new-${slug}`,
+      branchPrefix: `${postBranchPrefix(data?.admin?.role)}/post-new-${slug}`,
       files: filesToCommit,
       message: `content: new blog post "${slug}"`,
       prTitle: `content: new blog post "${frontmatter.title}"`,

@@ -789,3 +789,77 @@ export function isAdminEmail(email, env) {
     .filter(Boolean);
   return list.includes(String(email).trim().toLowerCase());
 }
+
+// -----------------------------------------------------------------------------
+// Roles: "admin" (ADMIN_EMAILS env var) and "blog" (KV list, admin-managed).
+// The blog list lives in KV, never in the repo, because the repo is public.
+// Without the ADMIN_KV binding nobody is a blog editor (fail closed).
+// -----------------------------------------------------------------------------
+
+export const BLOG_EDITORS_KEY = "blog_editors";
+
+export function forbidden(msg = "forbidden") {
+  return json({ ok: false, error: msg }, { status: 403 });
+}
+
+export function normalizeEmail(email) {
+  return String(email || "").trim().toLowerCase();
+}
+
+export function isValidEmail(email) {
+  const e = normalizeEmail(email);
+  return e.length <= 254 && /^[^\s@,;"<>()]+@[^\s@,;"<>()]+\.[a-z]{2,}$/.test(e);
+}
+
+export async function loadBlogEditors(env) {
+  if (!env.ADMIN_KV) return [];
+  try {
+    const raw = await env.ADMIN_KV.get(BLOG_EDITORS_KEY);
+    const list = raw ? JSON.parse(raw) : [];
+    if (!Array.isArray(list)) return [];
+    return [...new Set(list.map(normalizeEmail).filter(Boolean))];
+  } catch {
+    return [];
+  }
+}
+
+export async function saveBlogEditors(list, env) {
+  const clean = [...new Set((list || []).map(normalizeEmail).filter(Boolean))].sort();
+  await env.ADMIN_KV.put(BLOG_EDITORS_KEY, JSON.stringify(clean));
+  return clean;
+}
+
+export async function isBlogEditor(email, env) {
+  const e = normalizeEmail(email);
+  if (!e) return false;
+  return (await loadBlogEditors(env)).includes(e);
+}
+
+// Admin wins when an email is on both lists.
+export async function roleForEmail(email, env) {
+  if (isAdminEmail(email, env)) return "admin";
+  if (await isBlogEditor(email, env)) return "blog";
+  return null;
+}
+
+// Routes a "blog" session may call. Everything else under /api/ is 403.
+// /api/images/upload is deliberately absent: it commits straight to main
+// with no review; post saves bundle their hero image into the post's PR.
+const BLOG_ROUTES = [
+  ["GET", /^\/api\/posts\/?$/],
+  ["POST", /^\/api\/posts\/?$/],
+  ["GET", /^\/api\/posts\/[^/]+\/?$/],
+  ["PUT", /^\/api\/posts\/[^/]+\/?$/],
+  ["GET", /^\/api\/images\/?$/],
+];
+
+export function blogMayCall(method, path) {
+  const m = String(method || "").toUpperCase();
+  return BLOG_ROUTES.some(([rm, re]) => rm === m && re.test(path));
+}
+
+// Blog-editor saves use a branch prefix the auto-merge workflow ignores,
+// so an admin reviews and merges them by hand.
+export function postBranchPrefix(role) {
+  return role === "blog" ? "blog" : "admin";
+}

@@ -1,12 +1,13 @@
-// Google OAuth callback: verify state, exchange code, check admin
-// allowlist, set ota_admin cookie, redirect to /admin/.
+// Google OAuth callback: verify state, exchange code, check the admin
+// allowlist (ADMIN_EMAILS) and the blog-editor list (KV), set ota_admin
+// cookie with the role, redirect to /admin/.
 
 import {
   signJwt,
   verifyJwtToken,
   parseCookies,
   adminCookie,
-  isAdminEmail,
+  roleForEmail,
   STATE_COOKIE_NAME,
 } from "../_utils.js";
 
@@ -85,20 +86,21 @@ export const onRequestGet = async ({ request, env }) => {
   const name = profile.name || profile.given_name || email;
   const sub = profile.sub || email;
 
-  if (!isAdminEmail(email, env)) {
+  const role = await roleForEmail(email, env);
+  if (!role) {
     return htmlError(
       403,
       "Not authorized",
-      `${email} is not on the admin allowlist. Ask the site owner to add it.`,
+      `${email} does not have access to this admin. Ask the site owner to add it.`,
     );
   }
 
-  const jwt = await signJwt({ sub, email, name }, env.JWT_SECRET, 86400);
+  const jwt = await signJwt({ sub, email, name, role }, env.JWT_SECRET, 86400);
 
   return new Response(null, {
     status: 302,
     headers: new Headers([
-      ["location", "/admin/"],
+      ["location", role === "blog" ? "/admin/posts.html" : "/admin/"],
       ["set-cookie", adminCookie(jwt)],
       ["set-cookie", `${STATE_COOKIE_NAME}=; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=0`],
       ["cache-control", "no-store"],

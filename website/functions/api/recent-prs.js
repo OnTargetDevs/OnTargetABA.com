@@ -1,7 +1,8 @@
 // GET /api/recent-prs — list recent admin-generated PRs for the dashboard.
 //
 // admin/index.html populates the "Recent pull requests" card from this.
-// We filter for PRs whose head branch starts with "admin/" so we don't
+// We filter for PRs whose head branch starts with "admin/" or "blog/"
+// (blog-editor saves, which wait for a manual merge) so we don't
 // drown the list in unrelated hand-authored work.
 
 import { GH_API, badRequest, json, serverError } from "../_utils.js";
@@ -55,7 +56,7 @@ export const onRequestGet = async ({ request, env }) => {
   }
 
   const filtered = (prs || [])
-    .filter((p) => (p.head && p.head.ref && p.head.ref.startsWith("admin/")))
+    .filter((p) => (p.head && p.head.ref && /^(admin|blog)\//.test(p.head.ref)))
     .slice(0, limit)
     .map((p) => ({
       number: p.number,

@@ -168,7 +168,11 @@ Three pieces, all in this same repo:
 - **Sign in:** Google OAuth (web client). The user clicks "Sign in" on
   `/admin`, gets redirected to Google, comes back to `/api/auth/callback`.
 - **Allow-list:** the callback Function checks the verified email against
-  `ADMIN_EMAILS` (a comma-separated env var). Anyone not on the list gets a 403.
+  `ADMIN_EMAILS` (a comma-separated env var, role `admin`) and the blog-writer
+  list in KV (`ADMIN_KV`, key `blog_editors`, role `blog`). Anyone on neither
+  gets a 403. The role goes into the JWT; `_middleware.js` limits `blog` to
+  the post routes and re-checks KV membership on every request. See
+  `docs/ADMIN_DASHBOARD.md`, "Blog writers".
 - **Session:** the Function signs a short JWT with `JWT_SECRET` and sets it as
   an `HttpOnly`, `Secure`, `SameSite=Lax` cookie. Every protected `/api/*`
   Function calls a shared `requireAdmin()` helper that verifies the cookie.

@@ -14,3 +14,16 @@ compatibility_flags = ["nodejs_compat"]
 # deploy root. _redirects, _headers, index.html, and the functions/
 # subtree all live here.
 pages_build_output_dir = "website"
+
+# Blog-writer list for the admin (role "blog"). Stored in KV, never in the
+# repo, because the repo is public. Until this binding exists no blog writer
+# can sign in; admins (ADMIN_EMAILS) work as before. One-time setup:
+#   1. npx wrangler kv namespace create ADMIN_KV
+#   2. Cloudflare dashboard > Workers & Pages > ontargetaba-com > Settings >
+#      Bindings > Add > KV namespace: variable name ADMIN_KV, pick the
+#      namespace. Do it for Production and for Preview.
+#   3. Redeploy. Optionally uncomment below with the id from step 1 so
+#      `wrangler pages dev` sees the binding too.
+# [[kv_namespaces]]
+# binding = "ADMIN_KV"
+# id = "<namespace id from step 1>"

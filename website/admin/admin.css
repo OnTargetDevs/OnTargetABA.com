@@ -956,3 +956,20 @@ details.collapsible > .collapsible__body {
   color: var(--mute);
   font-size: 0.9rem;
 }
+
+/* =========================================================
+   Roles: nav stays hidden until /api/auth/me says who you are,
+   so a blog writer never sees admin-only links flash by.
+   ========================================================= */
+html:not([data-role]) .admin-topbar__nav { visibility: hidden; }
+html[data-role="blog"] [data-admin-only] { display: none !important; }
+
+/* Phone: top bar wraps; nav gets its own scrollable row instead of
+   pushing the page wider than the screen. */
+@media (max-width: 640px) {
+  .admin-topbar { flex-wrap: wrap; gap: 0.5rem 1rem; padding: 0.75rem 1rem; }
+  .admin-topbar__right { margin-left: auto; min-width: 0; }
+  .admin-topbar__right [data-user-email] { min-width: 0; max-width: 45vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .admin-topbar__nav { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; }
+  .admin-topbar__nav a { white-space: nowrap; }
+}

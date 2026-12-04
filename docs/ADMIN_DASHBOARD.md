@@ -26,6 +26,84 @@ sign-in page; just sign in again.
 
 ---
 
+## Blog writers (role "blog")
+
+Admins can let other people write and edit blog posts without giving them the
+rest of the dashboard. Open **Blog Writers** in the admin nav
+(`/admin/team.html`), add the person's Google account email, and they can sign
+in at `/admin/`.
+
+What a blog writer can do:
+
+- See the posts list and open the post editor. Every other page redirects to
+  the posts list; the nav shows only **Posts**.
+- Create a post and edit any post (including Draft / Hide toggles). No delete.
+- After **Save** they see: "Saved. Your post has been sent for review and will
+  appear on the site once approved." They never see PR numbers, branch names
+  or GitHub links.
+
+What happens behind the scenes:
+
+- The save opens a pull request on a `blog/post-new-<slug>-<id>` or
+  `blog/post-update-<slug>-<id>` branch. The PR body names the writer's
+  email; the repo is public, so that email is visible on GitHub.
+- `auto-merge-admin.yml` only merges `admin/*` branches, so writer PRs **wait
+  for an admin to review and merge them** on GitHub. They show in the
+  dashboard's Recent pull requests card.
+- Hero images are bundled into the same PR. SVG hero images are refused for
+  writers. `POST /api/images/upload` (which commits straight to `main`) is
+  admin-only.
+
+Enforcement is server-side in `functions/_middleware.js`. A `blog` session may
+call only:
+
+| Method | Path |
+|---|---|
+| GET | `/api/posts`, `/api/posts/:slug`, `/api/images` |
+| POST | `/api/posts` |
+| PUT | `/api/posts/:slug` |
+
+Everything else under `/api/` returns 403. `/api/auth/*` stays open. On every
+request the middleware re-reads the writer list, so **removing someone cuts
+them off at once** (their next request returns 401 and clears the cookie).
+An email in both `ADMIN_EMAILS` and the writer list is treated as an admin.
+`GET /api/auth/me` returns `{ email, name, role }`.
+
+Team API (admins only): `GET /api/team/blog-editors` returns
+`{ connected, editors }`; `POST` and `DELETE` take `{ "email": "..." }`
+(DELETE also accepts `?email=`). Emails are trimmed and lowercased;
+duplicates, malformed addresses and admin addresses are rejected with 400.
+
+### Where the list lives (one-time setup)
+
+The list is stored in Cloudflare KV, never in the repo (the repo is public):
+binding `ADMIN_KV`, key `blog_editors`, value a JSON array of lowercase
+emails. Until the binding exists, no writer can sign in, admins work as
+before, and the Blog Writers page shows "Storage not connected yet".
+
+1. Create the namespace: `npx wrangler kv namespace create ADMIN_KV`
+   (or Cloudflare dashboard > Storage & Databases > KV > Create, name
+   `ADMIN_KV`).
+2. Cloudflare dashboard > Workers & Pages > `ontargetaba-com` > Settings >
+   Bindings > Add > KV namespace. Variable name `ADMIN_KV`, pick the
+   namespace. Add it for both **Production** and **Preview**.
+3. Redeploy (bindings apply to new deployments only).
+4. Open `/admin/team.html`; the yellow note should be gone. Add a writer.
+
+Optionally uncomment the `[[kv_namespaces]]` block in `wrangler.toml` with the
+namespace id so `wrangler pages dev` sees the binding locally.
+
+Writers sign in with Google. The OAuth code does not restrict the email
+domain, but if the Google Cloud OAuth consent screen is set to **Internal**,
+only company accounts can sign in. For outside writers it must be
+**External** (and, while in Testing, each writer added as a test user).
+
+KV is eventually consistent: a change can take up to about a minute to reach
+every Cloudflare location, and two admins editing the list in the same second
+can overwrite each other.
+
+---
+
 ## Dashboard layout
 
 The `/admin/` home screen has four tiles, each linking to a sub-tool:
@@ -204,6 +282,8 @@ latest UI.
 - Your session JWT expired or was rotated.
 - Sign in again. If sign-in itself fails:
   - Check that your email is still in `ADMIN_EMAILS` on CF Pages.
+  - Blog writers: check the email is on **Blog Writers** and that the
+    `ADMIN_KV` binding exists (see above).
   - Check that the Google OAuth client's authorized redirect URI matches
     `https://ontargetaba.com/api/auth/callback` exactly (including scheme).
 - Clearing site cookies and signing in fresh fixes most stuck states.

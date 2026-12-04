@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blog Writers &mdash; Admin</title>
+<meta name="robots" content="noindex, nofollow" />
+<script src="/assets/vendor/tailwind.js"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink:   { DEFAULT: '#163243', soft: '#34495E' },
+        teal:  { DEFAULT: '#00B7EA', deep: '#0E5E6E', soft: '#D6F0F8' },
+        coral: { DEFAULT: '#E84F3B', soft: '#FCE0DA' },
+        sun:   { DEFAULT: '#F4C842', soft: '#FFF1C2' },
+        sage:  { DEFAULT: '#C5E0D5', soft: '#E6F1EB' },
+        cream: '#FAF5E6',
+        mute:  '#6B7E8F',
+        line:  '#E8DFD0'
+      },
+      fontFamily: {
+        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        display: ['Fraunces', 'Georgia', 'serif']
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="/assets/css/app.css" />
+<link rel="stylesheet" href="/admin/admin.css" />
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon-2026.svg">
+<link rel="icon" type="image/png" href="/assets/images/favicon-2026-32x32.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/plus-jakarta-sans-600.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/plus-jakarta-sans-400.woff2">
+</head>
+<body class="admin font-sans">
+  <header class="admin-topbar">
+    <a class="admin-topbar__brand" href="/admin/">
+      <span class="dot" aria-hidden="true"></span>
+      <span>On Target Admin</span>
+    </a>
+    <nav class="admin-topbar__nav" aria-label="Admin">
+      <a href="/admin/">Dashboard</a>
+      <a href="/admin/posts.html">Posts</a>
+      <a href="/admin/pages.html">Pages</a>
+      <a href="/admin/header.html">Header</a>
+      <a href="/admin/footer.html">Footer</a>
+      <a href="/admin/widget.html">Chat Widget</a>
+      <a href="/admin/head-scripts.html">Head Scripts</a>
+      <a href="/admin/team.html">Blog Writers</a>
+    </nav>
+    <div class="admin-topbar__right">
+      <span data-user-email class="admin-muted"></span>
+      <button class="btn btn-ghost btn-sm" type="button" data-action="logout">Log out</button>
+    </div>
+  </header>
+
+  <main class="admin-page" style="max-width:760px;">
+    <div class="mb-5">
+      <p class="admin-eyebrow mb-1">Team</p>
+      <h1 class="admin-h1">Blog writers</h1>
+      <p class="admin-muted mt-1">People on this list can sign in with Google and write or edit blog posts. They see nothing else. Their saves wait for an admin to approve them before they go live.</p>
+    </div>
+
+    <div id="not-connected" class="admin-card mb-5" hidden style="border-color:var(--sun);background:#FFF8DC;">
+      <div class="admin-card__body">
+        <strong>Storage not connected yet.</strong>
+        <span class="admin-muted">Blog writers can't be added or sign in until a Cloudflare KV namespace is bound to this site as <code>ADMIN_KV</code>. See docs/ADMIN_DASHBOARD.md.</span>
+      </div>
+    </div>
+
+    <section class="admin-card mb-5">
+      <div class="admin-card__head">
+        <h2 class="admin-h2">Add a writer</h2>
+      </div>
+      <div class="admin-card__body">
+        <form id="add-form" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+          <input id="add-email" class="input" type="email" required autocomplete="off" aria-label="Email address" placeholder="name@example.com" style="flex:1 1 220px;min-width:0;" />
+          <button id="add-btn" class="btn btn-primary" type="submit">Add</button>
+        </form>
+        <p class="field-hint" style="margin-top:0.5rem;">Use the Google account email they sign in with.</p>
+      </div>
+    </section>
+
+    <section class="admin-card">
+      <div class="admin-card__head">
+        <h2 class="admin-h2">Current writers</h2>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="admin-table" id="team-table">
+          <thead>
+            <tr>
+              <th>Email</th>
+              <th style="text-align:right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td colspan="2"><div class="empty">Loading&hellip;</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/admin/admin.js"></script>
+  <script>
+  (async function () {
+    await Admin.requireAuth();
+    const tbody = document.querySelector('#team-table tbody');
+    const form = document.getElementById('add-form');
+    const emailInput = document.getElementById('add-email');
+    const addBtn = document.getElementById('add-btn');
+    const notConnected = document.getElementById('not-connected');
+
+    function render(data) {
+      const connected = !!(data && data.connected);
+      const editors = (data && data.editors) || [];
+      notConnected.hidden = connected;
+      emailInput.disabled = !connected;
+      addBtn.disabled = !connected;
+      if (!editors.length) {
+        tbody.innerHTML = '<tr><td colspan="2"><div class="empty">No blog writers yet.</div></td></tr>';
+        return;
+      }
+      tbody.innerHTML = '';
+      editors.forEach(function (email) {
+        const tr = document.createElement('tr');
+        tr.innerHTML =
+          '<td style="word-break:break-all;"></td>' +
+          '<td class="row-actions"><button class="btn btn-danger btn-sm" type="button" data-action="remove">Remove</button></td>';
+        tr.children[0].textContent = email;
+        tr.querySelector('[data-action="remove"]').dataset.email = email;
+        tbody.appendChild(tr);
+      });
+    }
+
+    async function load() {
+      try {
+        render(await Admin.api.get('/api/team/blog-editors'));
+      } catch (err) {
+        tbody.innerHTML = '<tr><td colspan="2"><div class="empty">Could not load the list.</div></td></tr>';
+        Admin.toast(err.message || 'Could not load the list', 'error');
+      }
+    }
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const email = (emailInput.value || '').trim().toLowerCase();
+      if (!email) return;
+      addBtn.disabled = true;
+      try {
+        render(await Admin.api.post('/api/team/blog-editors', { email: email }));
+        emailInput.value = '';
+        Admin.toast('Added ' + email, 'success');
+      } catch (err) {
+        Admin.toast(err.message || 'Could not add', 'error');
+      } finally {
+        addBtn.disabled = false;
+      }
+    });
+
+    tbody.addEventListener('click', async function (e) {
+      const btn = e.target.closest('button[data-action="remove"]');
+      if (!btn) return;
+      const email = btn.dataset.email;
+      if (!confirm('Remove ' + email + '? They lose access right away.')) return;
+      btn.disabled = true;
+      try {
+        render(await Admin.api.del('/api/team/blog-editors', { email: email }));
+        Admin.toast('Removed ' + email, 'success');
+      } catch (err) {
+        btn.disabled = false;
+        Admin.toast(err.message || 'Could not remove', 'error');
+      }
+    });
+
+    await load();
+  })();
+  </script>
+</body>
+</html>
