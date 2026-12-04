@@ -1304,3 +1304,12 @@ p a[href^="tel:"], li a[href^="tel:"], .rd-nobr { white-space: nowrap; }
 .rd-tour__actions .btn { min-height: 44px; }
 @media (max-width: 479.98px) { .rd-tour__actions .btn { flex: 1 1 100%; justify-content: center; } }
 @media (min-width: 900px) { .rd-tour__card { grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 40px 44px; } }
+
+/* Form pages (contact, pre-intake): below lg the tilted halo behind a tall
+   form pushes past the 20px page gutter and the page scrolls sideways. */
+@media (max-width: 1023.98px) { .relative > .form-halo { transform: none; } }
+#contact-form, #intake-form { scroll-margin-top: 96px; }
+@media (max-width: 374.98px) { [data-call-cta] .btn.text-lg { font-size: 1rem; padding-inline: 1rem; } }
+
+/* Swipeable review rails are tab stops so keyboard users can scroll them */
+.rd-rail[tabindex]:focus-visible { outline: 3px solid var(--c-ink); outline-offset: -3px; border-radius: 16px; }

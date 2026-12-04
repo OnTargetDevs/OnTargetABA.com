@@ -186,7 +186,11 @@
   // phones. Hidden on lg+ where the desktop header CTAs are visible.
   function renderMobileCta(data) {
     const phone   = (data.cta && data.cta.phone)   || { href: 'tel:8889895011', label: 'Call' };
-    const primary = (data.cta && data.cta.primary) || { href: '/contact.html',  label: 'Get Started' };
+    const primary = Object.assign({}, (data.cta && data.cta.primary) || { href: '/contact.html',  label: 'Get Started' });
+    // Form pages (contact, pre-intake) set data-mobile-cta-href so the bar
+    // jumps to their own form instead of leading away from it.
+    const own = document.body && document.body.getAttribute('data-mobile-cta-href');
+    if (own && own.charAt(0) === '#') primary.href = own;
     return (
       '<div class="xl:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur border-t border-line shadow-[0_-4px_18px_rgba(22,50,67,.08)]" data-mobile-cta' +
         ' style="padding-bottom: max(env(safe-area-inset-bottom), .625rem); padding-right: env(safe-area-inset-right); padding-left: env(safe-area-inset-left);">' +
