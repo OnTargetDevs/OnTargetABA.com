@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- don't promise twelve months a year
+
+
+## [Unreleased] &mdash; 2026-12-04
+
+### Fixed
+
 - 'fully funded by the State', and never call us a school
 
 
