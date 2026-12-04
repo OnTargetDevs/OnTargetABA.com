@@ -158,7 +158,7 @@ tailwind.config = {
             '<a class="btn btn-ghost btn-sm" data-action="edit">Edit</a>' +
             '<button class="btn btn-ghost btn-sm" type="button" data-action="draft"></button>' +
             '<button class="btn btn-ghost btn-sm" type="button" data-action="hide"></button>' +
-            '<button class="btn btn-danger btn-sm" type="button" data-action="delete">Delete</button>' +
+            (Admin.isBlog() ? '' : '<button class="btn btn-danger btn-sm" type="button" data-action="delete">Delete</button>') +
           '</td>';
         tr.children[0].children[0].textContent = p.title || p.slug;
         tr.children[0].children[1].textContent = p.excerpt || '';
@@ -213,7 +213,7 @@ tailwind.config = {
       // Hide / Draft via PUT with merged frontmatter (post endpoints don't expose hide/draft endpoints; fall back to PUT)
       try {
         btn.disabled = true;
-        const done = Admin.saving(savingSlot, 'Submitting PR&hellip;');
+        const done = Admin.saving(savingSlot, Admin.isBlog() ? 'Saving…' : 'Submitting PR&hellip;');
         // Fetch current content to keep markdown intact
         const cur = await Admin.api.get('/api/posts/' + encodeURIComponent(slug));
         const fm = parseFrontmatter(cur.markdown);
@@ -225,7 +225,7 @@ tailwind.config = {
           sha: cur.sha
         });
         done('Saved');
-        Admin.toast('PR opened', 'success');
+        Admin.toast(Admin.isBlog() ? 'Saved' : 'PR opened', 'success');
         if (res && res.pr) {
           Admin.showPrSubmittedModal(res.pr, {
             title: (action === 'draft' ? 'Draft toggle' : 'Hide toggle') + ' — PR #' + res.pr.number,
