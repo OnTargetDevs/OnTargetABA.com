@@ -12,6 +12,36 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-04
+
+### Fixed
+
+- go-live must-fixes: phone overflow, Nela Park hours, Airport School Age phone, blog H1 and canonical
+
+
+## [Unreleased] &mdash; 2026-12-04
+
+### Fixed
+
+- don't promise twelve months a year
+
+
+## [Unreleased] &mdash; 2026-12-04
+
+### Fixed
+
+- 'fully funded by the State', and never call us a school
+
+
+## [Unreleased] &mdash; 2026-12-04
+
+### Fixed
+
+- /insurance says again that we accept other plans beyond the list
+- the Select Health logo in the insurance logo strips says Medicaid
+- insurance pages follow Joshua's rulings: no Cigna, no self-pay card
+
+
 ## [Unreleased] &mdash; 2026-12-03
 
 ### Fixed
