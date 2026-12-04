@@ -266,8 +266,12 @@ export const GH_API = "https://api.github.com";
 // prefix in every API-side helper. Callers stay clean.
 const REPO_PREFIX = "website/";
 
+// Repo-root files that must never be under website/ (never served).
+const REPO_ROOT_PATHS = new Set(["config/blog-editors.json"]);
+
 function repoPath(p) {
   const s = String(p || "").replace(/^\/+/, "");
+  if (REPO_ROOT_PATHS.has(s)) return s;
   return s.startsWith(REPO_PREFIX) ? s : REPO_PREFIX + s;
 }
 
@@ -791,12 +795,17 @@ export function isAdminEmail(email, env) {
 }
 
 // -----------------------------------------------------------------------------
-// Roles: "admin" (ADMIN_EMAILS env var) and "blog" (KV list, admin-managed).
-// The blog list lives in KV, never in the repo, because the repo is public.
-// Without the ADMIN_KV binding nobody is a blog editor (fail closed).
+// Roles: "admin" (ADMIN_EMAILS env var) and "blog" (writer list, admin-managed).
+// The writer list lives in the repo at config/blog-editors.json (repo root,
+// never served). The repo is public, so the file is AES-GCM encrypted under a
+// key derived from JWT_SECRET: {"v":1,"iv":"...","data":"..."}. Writers must be
+// staff (@ontargetaba.com). Reads come from main, cached per isolate for 60 s.
 // -----------------------------------------------------------------------------
 
-export const BLOG_EDITORS_KEY = "blog_editors";
+export const BLOG_EDITORS_PATH = "config/blog-editors.json";
+export const STAFF_DOMAIN = "ontargetaba.com";
+const BLOG_CACHE_MS = 60 * 1000;
+const _blogCache = new Map();
 
 export function forbidden(msg = "forbidden") {
   return json({ ok: false, error: msg }, { status: 403 });
@@ -811,31 +820,85 @@ export function isValidEmail(email) {
   return e.length <= 254 && /^[^\s@,;"<>()]+@[^\s@,;"<>()]+\.[a-z]{2,}$/.test(e);
 }
 
-export async function loadBlogEditors(env) {
-  if (!env.ADMIN_KV) return [];
+export function isStaffEmail(email) {
+  return normalizeEmail(email).endsWith("@" + STAFF_DOMAIN);
+}
+
+async function blogListKey(env) {
+  if (!env.JWT_SECRET) throw new Error("JWT_SECRET is not set");
+  const base = await crypto.subtle.importKey("raw", _enc.encode(String(env.JWT_SECRET)), "HKDF", false, ["deriveKey"]);
+  return crypto.subtle.deriveKey(
+    { name: "HKDF", hash: "SHA-256", salt: _enc.encode("ota-admin"), info: _enc.encode("blog-editors-v1") },
+    base,
+    { name: "AES-GCM", length: 256 },
+    false,
+    ["encrypt", "decrypt"],
+  );
+}
+
+function cleanEmailList(list) {
+  return [...new Set((list || []).map(normalizeEmail).filter(Boolean))].sort();
+}
+
+export async function encryptEditorList(list, env) {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const key = await blogListKey(env);
+  const plain = _enc.encode(JSON.stringify(cleanEmailList(list)));
+  const data = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, plain));
+  return JSON.stringify({ v: 1, iv: b64urlEncodeBytes(iv), data: b64urlEncodeBytes(data) }) + "\n";
+}
+
+// Any unreadable file (bad JSON, wrong key, tampered) reads as an empty list.
+export async function decryptEditorList(text, env) {
   try {
-    const raw = await env.ADMIN_KV.get(BLOG_EDITORS_KEY);
-    const list = raw ? JSON.parse(raw) : [];
-    if (!Array.isArray(list)) return [];
-    return [...new Set(list.map(normalizeEmail).filter(Boolean))];
+    const obj = JSON.parse(text);
+    if (!obj || obj.v !== 1 || !obj.iv || !obj.data) return [];
+    const key = await blogListKey(env);
+    const plain = await crypto.subtle.decrypt(
+      { name: "AES-GCM", iv: b64urlDecodeBytes(obj.iv) },
+      key,
+      b64urlDecodeBytes(obj.data),
+    );
+    const list = JSON.parse(new TextDecoder().decode(plain));
+    return Array.isArray(list) ? cleanEmailList(list) : [];
   } catch {
     return [];
   }
 }
 
-export async function saveBlogEditors(list, env) {
-  const clean = [...new Set((list || []).map(normalizeEmail).filter(Boolean))].sort();
-  await env.ADMIN_KV.put(BLOG_EDITORS_KEY, JSON.stringify(clean));
-  return clean;
+// Throws if GitHub can't be reached; a missing file is an empty list.
+export async function loadBlogEditors(env, opts = {}) {
+  const cacheKey = `${env.GITHUB_REPO}@${env.GITHUB_BRANCH || "main"}`;
+  const hit = _blogCache.get(cacheKey);
+  if (!opts.fresh && hit && Date.now() - hit.at < BLOG_CACHE_MS) return hit.list.slice();
+  const file = await ghGet(BLOG_EDITORS_PATH, env);
+  const list = file && file.content ? await decryptEditorList(file.content, env) : [];
+  _blogCache.set(cacheKey, { at: Date.now(), list });
+  return list.slice();
+}
+
+// Opens an admin/* PR (auto-merges after checks), so the change applies once
+// it lands on main. The PR names no writer.
+export async function saveBlogEditors(list, env, actorEmail) {
+  const editors = cleanEmailList(list);
+  const pr = await openPrWithFiles({
+    branchPrefix: "admin/team-blog-writers",
+    files: [{ path: BLOG_EDITORS_PATH, content: await encryptEditorList(editors, env) }],
+    message: "chore(admin): update blog writer list",
+    prTitle: "chore(admin): update blog writer list",
+    prSummary: "Updates the encrypted blog-writer list. The file is AES-GCM encrypted; no email is readable here.",
+    email: actorEmail,
+  }, env);
+  return { editors, pr };
 }
 
 export async function isBlogEditor(email, env) {
   const e = normalizeEmail(email);
-  if (!e) return false;
+  if (!e || !isStaffEmail(e)) return false;
   return (await loadBlogEditors(env)).includes(e);
 }
 
-// Admin wins when an email is on both lists.
+// Admin wins when an email is on both lists. Admins never wait on GitHub.
 export async function roleForEmail(email, env) {
   if (isAdminEmail(email, env)) return "admin";
   if (await isBlogEditor(email, env)) return "blog";

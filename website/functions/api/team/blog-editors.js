@@ -1,21 +1,25 @@
-// Admin-only management of the blog-editor list (KV key "blog_editors").
-//   GET    /api/team/blog-editors          -> { ok, connected, editors }
+// Admin-only management of the blog-writer list (config/blog-editors.json,
+// encrypted, read from main).
+//   GET    /api/team/blog-editors          -> { ok, editors }
 //   POST   /api/team/blog-editors {email}  -> add
 //   DELETE /api/team/blog-editors {email}  -> remove (or ?email=)
-// The middleware already 403s role "blog"; the check here is a second guard.
+// Writes open an admin/* PR that auto-merges after checks, so a change
+// applies in about a minute. The middleware already 403s role "blog"; the
+// check here is a second guard.
 
 import {
   json,
   badRequest,
   forbidden,
+  serverError,
   normalizeEmail,
   isValidEmail,
+  isStaffEmail,
   isAdminEmail,
   loadBlogEditors,
   saveBlogEditors,
+  STAFF_DOMAIN,
 } from "../../_utils.js";
-
-const NOT_CONNECTED = "Storage not connected yet. Bind a KV namespace as ADMIN_KV to the Pages project.";
 
 function isAdmin(data) {
   return (data?.admin?.role || "admin") === "admin";
@@ -34,29 +38,39 @@ async function readEmail(request) {
 
 export const onRequestGet = async ({ env, data }) => {
   if (!isAdmin(data)) return forbidden();
-  if (!env.ADMIN_KV) return json({ ok: true, connected: false, editors: [] });
-  return json({ ok: true, connected: true, editors: await loadBlogEditors(env) });
+  try {
+    return json({ ok: true, editors: await loadBlogEditors(env, { fresh: true }) });
+  } catch (e) {
+    return serverError(`Could not read the writer list: ${e.message}`);
+  }
 };
 
 export const onRequestPost = async ({ request, env, data }) => {
   if (!isAdmin(data)) return forbidden();
-  if (!env.ADMIN_KV) return json({ ok: false, error: NOT_CONNECTED }, { status: 503 });
   const email = await readEmail(request);
   if (!isValidEmail(email)) return badRequest("Enter a valid email address.");
+  if (!isStaffEmail(email)) return badRequest(`Only @${STAFF_DOMAIN} staff accounts can be blog writers.`);
   if (isAdminEmail(email, env)) return badRequest("That email is already a full admin.");
-  const list = await loadBlogEditors(env);
-  if (list.includes(email)) return badRequest("That email is already on the list.");
-  const editors = await saveBlogEditors([...list, email], env);
-  return json({ ok: true, connected: true, editors }, { status: 201 });
+  try {
+    const list = await loadBlogEditors(env, { fresh: true });
+    if (list.includes(email)) return badRequest("That email is already on the list.");
+    const { editors } = await saveBlogEditors([...list, email], env, data?.admin?.email);
+    return json({ ok: true, editors }, { status: 201 });
+  } catch (e) {
+    return serverError(`Could not update the writer list: ${e.message}`);
+  }
 };
 
 export const onRequestDelete = async ({ request, env, data }) => {
   if (!isAdmin(data)) return forbidden();
-  if (!env.ADMIN_KV) return json({ ok: false, error: NOT_CONNECTED }, { status: 503 });
   const email = await readEmail(request);
   if (!email) return badRequest("email is required");
-  const list = await loadBlogEditors(env);
-  if (!list.includes(email)) return badRequest("That email is not on the list.");
-  const editors = await saveBlogEditors(list.filter((e) => e !== email), env);
-  return json({ ok: true, connected: true, editors });
+  try {
+    const list = await loadBlogEditors(env, { fresh: true });
+    if (!list.includes(email)) return badRequest("That email is not on the list.");
+    const { editors } = await saveBlogEditors(list.filter((e) => e !== email), env, data?.admin?.email);
+    return json({ ok: true, editors });
+  } catch (e) {
+    return serverError(`Could not update the writer list: ${e.message}`);
+  }
 };

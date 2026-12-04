@@ -62,14 +62,7 @@ tailwind.config = {
     <div class="mb-5">
       <p class="admin-eyebrow mb-1">Team</p>
       <h1 class="admin-h1">Blog writers</h1>
-      <p class="admin-muted mt-1">People on this list can sign in with Google and write or edit blog posts. They see nothing else. Their saves wait for an admin to approve them before they go live.</p>
-    </div>
-
-    <div id="not-connected" class="admin-card mb-5" hidden style="border-color:var(--sun);background:#FFF8DC;">
-      <div class="admin-card__body">
-        <strong>Storage not connected yet.</strong>
-        <span class="admin-muted">Blog writers can't be added or sign in until a Cloudflare KV namespace is bound to this site as <code>ADMIN_KV</code>. See docs/ADMIN_DASHBOARD.md.</span>
-      </div>
+      <p class="admin-muted mt-1">Staff on this list can sign in with Google and write or edit blog posts. They see nothing else. Their saves wait for an admin to approve them before they go live.</p>
     </div>
 
     <section class="admin-card mb-5">
@@ -78,10 +71,10 @@ tailwind.config = {
       </div>
       <div class="admin-card__body">
         <form id="add-form" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
-          <input id="add-email" class="input" type="email" required autocomplete="off" aria-label="Email address" placeholder="name@example.com" style="flex:1 1 220px;min-width:0;" />
+          <input id="add-email" class="input" type="email" required autocomplete="off" aria-label="Email address" placeholder="name@ontargetaba.com" style="flex:1 1 220px;min-width:0;" />
           <button id="add-btn" class="btn btn-primary" type="submit">Add</button>
         </form>
-        <p class="field-hint" style="margin-top:0.5rem;">Use the Google account email they sign in with.</p>
+        <p class="field-hint" style="margin-top:0.5rem;">Staff accounts only (@ontargetaba.com). Changes take about a minute to apply.</p>
       </div>
     </section>
 
@@ -113,14 +106,9 @@ tailwind.config = {
     const form = document.getElementById('add-form');
     const emailInput = document.getElementById('add-email');
     const addBtn = document.getElementById('add-btn');
-    const notConnected = document.getElementById('not-connected');
 
     function render(data) {
-      const connected = !!(data && data.connected);
       const editors = (data && data.editors) || [];
-      notConnected.hidden = connected;
-      emailInput.disabled = !connected;
-      addBtn.disabled = !connected;
       if (!editors.length) {
         tbody.innerHTML = '<tr><td colspan="2"><div class="empty">No blog writers yet.</div></td></tr>';
         return;
@@ -154,7 +142,7 @@ tailwind.config = {
       try {
         render(await Admin.api.post('/api/team/blog-editors', { email: email }));
         emailInput.value = '';
-        Admin.toast('Added ' + email, 'success');
+        Admin.toast('Added ' + email + '. Changes take about a minute to apply.', 'success');
       } catch (err) {
         Admin.toast(err.message || 'Could not add', 'error');
       } finally {
@@ -166,11 +154,11 @@ tailwind.config = {
       const btn = e.target.closest('button[data-action="remove"]');
       if (!btn) return;
       const email = btn.dataset.email;
-      if (!confirm('Remove ' + email + '? They lose access right away.')) return;
+      if (!confirm('Remove ' + email + '? They lose access within about a minute.')) return;
       btn.disabled = true;
       try {
         render(await Admin.api.del('/api/team/blog-editors', { email: email }));
-        Admin.toast('Removed ' + email, 'success');
+        Admin.toast('Removed ' + email + '. Changes take about a minute to apply.', 'success');
       } catch (err) {
         btn.disabled = false;
         Admin.toast(err.message || 'Could not remove', 'error');

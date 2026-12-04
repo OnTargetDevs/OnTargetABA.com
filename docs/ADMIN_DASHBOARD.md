@@ -28,10 +28,11 @@ sign-in page; just sign in again.
 
 ## Blog writers (role "blog")
 
-Admins can let other people write and edit blog posts without giving them the
-rest of the dashboard. Open **Blog Writers** in the admin nav
-(`/admin/team.html`), add the person's Google account email, and they can sign
-in at `/admin/`.
+Admins can let staff write and edit blog posts without giving them the rest
+of the dashboard. Open **Blog Writers** in the admin nav (`/admin/team.html`),
+add the person's `@ontargetaba.com` Google account, and about a minute later
+they can sign in at `/admin/`. No setup is needed; it uses the existing
+`JWT_SECRET`, `GITHUB_TOKEN` and `GITHUB_REPO` settings.
 
 What a blog writer can do:
 
@@ -64,43 +65,44 @@ call only:
 | PUT | `/api/posts/:slug` |
 
 Everything else under `/api/` returns 403. `/api/auth/*` stays open. On every
-request the middleware re-reads the writer list, so **removing someone cuts
-them off at once** (their next request returns 401 and clears the cookie).
+request the middleware re-checks the writer list (cached up to 60 s per
+Cloudflare isolate), so **removing someone cuts them off within about a
+minute** of the change landing on `main` (their next request returns 401 and
+clears the cookie). If GitHub can't be reached, writer requests get 503 and
+keep their session; admins are unaffected.
 An email in both `ADMIN_EMAILS` and the writer list is treated as an admin.
 `GET /api/auth/me` returns `{ email, name, role }`.
 
-Team API (admins only): `GET /api/team/blog-editors` returns
-`{ connected, editors }`; `POST` and `DELETE` take `{ "email": "..." }`
+Team API (admins only): `GET /api/team/blog-editors` returns `{ editors }`
+(read fresh from `main`); `POST` and `DELETE` take `{ "email": "..." }`
 (DELETE also accepts `?email=`). Emails are trimmed and lowercased;
-duplicates, malformed addresses and admin addresses are rejected with 400.
+duplicates, malformed addresses, non-`@ontargetaba.com` addresses and admin
+addresses are rejected with 400.
 
-### Where the list lives (one-time setup)
+### Where the list lives
 
-The list is stored in Cloudflare KV, never in the repo (the repo is public):
-binding `ADMIN_KV`, key `blog_editors`, value a JSON array of lowercase
-emails. Until the binding exists, no writer can sign in, admins work as
-before, and the Blog Writers page shows "Storage not connected yet".
+`config/blog-editors.json` at the **repo root** (not under `website/`, so the
+site never serves it). The repo is public, so the file is encrypted:
 
-1. Create the namespace: `npx wrangler kv namespace create ADMIN_KV`
-   (or Cloudflare dashboard > Storage & Databases > KV > Create, name
-   `ADMIN_KV`).
-2. Cloudflare dashboard > Workers & Pages > `ontargetaba-com` > Settings >
-   Bindings > Add > KV namespace. Variable name `ADMIN_KV`, pick the
-   namespace. Add it for both **Production** and **Preview**.
-3. Redeploy (bindings apply to new deployments only).
-4. Open `/admin/team.html`; the yellow note should be gone. Add a writer.
+```json
+{"v":1,"iv":"<base64url 12-byte nonce>","data":"<base64url AES-GCM ciphertext>"}
+```
 
-Optionally uncomment the `[[kv_namespaces]]` block in `wrangler.toml` with the
-namespace id so `wrangler pages dev` sees the binding locally.
+- Key: AES-256-GCM, derived with HKDF-SHA-256 from `JWT_SECRET`
+  (salt `ota-admin`, info `blog-editors-v1`). Plaintext is a sorted JSON array
+  of lowercase emails.
+- A missing file, or one that can't be decrypted, reads as an empty list.
+  **Rotating `JWT_SECRET` therefore empties the writer list**; re-add writers
+  afterwards.
+- Writes go through the normal admin auto-PR flow: an `admin/team-blog-writers-*`
+  PR that auto-merges after checks. The PR title and body name no writer.
+  A change applies once it lands on `main`, about a minute; the page says so.
+- Make one change at a time. Two changes opened before the first merges are
+  built from the same `main`; the second PR then conflicts and won't
+  auto-merge (it stays open on GitHub; close it and redo the change).
 
-Writers sign in with Google. The OAuth code does not restrict the email
-domain, but if the Google Cloud OAuth consent screen is set to **Internal**,
-only company accounts can sign in. For outside writers it must be
-**External** (and, while in Testing, each writer added as a test user).
-
-KV is eventually consistent: a change can take up to about a minute to reach
-every Cloudflare location, and two admins editing the list in the same second
-can overwrite each other.
+Writers must be staff: the team API refuses other domains, and the OAuth
+callback refuses the blog role for any email not ending in `@ontargetaba.com`.
 
 ---
 
@@ -282,8 +284,8 @@ latest UI.
 - Your session JWT expired or was rotated.
 - Sign in again. If sign-in itself fails:
   - Check that your email is still in `ADMIN_EMAILS` on CF Pages.
-  - Blog writers: check the email is on **Blog Writers** and that the
-    `ADMIN_KV` binding exists (see above).
+  - Blog writers: check the email is on **Blog Writers**, is an
+    `@ontargetaba.com` account, and that the list change PR has merged.
   - Check that the Google OAuth client's authorized redirect URI matches
     `https://ontargetaba.com/api/auth/callback` exactly (including scheme).
 - Clearing site cookies and signing in fresh fixes most stuck states.

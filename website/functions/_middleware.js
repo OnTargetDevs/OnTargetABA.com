@@ -1,7 +1,8 @@
 // Verifies the admin JWT on every /api/* request except /api/auth/*.
 // Attaches the decoded payload to context.data.admin for downstream handlers.
 // Role "blog" is limited to the post routes in blogMayCall and is re-checked
-// against the KV list on every request, so removal takes effect at once.
+// against the writer list (cached up to 60 s), so removal applies within
+// about a minute of the list change landing on main.
 
 import {
   verifyJwt,
@@ -10,6 +11,7 @@ import {
   blogMayCall,
   isBlogEditor,
   clearAdminCookie,
+  json,
 } from "./_utils.js";
 
 export const onRequest = async (context) => {
@@ -31,7 +33,13 @@ export const onRequest = async (context) => {
     if (role !== "admin") {
       if (role !== "blog") return forbidden();
       if (!blogMayCall(context.request.method, path)) return forbidden();
-      if (!(await isBlogEditor(admin.email, context.env))) {
+      let member;
+      try {
+        member = await isBlogEditor(admin.email, context.env);
+      } catch {
+        return json({ ok: false, error: "Could not check access. Try again in a minute." }, { status: 503 });
+      }
+      if (!member) {
         const res = unauthorized("access removed");
         res.headers.append("set-cookie", clearAdminCookie());
         return res;

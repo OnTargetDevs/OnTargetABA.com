@@ -1,5 +1,6 @@
 // Google OAuth callback: verify state, exchange code, check the admin
-// allowlist (ADMIN_EMAILS) and the blog-editor list (KV), set ota_admin
+// allowlist (ADMIN_EMAILS) and the blog-writer list (encrypted file in the
+// repo, staff emails only), set ota_admin
 // cookie with the role, redirect to /admin/.
 
 import {
@@ -8,6 +9,7 @@ import {
   parseCookies,
   adminCookie,
   roleForEmail,
+  isStaffEmail,
   STATE_COOKIE_NAME,
 } from "../_utils.js";
 
@@ -86,7 +88,14 @@ export const onRequestGet = async ({ request, env }) => {
   const name = profile.name || profile.given_name || email;
   const sub = profile.sub || email;
 
-  const role = await roleForEmail(email, env);
+  let role;
+  try {
+    role = await roleForEmail(email, env);
+  } catch {
+    return htmlError(503, "Sign-in failed", "Could not check access right now. Please try again in a minute.");
+  }
+  // Writers must be staff accounts, even if the list somehow says otherwise.
+  if (role === "blog" && !isStaffEmail(email)) role = null;
   if (!role) {
     return htmlError(
       403,
