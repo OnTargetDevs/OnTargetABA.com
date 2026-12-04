@@ -191,7 +191,9 @@
     const formTypeById = {
       '213614603878157': 'pre_intake',
       '210615141890045': 'contact',
-      '260534406459156': 'autism_testing_eval'
+      '260534406459156': 'autism_testing_eval',
+      '262975553434062': 'autism_testing_eval_cle',
+      '261896152377165': 'autism_testing_eval_col'
     };
     const knownFormIds = Array.from(jotPlaceholders).map((el) => el.dataset.jotformId);
     const fireFormSubmission = (formId) => {
@@ -330,7 +332,8 @@
         } catch (e) { /* swallow */ }
       }
     };
-    jotPlaceholders.forEach(mountForm);
+    jotPlaceholders.forEach((h) => { if (!h.hasAttribute('data-jotform-defer')) mountForm(h); });
+    window.otaMountJotform = mountForm;
   }
 
   // ---------- Lazy-load the configured chat widget ----------
