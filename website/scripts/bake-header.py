@@ -102,7 +102,7 @@ def render_crumbs(data: dict, slug: str, has_static: bool) -> str:
 
 def nav_link_html(link: dict, active: str, mobile: bool = False) -> str:
     is_active = link.get("section") == active or link.get("label") == active
-    base = "py-2.5 border-b border-line" if mobile else "link-uline hover:text-coral"
+    base = "py-3 border-b border-line" if mobile else "link-uline hover:text-coral"
     active_cls = (" text-coral font-bold" if mobile else " text-coral font-semibold") if is_active else ""
     aria = ' aria-current="page"' if is_active else ""
     return (

@@ -112,7 +112,7 @@
   function navLinkHtml(link, activeSection, opts) {
     const isActive = link.section === activeSection || link.label === activeSection;
     const baseCls = opts && opts.mobile
-      ? 'py-2.5 border-b border-line'
+      ? 'py-3 border-b border-line'
       : 'link-uline hover:text-coral';
     const activeCls = isActive
       ? (opts && opts.mobile ? ' text-coral font-bold' : ' text-coral font-semibold')
@@ -191,11 +191,11 @@
       '<div class="xl:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur border-t border-line shadow-[0_-4px_18px_rgba(22,50,67,.08)]" data-mobile-cta' +
         ' style="padding-bottom: max(env(safe-area-inset-bottom), .625rem); padding-right: env(safe-area-inset-right); padding-left: env(safe-area-inset-left);">' +
         '<div class="grid grid-cols-2 gap-2 px-3 py-2.5 max-w-[640px] mx-auto">' +
-          '<a href="' + esc(phone.href) + '" class="btn btn-ghost justify-center text-sm py-2.5" aria-label="Call ' + esc(phone.label) + '">' +
+          '<a href="' + esc(phone.href) + '" class="btn btn-ghost justify-center text-sm py-3" aria-label="Call ' + esc(phone.label) + '">' +
             '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>' +
             ' Call' +
           '</a>' +
-          '<a href="' + esc(primary.href) + '" class="btn btn-coral justify-center text-sm py-2.5">' + esc(primary.label) + '</a>' +
+          '<a href="' + esc(primary.href) + '" class="btn btn-coral justify-center text-sm py-3">' + esc(primary.label) + '</a>' +
         '</div>' +
       '</div>'
     );
