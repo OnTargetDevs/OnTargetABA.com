@@ -257,6 +257,15 @@ def process(html_file: Path) -> tuple[bool, list[str]]:
         return (bool(changes), changes)
 
     block = build_perf_block(page_path_for(html_file))
+    # Skip icon/manifest links the page already declares itself, so the head
+    # does not carry the same favicon twice. Pages without their own (ad
+    # landing pages, thank-you) still get the full set.
+    def _already_declared(line: str) -> bool:
+        if not re.match(r'<link rel="(?:icon|apple-touch-icon|shortcut icon|manifest)"', line):
+            return False
+        href = re.search(r'href="([^"]+)"', line)
+        return bool(href) and f'href="{href.group(1)}"' in new_text
+    block = "\n".join(l for l in block.split("\n") if not _already_declared(l))
     new_text = new_text.replace("</head>", f"  {block}\n</head>", 1)
     changes.append("perf-block")
 
