@@ -508,9 +508,12 @@ body {
 }
 
 /* =========== Focus =========== */
+/* Two-tone ring: sun alone is 1.6:1 on the light pages, ink alone vanishes
+   on the dark bands; together one ring always clears 3:1 (WCAG 1.4.11). */
 :focus-visible {
   outline: 3px solid var(--c-sun);
   outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--c-ink);
   border-radius: 6px;
 }
 
