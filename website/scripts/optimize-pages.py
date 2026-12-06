@@ -176,12 +176,11 @@ def build_perf_block(page_path: str) -> str:
         '<link rel="icon" type="image/svg+xml" href="/assets/images/favicon-2026.svg">',
         '<link rel="apple-touch-icon" sizes="270x270" href="/assets/images/favicon-2026-270x270.png">',
         '<link rel="shortcut icon" href="/favicon.ico">',
-        # Warm DNS+TLS for the third-party hosts the page will hit later
-        # (Jotform forms, LeadTrap chat). Cheap on first paint, saves
-        # 200-500ms when those resources actually start fetching.
+        # Warm DNS+TLS for Jotform, which a form page will hit later. process()
+        # drops these on pages that embed no Jotform. (The LeadTrap prefetch was
+        # removed: LeadTrap has been off site-wide since 2026-11-10.)
         '<link rel="preconnect" href="https://form.jotform.com" crossorigin>',
         '<link rel="preconnect" href="https://cdn.jotfor.ms" crossorigin>',
-        '<link rel="dns-prefetch" href="https://app.leadtrap.ai">',
         f'<script id="ota-header-data" type="application/json">{HEADER_DATA}</script>',
         f'<script id="ota-footer-data" type="application/json">{FOOTER_DATA}</script>',
         f'<script id="ota-widget-data" type="application/json">{WIDGET_DATA}</script>',
@@ -266,6 +265,11 @@ def process(html_file: Path) -> tuple[bool, list[str]]:
         href = re.search(r'href="([^"]+)"', line)
         return bool(href) and f'href="{href.group(1)}"' in new_text
     block = "\n".join(l for l in block.split("\n") if not _already_declared(l))
+    # Jotform preconnects only help pages that load a Jotform; elsewhere they
+    # open two idle third-party connections on every visit.
+    if not re.search(r"jotform\.com|jotfor\.ms", new_text, re.I):
+        block = "\n".join(l for l in block.split("\n")
+                          if not re.match(r'<link rel="preconnect" href="https://(?:form\.jotform\.com|cdn\.jotfor\.ms)"', l))
     new_text = new_text.replace("</head>", f"  {block}\n</head>", 1)
     changes.append("perf-block")
 
