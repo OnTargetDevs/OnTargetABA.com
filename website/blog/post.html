@@ -6,13 +6,11 @@
 
 <title>On Target ABA &mdash; Blog</title>
 <meta name="description" id="seo-description" content="ABA therapy &amp; autism resources for families &mdash; On Target ABA." />
-<link rel="canonical" id="seo-canonical" href="https://ontargetaba.com/blog" />
+<meta property="og:url" id="seo-og-url" content="https://ontargetaba.com/blog" />
 <script>
-// Set a slug-aware canonical + og:url before any other script runs so static
-// crawlers that fetch HTML but evaluate minimal JS still see a unique URL
-// per post (rather than the generic /blog fallback). Runtime applySeo()
-// later overrides this with meta.source_url when the markdown frontmatter
-// resolves; this only fills the gap for the very first paint.
+// Create the post's canonical and set og:url before any other script runs.
+// The raw HTML carries no canonical on purpose: a static /blog canonical
+// would tell crawlers that every post is a copy of the blog index.
 (function () {
   try {
     var origin = 'https://ontargetaba.com';
@@ -29,7 +27,13 @@
     if (slug) {
       var url = origin + '/blog/posts/' + slug;
       var el = document.getElementById('seo-canonical');
-      if (el) el.setAttribute('href', url);
+      if (!el) {
+        el = document.createElement('link');
+        el.rel = 'canonical';
+        el.id = 'seo-canonical';
+        document.head.appendChild(el);
+      }
+      el.setAttribute('href', url);
       var og = document.getElementById('seo-og-url');
       if (og) og.setAttribute('content', url);
     }
@@ -37,7 +41,6 @@
 })();
 </script>
 <meta property="og:type" content="article" />
-<meta property="og:url" id="seo-og-url" content="https://ontargetaba.com/blog" />
 <meta property="og:site_name" content="On Target ABA" />
 <meta property="og:title" id="seo-og-title" content="On Target ABA Blog" />
 <meta property="og:description" id="seo-og-description" content="ABA therapy &amp; autism resources for families." />
