@@ -98,7 +98,7 @@
       if (isLast || !href) {
         return '<span class="text-ink font-semibold" aria-current="page">' + esc(label) + '</span>';
       }
-      return '<a href="' + esc(href) + '" class="hover:text-coral transition">' + esc(label) + '</a>';
+      return '<a href="' + esc(href) + '" class="inline-block py-3 -my-3 hover:text-coral transition">' + esc(label) + '</a>';
     });
     return (
       '<nav aria-label="Breadcrumb" class="bg-cream/60 border-b border-line">' +

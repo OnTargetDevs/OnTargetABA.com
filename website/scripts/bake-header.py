@@ -91,7 +91,7 @@ def render_crumbs(data: dict, slug: str, has_static: bool) -> str:
         if i == len(crumbs) - 1 or not href:
             parts.append('<span class="text-ink font-semibold" aria-current="page">' + esc(label) + "</span>")
         else:
-            parts.append('<a href="' + esc(href) + '" class="hover:text-coral transition">' + esc(label) + "</a>")
+            parts.append('<a href="' + esc(href) + '" class="inline-block py-3 -my-3 hover:text-coral transition">' + esc(label) + "</a>")
     return (
         '<nav aria-label="Breadcrumb" class="bg-cream/60 border-b border-line">'
         '<div class="max-w-7xl mx-auto px-5 py-3 text-sm text-mute flex items-center gap-2 flex-wrap">'
