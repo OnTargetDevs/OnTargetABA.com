@@ -567,7 +567,7 @@
 <section class="py-12 lg:py-16">
   <div class="max-w-7xl mx-auto px-5">
     <div id="featured-wrap" class="mb-12 hidden">
-      <a id="featured-card" href="/blog" class="featured-card block">
+      <a id="featured-card" href="/blog" class="rd-cardlink featured-card block" aria-labelledby="featured-title">
         <div class="img-wrap">
           <img fetchpriority="high" decoding="async" id="featured-img" src="" alt="" />
         </div>
@@ -577,7 +577,7 @@
           <p id="featured-excerpt" data-editable="intro-paragraph" class="text-ink-soft leading-relaxed"></p>
           <div class="mt-4 flex items-center justify-between text-sm">
             <span id="featured-date" class="text-mute"></span>
-            <span class="font-semibold text-coral">Read the article &rarr;</span>
+            <span class="font-semibold text-coral">Read the article</span>
           </div>
         </div>
       </a>
@@ -723,7 +723,7 @@
           (p.excerpt ? '<p class="excerpt">' + escapeHtml(p.excerpt) + '</p>' : '') +
           '<div class="meta">' +
             '<span>' + formatDate(p.date) + (p.read_time ? ' &middot; ' + escapeHtml(p.read_time) : '') + '</span>' +
-            '<span class="read-more">Read more &rarr;</span>' +
+            '<span class="read-more">Read more</span>' +
           '</div>' +
         '</div>' +
       '</a>'
