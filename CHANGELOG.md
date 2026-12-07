@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- every lead keeps its ad source: fbclid, and the chat's attribution rule on every page
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
 - keep the blog-writer list in the repo, encrypted, staff only
 - blog-writer role that can only write and edit posts
 
