@@ -20,6 +20,7 @@ prefetch/transition niceties), this script does these things:
 4. Inject speculation rules that prefetch the highest-value next
    destinations (Contact, Our Services, Autism Testing, Locations) when a
    visitor hovers or presses a link to them. Skips the current page.
+   /blog and the blog post template also prefetch /blog/posts/*.
 
 Idempotent — re-injectable blocks are wrapped in
 <!-- auto-perf-start --> / <!-- auto-perf-end --> markers and stripped
@@ -191,10 +192,15 @@ def build_perf_block(page_path: str) -> str:
     # its first paint. "moderate" prefetches a target when the visitor
     # hovers or presses a link to it. Matches both /contact and /contact.html.
     targets = [t for t in PREFETCH_TARGETS if t != page_path]
-    if targets:
+    matches = [t[:-len(".html")] + "{.html}?" for t in targets]
+    # The blog list and every post (blog/posts/* are copies of blog/post.html)
+    # also prefetch the post a visitor hovers or presses, so it opens at once.
+    if page_path in ("/blog.html", "/blog/post.html"):
+        matches.append("/blog/posts/*")
+    if matches:
         rules = {"prefetch": [{
             "source": "document",
-            "where": {"href_matches": [t[:-len(".html")] + "{.html}?" for t in targets]},
+            "where": {"href_matches": matches},
             "eagerness": "moderate",
         }]}
         lines.append(f'<script type="speculationrules">{json.dumps(rules, separators=(",", ":"))}</script>')

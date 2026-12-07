@@ -15,7 +15,8 @@
 #      Google Fonts requests + inject the preload tag.
 #   5. Sweep HTML for the skip-to-content accessibility link.
 #   6. Copy the built blog/post.html to blog/posts/<slug>.html per post,
-#      with that post's title/description/og tags in the raw head
+#      with that post's title/description/og tags in the raw head and the
+#      article pre-rendered (Node: scripts/render-blog-posts.mjs)
 #   7. Re-generate sitemap.xml from index.json + the static-page registry
 #   8. Push fresh URLs to IndexNow (Bing / Yandex / Seznam / Naver)
 #
@@ -38,6 +39,9 @@ python3 scripts/inject-seo.py
 
 echo "==> Baking the site header into every page..."
 python3 scripts/bake-header.py
+
+echo "==> Baking parent reviews (assets/data/reviews.json) into every reviews section..."
+python3 scripts/bake-reviews.py
 
 echo "==> Ensuring self-hosted fonts..."
 bash scripts/setup-fonts.sh
