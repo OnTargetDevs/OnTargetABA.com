@@ -185,6 +185,8 @@
               background: linear-gradient(135deg, var(--c-teal-deep), var(--c-ink)); position: relative; overflow: hidden; }
   @media (min-width: 640px) { .post-cta { padding: 2.25rem 2.25rem; } }
   .post-cta .btn { min-height: 48px; }
+  /* One Fraunces weight (600, preloaded) for every heading on the page. */
+  .post-cta h2, #related-heading, #notfound h2 { font-weight: 600; }
   .post-share { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--c-line);
                 display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; }
   .share-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 999px;
@@ -320,7 +322,7 @@
   <!-- Hero image: 16:9 box reserved up front, so it never shifts the page -->
   <figure id="post-hero-wrap" class="post-hero-figure" hidden>
     <div class="frame">
-      <img id="post-hero-img" alt="" width="1024" height="576" decoding="async">
+      <img id="post-hero-img" alt="" width="1024" height="576" fetchpriority="low" decoding="async">
     </div>
   </figure>
 
@@ -629,6 +631,15 @@
   function shapeContent(root, meta) {
     const first = root.firstElementChild;
     if (first && first.tagName === 'H1' && norm(first.textContent) === norm(meta.title)) first.remove();
+    // Headings that come before the first h2 (e.g. "AI Summary" as h3)
+    // would skip a level after the h1, so they become h2.
+    for (const h of Array.from(root.querySelectorAll('h1, h2, h3, h4, h5, h6'))) {
+      if (h.tagName === 'H1' || h.tagName === 'H2') break;
+      const h2 = document.createElement('h2');
+      for (const a of h.attributes) h2.setAttribute(a.name, a.value);
+      h2.innerHTML = h.innerHTML;
+      h.replaceWith(h2);
+    }
     root.querySelectorAll('h1').forEach(h => {
       const h2 = document.createElement('h2');
       for (const a of h.attributes) h2.setAttribute(a.name, a.value);
