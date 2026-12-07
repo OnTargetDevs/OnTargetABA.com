@@ -2,8 +2,9 @@ name: broken-links
 
 on:
   schedule:
-    # Nightly at 09:00 UTC (around 03:00 MT / 04:00 CT).
-    - cron: '0 9 * * *'
+    # Weekly, Mondays 09:00 UTC (around 03:00 MT / 04:00 CT). Nate 2026-12-06:
+    # weekly instead of nightly, so the tracking issue is read, not ignored.
+    - cron: '0 9 * * 1'
   workflow_dispatch: {}
 
 permissions:
@@ -18,23 +19,36 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Pick target URL
+      - name: Build the page list to crawl
         id: target
-        # We feed Lychee the sitemap rather than the homepage. Lychee's
-        # CLI doesn't support recursive crawling — it checks every link
-        # on every input. Pointing it at /sitemap.xml gives it the full
-        # URL list (33 static pages + 162 blog posts) and it then checks
-        # every link on every one of those pages. That's the "test all
-        # internal pages too" coverage the homepage-only run lacked.
+        # Lychee does not crawl recursively: it checks every link found in
+        # each input. Fed /sitemap.xml it only checked the <loc> URLs, which
+        # point at another host (ontargetaba.com, excluded below, or beta).
+        # Instead, rewrite every <loc> onto the crawl host and pass the pages
+        # themselves as inputs; Lychee then checks every link on every page,
+        # and relative links resolve against the crawl host.
         run: |
           if [ -n "${{ secrets.STAGING_URL }}" ]; then
             base="${{ secrets.STAGING_URL }}"
           else
-            base="https://beta.ontargetaba.com/"
+            # ontargetaba.pages.dev is the production Pages deployment of main.
+            # Crawl it rather than beta.ontargetaba.com, whose Cloudflare bot
+            # check can return 403 to scripted clients (false "broken" links).
+            base="https://ontargetaba.pages.dev/"
           fi
-          # Trim trailing slash, append sitemap.xml
           base="${base%/}"
-          echo "url=${base}/sitemap.xml" >> "$GITHUB_OUTPUT"
+          curl -fsSL "${base}/sitemap.xml" \
+            | grep -o '<loc>[^<]*</loc>' \
+            | sed -e 's#</\?loc>##g' -e "s#^https://[^/]*#${base}#" \
+            | sort -u > pages.txt
+          n=$(wc -l < pages.txt)
+          if [ "$n" -lt 10 ]; then
+            echo "::error::Only $n pages found in ${base}/sitemap.xml; refusing to report a clean run."
+            exit 1
+          fi
+          echo "Crawling $n pages on ${base}"
+          echo "base=${base}" >> "$GITHUB_OUTPUT"
+          echo "urls=$(paste -sd ' ' pages.txt)" >> "$GITHUB_OUTPUT"
 
       - name: Run Lychee
         id: lychee
@@ -54,7 +68,7 @@ jobs:
             --exclude '^https://(www\.)?linkedin\.com/'
             --exclude '^https://(www\.)?instagram\.com/'
             --exclude '^https://(www\.)?facebook\.com/'
-            ${{ steps.target.outputs.url }}
+            ${{ steps.target.outputs.urls }}
           fail: false
           output: ./lychee-report.md
 
@@ -85,7 +99,7 @@ jobs:
         if: steps.lychee.outputs.exit_code != '0'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          TARGET_URL: ${{ steps.target.outputs.url }}
+          TARGET_URL: ${{ steps.target.outputs.base }} (every page in its sitemap)
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           date_str=$(date -u +%Y-%m-%d)
