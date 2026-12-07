@@ -77,12 +77,13 @@
               '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>' +
               esc(phone.label) +
             '</a>' +
+            '<nav aria-label="Legal" class="mt-6 flex flex-wrap gap-x-4 gap-y-1 text-xs text-white/60">' + legal + '</nav>' +
           '</div>' +
           cols +
         '</div>' +
 
         '<div class="border-t border-white/10">' +
-          '<div class="max-w-7xl mx-auto px-5 py-6 flex flex-col md:flex-row md:items-center justify-between gap-4 text-xs text-white/55">' +
+          '<div class="max-w-7xl mx-auto px-5 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-white/55">' +
             '<p>&copy;<span data-year>2026</span> ' + esc((data.copyright || '').replace(/^©\s*/, '')) + '</p>' +
 
             '<a href="' + esc(credit.url) + '" target="_blank" rel="noopener" ' +
@@ -99,8 +100,6 @@
                 '<path d="M7 17L17 7M7 7h10v10"/>' +
               '</svg>' +
             '</a>' +
-
-            '<div class="flex flex-wrap gap-x-5 gap-y-2 text-white/60">' + legal + '</div>' +
           '</div>' +
         '</div>' +
       '</footer>'
