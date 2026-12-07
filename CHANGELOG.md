@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- group the desktop nav into four menus with larger type
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
 - put the four-kids photo beside "Why Ohio families choose On Target"
 - put the four-kids photo beside "Why do families choose On Target ABA?"
 
