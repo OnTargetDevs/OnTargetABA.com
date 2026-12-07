@@ -65,77 +65,159 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/plus-jakarta-sans-600.woff2">
 <link rel="stylesheet" href="/assets/css/app.css?v=01dd1709" />
 <link rel="stylesheet" href="/assets/css/tailwind.css?v=01dd1709">
-<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js" integrity="sha384-/TQbtLCAerC3jgaim+N78RZSDYV7ryeoBCVqTuzRrFec2akfBkHS7ACQ3PQhvMVi" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.8/dist/purify.min.js" integrity="sha384-vdScihEZCfbPnBQf+lc7LgXUdJVYyhC3yWHUW5C5P5GpHRqVnaM6HJELJxT6IqwM" crossorigin="anonymous"></script>
 
 <style>
-  #progress { position: fixed; top: 0; left: 0; height: 3px;
+  /* Blog post page. Plain CSS (not Tailwind utilities) so nothing here
+     depends on the Tailwind content scan. Tokens come from app.css. */
+  #progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60;
               background: linear-gradient(90deg, var(--c-coral), var(--c-teal-deep));
-              width: 0%; z-index: 60; transition: width .1s linear; }
+              transform-origin: 0 50%; transform: scaleX(0); pointer-events: none; }
+  /* Pre-rendered pages show the article at once; the template alone
+     (unknown slug, ?slug= form) keeps the loading state until JS runs. */
+  html.post-ready #loading { display: none; }
+  html.post-ready #article { display: block; }
 
-  /* Long-form article styling */
-  .post-prose { color: var(--c-ink-soft); line-height: 1.78; font-size: 1.07rem; }
-  .post-prose > * + * { margin-top: 1.1em; }
-  .post-prose h1 { display: none; } /* hide the H1 in body since hero shows it */
-  .post-prose h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 700;
-                   font-size: 1.85rem; color: var(--c-ink); letter-spacing: -.01em;
-                   margin-top: 2.2em; scroll-margin-top: 6rem; }
-  .post-prose h3 { font-weight: 700; font-size: 1.3rem; color: var(--c-ink);
+  .post-hero-inner { max-width: 56rem; margin: 0 auto; padding: 2rem 1.25rem 2.5rem; position: relative; }
+  @media (min-width: 1024px) { .post-hero-inner { padding: 3.5rem 1.25rem 4.5rem; } }
+  .post-back { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px;
+               font-size: .875rem; font-weight: 600; color: var(--c-teal-deep); margin-bottom: .5rem; }
+  .post-back:hover { color: var(--c-coral); }
+  .post-title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; color: var(--c-ink);
+                font-size: clamp(2rem, 1.35rem + 3vw, 3.5rem); line-height: 1.08;
+                letter-spacing: -.015em; margin: 0 0 1rem; text-wrap: balance; }
+  .post-excerpt { font-size: 1.125rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 42rem; margin: 0; }
+  .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .9rem;
+               margin-top: 1.25rem; font-size: .9rem; color: var(--c-mute); }
+  .post-meta [data-sep]::before { content: "\00b7"; margin-right: .9rem; color: var(--c-line); }
+  .post-meta .post-author { color: var(--c-ink); font-weight: 600; }
+  .post-cat-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+
+  .post-hero-figure { max-width: 64rem; margin: -1rem auto 0; padding: 0 1.25rem; position: relative; z-index: 10; }
+  .post-hero-figure .frame { border-radius: 1.5rem; overflow: hidden; box-shadow: var(--shadow-pop);
+                             background: var(--c-sage-soft); aspect-ratio: 16 / 9; }
+  .post-hero-figure img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+  .post-layout { max-width: 72rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; display: grid; gap: 3rem; }
+  @media (min-width: 1024px) {
+    .post-layout { grid-template-columns: 220px minmax(0, 1fr); padding-top: 3.5rem; }
+  }
+  .post-main { min-width: 0; max-width: 46rem; }
+
+  /* Long-form article: ~68ch measure, 18px on phones, 19px on desktop. */
+  .post-prose { color: var(--c-ink-soft); font-size: 1.125rem; line-height: 1.75;
+                max-width: 68ch; overflow-wrap: break-word; }
+  @media (min-width: 1024px) { .post-prose { font-size: 1.1875rem; } }
+  .post-prose > * + * { margin-top: 1.15em; }
+  .post-prose h1 { display: none; }
+  .post-prose h2 { font-family: 'Fraunces', Georgia, serif; font-weight: 600;
+                   font-size: clamp(1.5rem, 1.25rem + 1vw, 1.95rem); line-height: 1.2;
+                   color: var(--c-ink); letter-spacing: -.01em; margin-top: 2.2em;
+                   scroll-margin-top: 6rem; text-wrap: balance; }
+  .post-prose h3 { font-weight: 700; font-size: 1.22rem; line-height: 1.35; color: var(--c-ink);
                    margin-top: 1.8em; scroll-margin-top: 6rem; }
-  .post-prose p { line-height: 1.78; }
+  .post-prose h4 { font-weight: 700; font-size: 1.06rem; color: var(--c-ink); margin-top: 1.5em; }
+  .post-prose h2 + *, .post-prose h3 + *, .post-prose h4 + * { margin-top: .6em; }
+  .post-prose > :first-child { margin-top: 0; }
   .post-prose strong { color: var(--c-ink); }
   .post-prose a { color: var(--c-teal-deep); text-decoration: underline;
-                  text-decoration-color: rgba(14,94,110,.35);
-                  text-underline-offset: 3px;
-                  transition: color .2s; }
-  .post-prose a:hover { color: var(--c-coral); text-decoration-color: var(--c-coral); }
-  .post-prose ul, .post-prose ol { padding-left: 1.6em; }
-  .post-prose ul li, .post-prose ol li { margin-bottom: .55em; line-height: 1.7; }
+                  text-decoration-color: rgba(11,89,97,.35); text-decoration-thickness: 1px;
+                  text-underline-offset: 3px; }
+  .post-prose a:hover { color: var(--c-coral); text-decoration-color: currentColor; }
+  .post-prose ul, .post-prose ol { padding-left: 1.4em; }
+  .post-prose ul { list-style: disc; }
+  .post-prose ol { list-style: decimal; }
+  .post-prose li { margin-top: .45em; padding-left: .2em; }
+  .post-prose li > ul, .post-prose li > ol { margin-top: .35em; }
   .post-prose ul li::marker { color: var(--c-coral); }
   .post-prose ol li::marker { color: var(--c-teal-deep); font-weight: 700; }
-  .post-prose blockquote {
-    margin: 1.6em 0;
-    padding: 1.1em 1.3em;
-    background: var(--c-sage-soft);
-    border-left: 4px solid var(--c-teal-deep);
-    border-radius: 0 16px 16px 0;
-    color: var(--c-ink);
-    font-style: italic;
-  }
-  .post-prose img {
-    border-radius: 1rem;
-    box-shadow: var(--shadow-soft);
-    margin: 1.8em auto;
-    max-width: 100%;
-    height: auto;
-  }
-  .post-prose code { background: var(--c-cream); padding: .12em .4em;
-                      border-radius: 4px; font-size: .9em;
-                      border: 1px solid var(--c-line); }
+  .post-prose blockquote { margin: 1.6em 0; padding: 1rem 1.25rem; background: var(--c-sage-soft);
+                           border-left: 4px solid var(--c-teal-deep); border-radius: 0 1rem 1rem 0;
+                           color: var(--c-ink); }
+  .post-prose blockquote > * + * { margin-top: .6em; }
+  .post-prose figure { margin: 2em 0; }
+  .post-prose img { display: block; max-width: 100%; height: auto; border-radius: 1rem;
+                    box-shadow: var(--shadow-soft); margin: 1.8em auto; }
+  .post-prose figure img { margin: 0 auto; }
+  .post-prose figcaption { margin-top: .6rem; font-size: .875rem; line-height: 1.5;
+                           color: var(--c-mute); text-align: center; }
+  .post-prose code { background: var(--c-cream); padding: .12em .4em; border-radius: 4px;
+                     font-size: .9em; border: 1px solid var(--c-line); }
+  .post-prose pre { overflow-x: auto; background: var(--c-cream); border: 1px solid var(--c-line);
+                    border-radius: .75rem; padding: 1rem; font-size: .9rem; }
+  .post-prose pre code { border: 0; padding: 0; background: none; }
   .post-prose hr { border: 0; height: 1px; background: var(--c-line); margin: 2.5em 0; }
-  .post-prose table { width: 100%; border-collapse: collapse; margin: 1.5em 0; }
-  .post-prose th, .post-prose td {
-    border-bottom: 1px solid var(--c-line);
-    padding: .6em .8em; text-align: left;
-  }
+  .post-prose .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.6em 0;
+                            border: 1px solid var(--c-line); border-radius: .75rem; background: #fff; }
+  .post-prose table { width: 100%; border-collapse: collapse; font-size: .95em; line-height: 1.5; }
+  .post-prose th, .post-prose td { border-bottom: 1px solid var(--c-line); padding: .65em .85em;
+                                   text-align: left; vertical-align: top; }
+  .post-prose th { background: var(--c-cream); color: var(--c-ink); font-weight: 700; }
+  .post-prose tr:last-child td { border-bottom: 0; }
 
-  /* TOC */
-  .toc-link { display: block; padding: .4rem .7rem .4rem 1rem;
-              font-size: 13.5px; color: var(--c-mute);
-              border-left: 2px solid transparent;
-              transition: color .15s, border-color .15s, background .15s;
-              line-height: 1.4;
-              border-radius: 0 6px 6px 0; }
+  /* Table of contents */
+  .toc-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em;
+               color: var(--c-mute); margin-bottom: .75rem; }
+  .toc-side { position: sticky; top: 6rem; max-height: calc(100vh - 8rem); overflow-y: auto; }
+  .toc-link { display: block; padding: .4rem .7rem .4rem 1rem; font-size: 13.5px; line-height: 1.4;
+              color: var(--c-mute); border-left: 2px solid transparent; border-radius: 0 6px 6px 0;
+              transition: color .15s, border-color .15s, background .15s; }
   .toc-link:hover { color: var(--c-ink); background: var(--c-cream); }
   .toc-link.toc-h3 { padding-left: 1.9rem; font-size: 12.5px; }
   .toc-link.active { color: var(--c-teal-deep); font-weight: 600;
-                      border-left-color: var(--c-coral); background: var(--c-cream); }
+                     border-left-color: var(--c-coral); background: var(--c-cream); }
+  .toc-mobile { margin-bottom: 2rem; background: #fff; border: 1px solid var(--c-line);
+                border-radius: .9rem; overflow: hidden; }
+  .toc-mobile summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+                        min-height: 48px; padding: 0 1rem; cursor: pointer; list-style: none;
+                        font-weight: 600; font-size: .95rem; color: var(--c-ink); }
+  .toc-mobile summary::-webkit-details-marker { display: none; }
+  .toc-mobile summary svg { transition: transform .2s; }
+  .toc-mobile[open] summary svg { transform: rotate(180deg); }
+  .toc-mobile nav { border-top: 1px solid var(--c-line); padding: .35rem .5rem .6rem; }
+  .toc-mobile .toc-link { display: flex; align-items: center; min-height: 44px; font-size: 15px; }
+  .toc-mobile .toc-link.toc-h3 { font-size: 14px; }
+  @media (min-width: 1024px) { .toc-mobile { display: none; } }
+  .toc-aside { display: none; }
+  @media (min-width: 1024px) { .toc-aside { display: block; } }
+
+  /* End-of-article CTA, share row, related posts */
+  .post-cta { margin-top: 3.5rem; padding: 2rem 1.5rem; border-radius: 1.5rem; color: #fff;
+              background: linear-gradient(135deg, var(--c-teal-deep), var(--c-ink)); position: relative; overflow: hidden; }
+  @media (min-width: 640px) { .post-cta { padding: 2.25rem 2.25rem; } }
+  .post-cta .btn { min-height: 48px; }
+  .post-share { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--c-line);
+                display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; }
+  .share-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 999px;
+               color: var(--c-mute); background: #fff; border: 1px solid var(--c-line); transition: color .15s, border-color .15s; }
+  .share-btn:hover { color: var(--c-coral); border-color: var(--c-coral); }
+  .post-source { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; color: var(--c-mute); }
+  .post-source:hover { color: var(--c-coral); }
+  .related-card { display: flex; flex-direction: column; background: var(--c-cream); border: 1px solid var(--c-line);
+                  border-radius: 1.25rem; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+  .related-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-pop); }
+  .related-card .thumb { aspect-ratio: 16 / 9; background: var(--c-sage-soft); overflow: hidden; }
+  .related-card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .related-card .body { padding: 1.1rem 1.25rem 1.35rem; display: flex; flex-direction: column; flex: 1; }
+  .related-card .cat { font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; color: var(--c-coral); }
+  .related-card h3 { margin-top: .4rem; font-family: 'Fraunces', Georgia, serif; font-weight: 600;
+                     font-size: 1.15rem; line-height: 1.3; color: var(--c-ink); }
+  .related-card p { margin-top: .5rem; font-size: .9rem; line-height: 1.55; color: var(--c-ink-soft);
+                    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .related-card .more { margin-top: auto; padding-top: .9rem; font-size: .875rem; font-weight: 600; color: var(--c-teal-deep); }
+  .related-grid { display: grid; gap: 1.25rem; }
+  @media (min-width: 640px) { .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) { .related-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  @media (prefers-reduced-motion: reduce) {
+    .related-card, .toc-link, .toc-mobile summary svg { transition: none; }
+    .related-card:hover { transform: none; }
+  }
 </style>
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon-2026.svg">
 <link rel="icon" type="image/png" href="/assets/images/favicon-2026-32x32.png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/plus-jakarta-sans-600.woff2">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/plus-jakarta-sans-400.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/fraunces-600.woff2">
   <!-- auto-perf-start -->
 <meta name="view-transition" content="same-origin">
 <link rel="manifest" href="/manifest.json">
@@ -196,12 +278,10 @@
 <nav aria-label="Breadcrumb" class="bg-cream/60 border-b border-line"><div class="max-w-7xl mx-auto px-5 py-3 text-sm text-mute flex items-center gap-2 flex-wrap"><a href="/" class="hover:text-coral transition">Home</a><svg class="w-3 h-3 text-mute shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg><a href="/blog" class="hover:text-coral transition">Blog</a><svg class="w-3 h-3 text-mute shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg><span class="text-ink font-semibold" aria-current="page">Article</span></div></nav>
 <!-- ota-header-baked-end -->
 
-<div id="progress"></div>
+<div id="progress" aria-hidden="true"></div>
 
-</div>
-
-<!-- breadcrumbs -->
-<!-- Loading state -->
+<main id="main-content">
+<!-- Loading state (template only: pre-rendered posts hide it via html.post-ready) -->
 <div id="loading" class="max-w-3xl mx-auto px-5 py-24 text-center">
   <div class="inline-block w-10 h-10 rounded-full border-2 border-line border-t-coral spin"></div>
   <p class="mt-4 text-mute">Loading article&hellip;</p>
@@ -211,110 +291,104 @@
 <div id="notfound" class="hidden max-w-3xl mx-auto px-5 py-24 text-center">
   <h2 class="font-display text-4xl font-700 mb-3">Post not found</h2>
   <p class="text-mute mb-8">We couldn't find that article. It may have moved or been renamed.</p>
-  <a href="/blog.html" class="btn btn-coral">Browse all articles</a>
+  <a href="/blog" class="btn btn-coral">Browse all articles</a>
 </div>
-<main>
 
 <!-- ============ ARTICLE ============ -->
-<article id="article" class="hidden">
-  <!-- Hero -->
-  <section id="main-content" class="hero-bg relative overflow-hidden">
-    <div class="blob blob-coral w-[360px] h-[360px] -left-32 top-40"></div>
-    <div class="blob blob-sun w-[320px] h-[320px] -right-32 -top-10"></div>
-    <div class="max-w-4xl mx-auto px-5 pt-12 pb-16 lg:pt-20 lg:pb-24 relative">
-      <a href="/blog.html" class="inline-flex items-center gap-2 text-sm font-semibold text-teal-deep hover:text-coral mb-6 transition">
-        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 19l-7-7 7-7"/></svg>
+<article id="article" class="hidden" aria-labelledby="post-title">
+  <header class="hero-bg relative overflow-hidden">
+    <div class="blob blob-coral w-[360px] h-[360px] -left-32 top-40" aria-hidden="true"></div>
+    <div class="blob blob-sun w-[320px] h-[320px] -right-32 -top-10" aria-hidden="true"></div>
+    <div class="post-hero-inner">
+      <a href="/blog" class="post-back">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 19l-7-7 7-7"/></svg>
         All articles
       </a>
-
-      <div class="flex flex-wrap items-center gap-3 mb-5">
-        <span id="post-category" class="eyebrow hidden"><span class="dot"></span> <span data-cat>Category</span></span>
-        <time id="post-date" class="text-sm text-mute"></time>
-        <span id="post-read-time" class="text-sm text-mute hidden">&middot; <span data-rt></span></span>
+      <div class="post-cat-row">
+        <span id="post-category" class="eyebrow" hidden><span class="dot"></span> <span data-cat></span></span>
       </div>
-
-      <h1 id="post-title" class="font-display text-4xl sm:text-5xl lg:text-6xl font-700 leading-[1.05] tracking-tight text-ink mb-5"></h1>
-      <p id="post-excerpt" class="text-lg text-ink-soft max-w-2xl"></p>
+      <h1 id="post-title" class="post-title"></h1>
+      <p id="post-excerpt" class="post-excerpt"></p>
+      <div class="post-meta">
+        <span>By <span id="post-author" class="post-author">On Target ABA</span></span>
+        <time id="post-date" data-sep datetime=""></time>
+        <span id="post-read-time" data-sep hidden><span data-rt></span></span>
+      </div>
     </div>
-  </section>
+  </header>
 
-  <!-- Hero image -->
-  <div id="post-hero-wrap" class="hidden max-w-5xl mx-auto px-5 -mt-6 relative z-10">
-    <div class="rounded-3xl overflow-hidden shadow-pop">
-      <img id="post-hero-img" src="" alt="" class="w-full h-auto object-cover aspect-[16/9]" onerror="document.getElementById('post-hero-wrap').classList.add('hidden')">
+  <!-- Hero image: 16:9 box reserved up front, so it never shifts the page -->
+  <figure id="post-hero-wrap" class="post-hero-figure" hidden>
+    <div class="frame">
+      <img id="post-hero-img" alt="" width="1024" height="576" decoding="async">
     </div>
-  </div>
+  </figure>
 
-  <!-- Body + TOC -->
-  <section class="py-12 lg:py-16">
-    <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-[240px_minmax(0,1fr)] gap-12">
+  <div class="post-layout">
+    <!-- TOC sidebar (desktop) -->
+    <aside class="toc-aside" aria-label="On this page">
+      <div class="toc-side" id="toc-side" hidden>
+        <p class="toc-title">On this page</p>
+        <nav id="toc-nav" class="border-l border-line" aria-label="Table of contents"></nav>
+      </div>
+    </aside>
 
-      <!-- TOC sidebar (desktop) -->
-      <aside class="hidden lg:block">
-        <div class="sticky top-24">
-          <p class="text-[11px] font-bold uppercase tracking-widest text-mute mb-3">On this page</p>
-          <nav id="toc-nav" class="border-l border-line"></nav>
+    <div class="post-main">
+      <!-- mobile TOC -->
+      <details id="toc-mobile" class="toc-mobile" hidden>
+        <summary>
+          <span>In this article</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <nav id="toc-mobile-nav" aria-label="Table of contents"></nav>
+      </details>
+
+      <div id="post-content" class="post-prose"></div>
+
+      <!-- CTA -->
+      <aside class="post-cta" aria-label="Get started with On Target ABA">
+        <div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-sun/20 blur-2xl" aria-hidden="true"></div>
+        <div class="relative">
+          <div data-editable="hero-headline" class="text-xs uppercase tracking-widest font-semibold text-sun mb-3">Quality care without the wait</div>
+          <h2 data-editable="section-1-headline" class="font-display text-3xl font-700 mb-3 leading-tight">Ready to get started?</h2>
+          <p data-editable="intro-paragraph" class="text-white/80 mb-6 max-w-lg">Most families start in under 72 hours. We'll verify your insurance and help you skip the wait.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="/contact.html" class="btn btn-sun" data-editable="primary-cta">Get started today</a>
+            <a href="/autism-testing.html" class="btn btn-ghost text-white border-white/30 hover:bg-white/10" data-editable="secondary-cta">Schedule autism testing</a>
+            <a href="tel:8889895011" class="btn btn-ghost text-white border-white/30 hover:bg-white/10">Call (888) 989-5011</a>
+          </div>
         </div>
       </aside>
 
-      <!-- Article body -->
-      <div class="max-w-3xl">
-        <!-- mobile TOC -->
-        <details id="toc-mobile" class="lg:hidden mb-8 bg-white border border-line rounded-xl overflow-hidden">
-          <summary class="px-4 py-3 cursor-pointer font-semibold text-sm text-ink list-none flex items-center justify-between">
-            <span>Jump to section</span>
-            <svg class="w-4 h-4 text-mute" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5"><path d="M19 9l-7 7-7-7"/></svg>
-          </summary>
-          <nav id="toc-mobile-nav" class="border-t border-line px-2 py-2"></nav>
-        </details>
-
-        <div id="post-content" class="post-prose"></div>
-
-        <!-- CTA -->
-        <aside class="mt-16 p-8 bg-gradient-to-br from-teal-deep to-ink text-white rounded-3xl relative overflow-hidden">
-          <div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-sun/20 blur-2xl"></div>
-          <div class="relative">
-            <div data-editable="hero-headline" class="text-xs uppercase tracking-widest font-semibold text-sun mb-3">Quality care without the wait</div>
-            <h3 data-editable="section-1-headline" class="font-display text-3xl font-700 mb-3 leading-tight">Ready to get started?</h3>
-            <p data-editable="intro-paragraph" class="text-white/80 mb-6 max-w-lg">Most families start in under 72 hours. We'll verify your insurance and help you skip the wait.</p>
-            <div class="flex flex-wrap gap-3">
-              <a href="/contact.html" class="btn btn-sun" data-editable="primary-cta">Get started today</a>
-              <a href="/autism-testing.html" class="btn btn-ghost text-white border-white/30 hover:bg-white/10" data-editable="secondary-cta">Schedule autism testing</a>
-            </div>
-          </div>
-        </aside>
-
-        <!-- Source attribution + share -->
-        <div class="mt-10 pt-6 border-t border-line flex flex-wrap items-center justify-between gap-4">
-          <a id="post-source" href="#" class="text-sm text-mute hover:text-coral link-uline" target="_blank" rel="noopener">Originally published on ontargetaba.com</a>
-          <div class="flex items-center gap-2 text-sm text-mute">
-            <span>Share:</span>
-            <a id="share-fb" href="#" target="_blank" rel="noopener" class="hover:text-coral" aria-label="Share on Facebook">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
-            </a>
-            <a id="share-tw" href="#" target="_blank" rel="noopener" class="hover:text-coral" aria-label="Share on X">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <a id="share-li" href="#" target="_blank" rel="noopener" class="hover:text-coral" aria-label="Share on LinkedIn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.24 2.36 4.24 5.42v6.32zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
-            </a>
-          </div>
+      <!-- Source attribution + share -->
+      <div class="post-share">
+        <a id="post-source" href="#" class="post-source link-uline" target="_blank" rel="noopener">Originally published on ontargetaba.com</a>
+        <div class="flex items-center gap-2 text-sm text-mute">
+          <span>Share:</span>
+          <a id="share-fb" href="#" target="_blank" rel="noopener" class="share-btn" aria-label="Share on Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+          </a>
+          <a id="share-tw" href="#" target="_blank" rel="noopener" class="share-btn" aria-label="Share on X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a id="share-li" href="#" target="_blank" rel="noopener" class="share-btn" aria-label="Share on LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.24 2.36 4.24 5.42v6.32zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          </a>
         </div>
       </div>
     </div>
-  </section>
+  </div>
 
   <!-- Related posts -->
-  <section id="related-section" class="py-16 lg:py-20 bg-white border-t border-line hidden">
+  <section id="related-section" class="py-14 lg:py-20 bg-white border-t border-line" aria-labelledby="related-heading" hidden>
     <div class="max-w-7xl mx-auto px-5">
       <div class="eyebrow inline-flex"><span class="dot"></span> Keep reading</div>
-      <h2 class="mt-4 font-display text-3xl sm:text-4xl font-700 mb-10">More from On Target ABA</h2>
-      <div id="related-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      <h2 id="related-heading" class="mt-4 font-display text-3xl sm:text-4xl font-700 mb-8">More from On Target ABA</h2>
+      <div id="related-grid" class="related-grid"></div>
     </div>
   </section>
-
-</main>
 </article>
+</main>
 
 <!-- ============ FOOTER ============ -->
 <div id="site-footer" aria-busy="true"></div>
@@ -322,21 +396,24 @@
 <script src="/assets/js/header.js?v=01dd1709" defer></script>
 <script src="/assets/js/footer.js?v=01dd1709" defer></script>
 <script src="/assets/js/app.js?v=aa91bf35" defer></script>
+<script src="/assets/vendor/marked-12.0.2.min.js" defer></script>
+<script src="/assets/vendor/purify-3.0.8.min.js" defer></script>
+<!-- post-data -->
 <script>
 /* ============================================================
-   Runtime markdown blog post renderer.
-   - Reads ?slug= from the URL
-   - Fetches ../assets/blog/{slug}.md
-   - Parses YAML-ish frontmatter (simple regex; the scraper agents
-     write a predictable shape with known keys).
-   - Renders the body via marked.js, sanitized by DOMPurify.
-   - Builds a sticky table of contents from H2/H3.
+   Blog post renderer.
+   - Slug from /blog/posts/{slug} (or the legacy ?slug= form).
+   - Post data: the build (scripts/build-blog-pages.py) embeds the
+     frontmatter, markdown body and related posts as JSON in
+     #post-data and pre-fills the hero, so the title, excerpt and
+     hero image paint with the HTML. Without it (unknown slug, the
+     ?slug= form) the markdown is fetched from /assets/blog/{slug}.md.
+   - The body renders via marked + DOMPurify (deferred, self-hosted),
+     after DOMContentLoaded. TOC, auto-links and related posts follow.
    ============================================================ */
 (function () {
   'use strict';
 
-  // Prefer the path form (/blog/posts/{slug}); fall back to the legacy
-  // query form (/blog/post.html?slug={slug}) for backwards compatibility.
   let slug = '';
   const pathMatch = location.pathname.match(/\/blog\/posts\/([^/?#]+)/);
   if (pathMatch) {
@@ -348,51 +425,43 @@
   slug = slug.replace(/[^a-z0-9-]/gi, '').replace(/^-+/, '');
   if (/^post(html)?$/.test(slug)) slug = (new URLSearchParams(location.search).get('slug') || '').replace(/[^a-z0-9-]/gi, '').replace(/^-+/, '');
 
+  const $ = id => document.getElementById(id);
   const els = {
-    loading: document.getElementById('loading'),
-    notfound: document.getElementById('notfound'),
-    article: document.getElementById('article'),
-    title: document.getElementById('post-title'),
-    excerpt: document.getElementById('post-excerpt'),
-    date: document.getElementById('post-date'),
-    readTime: document.getElementById('post-read-time'),
-    category: document.getElementById('post-category'),
-    crumbTitle: document.getElementById('crumb-title'),
-    heroImg: document.getElementById('post-hero-img'),
-    heroWrap: document.getElementById('post-hero-wrap'),
-    content: document.getElementById('post-content'),
-    source: document.getElementById('post-source'),
-    tocNav: document.getElementById('toc-nav'),
-    tocMobile: document.getElementById('toc-mobile'),
-    tocMobileNav: document.getElementById('toc-mobile-nav'),
-    progress: document.getElementById('progress'),
-    related: document.getElementById('related-section'),
-    relatedGrid: document.getElementById('related-grid'),
+    loading: $('loading'), notfound: $('notfound'), article: $('article'),
+    title: $('post-title'), excerpt: $('post-excerpt'), date: $('post-date'),
+    readTime: $('post-read-time'), category: $('post-category'), author: $('post-author'),
+    heroImg: $('post-hero-img'), heroWrap: $('post-hero-wrap'), content: $('post-content'),
+    source: $('post-source'), tocNav: $('toc-nav'), tocSide: $('toc-side'),
+    tocMobile: $('toc-mobile'), tocMobileNav: $('toc-mobile-nav'), progress: $('progress'),
+    related: $('related-section'), relatedGrid: $('related-grid'),
   };
+
+  let pre = null;
+  try {
+    const node = $('post-data');
+    if (node) pre = JSON.parse(node.textContent);
+    if (pre && (pre.slug !== slug || !pre.meta)) pre = null;
+  } catch (_) { pre = null; }
+  // header.js (deferred) labels the breadcrumb with this when it draws one.
+  if (pre) window.__otaPostTitle = pre.meta.title || '';
 
   if (!slug) {
     showNotFound();
     return;
   }
 
-  // Parse a string that looks like:  key: "value"
   function parseFrontmatter(text) {
     const m = text.match(/^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$/);
     if (!m) return { meta: {}, body: text };
-    const yaml = m[1];
-    const body = m[2];
     const meta = {};
-    yaml.split(/\r?\n/).forEach(line => {
+    m[1].split(/\r?\n/).forEach(line => {
       const kv = line.match(/^([a-zA-Z_][a-zA-Z0-9_]*)\s*:\s*(.*)$/);
       if (!kv) return;
       let v = kv[2].trim();
-      if ((v.startsWith('"') && v.endsWith('"')) ||
-          (v.startsWith("'") && v.endsWith("'"))) {
-        v = v.slice(1, -1);
-      }
+      if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) v = v.slice(1, -1);
       meta[kv[1]] = v;
     });
-    return { meta, body };
+    return { meta, body: m[2] };
   }
 
   function escapeHtml(s) {
@@ -403,11 +472,10 @@
 
   function slugify(s) {
     return (s || '').toLowerCase().trim()
-      .replace(/[^a-z0-9\s-]/g, '')
-      .replace(/\s+/g, '-')
-      .replace(/-+/g, '-')
-      .slice(0, 80);
+      .replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').slice(0, 80);
   }
+
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 
   function formatDate(iso) {
     if (!iso) return '';
@@ -416,13 +484,17 @@
     return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
   }
 
+  function idle(fn) {
+    if ('requestIdleCallback' in window) requestIdleCallback(fn, { timeout: 1500 });
+    else setTimeout(fn, 1);
+  }
+
   function showNotFound() {
+    document.documentElement.classList.remove('post-ready');
     els.loading.classList.add('hidden');
+    els.article.classList.add('hidden');
     els.notfound.classList.remove('hidden');
-    // Signal "this is an error page" to crawlers so the 200-status response
-    // isn't indexed as thin/duplicate content. A proper 404 status code
-    // requires a CF Pages Function or static 404.html; this is the best
-    // we can do from a single static template.
+    // A 200-status "not found" must not be indexed as thin content.
     document.title = 'Post not found — On Target ABA';
     let robots = document.querySelector('meta[name="robots"]');
     if (!robots) {
@@ -431,7 +503,6 @@
       document.head.appendChild(robots);
     }
     robots.setAttribute('content', 'noindex, follow');
-    // Hint to Googlebot via the unofficial-but-honored "prerender" status meta.
     let st = document.querySelector('meta[name="prerender-status-code"]');
     if (!st) {
       st = document.createElement('meta');
@@ -441,49 +512,30 @@
     st.setAttribute('content', '404');
   }
 
+  // Runs only when the page was NOT pre-rendered: the build writes these
+  // head tags (title, description, og/twitter, JSON-LD) into the raw HTML.
   function applySeo(meta) {
     const title = (meta.title || 'On Target ABA Blog') + ' — On Target ABA';
     document.title = title;
-    const set = (id, attr, val) => { const el = document.getElementById(id); if (el) el.setAttribute(attr, val); };
+    const set = (id, attr, val) => { const el = $(id); if (el) el.setAttribute(attr, val); };
     set('seo-description', 'content', meta.excerpt || '');
     set('seo-og-title', 'content', title);
     set('seo-og-description', 'content', meta.excerpt || '');
     set('seo-tw-title', 'content', title);
     set('seo-tw-description', 'content', meta.excerpt || '');
 
-    // Per-post Open Graph image: generated at build time by
-    // scripts/gen-og-images.mjs as a 1200x630 SVG. We probe it with
-    // Image() and fall back to the og-default-2026.png brand card if the request fails
-    // (the SVG hasn't been generated yet, CDN misroute, etc.).
-    // Absolute URLs required by Open Graph spec — social platforms
-    // (Facebook, Twitter, LinkedIn) need fully qualified URLs to fetch/cache.
     const ORIGIN = 'https://ontargetaba.com';
-    const ogImgRel = '/assets/og/blog-' + slug + '.svg';
-    const ogImg = ORIGIN + ogImgRel;
     const fallbackImg = ORIGIN + '/assets/images/og-default-2026.png';
-    const probe = new Image();
-    probe.onload = () => {
-      set('seo-og-image', 'content', ogImg);
-      set('seo-tw-image', 'content', ogImg);
-    };
-    probe.onerror = () => {
-      set('seo-og-image', 'content', fallbackImg);
-      set('seo-tw-image', 'content', fallbackImg);
-    };
-    probe.src = ogImgRel;
-    // Set immediately so crawlers reading the static head see the per-post
-    // image even before the probe resolves; the onerror fallback runs after.
+    const hero = meta.hero_image || '';
+    const heroAbs = /^https?:\/\//.test(hero) ? hero : (hero.startsWith('/') ? ORIGIN + hero : '');
+    const ogImg = heroAbs || fallbackImg;
     set('seo-og-image', 'content', ogImg);
     set('seo-tw-image', 'content', ogImg);
 
-
-    // article:* OpenGraph tags (populated from frontmatter)
     if (meta.date) {
+      const modDate = meta.modified || meta.updated || meta.date;
       set('seo-article-pub', 'content', meta.date);
       set('seo-og-article-pub', 'content', meta.date);
-      // dateModified prefers frontmatter `modified` / `updated`, falling back
-      // to the original publish date if no explicit modification was recorded.
-      const modDate = meta.modified || meta.updated || meta.date;
       set('seo-article-mod', 'content', modDate);
       set('seo-og-article-mod', 'content', modDate);
     }
@@ -496,143 +548,200 @@
       set('seo-og-article-section', 'content', meta.category);
     }
 
-    // Article + Breadcrumb JSON-LD shipped as a @graph so search engines
-    // get both: BlogPosting for the article rich result, BreadcrumbList
-    // for the Home > Blog > {title} pathway in SERPs.
-    // NB: `slug` is already in scope from the enclosing IIFE — declaring
-    // a new `const slug` here creates a temporal-dead-zone reference for
-    // the earlier line 464 use, throwing ReferenceError and tripping
-    // showNotFound() (which sets noindex). Use the outer slug directly.
-    const canonical = (document.querySelector('link[rel="canonical"]')?.href) ||
-                      (ORIGIN + '/blog/posts/' + slug);
+    const canonical = (document.querySelector('link[rel="canonical"]')?.href) || (ORIGIN + '/blog/posts/' + slug);
+    const posting = {
+      '@type': 'BlogPosting',
+      '@id': canonical + '#article',
+      headline: meta.title,
+      description: meta.excerpt,
+      datePublished: meta.date,
+      dateModified: meta.modified || meta.updated || meta.date,
+      author: { '@type': 'Organization', name: meta.author || 'On Target ABA', url: ORIGIN + '/' },
+      publisher: {
+        '@type': 'Organization',
+        name: 'On Target ABA',
+        logo: { '@type': 'ImageObject', url: ORIGIN + '/assets/images/logo-2026.png' }
+      },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+      url: canonical,
+      image: heroAbs ? [heroAbs, fallbackImg] : [fallbackImg],
+      inLanguage: 'en-US',
+    };
+    if (meta.category) posting.articleSection = meta.category;
     const ld = {
       '@context': 'https://schema.org',
-      '@graph': [
-        {
-          '@type': 'BlogPosting',
-          '@id': canonical + '#article',
-          headline: meta.title,
-          description: meta.excerpt,
-          datePublished: meta.date,
-          dateModified: meta.modified || meta.updated || meta.date,
-          author: { '@type': 'Organization', name: meta.author || 'On Target ABA' },
-          publisher: {
-            '@type': 'Organization',
-            name: 'On Target ABA',
-            logo: { '@type': 'ImageObject', url: ORIGIN + '/assets/images/logo-2026.png' }
-          },
-          mainEntityOfPage: meta.source_url || canonical,
-          image: [ogImg, fallbackImg],
-        },
-        {
-          '@type': 'BreadcrumbList',
-          '@id': canonical + '#breadcrumb',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: ORIGIN + '/' },
-            { '@type': 'ListItem', position: 2, name: 'Blog', item: ORIGIN + '/blog' },
-            { '@type': 'ListItem', position: 3, name: meta.title, item: canonical },
-          ],
-        },
-      ],
+      '@graph': [posting, {
+        '@type': 'BreadcrumbList',
+        '@id': canonical + '#breadcrumb',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: ORIGIN + '/' },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: ORIGIN + '/blog' },
+          { '@type': 'ListItem', position: 3, name: meta.title, item: canonical },
+        ],
+      }],
     };
-    const ldEl = document.getElementById('seo-jsonld');
+    const ldEl = $('seo-jsonld');
     if (ldEl) ldEl.textContent = JSON.stringify(ld);
+  }
 
-    // Visible static-style breadcrumb so the page matches the rest of
-    // the site and screen-reader / non-JS crawlers see it.
-    // header.js usually renders the crumb first (header.json is preloaded);
-    // this block is only the fallback for when it hasn't. Whichever renders
-    // first wins: header.js skips when it sees [data-static-breadcrumb],
-    // and this guard skips when any breadcrumb nav already exists.
-    if (!document.querySelector('nav[data-static-breadcrumb], nav[aria-label="Breadcrumb"]')) {
-      const header = document.querySelector('header');
-      if (header && header.parentNode) {
-        const safeTitle = (meta.title || '').replace(/[<>&"]/g, c =>
-          ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'})[c]
-        );
-        const nav = document.createElement('nav');
-        nav.setAttribute('aria-label', 'Breadcrumb');
-        nav.setAttribute('data-static-breadcrumb', '');
-        nav.className = 'bg-cream/60 border-b border-line';
-        nav.innerHTML =
-          '<div class="max-w-7xl mx-auto px-5 py-3 text-sm text-mute flex items-center gap-2 flex-wrap">' +
-            '<a href="/" class="hover:text-coral transition">Home</a>' +
-            '<svg class="w-3 h-3 text-mute shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>' +
-            '<a href="/blog" class="hover:text-coral transition">Blog</a>' +
-            '<svg class="w-3 h-3 text-mute shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>' +
-            '<span class="text-ink font-semibold" aria-current="page">' + safeTitle + '</span>' +
-          '</div>';
-        header.parentNode.insertBefore(nav, header.nextSibling);
-      }
+  // Hero, meta line and breadcrumb. The build pre-fills these on
+  // /blog/posts/<slug>; setting the same values again changes nothing.
+  function fillHeader(meta) {
+    const title = meta.title || 'Article';
+    if (els.title.textContent !== title) els.title.textContent = title;
+    window.__otaPostTitle = meta.title || '';
+    const last = document.querySelector('nav[aria-label="Breadcrumb"] [aria-current="page"]');
+    if (last && last.textContent !== title) last.textContent = title;
+    if (els.excerpt.textContent !== (meta.excerpt || '')) els.excerpt.textContent = meta.excerpt || '';
+    if (meta.author && els.author) els.author.textContent = meta.author;
+    if (meta.date) {
+      els.date.textContent = formatDate(meta.date);
+      els.date.setAttribute('datetime', meta.date);
     }
+    if (meta.read_time) {
+      els.readTime.querySelector('[data-rt]').textContent = meta.read_time;
+      els.readTime.hidden = false;
+    }
+    if (meta.category) {
+      els.category.querySelector('[data-cat]').textContent = meta.category;
+      els.category.hidden = false;
+    }
+    if (meta.hero_image) {
+      if (els.heroImg.getAttribute('src') !== meta.hero_image) els.heroImg.src = meta.hero_image;
+      els.heroImg.alt = meta.title || '';
+      els.heroWrap.hidden = false;
+    }
+    els.heroImg.addEventListener('error', () => { els.heroWrap.hidden = true; });
+    if (els.heroImg.complete && els.heroImg.getAttribute('src') && !els.heroImg.naturalWidth) els.heroWrap.hidden = true;
+  }
+
+  function renderMarkdown(body) {
+    if (typeof marked !== 'undefined' && typeof DOMPurify !== 'undefined') {
+      marked.setOptions({ gfm: true, breaks: false });
+      return DOMPurify.sanitize(marked.parse(body || ''), { ADD_ATTR: ['target', 'rel'] });
+    }
+    // The vendor scripts failed to load: show the text as plain paragraphs.
+    return String(body || '').split(/\n\s*\n/).map(p => p.trim())
+      .filter(Boolean).map(p => '<p>' + escapeHtml(p.replace(/^#+\s*/, '')) + '</p>').join('');
+  }
+
+  // Structure-only tidy-up; the post's words are never changed.
+  function shapeContent(root, meta) {
+    const first = root.firstElementChild;
+    if (first && first.tagName === 'H1' && norm(first.textContent) === norm(meta.title)) first.remove();
+    root.querySelectorAll('h1').forEach(h => {
+      const h2 = document.createElement('h2');
+      for (const a of h.attributes) h2.setAttribute(a.name, a.value);
+      h2.innerHTML = h.innerHTML;
+      h.replaceWith(h2);
+    });
+    root.querySelectorAll('table').forEach(t => {
+      if (t.parentElement && t.parentElement.classList.contains('table-wrap')) return;
+      const wrap = document.createElement('div');
+      wrap.className = 'table-wrap';
+      wrap.setAttribute('role', 'region');
+      wrap.setAttribute('tabindex', '0');
+      const cap = t.querySelector('caption');
+      wrap.setAttribute('aria-label', cap ? cap.textContent : 'Table');
+      t.replaceWith(wrap);
+      wrap.appendChild(t);
+    });
+    root.querySelectorAll('img').forEach(img => {
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      if (!img.hasAttribute('alt')) img.alt = '';
+      img.addEventListener('error', () => {
+        const fig = img.closest('figure');
+        (fig || img).style.display = 'none';
+      });
+      // A markdown image title ![alt](src "caption") becomes a visible caption.
+      const caption = img.getAttribute('title');
+      if (caption && !img.closest('figure')) {
+        const host = img.parentElement && img.parentElement.tagName === 'P' && img.parentElement.childNodes.length === 1
+          ? img.parentElement : img;
+        const fig = document.createElement('figure');
+        const fc = document.createElement('figcaption');
+        fc.textContent = caption;
+        host.replaceWith(fig);
+        fig.appendChild(img);
+        fig.appendChild(fc);
+      }
+    });
+    root.querySelectorAll('a[href^="http"]').forEach(a => {
+      try {
+        const u = new URL(a.getAttribute('href'), location.href);
+        if (u.host !== location.host && !u.host.includes('ontargetaba.com')) {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
+      } catch (_) {}
+    });
   }
 
   function buildToc(content) {
     const headings = Array.from(content.querySelectorAll('h2, h3'));
     const used = new Set();
-    const items = headings.map((h, i) => {
-      let s = slugify(h.textContent) || ('section-' + i);
+    let items = headings.map((h, i) => {
+      const s = slugify(h.textContent) || ('section-' + i);
       let uniq = s, n = 1;
       while (used.has(uniq)) uniq = s + '-' + (++n);
       used.add(uniq);
       h.id = uniq;
-      return { id: uniq, text: h.textContent || '', tag: h.tagName.toLowerCase() };
+      return { id: uniq, text: h.textContent || '', tag: h.tagName.toLowerCase(), el: h };
     });
-
-    if (!items.length) return;
+    const h2Count = items.filter(it => it.tag === 'h2').length;
+    if (h2Count < 3) return;
+    if (items.length > 14) items = items.filter(it => it.tag === 'h2');
 
     const html = items.map(it => (
-      '<a class="toc-link ' + (it.tag === 'h3' ? 'toc-h3' : '') + '" href="#' + it.id + '">' +
-        escapeHtml(it.text) +
-      '</a>'
+      '<a class="toc-link' + (it.tag === 'h3' ? ' toc-h3' : '') + '" href="#' + it.id + '">' + escapeHtml(it.text) + '</a>'
     )).join('');
-    if (els.tocNav) els.tocNav.innerHTML = html;
-    if (els.tocMobileNav) els.tocMobileNav.innerHTML = html;
-    if (els.tocMobile && items.length >= 3) els.tocMobile.classList.remove('hidden');
+    els.tocNav.innerHTML = html;
+    els.tocMobileNav.innerHTML = html;
+    els.tocSide.hidden = false;
+    els.tocMobile.hidden = false;
+    els.tocMobileNav.addEventListener('click', e => {
+      if (e.target.closest('a')) els.tocMobile.open = false;
+    });
 
-    // Highlight active section as you scroll
     if (!('IntersectionObserver' in window)) return;
     const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
     const obs = new IntersectionObserver(entries => {
       entries.forEach(e => {
-        if (e.isIntersecting) {
-          const id = e.target.id;
-          tocLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
-        }
+        if (!e.isIntersecting) return;
+        const href = '#' + e.target.id;
+        tocLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === href));
       });
     }, { rootMargin: '-25% 0px -65% 0px', threshold: 0 });
-    headings.forEach(h => obs.observe(h));
+    items.forEach(it => obs.observe(it.el));
   }
 
   function setShareLinks(meta) {
     const url = encodeURIComponent(location.href);
     const text = encodeURIComponent(meta.title || '');
-    const fb = document.getElementById('share-fb');
-    const tw = document.getElementById('share-tw');
-    const li = document.getElementById('share-li');
-    if (fb) fb.href = 'https://www.facebook.com/sharer/sharer.php?u=' + url;
-    if (tw) tw.href = 'https://twitter.com/intent/tweet?url=' + url + '&text=' + text;
-    if (li) li.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
-    if (meta.source_url && els.source) {
-      els.source.href = meta.source_url;
-    }
+    $('share-fb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + url;
+    $('share-tw').href = 'https://twitter.com/intent/tweet?url=' + url + '&text=' + text;
+    $('share-li').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
+    if (meta.source_url && els.source) els.source.href = meta.source_url;
   }
 
   function setProgressBar() {
+    let queued = false;
     const update = () => {
+      queued = false;
       const h = document.documentElement;
       const scrolled = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
-      els.progress.style.width = (scrolled * 100).toFixed(2) + '%';
+      els.progress.style.transform = 'scaleX(' + Math.min(1, Math.max(0, scrolled)).toFixed(4) + ')';
     };
-    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('scroll', () => {
+      if (!queued) { queued = true; requestAnimationFrame(update); }
+    }, { passive: true });
     update();
   }
 
-  // ---- Auto internal-linking --------------------------------------------
   // Wrap the FIRST occurrence of each key phrase (case-insensitive, word
-  // boundary) in an <a> pointing at the matching internal page. Skips text
-  // inside existing <a>, <code>, <pre>, and heading tags. One link per
-  // phrase across the whole article.
+  // boundary) in a link to the matching page. Skips existing links, code
+  // and headings. One link per phrase across the whole article.
   const INTERNAL_LINK_MAP = [
     ['ABA therapy',         '/our-services'],
     ['autism testing',      '/autism-testing'],
@@ -649,19 +758,15 @@
   ];
 
   function addInternalLinks(rootEl, map) {
-    if (!rootEl || !map || !map.length) return;
-    const SKIP = new Set(['A', 'CODE', 'PRE', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6']);
-    const linked = new Set(); // phrases already linked once
-
-    // Collect text nodes up front (TreeWalker can't be mutated mid-walk).
+    const SKIP = new Set(['A', 'CODE', 'PRE', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'FIGCAPTION']);
+    const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const pending = map.map(([phrase, url]) => ({ phrase, url, re: new RegExp('\\b' + escapeRe(phrase) + '\\b', 'i') }));
     const nodes = [];
     const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, {
       acceptNode(n) {
         if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-        let p = n.parentNode;
-        while (p && p !== rootEl) {
+        for (let p = n.parentNode; p && p !== rootEl; p = p.parentNode) {
           if (p.nodeType === 1 && SKIP.has(p.tagName)) return NodeFilter.FILTER_REJECT;
-          p = p.parentNode;
         }
         return NodeFilter.FILTER_ACCEPT;
       },
@@ -669,160 +774,116 @@
     let cur;
     while ((cur = walker.nextNode())) nodes.push(cur);
 
-    function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
-
     for (const node of nodes) {
-      let text = node.nodeValue;
-      // Find the earliest unlinked match in this node, repeat until none.
-      // Each phrase can be linked at most once across the whole article.
-      let mutated = false;
-      // We rebuild the node as a fragment so we can insert anchors.
+      if (!pending.length) break;
+      let remaining = node.nodeValue;
       const frag = document.createDocumentFragment();
-      let remaining = text;
-      // Find earliest match across all remaining phrases.
-      while (remaining.length) {
-        let bestPhrase = null;
-        let bestIdx = -1;
-        let bestLen = 0;
-        for (const [phrase, ] of map) {
-          if (linked.has(phrase)) continue;
-          const re = new RegExp('\\b' + escapeRe(phrase) + '\\b', 'i');
-          const m = re.exec(remaining);
-          if (m && (bestIdx === -1 || m.index < bestIdx)) {
-            bestPhrase = phrase;
-            bestIdx = m.index;
-            bestLen = m[0].length;
-          }
-        }
-        if (bestPhrase === null) break;
+      let mutated = false;
+      while (remaining.length && pending.length) {
+        let best = -1, bestIdx = -1, bestLen = 0;
+        pending.forEach((p, i) => {
+          const m = p.re.exec(remaining);
+          if (m && (bestIdx === -1 || m.index < bestIdx)) { best = i; bestIdx = m.index; bestLen = m[0].length; }
+        });
+        if (best === -1) break;
         mutated = true;
-        const url = map.find(([p]) => p === bestPhrase)[1];
         if (bestIdx > 0) frag.appendChild(document.createTextNode(remaining.slice(0, bestIdx)));
         const a = document.createElement('a');
-        a.href = url;
+        a.href = pending[best].url;
         a.textContent = remaining.substr(bestIdx, bestLen);
         frag.appendChild(a);
-        linked.add(bestPhrase);
+        pending.splice(best, 1);
         remaining = remaining.slice(bestIdx + bestLen);
-        if (linked.size === map.length) break;
       }
       if (mutated) {
         if (remaining) frag.appendChild(document.createTextNode(remaining));
         node.parentNode.replaceChild(frag, node);
       }
-      if (linked.size === map.length) break;
     }
   }
 
-  function loadRelated(currentSlug, currentCategory) {
-    fetch('/assets/blog/index.json', { cache: 'no-cache' })
-      .then(r => r.ok ? r.json() : null)
-      .then(idx => {
-        if (!idx || !Array.isArray(idx.posts)) return;
-        // Prefer same category; fall back to most recent. Exclude current.
-        const others = idx.posts.filter(p => p.slug !== currentSlug);
-        const sameCat = others.filter(p => p.category && p.category === currentCategory);
-        const picks = (sameCat.length >= 3 ? sameCat : others).slice(0, 3);
-        if (!picks.length) return;
-        els.relatedGrid.innerHTML = picks.map(p => (
-          '<a href="/blog/posts/' + encodeURIComponent(p.slug) + '" class="lift block bg-cream ring-1 ring-line rounded-3xl p-6 hover:bg-sage-soft transition">' +
-            (p.category ? '<div class="text-xs uppercase tracking-widest text-coral font-semibold mb-2">' + escapeHtml(p.category) + '</div>' : '') +
-            '<h3 class="font-display text-lg font-700 leading-snug">' + escapeHtml(p.title) + '</h3>' +
-            (p.excerpt ? '<p class="mt-2 text-sm text-ink-soft line-clamp-3">' + escapeHtml(p.excerpt) + '</p>' : '') +
-            '<div class="mt-4 text-sm font-semibold text-teal-deep">Read article &rarr;</div>' +
-          '</a>'
-        )).join('');
-        els.related.classList.remove('hidden');
-      })
-      .catch(() => { /* index optional */ });
+  function renderRelated(picks) {
+    if (!picks || !picks.length) return;
+    els.relatedGrid.innerHTML = picks.slice(0, 3).map(p => (
+      '<a href="/blog/posts/' + encodeURIComponent(p.slug) + '" class="related-card">' +
+        (p.hero_image ? '<div class="thumb"><img src="' + escapeHtml(p.hero_image) + '" alt="" loading="lazy" decoding="async" width="400" height="225"></div>' : '') +
+        '<div class="body">' +
+          (p.category ? '<div class="cat">' + escapeHtml(p.category) + '</div>' : '') +
+          '<h3>' + escapeHtml(p.title) + '</h3>' +
+          (p.excerpt ? '<p>' + escapeHtml(p.excerpt) + '</p>' : '') +
+          '<div class="more">Read article &rarr;</div>' +
+        '</div>' +
+      '</a>'
+    )).join('');
+    els.relatedGrid.querySelectorAll('img').forEach(img => {
+      img.addEventListener('error', () => { img.parentElement.remove(); });
+    });
+    els.related.hidden = false;
   }
 
-  fetch('/assets/blog/' + slug + '.md', { cache: 'no-cache' })
-    .then(r => {
-      if (!r.ok) throw new Error('not found: ' + r.status);
-      return r.text();
-    })
-    .then(text => {
-      const { meta, body } = parseFrontmatter(text);
+  // Same category first, nearest in date; then the newest others.
+  function pickRelated(posts, currentSlug, category, date) {
+    const t = d => { const x = Date.parse(d || ''); return isNaN(x) ? 0 : x; };
+    const now = t(date);
+    const others = posts.filter(p => p.slug !== currentSlug && p.title);
+    const same = others.filter(p => category && p.category === category)
+      .sort((a, b) => Math.abs(t(a.date) - now) - Math.abs(t(b.date) - now));
+    const rest = others.filter(p => !same.includes(p)).sort((a, b) => t(b.date) - t(a.date));
+    return same.concat(rest).slice(0, 3);
+  }
 
-      // Header content
-      els.title.textContent = meta.title || 'Article';
-      window.__otaPostTitle = meta.title || '';
-      // The breadcrumb is now rendered by /assets/js/header.js, so the
-      // static #crumb-title slot is gone. Guard the lookup; when the
-      // dynamic header crumb is present, update its current-page span.
-      if (els.crumbTitle) {
-        els.crumbTitle.textContent = meta.title || 'Article';
-      } else {
-        const last = document.querySelector('nav[aria-label="Breadcrumb"] [aria-current="page"]');
-        if (last) last.textContent = meta.title || 'Article';
-      }
-      els.excerpt.textContent = meta.excerpt || '';
-      els.date.textContent = formatDate(meta.date);
-      if (meta.read_time) {
-        els.readTime.querySelector('[data-rt]').textContent = meta.read_time;
-        els.readTime.classList.remove('hidden');
-      }
-      if (meta.category) {
-        els.category.querySelector('[data-cat]').textContent = meta.category;
-        els.category.classList.remove('hidden');
-      }
-      if (meta.hero_image) {
-        els.heroImg.src = meta.hero_image;
-        els.heroImg.alt = meta.title || '';
-        els.heroWrap.classList.remove('hidden');
-      }
+  function loadRelated(meta) {
+    if (pre && Array.isArray(pre.related)) { renderRelated(pre.related); return; }
+    const go = () => fetch('/assets/blog/index.json')
+      .then(r => r.ok ? r.json() : null)
+      .then(idx => { if (idx && Array.isArray(idx.posts)) renderRelated(pickRelated(idx.posts, slug, meta.category, meta.date)); })
+      .catch(() => {});
+    if (!('IntersectionObserver' in window)) { go(); return; }
+    const io = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) { io.disconnect(); go(); }
+    }, { rootMargin: '800px 0px' });
+    io.observe(els.related.parentElement.querySelector('.post-share') || els.related);
+  }
 
-      // Render markdown -> HTML -> sanitize
-      marked.setOptions({ gfm: true, breaks: false });
-      const html = DOMPurify.sanitize(marked.parse(body || ''), {
-        ADD_ATTR: ['target', 'rel'],
-      });
-      els.content.innerHTML = html;
-      els.content.querySelectorAll('h1').forEach(h => { const h2 = document.createElement('h2'); for (const a of h.attributes) h2.setAttribute(a.name, a.value); h2.innerHTML = h.innerHTML; h.replaceWith(h2); });
+  const source = pre
+    ? Promise.resolve({ meta: pre.meta, body: pre.body })
+    : fetch('/assets/blog/' + slug + '.md')
+        .then(r => { if (!r.ok) throw new Error('not found: ' + r.status); return r.text(); })
+        .then(parseFrontmatter);
+  const domReady = new Promise(res => {
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', res, { once: true });
+    else res();
+  });
 
-      // Auto-link key phrases to their canonical pages (one each, max).
-      addInternalLinks(els.content, INTERNAL_LINK_MAP);
+  if (pre) { try { fillHeader(pre.meta); } catch (_) {} }
 
-      // External links open in new tab
-      els.content.querySelectorAll('a[href^="http"]').forEach(a => {
-        try {
-          const u = new URL(a.getAttribute('href'), location.href);
-          if (u.host !== location.host && !u.host.includes('ontargetaba.com')) {
-            a.target = '_blank';
-            a.rel = 'noopener noreferrer';
-          }
-        } catch (_) {}
-      });
-
-      // Lazy-load images, hide broken ones gracefully
-      els.content.querySelectorAll('img').forEach(img => {
-        img.loading = 'lazy';
-        img.decoding = 'async';
-        img.addEventListener('error', () => { img.style.display = 'none'; });
-      });
-
-      // Show the article BEFORE the optional post-processing so a bug
-      // in any of those helpers doesn't bubble up to .catch() and
-      // mistakenly trigger showNotFound() — which sets noindex. The
-      // markdown loaded successfully, the article is real, indexing
-      // should stay enabled even if SEO/share/TOC enrichments fail.
+  Promise.all([source, domReady])
+    .then(([{ meta, body }]) => {
+      fillHeader(meta);
+      els.content.innerHTML = renderMarkdown(body);
+      // Show the article BEFORE the optional enrichments, so a bug in one
+      // of them can't reach .catch() and mark a real post noindex.
       els.loading.classList.add('hidden');
       els.article.classList.remove('hidden');
+      document.documentElement.classList.add('post-ready');
 
       const safe = (fn, label) => {
-        try { fn(); }
-        catch (e) { console.warn('post enrichment failed (' + label + '):', e); }
+        try { fn(); } catch (e) { console.warn('post enrichment failed (' + label + '):', e); }
       };
+      safe(() => shapeContent(els.content, meta), 'shape');
       safe(() => buildToc(els.content), 'toc');
-      safe(() => applySeo(meta), 'seo');
+      if (!pre) safe(() => applySeo(meta), 'seo');
       safe(() => setShareLinks(meta), 'share');
       safe(() => setProgressBar(), 'progress');
-      safe(() => loadRelated(slug, meta.category), 'related');
+      safe(() => loadRelated(meta), 'related');
+      idle(() => safe(() => addInternalLinks(els.content, INTERNAL_LINK_MAP), 'links'));
+      if (location.hash.length > 1) {
+        const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target) target.scrollIntoView();
+      }
     })
     .catch(err => {
-      // .catch only fires when the markdown fetch / parse genuinely
-      // failed — the post is missing or malformed. Safe to mark noindex.
+      // Only a missing or unreadable post lands here: safe to mark noindex.
       console.warn('blog load failed:', err);
       showNotFound();
     });

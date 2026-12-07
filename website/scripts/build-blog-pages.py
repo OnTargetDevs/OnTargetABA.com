@@ -6,10 +6,19 @@ used to be served by the single blog/post.html template, whose head carries
 generic title/description/og tags that JS later fills in. This script copies
 the fully built template (run it after bake-header.py and optimize-pages.py)
 to blog/posts/<slug>.html for every post in assets/blog/index.json, with the
-post's own title, description, canonical, og:* and twitter:* already in the
-head. The body and every script are byte-identical to blog/post.html, so the
-page renders exactly as before. Slugs with no file get blog/posts/404.html,
-an unchanged copy of the template, which shows its "Post not found" page.
+post's own title, description, canonical, og:*, twitter:* and BlogPosting +
+BreadcrumbList JSON-LD already in the head.
+
+The body is pre-filled too, so the post paints without waiting on JS: the
+h1, excerpt, author/date/read-time line, category, breadcrumb and hero image
+are in the HTML (the h1 and excerpt are the mobile LCP; the hero sits just
+below the fold, so it is not preloaded), and the post's frontmatter, markdown body
+and three related posts are embedded as JSON in <script id="post-data">.
+post.html's script renders the markdown from that JSON instead of fetching
+assets/blog/<slug>.md and index.json. The template itself still works alone
+(it fetches when #post-data is absent). Slugs with no file get
+blog/posts/404.html, an unchanged copy of the template, which shows its
+"Post not found" page.
 _redirects must not rewrite /blog/posts/*: on CF Pages that rule beats a
 static file at the same path.
 
@@ -28,10 +37,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "blog" / "post.html"
 INDEX_JSON = ROOT / "assets" / "blog" / "index.json"
+BLOG_DIR = ROOT / "assets" / "blog"
 OUT_DIR = ROOT / "blog" / "posts"
 ORIGIN = "https://ontargetaba.com"
 DEFAULT_OG_IMAGE = ORIGIN + "/assets/images/og-default-2026.png"
 SLUG_RE = re.compile(r"[a-z0-9][a-z0-9-]*")
+FRONTMATTER_RE = re.compile(r"^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$")
+FM_LINE_RE = re.compile(r"^([a-zA-Z_][a-zA-Z0-9_]*)\s*:\s*(.*)$")
+RELATED_KEYS = ("slug", "title", "excerpt", "category", "hero_image")
 
 
 def esc(value: str) -> str:
@@ -51,6 +64,141 @@ def set_meta_content(head: str, meta_id: str, value: str) -> str:
     return head.replace(old, new, 1)
 
 
+def sub_once(text: str, old: str, new: str, what: str) -> str:
+    if text.count(old) != 1:
+        raise SystemExit(f"build-blog-pages: expected 1 {what} in blog/post.html, found {text.count(old)}")
+    return text.replace(old, new, 1)
+
+
+def parse_post(md_text: str) -> tuple[dict, str]:
+    """Same frontmatter rules as parseFrontmatter() in blog/post.html."""
+    md_text = md_text.replace("\r\n", "\n")
+    m = FRONTMATTER_RE.match(md_text)
+    if not m:
+        return {}, md_text
+    meta = {}
+    for line in m.group(1).split("\n"):
+        kv = FM_LINE_RE.match(line)
+        if not kv:
+            continue
+        v = kv.group(2).strip()
+        if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+            v = v[1:-1]
+        meta[kv.group(1)] = v
+    return meta, m.group(2)
+
+
+def pick_related(posts: list[dict], post: dict) -> list[dict]:
+    """Same category nearest in date, then the newest others (as post.html)."""
+    def day(p: dict) -> str:
+        return (p.get("date") or "")[:10]
+
+    def ordinal(p: dict) -> int:
+        d = day(p)
+        try:
+            y, mo, da = (int(x) for x in d.split("-"))
+            return y * 372 + mo * 31 + da
+        except ValueError:
+            return 0
+
+    here = ordinal(post)
+    others = [p for p in posts if p.get("slug") != post["slug"] and (p.get("title") or "").strip()]
+    cat = post.get("category")
+    same = sorted((p for p in others if cat and p.get("category") == cat), key=lambda p: abs(ordinal(p) - here))
+    same_slugs = {p["slug"] for p in same}
+    rest = sorted((p for p in others if p.get("slug") not in same_slugs), key=day, reverse=True)
+    return [{k: p.get(k, "") for k in RELATED_KEYS} for p in (same + rest)[:3]]
+
+
+def json_for_script(value) -> str:
+    """JSON that is safe inside a <script> element."""
+    return (json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+            .replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
+
+
+def format_date(iso: str) -> str:
+    try:
+        y, m, d = (int(x) for x in iso[:10].split("-"))
+        months = ["January", "February", "March", "April", "May", "June", "July",
+                  "August", "September", "October", "November", "December"]
+        return f"{months[m - 1]} {d}, {y}"
+    except (ValueError, IndexError):
+        return iso
+
+
+def jsonld_for(meta: dict, url: str, image: str) -> str:
+    title = meta.get("title", "").strip()
+    published = meta.get("date", "")
+    modified = meta.get("modified") or meta.get("updated") or published
+    posting = {
+        "@type": "BlogPosting",
+        "@id": url + "#article",
+        "headline": title,
+        "description": meta.get("excerpt", ""),
+        "datePublished": published,
+        "dateModified": modified,
+        "author": {"@type": "Organization", "name": meta.get("author") or "On Target ABA", "url": ORIGIN + "/"},
+        "publisher": {
+            "@type": "Organization",
+            "name": "On Target ABA",
+            "logo": {"@type": "ImageObject", "url": ORIGIN + "/assets/images/logo-2026.png"},
+        },
+        "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+        "url": url,
+        "image": [image] if image == DEFAULT_OG_IMAGE else [image, DEFAULT_OG_IMAGE],
+        "inLanguage": "en-US",
+    }
+    if meta.get("category"):
+        posting["articleSection"] = meta["category"]
+    crumbs = {
+        "@type": "BreadcrumbList",
+        "@id": url + "#breadcrumb",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": ORIGIN + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Blog", "item": ORIGIN + "/blog"},
+            {"@type": "ListItem", "position": 3, "name": title, "item": url},
+        ],
+    }
+    return json_for_script({"@context": "https://schema.org", "@graph": [posting, crumbs]})
+
+
+def render_body(rest: str, post: dict, meta: dict, body: str, related: list[dict]) -> str:
+    """Pre-fill the article hero and embed the post data (see module docstring)."""
+    title = (meta.get("title") or post["title"]).strip()
+    hero = (meta.get("hero_image") or "").strip()
+    rest = sub_once(rest, '<h1 id="post-title" class="post-title"></h1>',
+                    f'<h1 id="post-title" class="post-title">{esc(title)}</h1>', "#post-title")
+    rest = sub_once(rest, '<p id="post-excerpt" class="post-excerpt"></p>',
+                    f'<p id="post-excerpt" class="post-excerpt">{esc(meta.get("excerpt", ""))}</p>', "#post-excerpt")
+    if meta.get("author"):
+        rest = sub_once(rest, '<span id="post-author" class="post-author">On Target ABA</span>',
+                        f'<span id="post-author" class="post-author">{esc(meta["author"])}</span>', "#post-author")
+    if meta.get("date"):
+        rest = sub_once(rest, '<time id="post-date" data-sep datetime=""></time>',
+                        f'<time id="post-date" data-sep datetime="{esc(meta["date"])}">{esc(format_date(meta["date"]))}</time>',
+                        "#post-date")
+    if meta.get("read_time"):
+        rest = sub_once(rest, '<span id="post-read-time" data-sep hidden><span data-rt></span></span>',
+                        f'<span id="post-read-time" data-sep><span data-rt>{esc(meta["read_time"])}</span></span>',
+                        "#post-read-time")
+    if meta.get("category"):
+        rest = sub_once(rest, '<span id="post-category" class="eyebrow" hidden><span class="dot"></span> <span data-cat></span></span>',
+                        f'<span id="post-category" class="eyebrow"><span class="dot"></span> <span data-cat>{esc(meta["category"])}</span></span>',
+                        "#post-category")
+    if hero:
+        rest = sub_once(rest, '<figure id="post-hero-wrap" class="post-hero-figure" hidden>',
+                        '<figure id="post-hero-wrap" class="post-hero-figure">', "#post-hero-wrap")
+        rest = sub_once(rest, '<img id="post-hero-img" alt=""',
+                        f'<img id="post-hero-img" src="{esc(hero)}" alt="{esc(title)}"', "#post-hero-img")
+    crumb = 'aria-current="page">Article</span>'
+    if rest.count(crumb) == 1:
+        rest = rest.replace(crumb, f'aria-current="page">{esc(title)}</span>', 1)
+    data = {"slug": post["slug"], "meta": meta, "body": body, "related": related}
+    return sub_once(rest, "<!-- post-data -->",
+                    f'<script id="post-data" type="application/json">{json_for_script(data)}</script>',
+                    "<!-- post-data --> marker")
+
+
 def og_image_for(post: dict) -> str:
     hero = (post.get("hero_image") or "").strip()
     if hero.startswith(("https://", "http://")):
@@ -60,7 +208,7 @@ def og_image_for(post: dict) -> str:
     return DEFAULT_OG_IMAGE
 
 
-def render(head: str, post: dict) -> str:
+def render(head: str, post: dict, meta: dict) -> str:
     slug = post["slug"]
     title = f"{post['title'].strip()} — On Target ABA"
     url = f"{ORIGIN}/blog/posts/{slug}"
@@ -83,10 +231,30 @@ def render(head: str, post: dict) -> str:
         # The template's fixed 1200x630 hints describe the default card, not a hero photo.
         head = re.sub(r'<meta (?:property|name)="(?:og|twitter):image:(?:width|height)" content="\d+" />\n?', "", head)
 
+    for meta_id, key in (("seo-article-pub", "date"), ("seo-og-article-pub", "date"),
+                         ("seo-article-author", "author"), ("seo-og-article-author", "author"),
+                         ("seo-article-section", "category"), ("seo-og-article-section", "category")):
+        if meta.get(key):
+            head = set_meta_content(head, meta_id, meta[key])
+    modified = meta.get("modified") or meta.get("updated") or meta.get("date")
+    if modified:
+        head = set_meta_content(head, "seo-article-mod", modified)
+        head = set_meta_content(head, "seo-og-article-mod", modified)
+
+    head, n = re.subn(r'(<script id="seo-jsonld" type="application/ld\+json">)[^<]*(</script>)',
+                      lambda m: m.group(1) + jsonld_for({**meta, "title": meta.get("title") or post["title"]}, url, image) + m.group(2),
+                      head, count=1)
+    if n != 1:
+        raise SystemExit("build-blog-pages: template has no #seo-jsonld script")
+
     # The template's inline head script reuses #seo-canonical when present.
     og_url_tag = re.search(r'<meta\b[^>]*\bid="seo-og-url"[^>]*>', head).group(0)
     canonical = f'<link rel="canonical" id="seo-canonical" href="{esc(url)}" />'
-    return head.replace(og_url_tag, og_url_tag + "\n" + canonical, 1)
+    head = head.replace(og_url_tag, og_url_tag + "\n" + canonical, 1)
+    if not meta:
+        return head
+    # Pre-rendered: post.html's CSS shows the article and hides the loader.
+    return sub_once(head, '<html lang="en">', '<html lang="en" class="post-ready">', '<html lang="en">')
 
 
 def main() -> int:
@@ -112,7 +280,13 @@ def main() -> int:
             print(f"  ! skipped post with unusable slug/title: {slug!r}")
             skipped += 1
             continue
-        page = render(head, post) + rest
+        md_path = BLOG_DIR / f"{slug}.md"
+        if md_path.is_file():
+            meta, body = parse_post(md_path.read_text(encoding="utf-8"))
+            page = render(head, post, meta) + render_body(rest, post, meta, body, pick_related(posts, post))
+        else:
+            print(f"  ! {slug}: no assets/blog/{slug}.md; writing the head-only page")
+            page = render(head, post, {}) + rest
         data = page.encode("utf-8")
         (OUT_DIR / f"{slug}.html").write_bytes(data)
         written += 1
