@@ -37,6 +37,7 @@
 .rd-cleveland-prog--coral { background: var(--c-coral); color: #fff; }
 .rd-cleveland-prog--teal p, .rd-cleveland-prog--coral p { color: rgba(255,255,255,.92); }
 .rd-cleveland-prog--teal .rd-cleveland-prog__tag, .rd-cleveland-prog--coral .rd-cleveland-prog__tag { background: rgba(255,255,255,.16); }
+.rd-cleveland-prog--coral .rd-cleveland-prog__tag { background: rgba(8,66,76,.32); }
 .rd-cleveland-prog--sun { background: var(--c-sun); }
 .rd-cleveland-prog--sun p { color: var(--c-ink); }
 .rd-cleveland-prog--blush { background: var(--c-coral-soft); }
