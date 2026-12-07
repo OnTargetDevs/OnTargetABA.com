@@ -14,6 +14,17 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Added
+
+- shorter parent journey, re-applied on current main
+
+### Fixed
+
+- canonicals use the URL Pages actually serves (/about, no slash)
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Chore
 
 - weekly link check on pages.dev that actually crawls every page
