@@ -63,6 +63,18 @@
   }
 }
 
+/* Workplace photos: 2-up grid (gym + play room) */
+.rd-why-gallery { display: grid; gap: 10px; }
+.rd-why-gallery figure { margin: 0; overflow: hidden; border-radius: 20px; }
+.rd-why-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; }
+@media (min-width: 640px) {
+  .rd-why-gallery { grid-template-columns: 3fr 2fr; gap: 14px; }
+  .rd-why-gallery img { aspect-ratio: unset; height: 240px; }
+}
+@media (min-width: 1024px) {
+  .rd-why-gallery img { height: 300px; }
+}
+
 /* Warm close: phone line and the family intake link */
 .rd-warmclose .rd-small a { color: var(--c-coral); font-weight: 700; }
 .rd-why-intake { justify-content: center; min-height: 44px; }

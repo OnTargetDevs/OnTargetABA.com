@@ -111,3 +111,15 @@
 
 /* Warm closing: text links under the buttons */
 .rd-cb-closelinks { margin-top: 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 24px; }
+
+/* Center photos gallery: landscape gym + two portrait rooms */
+.rd-cb-gallery { display: grid; gap: 10px; }
+.rd-cb-gallery figure { margin: 0; overflow: hidden; border-radius: 20px; }
+.rd-cb-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; }
+@media (min-width: 640px) {
+  .rd-cb-gallery { grid-template-columns: 2fr 1fr 1fr; gap: 14px; }
+  .rd-cb-gallery img { aspect-ratio: unset; height: 240px; }
+}
+@media (min-width: 1024px) {
+  .rd-cb-gallery img { height: 300px; }
+}
