@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Fixed
+
+- contact page and Ohio hub show Nela Park 8 to 5 and the Airport School Age line
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Added
 
 - point lost visitors to services, locations, and a call
