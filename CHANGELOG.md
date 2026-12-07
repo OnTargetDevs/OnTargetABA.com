@@ -14,6 +14,21 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Added
+
+- static page per post so shared links show the post's own preview
+
+### Fixed
+
+- drop the /blog/posts/* rewrite so the per-post files are served
+
+### Docs
+
+- per-post static pages and why _redirects has no /blog/posts/* rewrite
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Changed
 
 - drop the stale GA4 property G-PHLC29WGVN
