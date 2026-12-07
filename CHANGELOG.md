@@ -14,6 +14,22 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Added
+
+- fill wide screens: TOC rail left, article, right rail at 1440+
+
+### Changed
+
+- render post articles at build time; cleaner reading layout
+
+### Fixed
+
+- hero beside the title in a right rail so the article starts above the fold
+- drop the renderer script tags even after optimize-pages adds ?v=
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Fixed
 
 - contact page and Ohio hub show Nela Park 8 to 5 and the Airport School Age line
