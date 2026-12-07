@@ -375,7 +375,7 @@ SEO_PAGES = {
         "clinics": ["clinic-utah"],
     },
     "mayfield-ohio.html": {
-        "title": "ABA Therapy in Mayfield Village, Ohio | On Target ABA",
+        "title": "ABA Therapy in Mayfield Village (Cleveland), Ohio | On Target ABA",
         "desc": "Center-based and in-home ABA therapy plus autism testing at our expanded Mayfield clinic. Serving Greater Cleveland and Akron.",
         "keywords": "ABA therapy Cleveland OH, ABA therapy Mayfield, autism clinic Cleveland, autism services Akron Ohio",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Mayfield, Ohio", None)],
@@ -384,7 +384,7 @@ SEO_PAGES = {
     },
     "gahanna-ohio.html": {
         "title": "ABA Therapy in Gahanna, Ohio | On Target ABA",
-        "desc": "On Target ABA's two Airport Drive centers offer center-based and in-home ABA therapy for Gahanna and east Columbus families. Most insurance and Medicaid accepted.",
+        "desc": "On Target ABA's two Airport Drive centers offer center-based and in-home ABA therapy for Gahanna and east Columbus families. Most insurance accepted, including many Medicaid plans.",
         "keywords": "ABA therapy Gahanna OH, ABA therapy Columbus, autism clinic east Columbus, ABA New Albany Westerville",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Gahanna, Ohio", None)],
         "primary_type": "LocalLocation",
@@ -727,7 +727,10 @@ OHIO_ONLY = ["Ohio"]
 
 
 def service_node(name: str, url: str, desc: str, area: list[str] | None = None,
-                 min_age: int = 2, max_age: int = 12) -> dict:
+                 min_age: int | None = 2, max_age: int = 12) -> dict:
+    audience = {"@type": "PeopleAudience", "suggestedMaxAge": max_age}
+    if min_age is not None:
+        audience["suggestedMinAge"] = min_age
     return {
         "@type": "Service",
         "name": name,
@@ -736,7 +739,7 @@ def service_node(name: str, url: str, desc: str, area: list[str] | None = None,
         "provider": {"@id": f"{SITE}/#organization"},
         "serviceType": "Applied Behavior Analysis",
         "areaServed": [{"@type": "State", "name": a} for a in (area or ["Utah", "Ohio"])],
-        "audience": {"@type": "PeopleAudience", "suggestedMinAge": min_age, "suggestedMaxAge": max_age},
+        "audience": audience,
     }
 
 def medical_procedure_autism_testing(url: str) -> dict:
@@ -864,7 +867,7 @@ def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
             "aba-for-toddlers.html": ("ABA Therapy for Toddlers", "Play-based, one-to-one ABA therapy for toddlers ages 2 to 3, with parent coaching.", {"max_age": 3}),
             "aba-for-preschoolers.html": ("ABA Therapy for Preschoolers", "ABA therapy for preschoolers ages 3 to 5: kindergarten readiness, peer social skills, language growth and calmer transitions.", {"min_age": 3, "max_age": 5}),
             "aba-for-school-age.html": ("ABA Therapy for School-Age Children", "After-school ABA therapy for school-age kids: homework routines, peer skills, IEP goals and behavior at school.", {"min_age": 6}),
-            "aba-for-teenagers.html": ("ABA Therapy for Older Kids and Preteens", "ABA therapy for older kids and preteens up to age 12, case by case: independence, focus and friendship skills.", {}),
+            "aba-for-teenagers.html": ("ABA Therapy for Older Kids and Preteens", "ABA therapy for older kids and preteens up to age 12, case by case: independence, focus and friendship skills.", {"min_age": None}),
             "aba-for-nonverbal-children.html": ("ABA Therapy for Nonspeaking Children", "ABA therapy for nonspeaking children using AAC, PECS, sign and verbal behavior, following whatever communication path works for your child.", {}),
         }
         info = services.get(slug)

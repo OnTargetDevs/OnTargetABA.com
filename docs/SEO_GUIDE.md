@@ -138,7 +138,8 @@ Fields:
    - Age or audience pages that describe a service → `Service`, plus an entry
      in the `services` map in `per_page_extras()` (name, description from the
      page's own facts, and `area` / `min_age` / `max_age` when they differ from
-     Ohio + Utah, ages 2 to 12).
+     Ohio + Utah, ages 2 to 12). Pass `min_age=None` to leave out
+     `suggestedMinAge` when the page names no real lower age.
    - `Article` pages take their headline from the page's `<h1>` (110
      characters max) and their dates from `ARTICLE_DATES`: `datePublished` is
      the first commit that added the page
