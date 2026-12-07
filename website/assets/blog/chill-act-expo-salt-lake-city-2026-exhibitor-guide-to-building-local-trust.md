@@ -46,7 +46,7 @@ The exposure doesn’t stop when the convention hall lights turn off at 3:00 PM.
 
 ## Choosing the Right Booth Tier for Your Organization
 
-Every price and perk listed on the [CHILL ACT Utah Exhibitor Platform](https://www.chillactutah.com/) is entirely transparent. All core event perks are baked right into the tier prices up front, meaning you never have to worry about unexpected upsells or hidden checkout fees when finalizing your reservation.
+Every price and perk listed on the [CHILL ACT Utah Exhibitor Platform](https://chillactexpo.com/exhibitors) is entirely transparent. All core event perks are baked right into the tier prices up front, meaning you never have to worry about unexpected upsells or hidden checkout fees when finalizing your reservation.
 
 Depending on your brand’s size, budget, and marketing goals, you can pick the tier that fits your needs best:
 
