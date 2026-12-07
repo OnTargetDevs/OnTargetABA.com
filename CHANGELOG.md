@@ -14,6 +14,21 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Added
+
+- blog index: `scripts/bake-blog-links.py` injects all 266 published post links into `blog.html` at build time so crawlers and no-JS readers see every article
+- blog index: "Start here" row of four beginner guides hardcoded in server HTML (crawler-visible)
+- blog index: JSON-LD `ItemList` node for the Start Here posts
+- blog index: `?category=` and `?q=` URL state so filtered views are shareable and browser-back works
+
+### Changed
+
+- blog index: category filter now normalizes compound categories (e.g. "ABA Therapy Basics, Parent Resources") into individual chips; each chip filters any post that includes that topic
+- blog index: first 12 card images use eager loading; cards 13+ remain lazy; `fetchpriority="high"` on the first visible card
+- blog index: `aria-live` region announces filter result counts to screen readers
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Changed
 
 - location pills read as links; drop the lone 'All services' card footer
