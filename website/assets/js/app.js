@@ -499,12 +499,12 @@
   // The canonical chip lives in /assets/partials/footer.html. This
   // fallback fires if a page somehow renders without the partial.
   const footer = document.querySelector('footer');
-  if (footer && !/shalomkarr\.pages\.dev/i.test(footer.innerHTML)) {
+  if (footer && !/shalomkarr\.(com|pages\.dev)/i.test(footer.innerHTML)) {
     const credit = document.createElement('div');
     credit.setAttribute('data-built-by', '');
     credit.className = 'text-center pb-4';
     credit.innerHTML =
-      '<a href="https://shalomkarr.pages.dev/" target="_blank" rel="noopener" ' +
+      '<a href="https://shalomkarr.com/" target="_blank" rel="noopener" ' +
       'class="group inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 hover:border-white/20 text-white/65 hover:text-white text-xs transition-colors">' +
         '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="h-3.5 w-3.5 text-[color:var(--c-coral)] group-hover:text-[color:var(--c-sun)] transition-colors"><path d="M12 2l2.39 7.36H22l-6.18 4.49 2.36 7.36L12 16.71l-6.18 4.5 2.36-7.36L2 9.36h7.61L12 2z"/></svg>' +
         '<span class="tracking-wide">Built by</span>' +
