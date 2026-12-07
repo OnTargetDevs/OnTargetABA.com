@@ -926,11 +926,11 @@ body {
 
 /* ---- "Other locations" row: small pills under one label ---- */
 .rd-pillrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-.rd-pillrow__label { flex-basis: 100%; font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--c-mute); }
+.rd-pillrow__label { flex-basis: 100%; margin-top: 12px; font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--c-mute); }
 .rd-pill { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
-  border: 1px solid var(--c-line); background: var(--c-paper); color: var(--c-teal-deep); font-weight: 600; font-size: .9rem;
+  border: 1px solid transparent; background: var(--c-teal-soft); color: var(--c-teal-deep); font-weight: 600; font-size: .875rem;
   text-decoration: none; transition: border-color .2s, background-color .2s; }
-.rd-pill:hover { border-color: var(--c-teal-bright); background: var(--c-teal-soft); }
+.rd-pill:hover { border-color: var(--c-teal-bright); text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 768px) {
   .rd-actions { display: flex; flex-wrap: wrap; gap: 12px; }
   .rd-actions .btn { padding-inline: 1.6rem; }
