@@ -17,7 +17,7 @@
   // visitor who arrives from an ad and fills in a form on any other page still
   // carries the Google click id and campaign fields into the Jotform hidden
   // fields. Nothing personal is stored.
-  const CLICK_KEYS = ['gclid','gbraid','wbraid','campaignid','adgroupid','creative','keyword','matchtype','device','network','utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
+  const CLICK_KEYS = ['gclid','gbraid','wbraid','fbclid','campaignid','adgroupid','creative','keyword','matchtype','device','network','utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
   const clickParams = (() => {
     const out = {};
     try {
@@ -26,8 +26,19 @@
       const read = (k) => { try { const s = sessionStorage.getItem('ot_' + k); if (s) return s; } catch (e) {} const m = document.cookie.match(new RegExp('(?:^|; )ot_' + k + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : ''; };
       const purge = () => CLICK_KEYS.forEach((k) => { try { sessionStorage.removeItem('ot_' + k); } catch (e) {} try { document.cookie = 'ot_' + k + '=;max-age=0;path=/;SameSite=Lax;Secure'; } catch (e) {} });
       if (read('v') !== '2') { purge(); store('v', '2'); }
+      // Same rule as the portal chat (static/chat_intake/loader.js): the first ad visit's campaign and
+      // utm fields stay; a new Google click replaces only the Google click id, and a new Facebook click
+      // only fbclid, so a form and a chat from one visitor report the same source.
       const present = CLICK_KEYS.filter((k) => url.searchParams.get(k));
-      if (present.length) { purge(); present.forEach((k) => store(k, url.searchParams.get(k))); }
+      if (present.length) {
+        const google = ['gclid', 'gbraid', 'wbraid'];
+        const got = (k) => url.searchParams.get(k);
+        if (google.some(got)) google.forEach((k) => { try { sessionStorage.removeItem('ot_' + k); } catch (e) {} try { document.cookie = 'ot_' + k + '=;max-age=0;path=/;SameSite=Lax;Secure'; } catch (e) {} });
+        present.forEach((k) => {
+          const clickId = google.includes(k) || k === 'fbclid';
+          if (clickId || !read(k)) store(k, got(k));
+        });
+      }
       CLICK_KEYS.forEach((k) => { const v = read(k); if (v) out[k] = v; });
     } catch (e) {}
     return out;
@@ -191,7 +202,9 @@
     const formTypeById = {
       '213614603878157': 'pre_intake',
       '210615141890045': 'contact',
-      '260534406459156': 'autism_testing_eval'
+      '260534406459156': 'autism_testing_eval',
+      '262975553434062': 'autism_testing_eval_cle',
+      '261896152377165': 'autism_testing_eval_col'
     };
     const knownFormIds = Array.from(jotPlaceholders).map((el) => el.dataset.jotformId);
     const fireFormSubmission = (formId) => {
@@ -330,7 +343,8 @@
         } catch (e) { /* swallow */ }
       }
     };
-    jotPlaceholders.forEach(mountForm);
+    jotPlaceholders.forEach((h) => { if (!h.hasAttribute('data-jotform-defer')) mountForm(h); });
+    window.otaMountJotform = mountForm;
   }
 
   // ---------- Lazy-load the configured chat widget ----------

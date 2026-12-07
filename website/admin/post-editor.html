@@ -142,6 +142,7 @@ tailwind.config = {
   <script>
   (async function () {
     await Admin.requireAuth();
+    if (Admin.isBlog()) document.getElementById('publish-btn').textContent = 'Save';
 
     const params = new URLSearchParams(location.search);
     const isNew = params.get('new') === '1' || !params.get('slug');
@@ -356,7 +357,7 @@ tailwind.config = {
 
       saveDraftBtn.disabled = true;
       publishBtn.disabled = true;
-      setSaving('Submitting PR&hellip;');
+      setSaving(Admin.isBlog() ? 'Saving…' : 'Submitting PR&hellip;');
       try {
         let res;
         const payload = {

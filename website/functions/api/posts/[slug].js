@@ -12,6 +12,7 @@ import {
   loadPagesJson,
   notFound,
   openPrWithFiles,
+  postBranchPrefix,
   serverError,
   shortUuid,
   slugify,
@@ -95,6 +96,9 @@ export const onRequestPut = async ({ params, request, env, data }) => {
 
     const filesToCommit = [];
     if (body.heroImageUpload) {
+      if (data?.admin?.role === "blog" && extOf(body.heroImageUpload.filename) === "svg") {
+        return badRequest("SVG images are not allowed. Use JPG, PNG or WebP.");
+      }
       try {
         const att = makeAttachmentFile(slug, body.heroImageUpload);
         if (att) {
@@ -118,7 +122,7 @@ export const onRequestPut = async ({ params, request, env, data }) => {
     );
 
     const pr = await openPrWithFiles({
-      branchPrefix: `admin/post-update-${slug}`,
+      branchPrefix: `${postBranchPrefix(data?.admin?.role)}/post-update-${slug}`,
       files: filesToCommit,
       message: `content: update blog post "${slug}"`,
       prTitle: `content: update blog post "${fm.title}"`,

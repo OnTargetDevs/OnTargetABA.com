@@ -12,6 +12,33 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
+- every lead keeps its ad source: fbclid, and the chat's attribution rule on every page
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
+- keep the blog-writer list in the repo, encrypted, staff only
+- blog-writer role that can only write and edit posts
+
+### Fixed
+
+- map pages' /index.html no longer caught by the date-permalink redirect
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Fixed
+
+- audit findings that need no owner decision, and an Ohio/Utah form chooser on autism testing
+- Utah facts on About/Contact and blog post page issues from the Codex review
+
+
 ## [Unreleased] &mdash; 2026-12-04
 
 ### Fixed
