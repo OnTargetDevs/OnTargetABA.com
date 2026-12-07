@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "announcementBar": {
     "text": "Now open: our East Cleveland center at Nela Park",
-    "linkLabel": "",
+    "linkLabel": "See the center",
     "linkHref": "/cleveland"
   },
   "logo": {
@@ -63,8 +63,8 @@
       "label": "(888) 989-5011"
     },
     "primary": {
-      "href": "/contact.html",
-      "label": "Get Started"
+      "href": "/pre-intake-form",
+      "label": "Start intake"
     }
   },
   "breadcrumbs": {
