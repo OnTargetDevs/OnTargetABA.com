@@ -27,6 +27,9 @@ ROOT = Path(__file__).parent.parent
 # (source png, webp quality). Output is the same stem with .webp.
 MANIFEST = [
     ("assets/images/jessica-rockowitz-jbiInQGY8og-unsplash.png", 82),
+    # Hiring/intake hero (LCP on /employment-application, /job-application,
+    # /pre-intake-form): 201 KB RGBA PNG -> 24 KB WebP with alpha.
+    ("assets/images/kid-transparent-background-13.png", 82),
 ]
 
 

@@ -17,9 +17,9 @@ prefetch/transition niceties), this script does these things:
 3. Add <meta name="view-transition" content="same-origin"> so Chromium
    browsers cross-fade between pages instead of white-flashing.
 
-4. Inject <link rel="prefetch"> for the highest-value next destinations
-   (Contact, Our Services, Autism Testing, Locations). Skips the link
-   for the current page so we don't prefetch ourselves.
+4. Inject speculation rules that prefetch the highest-value next
+   destinations (Contact, Our Services, Autism Testing, Locations) when a
+   visitor hovers or presses a link to them. Skips the current page.
 
 Idempotent — re-injectable blocks are wrapped in
 <!-- auto-perf-start --> / <!-- auto-perf-end --> markers and stripped
@@ -185,10 +185,19 @@ def build_perf_block(page_path: str) -> str:
         f'<script id="ota-footer-data" type="application/json">{FOOTER_DATA}</script>',
         f'<script id="ota-widget-data" type="application/json">{WIDGET_DATA}</script>',
     ]
-    for target in PREFETCH_TARGETS:
-        if target == page_path:
-            continue
-        lines.append(f'<link rel="prefetch" href="{target}">')
+    # Speculation rules, not <link rel="prefetch">: eager prefetches started
+    # with the hero image and fonts, and each .html URL answered with a
+    # redirect, so every page view fetched 8 extra documents (~70 KB) before
+    # its first paint. "moderate" prefetches a target when the visitor
+    # hovers or presses a link to it. Matches both /contact and /contact.html.
+    targets = [t for t in PREFETCH_TARGETS if t != page_path]
+    if targets:
+        rules = {"prefetch": [{
+            "source": "document",
+            "where": {"href_matches": [t[:-len(".html")] + "{.html}?" for t in targets]},
+            "eagerness": "moderate",
+        }]}
+        lines.append(f'<script type="speculationrules">{json.dumps(rules, separators=(",", ":"))}</script>')
     # Admin-pasted scripts (GA, GTag, FB Pixel, etc.) go LAST so they
     # have access to any DOM in head that earlier perf-block items set up.
     if HEAD_SCRIPTS:
