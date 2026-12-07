@@ -14,6 +14,15 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Changed
+
+- location pills read as links; drop the lone 'All services' card footer
+- card focus ring shows at once (no outline-color transition)
+- fewer arrows; clickable cards, icons that say what happens
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Added
 
 - parent meetings with the BCBA, up to weekly, replace the parent portal card
