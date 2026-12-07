@@ -25,11 +25,31 @@
   .cat-pill.active .count { background: rgba(255,255,255,.18); }
   .cat-pill:not(.active) .count { background: var(--c-cream); color: var(--c-mute); }
 
-  /* Screen-reader / crawler visible list of all posts (not visible to sighted users) */
-  .blog-index-links { position: absolute; width: 1px; height: 1px; padding: 0;
-                      margin: -1px; overflow: hidden;
-                      clip: rect(0,0,0,0); clip-path: inset(50%);
-                      white-space: nowrap; border: 0; }
+  /* "Browse all articles" collapsible index */
+  .browse-all details { border: 1px solid var(--c-line); border-radius: 1.2rem;
+                        background: #fff; overflow: hidden; }
+  .browse-all summary { display: flex; align-items: center; justify-content: space-between;
+                        padding: 1.1rem 1.5rem; cursor: pointer; list-style: none;
+                        font-weight: 700; font-size: 1rem; color: var(--c-ink);
+                        user-select: none; }
+  .browse-all summary::-webkit-details-marker { display: none; }
+  .browse-all summary .chevron { transition: transform .25s; flex-shrink: 0; }
+  .browse-all details[open] summary .chevron { transform: rotate(180deg); }
+  .browse-all summary:hover { background: var(--c-cream); }
+  .browse-all .ba-body { padding: 1.5rem; border-top: 1px solid var(--c-line); }
+  .browse-all .ba-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+  @media (min-width: 640px)  { .browse-all .ba-grid { grid-template-columns: repeat(2,1fr); } }
+  @media (min-width: 1024px) { .browse-all .ba-grid { grid-template-columns: repeat(3,1fr); } }
+  @media (min-width: 1280px) { .browse-all .ba-grid { grid-template-columns: repeat(4,1fr); } }
+  .browse-all .ba-cat h3 { font-size: .72rem; font-weight: 800; letter-spacing: .08em;
+                           text-transform: uppercase; color: var(--c-teal-deep,#0B5961);
+                           margin-bottom: .6rem; }
+  .browse-all .ba-cat ul { list-style: none; padding: 0; margin: 0;
+                           display: flex; flex-direction: column; gap: .3rem; }
+  .browse-all .ba-cat li a { font-size: .85rem; color: var(--c-ink-soft);
+                              text-decoration: none; line-height: 1.4;
+                              display: block; }
+  .browse-all .ba-cat li a:hover { color: var(--c-coral); text-decoration: underline; }
 
   /* "Start here" row */
   .start-row { display: grid; grid-template-columns: 1fr; gap: 1rem;
@@ -604,279 +624,341 @@
   </div>
 </section>
 
-<!-- ALL POSTS — crawler/no-JS index (visually hidden; JS replaces with card grid) -->
-<nav aria-label="All articles" class="blog-index-links">
+<!-- BROWSE ALL ARTICLES (visible; grouped by topic; Google indexes details content) -->
+<section class="browse-all py-10 border-t border-line">
+  <div class="max-w-7xl mx-auto px-5">
+    <details>
+      <summary>Browse all articles by topic <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M19 9l-7 7-7-7"/></svg></summary>
+      <div class="ba-body">
+        <div class="ba-grid">
 <!-- blog-links-start -->
-  <ul>
-    <li><a href="/blog/posts/aba-therapy-for-down-syndrome">ABA Therapy for Down Syndrome: Is It Effective?</a></li>
-    <li><a href="/blog/posts/does-aba-therapy-replace-school">Does ABA Therapy Replace School?</a></li>
-    <li><a href="/blog/posts/aba-therapy-and-apraxia">ABA Therapy and Apraxia: Can ABA Help With Speech Deficits?</a></li>
-    <li><a href="/blog/posts/aba-interventions-for-elopement">ABA Interventions for Elopement</a></li>
-    <li><a href="/blog/posts/functional-communication-training">Functional Communication Training: Giving Kids a Voice</a></li>
-    <li><a href="/blog/posts/aba-for-adhd">ABA Therapy for ADHD</a></li>
-    <li><a href="/blog/posts/aba-therapy-for-anxiety">ABA Therapy for Anxiety</a></li>
-    <li><a href="/blog/posts/aba-therapy-vs-cbt">ABA Therapy vs CBT: Key Differences Explained</a></li>
-    <li><a href="/blog/posts/aba-therapy-vs-play-therapy">ABA Therapy vs Play Therapy: Key Differences Explained</a></li>
-    <li><a href="/blog/posts/occupational-therapy-vs-aba">ABA vs OT: Which Therapy Works Best for Autism?</a></li>
-    <li><a href="/blog/posts/types-of-therapy-for-autism">Understand the Different Types of Therapy for Autism and The Alternatives to ABA</a></li>
-    <li><a href="/blog/posts/what-is-aba-therapy">What Is ABA Therapy?</a></li>
-    <li><a href="/blog/posts/floortime-vs-aba">Floortime vs ABA: Which Therapy Works Best for Autism</a></li>
-    <li><a href="/blog/posts/functional-behavior-assessment">Functional Behavior Assessment (FBA): A Parent’s Guide</a></li>
-    <li><a href="/blog/posts/preference-assessment-aba">Preference Assessments in ABA: What Motivates Your Child?</a></li>
-    <li><a href="/blog/posts/what-does-a-bcba-do">What Does a BCBA Do With My Child?</a></li>
-    <li><a href="/blog/posts/being-an-autistic-parent-strengths-challenges-and-support">Being an Autistic Parent: Strengths, Challenges, and Support</a></li>
-    <li><a href="/blog/posts/aba-assessments-what-are-they-used-for">ABA Assessments: What Are They Used For?</a></li>
-    <li><a href="/blog/posts/neurodivergence-and-coffee-what-caffeine-really-does-for-adhd-and-autistic-brains">Neurodivergence and Coffee: What Caffeine Really Does for ADHD and Autistic Brains</a></li>
-    <li><a href="/blog/posts/is-cocomelon-overstimulating-low-stimulation-shows-for-kids">Is Cocomelon Overstimulating? Low Stimulation Shows for Kids</a></li>
-    <li><a href="/blog/posts/autism-and-work-building-skills-today-for-your-childs-future-career">Autism and Work: Building Skills Today for Your Child’s Future Career</a></li>
-    <li><a href="/blog/posts/autism-and-friendships-how-to-help-your-child-build-real-connections">Autism and Friendships: How to Help Your Child Build Real Connections</a></li>
-    <li><a href="/blog/posts/aac-awareness-month-blog-every-voice-deserves-to-be-heard">AAC Awareness Month Blog: Every Voice Deserves to Be Heard</a></li>
-    <li><a href="/blog/posts/fidgets-in-aba-therapy-how-sensory-tools-help-kids-focus-and-learn">Fidgets in ABA Therapy: How Sensory Tools Help Kids Focus and Learn</a></li>
-    <li><a href="/blog/posts/what-really-happens-in-aba-therapy-same-moment-different-lens">What Really Happens in ABA Therapy: Same Moment, Different Lens</a></li>
-    <li><a href="/blog/posts/autism-self-awareness-how-to-tell-your-child-theyre-autistic-and-why-it-matters">Autism Self-Awareness: How to Tell Your Child They’re Autistic (and Why It Matters)</a></li>
-    <li><a href="/blog/posts/rainy-and-snowy-day-activities-for-neurodivergent-kids-a-parents-guide">Rainy and Snowy Day Activities for Neurodivergent Kids: A Parent’s Guide</a></li>
-    <li><a href="/blog/posts/autism-and-relationships-how-to-build-stronger-connections-with-your-autistic-child">Autism and Relationships: How to Build Stronger Connections With Your Autistic Child</a></li>
-    <li><a href="/blog/posts/math-for-kids-with-autism-10-strategies-that-work-at-home-and-in-therapy">Math for Kids with Autism: 10 Strategies That Work at Home and in Therapy</a></li>
-    <li><a href="/blog/posts/common-behaviors-in-kids-with-autism-what-they-mean-why">Common Behaviors in Kids With Autism: What They Mean &amp; Why</a></li>
-    <li><a href="/blog/posts/why-early-aba-therapy-matters-the-benefits-of-starting-young">Why Early ABA Therapy Matters: The Benefits of Starting Young</a></li>
-    <li><a href="/blog/posts/how-aba-therapy-supports-reading-skills-in-children-with-autism">How ABA Therapy Supports Reading Skills in Children with Autism</a></li>
-    <li><a href="/blog/posts/caring-for-a-child-with-autism-during-a-fever-a-parents-guide">Caring for a Child with Autism During a Fever: A Parent’s Guide</a></li>
-    <li><a href="/blog/posts/preparing-neurodivergent-kids-for-the-holidays-a-family-guide">Preparing Neurodivergent Kids for the Holidays: A Family Guide</a></li>
-    <li><a href="/blog/posts/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence">What Is Autism, Really? Answering the Most Common Questions About ASD &amp; Neurodivergence</a></li>
-    <li><a href="/blog/posts/how-to-act-around-someone-with-autism-a-practical-guide-for-families-communities">How to Act Around Someone With Autism: A Practical Guide for Families &amp; Communities</a></li>
-    <li><a href="/blog/posts/signs-of-dyslexia-in-children-what-parents-should-know">Signs of Dyslexia in Children: What Parents Should Know</a></li>
-    <li><a href="/blog/posts/asd-inclusive-practices-supporting-autism-neurodivergence">ASD Inclusive Practices: Supporting Autism &amp; Neurodivergence</a></li>
-    <li><a href="/blog/posts/fecal-smearing-in-toddlers-causes-aba-based-solutions">Fecal Smearing in Toddlers: Causes &amp; ABA-Based Solutions</a></li>
-    <li><a href="/blog/posts/autism-accommodations-in-school-support-without-stigma">Autism Accommodations in School: Support Without Stigma</a></li>
-    <li><a href="/blog/posts/adult-autism-diagnosis-in-utah-selecthealth-medicaid-resource-guide">Adult Autism Diagnosis in Utah: SelectHealth Medicaid Resource Guide</a></li>
-    <li><a href="/blog/posts/bcbs-aba-copay-question-double-copays-for-split-rbt-shifts">BCBS ABA Copay Question: Double Copays for Split RBT Shifts?</a></li>
-    <li><a href="/blog/posts/special-needs-school-placement-navigating-autism-and-epilepsy-in-education">Special Needs School Placement: Navigating Autism and Epilepsy in Education</a></li>
-    <li><a href="/blog/posts/vaccines-and-autism-regression-navigating-wellness-checkups-with-peace-of-mind">Vaccines and Autism Regression: Navigating Wellness Checkups with Peace of Mind</a></li>
-    <li><a href="/blog/posts/violent-autistic-behavior-in-teenagers-crisis-resources-and-parenting-strategies">Violent Autistic Behavior in Teenagers: Crisis Resources and Parenting Strategies</a></li>
-    <li><a href="/blog/posts/gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck">Gross Motor Skills in ASD: Uncovering the Hidden Coordination Bottleneck</a></li>
-    <li><a href="/blog/posts/reaching-6th-grade-at-a-preschool-reading-level-a-parents-action-guide">Reaching 6th Grade at a Preschool Reading Level: A Parent’s Action Guide</a></li>
-    <li><a href="/blog/posts/grief-and-autism-supporting-autistic-children-and-adults-through-loss">Grief and Autism: Supporting Autistic Children and Adults Through Loss</a></li>
-    <li><a href="/blog/posts/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids">Self Esteem in Autism: How to Build Confidence in Neurodivergent Kids</a></li>
-    <li><a href="/blog/posts/neurodiversity-at-work-how-to-build-an-inclusive-high-performing-workplace">Neurodiversity at Work: How to Build an Inclusive, High-Performing Workplace</a></li>
-    <li><a href="/blog/posts/autism-summer-to-fall-transition-4-back-to-school-parenting-hacks">Autism Summer to Fall Transition: 4 Back-to-School Parenting Hacks</a></li>
-    <li><a href="/blog/posts/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads">Looking for an IEP Advocate in Salt Lake City? What They Do &amp; Local Leads</a></li>
-    <li><a href="/blog/posts/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism">Sharing a Diagnosis: How to Let People Know About Your Child’s Autism</a></li>
-    <li><a href="/blog/posts/summer-activities-for-autism-fun-sensory-safe-ideas-for-all-ages">Summer Activities for Autism: Fun &amp; Sensory-Safe Ideas for All Ages</a></li>
-    <li><a href="/blog/posts/what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares">What is PANS/PANDAS? A Caregiver’s Guide to Inflammatory Brain Flares</a></li>
-    <li><a href="/blog/posts/questioned-autism-diagnosis-for-dspd-eligibility-navigating-the-re-evaluation-fear">Questioned Autism Diagnosis for DSPD Eligibility: Navigating the Re-Evaluation Fear</a></li>
-    <li><a href="/blog/posts/chill-act-expo-salt-lake-city-2026-exhibitor-guide-to-building-local-trust">CHILL ACT Expo Salt Lake City 2026: Exhibitor Guide to Building Local Trust</a></li>
-    <li><a href="/blog/posts/communication-in-asd-a-parents-guide-to-unlocking-your-childs-voice">Communication in ASD: A Parent’s Guide to Unlocking Your Child’s Voice</a></li>
-    <li><a href="/blog/posts/how-to-become-an-rbt-a-complete-guide-to-working-as-a-registered-behavior-technician">How to Become an RBT: A Complete Guide to Working as a Registered Behavior Technician</a></li>
-    <li><a href="/blog/posts/can-parents-be-involved-in-aba-therapy-sessions-the-collaborative-care-guide">Can Parents Be Involved in ABA Therapy Sessions? The Collaborative Care Guide</a></li>
-    <li><a href="/blog/posts/why-my-child-with-autism-screams-4-hidden-reasons-behavioral-fixes">Why My Child With Autism Screams: 4 Hidden Reasons &amp; Behavioral Fixes</a></li>
-    <li><a href="/blog/posts/how-much-does-aba-therapy-cost-in-2026-a-parents-financial-guide">How Much Does ABA Therapy Cost in 2026? A Parent’s Financial Guide</a></li>
-    <li><a href="/blog/posts/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage">Navigating Medicaid and Commercial Insurance for ABA Therapy Coverage</a></li>
-    <li><a href="/blog/posts/co-occurring-conditions-in-autism-the-truth-about-diagnostic-overshadowing">Co-Occurring Conditions in Autism: The Truth About Diagnostic Overshadowing</a></li>
-    <li><a href="/blog/posts/pets-and-autism-crucial-tips-for-choosing-the-right-animal-companion">Pets and Autism: Crucial Tips for Choosing the Right Animal Companion</a></li>
-    <li><a href="/blog/posts/autism-and-art-6-practical-creative-hacks-for-sensory-regulation-communication">Autism and Art: 6 Practical Creative Hacks for Sensory Regulation &amp; Communication</a></li>
-    <li><a href="/blog/posts/the-sensory-friendly-4th-of-july-playbook-strategic-holiday-support-most-families-have-never-tried">The Sensory-Friendly 4th of July Playbook: Strategic Holiday Support Most Families Have Never Tried</a></li>
-    <li><a href="/blog/posts/unlocking-autism-and-critical-thinking-5-powerful-problem-solving-strategies-for-autistic-kids">Unlocking Autism and Critical Thinking: 5 Powerful Problem-Solving Strategies for Autistic Kids</a></li>
-    <li><a href="/blog/posts/beyond-the-myths-an-educational-guide-to-understanding-the-autism-spectrum">Beyond the Myths: An Educational Guide to Understanding the Autism Spectrum</a></li>
-    <li><a href="/blog/posts/best-sports-for-autistic-children-adaptive-athletics-and-sensory-tips">Best Sports for Autistic Children: Adaptive Athletics and Sensory Tips</a></li>
-    <li><a href="/blog/posts/autism-and-music-5-therapeutic-sound-hacks-every-parent-should-try">Autism and Music: 5 Therapeutic Sound Hacks Every Parent Should Try</a></li>
-    <li><a href="/blog/posts/autism-hygiene-tips-sensory-hacks-and-daily-routines-most-families-have-never-tried">Autism Hygiene Tips: Sensory Hacks and Daily Routines Most Families Have Never Tried</a></li>
-    <li><a href="/blog/posts/fct-in-aba-therapy-how-to-replace-meltdowns-with-meaningful-communication">FCT in ABA Therapy: How to Replace Meltdowns with Meaningful Communication</a></li>
-    <li><a href="/blog/posts/reframe-the-discipline-7-practical-autism-redirection-hacks-most-families-overlook">Reframe the Discipline: 7 Practical Autism Redirection Hacks Most Families Overlook</a></li>
-    <li><a href="/blog/posts/autism-parenting-hacks-practical-tips-most-families-have-never-tried">Autism Parenting Hacks: Practical Tips Most Families Have Never Tried</a></li>
-    <li><a href="/blog/posts/doctor-visits-for-children-with-autism-a-reassuring-guide-for-parents">Doctor Visits for Children with Autism: A Reassuring Guide for Parents</a></li>
-    <li><a href="/blog/posts/the-hidden-barriers-to-aba-therapy-what-families-are-really-up-against">The Hidden Barriers to ABA Therapy: What Families Are Really Up Against</a></li>
-    <li><a href="/blog/posts/what-most-people-dont-know-about-kids-who-do-aba-therapy">What Most People Don’t Know About Kids Who Do ABA Therapy</a></li>
-    <li><a href="/blog/posts/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it">ABA Therapy Was Not Created for Autism — And It’s Not Exclusive to It</a></li>
-    <li><a href="/blog/posts/autism-barbie-what-advocacy-groups-are-saying-and-why-it-matters-for-your-child">Autism Barbie: What Advocacy Groups Are Saying and Why It Matters for Your Child</a></li>
-    <li><a href="/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond">Autism Stigma: What It Really Looks Like and How Families Can Respond</a></li>
-    <li><a href="/blog/posts/a-look-back-at-autism-awareness-month-chuck-e-cheeses-sensory-sensitive-birthdays-and-what-inclusion-really-looks-like">A Look Back at Autism Awareness Month: Chuck E. Cheese’s Sensory Sensitive Birthdays and What Inclusion Really Looks Like</a></li>
-    <li><a href="/blog/posts/autism-and-heart-health-what-new-research-means-for-your-childs-long-term-wellbeing">Autism and Heart Health: What New Research Means for Your Child's Long-Term Wellbeing</a></li>
-    <li><a href="/blog/posts/idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights">IDEA and Autism: What Parents Need to Know About Your Child’s Education Rights</a></li>
-    <li><a href="/blog/posts/why-does-my-child-with-autism-throw-things-understanding-and-addressing-throwing-behavior">Why Does My Child with Autism Throw Things? Understanding and Addressing Throwing Behavior</a></li>
-    <li><a href="/blog/posts/why-does-my-child-with-autism-throw-things">Throwing Toys in Autism: Why Does My Child With Autism Throw Things?</a></li>
-    <li><a href="/blog/posts/autism-and-nutrition-understanding-feeding-challenges-and-how-to-help-your-child-thrive">Autism and Nutrition: Understanding Feeding Challenges and How to Help Your Child Thrive</a></li>
-    <li><a href="/blog/posts/what-is-extended-school-year-esy-a-complete-guide-for-families-of-children-with-autism">What Is Extended School Year (ESY)? A Complete Guide for Families of Children with Autism</a></li>
-    <li><a href="/blog/posts/how-to-talk-to-an-autistic-teenager-a-guide-for-parents-educators-and-caregivers">How to Talk to an Autistic Teenager: A Guide for Parents, Educators, and Caregivers</a></li>
-    <li><a href="/blog/posts/how-general-education-teachers-can-support-students-with-autism-a-complete-guide">How General Education Teachers Can Support Students with Autism: A Complete Guide</a></li>
-    <li><a href="/blog/posts/autism-and-school-your-childs-rights-a-complete-guide-for-families">Autism and School: Your Child's Rights — A Complete Guide for Families</a></li>
-    <li><a href="/blog/posts/virtual-activities-for-kids-with-autism-the-complete-guide-for-families">Virtual Activities for Kids with Autism: The Complete Guide for Families</a></li>
-    <li><a href="/blog/posts/real-world-autism-interventions-how-aba-therapy-meets-children-where-they-actually-live">Real-World Autism Interventions: How ABA Therapy Meets Children Where They Actually Live</a></li>
-    <li><a href="/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy">What Is a BCBA? Understanding the Clinical Heart of ABA Therapy</a></li>
-    <li><a href="/blog/posts/signs-of-autism-in-women-and-girls-what-to-know-and-why-it-matters">Signs of Autism in Women and Girls: What to Know and Why It Matters</a></li>
-    <li><a href="/blog/posts/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age">Life Skills and Autism: A Complete Guide to Building Independence at Every Age</a></li>
-    <li><a href="/blog/posts/autism-and-driving-what-families-need-to-know">Autism and Driving: What Families Need to Know</a></li>
-    <li><a href="/blog/posts/autism-and-trains-why-so-many-autistic-children-love-them-and-how-to-use-that-love">Autism and Trains: Why So Many Autistic Children Love Them — and How to Use That Love</a></li>
-    <li><a href="/blog/posts/long-distance-grandparenting-8-ways-to-stay-connected-with-your-grandchild-with-autism">Long-Distance Grandparenting: 8 Ways to Stay Connected with Your Grandchild with Autism</a></li>
-    <li><a href="/blog/posts/executive-functioning-and-autism-what-it-is-why-it-matters-and-how-aba-therapy-helps">Executive Functioning and Autism: What It Is, Why It Matters, and How ABA Therapy Helps</a></li>
-    <li><a href="/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today">10 Ways to Build Your Autistic Child's Independence — Starting Today</a></li>
-    <li><a href="/blog/posts/your-questions-about-aba-therapy-answered">Your Questions About ABA Therapy — Answered</a></li>
-    <li><a href="/blog/posts/more-than-therapy-the-culture-behind-on-target-aba">More Than Therapy: The Culture Behind On Target ABA</a></li>
-    <li><a href="/blog/posts/holiday-air-travel-with-autistic-children-tips-to-make-the-journey-smoother">Holiday Air Travel with Autistic Children: Tips to Make the Journey Smoother</a></li>
-    <li><a href="/blog/posts/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families">What Is Pivotal Response Treatment (PRT)? A Complete Guide for Autism Families</a></li>
-    <li><a href="/blog/posts/to-the-mothers-who-move-mountains-a-mothers-day-letter-from-on-target-aba">To the Mothers Who Move Mountains: A Mother's Day Letter from On Target ABA</a></li>
-    <li><a href="/blog/posts/autism-and-siblings-how-to-support-the-whole-family">Autism and Siblings: How to Support the Whole Family</a></li>
-    <li><a href="/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide">How to Get Started with ABA Therapy at On Target ABA: A Step-by-Step Guide</a></li>
-    <li><a href="/blog/posts/if-my-child-can-talk-they-dont-need-aba-why-this-myth-is-holding-families-back">\\\\\\\"If My Child Can Talk, They Don't Need ABA\\\\\\\" — Why This Myth Is Holding Families Back</a></li>
-    <li><a href="/blog/posts/autism-and-sleep-why-children-struggle-and-what-actually-helps">Autism and Sleep: Why Children Struggle and What Actually Helps</a></li>
-    <li><a href="/blog/posts/how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know">How to Talk to Your Child's School About Autism: IEP Tips, Scripts, and Everything You Need to Know</a></li>
-    <li><a href="/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains">When It Comes to Your Child's Progress, We Move Mountains</a></li>
-    <li><a href="/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support">Autism and Mental Health: Understanding Co-Occurring Conditions and How to Get Support</a></li>
-    <li><a href="/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism">From First Concern to Action: What to Do When You Suspect Your Child May Have Autism</a></li>
-    <li><a href="/blog/posts/why-more-women-are-being-diagnosed-with-autism-later-in-life">Why More Women Are Being Diagnosed with Autism Later in Life</a></li>
-    <li><a href="/blog/posts/do-vaccines-cause-autism-what-the-science-actually-says">Do Vaccines Cause Autism? What the Science Actually Says</a></li>
-    <li><a href="/blog/posts/bubble-music-party-how-on-target-abas-gahanna-el-center-kicked-off-autism-acceptance-month">Bubble &amp; Music Party: How On Target ABA's Gahanna EL Center Kicked Off Autism Acceptance Month</a></li>
-    <li><a href="/blog/posts/early-autism-screening-why-it-matters-and-how-to-get-started">Early Autism Screening: Why It Matters and How to Get Started</a></li>
-    <li><a href="/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed">Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressedby the Numbers: What the Latest Data Means for Families</a></li>
-    <li><a href="/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families">Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressed</a></li>
-    <li><a href="/blog/posts/2025-autism-by-the-numbers-what-the-latest-data-means-for-families">2025 Autism by the Numbers: What the Latest Data Means for Families</a></li>
-    <li><a href="/blog/posts/the-caregiver-skills-training-program-a-free-evidence-based-resource">The Caregiver Skills Training Program: A Free, Evidence-Based Resource</a></li>
-    <li><a href="/blog/posts/the-autism-response-team-a-free-resource-every-autism-family-should-know-about">The Autism Response Team: A Free Resource Every Autism Family Should Know About</a></li>
-    <li><a href="/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families">What Is Discrete Trial Training (DTT)? A Complete Guide for Autism Families</a></li>
-    <li><a href="/blog/posts/mismatch-shoe-tuesday-how-on-target-aba-celebrated-autism-awareness-acceptance-week">Mismatch Shoe Tuesday: How On Target ABA Celebrated Autism Awareness &amp; Acceptance Week</a></li>
-    <li><a href="/blog/posts/autism-and-eye-contact-what-every-family-needs-to-know">Autism and Eye Contact: What Every Family Needs to Know</a></li>
-    <li><a href="/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families">What Is Natural Environment Teaching (NET)? A Complete Guide for Autism Families</a></li>
-    <li><a href="/blog/posts/both-sides-of-autism-caregiving-the-reality-no-one-talks-about-enough">Both Sides of Autism Caregiving: The Reality No One Talks About Enough</a></li>
-    <li><a href="/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point">Why the Best ABA Therapy Feels Like Play (And Why That's the Point)</a></li>
-    <li><a href="/blog/posts/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider">ABA Therapy Ethics: What Every Family Should Know Before Choosing a Provider</a></li>
-    <li><a href="/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism">8 Practical Tips for Daily Life When Caring for a Child with Autism</a></li>
-    <li><a href="/blog/posts/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know">Does Insurance Cover ABA Therapy? Everything Ohio and Utah Families Need to Know</a></li>
-    <li><a href="/blog/posts/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy">From Nonverbal to 100 Words: Real Stories of Communication Breakthroughs in ABA Therapy</a></li>
-    <li><a href="/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help">Meltdowns vs. Tantrums: What's the Difference and How ABA Can Help</a></li>
-    <li><a href="/blog/posts/how-to-talk-to-your-childs-teacher-about-aba-therapy">How to Talk to Your Child's Teacher About ABA Therapy: A Parent's Guide</a></li>
-    <li><a href="/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers">Rest. Breathe. You've Got This: An Easter Message for Autism Caregivers</a></li>
-    <li><a href="/blog/posts/what-ohios-autism-scholarship-program-covers-and-how-to-use-it-for-aba-therapy">What Ohio's Autism Scholarship Program Covers — and How to Use It for ABA Therapy</a></li>
-    <li><a href="/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child">ABA Therapy at Home vs. Center vs. School: Which Setting Is Right for My Child?</a></li>
-    <li><a href="/blog/posts/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know">Early Signs of Autism in Toddlers: What Parents in Ohio and Utah Should Know</a></li>
-    <li><a href="/blog/posts/early-signs-symptoms-of-autism">Early Signs and Symptoms of Autism in Infants</a></li>
-    <li><a href="/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths">ABA Therapy Myths vs. Facts: What Every Parent Needs to Know</a></li>
-    <li><a href="/blog/posts/why-a-simple-game-of-bowling-is-actually-serious-therapy-turn-taking-and-pretend-play-in-aba">Why a Simple Game of Bowling Is Actually Serious Therapy: Turn-Taking and Pretend Play in ABA</a></li>
-    <li><a href="/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter">What Is a BCBA and Why Does Their Caseload Size Actually Matter?</a></li>
-    <li><a href="/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait">What to Do While You're on an ABA Waitlist (And Why You Don't Have To Wait)</a></li>
-    <li><a href="/blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism">7 Potty Training Tips for Nonverbal Kids with Autism</a></li>
-    <li><a href="/blog/posts/can-i-cancel-aba-therapy-what-parents-need-to-know-before-making-a-decision">Can I Cancel ABA Therapy? What Parents Need to Know Before Making a Decision</a></li>
-    <li><a href="/blog/posts/what-is-the-best-medicine-for-autism-aggression">What Is the Best Medicine for Autism Aggression? A Parent's Guide</a></li>
-    <li><a href="/blog/posts/planning-and-ongoing-assessment-in-aba-therapy">Planning and Ongoing Assessment in ABA Therapy</a></li>
-    <li><a href="/blog/posts/antecedent-behavior-consequence">Antecedent-Behavior-Consequence: The ABCs of Behavior in ABA Therapy</a></li>
-    <li><a href="/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained">Understanding the ABCs of Behavior in ABA Therapy: Antecedent, Behavior, and Consequence Explained</a></li>
-    <li><a href="/blog/posts/are-more-children-being-diagnosed-with-autism-understanding-asd-prevalence">Are More Children Being Diagnosed with Autism? Understanding ASD Prevalence</a></li>
-    <li><a href="/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help">Sensory Issues in Autism: Understanding Sensory Processing and How to Help</a></li>
-    <li><a href="/blog/posts/early-autism-screening">Early Autism Screening for Children</a></li>
-    <li><a href="/blog/posts/what-causes-autism-understanding-the-science-behind-autism-spectrum-disorder">What Causes Autism? Understanding the Science Behind Autism Spectrum Disorder</a></li>
-    <li><a href="/blog/posts/autism-grants-for-families-financial-help-and-support-options-explained">Autism Grants for Families: Financial Help and Support Options Explained</a></li>
-    <li><a href="/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child">What Is an Autism Scholarship Program (ASP) and How Can It Help Your Child?</a></li>
-    <li><a href="/blog/posts/how-aba-therapy-builds-executive-function-skills-in-children-with-autism">How ABA Therapy Builds Executive Function Skills in Children with Autism</a></li>
-    <li><a href="/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference">Why Parent Training in ABA Therapy Makes All the Difference</a></li>
-    <li><a href="/blog/posts/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing-in-utah">Where Can I Get an Autism Diagnosis in Utah? A Salt Lake Valley Parent's Guide</a></li>
-    <li><a href="/blog/posts/aba-therapy-in-public-settings-teaching-real-world-skills-that-last">ABA Therapy in Public Settings: Teaching Real-World Skills That Last</a></li>
-    <li><a href="/blog/posts/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing">Where Can I Get an Autism Diagnosis? A Parent's Guide to Autism Testing</a></li>
-    <li><a href="/blog/posts/estimated-expenses-for-aba-therapy-in-ohio-a-parents-guide">Estimated Expenses for ABA Therapy in Ohio: A Parent's Guide</a></li>
-    <li><a href="/blog/posts/emotion-cards-in-aba-therapy-how-parents-can-introduce-them-at-home">Emotion Cards in ABA Therapy: How Parents Can Introduce Them at Home</a></li>
-    <li><a href="/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy">Building Confidence in Children With Autism Through ABA Therapy</a></li>
-    <li><a href="/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings">Emotional Regulation in ABA Therapy: Helping Children Manage Big Feelings</a></li>
-    <li><a href="/blog/posts/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy">Understanding ABA Data: A Parent's Guide to Tracking Progress in ABA Therapy</a></li>
-    <li><a href="/blog/posts/when-aba-therapy-doesnt-look-like-therapy-and-why-thats-a-good-thing">When ABA Therapy Doesn't Look Like Therapy (And Why That's a Good Thing)</a></li>
-    <li><a href="/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive">Visual Schedules in ABA Therapy: How They Help Children With Autism Thrive</a></li>
-    <li><a href="/blog/posts/building-confidence-in-children-with-autism-small-steps-that-lead-to-big-growth">Building Confidence in Children With Autism: Small Steps That Lead to Big Growth</a></li>
-    <li><a href="/blog/posts/how-aba-helps-children-with-autism-manage-big-feelings">How ABA Helps Children With Autism Manage Big Feelings</a></li>
-    <li><a href="/blog/posts/is-my-child-making-progress-a-parents-guide-to-understanding-aba-data">Is My Child Making Progress? A Parent's Guide to Understanding ABA Data</a></li>
-    <li><a href="/blog/posts/how-play-based-aba-supports-real-world-learning">How Play-Based ABA Supports Real-World Learning</a></li>
-    <li><a href="/blog/posts/aba-therapy-sensory-play-how-it-works-and-how-to-tell-your-child-is-making-progress">ABA Therapy &amp; Sensory Play: How It Works and How to Tell Your Child Is Making Progress</a></li>
-    <li><a href="/blog/posts/how-to-become-a-certified-rbt">How to Become a Certified RBT</a></li>
-    <li><a href="/blog/posts/making-life-easier-with-visual-supports-how-they-help-children-with-autism-thrive">Making Life Easier With Visual Supports: How They Help Children With Autism Thrive</a></li>
-    <li><a href="/blog/posts/7-ways-to-help-a-child-with-nonverbal-autism-learn-to-communicate">7 Ways to Help a Child With Nonverbal Autism Learn to Communicate</a></li>
-    <li><a href="/blog/posts/finding-your-community-a-guide-for-families-of-children-with-autism">Finding Your Community: A Guide for Families of Children With Autism</a></li>
-    <li><a href="/blog/posts/why-physical-fitness-matters-for-autistic-children">Physical Fitness and Autism: How Movement Supports Learning</a></li>
-    <li><a href="/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children">Why Representation Matters: What the New Autism Barbie Means for Our Children</a></li>
-    <li><a href="/blog/posts/autism-and-anxiety-understanding-the-connection-and-supporting-your-child-for-the-future">Autism and Anxiety: Understanding the Connection and Supporting Your Child for the Future</a></li>
-    <li><a href="/blog/posts/myths-about-aba-therapy-what-parents-should-really-know">Myths About ABA Therapy: What Parents Should Really Know</a></li>
-    <li><a href="/blog/posts/early-signs-of-autism-a-parent-friendly-guide-to-understanding-development">Early Signs of Autism: A Parent-Friendly Guide to Understanding Development</a></li>
-    <li><a href="/blog/posts/signs-of-autism-in-kids">Signs of Autism in Kids: Early Indicators Every Parent Should Know</a></li>
-    <li><a href="/blog/posts/a-transformed-life-for-children-with-autism-what-healing-really-looks-like">A Transformed Life for Children With Autism: What Healing Really Looks Like</a></li>
-    <li><a href="/blog/posts/how-to-encourage-independence-in-a-child-with-autism-a-parent-friendly-guide">How to Encourage Independence in a Child With Autism: A Parent-Friendly Guide</a></li>
-    <li><a href="/blog/posts/how-can-i-set-my-child-with-autism-up-for-success-in-adulthood">How Can I Set My Child With Autism Up for Success in Adulthood?</a></li>
-    <li><a href="/blog/posts/building-peer-relationships-for-children-with-autism-how-aba-therapy-helps-kids-connect-communicate-and-thrive">Building Peer Relationships for Children With Autism: How ABA Therapy Helps Kids Connect, Communicate, and Thrive</a></li>
-    <li><a href="/blog/posts/teaching-kindness-helping-children-understand-and-support-kids-with-special-needs">Teaching Kindness: Helping Children Understand and Support Kids With Special Needs</a></li>
-    <li><a href="/blog/posts/mitochondrial-disease-autism-what-parents-should-know">Mitochondrial Disease &amp; Autism: Understanding the Connection</a></li>
-    <li><a href="/blog/posts/a-fresh-start-new-year-inspiration-for-parents-of-children-with-autism">A Fresh Start: New Year Inspiration for Parents of Children With Autism</a></li>
-    <li><a href="/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges">Autism Sleep Help — A Gentle Guide for Parents Navigating Bedtime Challenges</a></li>
-    <li><a href="/blog/posts/simple-everyday-tips-to-make-life-easier-for-families-of-children-with-autism-in-2026">Simple Everyday Tips to Make Life Easier for Families of Children With Autism in 2026</a></li>
-    <li><a href="/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive">The Power of Routine in ABA Therapy — Why Predictability Helps Children Thrive</a></li>
-    <li><a href="/blog/posts/helping-children-with-autism-get-ready-for-the-school-bus">Helping Children With Autism Get Ready for the School Bus</a></li>
-    <li><a href="/blog/posts/movie-night-at-on-target-aba-a-sensory-friendly-experience-that-builds-skills">Movie Night at On Target ABA — A Sensory-Friendly Experience That Builds Skills</a></li>
-    <li><a href="/blog/posts/pajama-day-holiday-tree-decorating-a-fun-meaningful-learning-experience-at-on-target-aba">Pajama Day &amp; Holiday Tree Decorating — A Fun, Meaningful Learning Experience at On Target ABA</a></li>
-    <li><a href="/blog/posts/early-diagnosis-autism">Early Diagnosis of Autism: A Closer Look</a></li>
-    <li><a href="/blog/posts/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child">The Benefits of Early Autism Diagnosis: Why Early Answers Matter for Your Child</a></li>
-    <li><a href="/blog/posts/on-target-aba-blog-what-to-expect-when-getting-an-adult-autism-diagnosis">What to Expect When Getting an Adult Autism Diagnosis</a></li>
-    <li><a href="/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system">PECS for Autism: A Parent's Guide to the Picture Exchange Communication System</a></li>
-    <li><a href="/blog/posts/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team">Parent-Teacher Communication for Autism — How to Build a Supportive Team</a></li>
-    <li><a href="/blog/posts/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on">Understanding Autism and Aggression: A Parent-Friendly Guide to What's Really Going On</a></li>
-    <li><a href="/blog/posts/autism-nutrition-support-when-to-seek-a-dietitian-how-to-help-your-child-thrive">Autism Nutrition Support: When to Seek a Dietitian &amp; How to Help Your Child Thrive</a></li>
-    <li><a href="/blog/posts/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most">Break Cards in ABA Therapy: Giving Children a Voice When They Need It Most</a></li>
-    <li><a href="/blog/posts/a-parents-guide-to-visiting-disneyland-with-a-child-with-autism">A Parent's Guide to Visiting Disneyland With a Child With Autism</a></li>
-    <li><a href="/blog/posts/autism-picky-eating-tips-a-supportive-guide-for-parents-from-on-target-aba">Autism Picky Eating Tips: A Supportive Guide for Parents From On Target ABA</a></li>
-    <li><a href="/blog/posts/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success">College Transition Support for Students With Autism &amp; ADHD: How Families Can Prepare for Success</a></li>
-    <li><a href="/blog/posts/parent-led-strategies-to-support-communication-in-children-with-autism">Parent-Led Strategies to Support Communication in Children with Autism</a></li>
-    <li><a href="/blog/posts/autism-religion-how-faith-communities-can-welcome-and-support-autistic-children">Autism &amp; Religion: How Faith Communities Can Welcome and Support Autistic Children</a></li>
-    <li><a href="/blog/posts/what-progress-actually-looks-like-in-aba-beyond-big-milestones">What Progress Actually Looks Like in ABA (Beyond Big Milestones)</a></li>
-    <li><a href="/blog/posts/how-aba-centers-keep-children-safe-inside-safety-protocols-supervision-and-staff-training">How ABA Centers Keep Children Safe: Inside Safety Protocols, Supervision, and Staff Training</a></li>
-    <li><a href="/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team">Who Works With My Child in ABA Therapy? Understanding the ABA Therapy Team</a></li>
-    <li><a href="/blog/posts/is-aba-therapy-too-much-for-my-child-understanding-aba-therapy-schedules-preventing-burnout">Is ABA Therapy Too Much for My Child? Understanding ABA Therapy Schedules &amp; Preventing Burnout</a></li>
-    <li><a href="/blog/posts/how-to-help-your-child-with-autism-build-independence-at-home">How to Help Your Child With Autism Build Independence at Home</a></li>
-    <li><a href="/blog/posts/what-to-do-when-your-child-resists-new-foods-aba-tips-for-picky-eating">What to Do When Your Child Resists New Foods: ABA Tips for Picky Eating</a></li>
-    <li><a href="/blog/posts/aba-therapy-and-potty-training-what-parents-should-expect">ABA Therapy and Potty Training: What Parents Should Expect</a></li>
-    <li><a href="/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism">How to Create a Calm Home Environment for a Child With Autism</a></li>
-    <li><a href="/blog/posts/autism-and-pets-how-animals-support-emotional-social-sensory-growth">Autism and Pets — How Animals Support Emotional, Social &amp; Sensory Growth</a></li>
-    <li><a href="/blog/posts/autism-doctor-visit-tips-how-to-help-your-child-feel-safe-prepared-supported">Autism Doctor Visit Tips — How to Help Your Child Feel Safe, Prepared &amp; Supported</a></li>
-    <li><a href="/blog/posts/caring-without-burning-out-a-parents-guide-to-supporting-a-child-with-autism-and-yourself">Caring Without Burning Out: A Parent's Guide to Supporting a Child With Autism and Yourself</a></li>
-    <li><a href="/blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy">🌿 Finding Calm: How Downtime Supports Progress in ABA Therapy</a></li>
-    <li><a href="/blog/posts/color-connection-confidence-how-group-coloring-activities-support-growth-in-aba-therapy">🖍️ Color, Connection &amp; Confidence: How Group Coloring Activities Support Growth in ABA Therapy</a></li>
-    <li><a href="/blog/posts/traveling-with-a-child-who-has-autism-how-aba-therapy-helps-families-prepare-adapt-enjoy-the-journey">Traveling With a Child Who Has Autism: How ABA Therapy Helps Families Prepare, Adapt &amp; Enjoy the Journey</a></li>
-    <li><a href="/blog/posts/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress">The Role of Play in ABA Therapy: How Fun Builds Real Progress</a></li>
-    <li><a href="/blog/posts/why-data-matters-in-aba-therapy-turning-small-wins-into-big-results">Why Data Matters in ABA Therapy: Turning Small Wins into Big Results</a></li>
-    <li><a href="/blog/posts/how-aba-therapy-helps-children-build-communication-skills">How ABA Therapy Helps Children Build Communication Skills</a></li>
-    <li><a href="/blog/posts/how-long-does-it-take-for-aba-therapy-to-work">How Long Does It Take for ABA Therapy to Work?</a></li>
-    <li><a href="/blog/posts/the-first-week-of-aba-therapy-what-parents-can-expect">The First Week of ABA Therapy: What Parents Can Expect</a></li>
-    <li><a href="/blog/posts/what-does-a-typical-day-in-aba-therapy-look-like">What Does a Typical Day in ABA Therapy Look Like?</a></li>
-    <li><a href="/blog/posts/how-to-prepare-for-an-autism-assessment">How to Prepare for an Autism Assessment as a Parent</a></li>
-    <li><a href="/blog/posts/parent-training-in-aba-therapy-building-success-beyond-the-session">Parent Training in ABA Therapy: Building Success Beyond the Session</a></li>
-    <li><a href="/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare">Understanding the Autism Diagnosis Process: What Parents Can Expect and How to Prepare</a></li>
-    <li><a href="/blog/posts/does-my-child-really-need-aba-therapy-or-something-else">Does My Child Really Need ABA Therapy or Something Else?</a></li>
-    <li><a href="/blog/posts/my-child-might-have-autism-what-should-i-do-next">My Child Might Have Autism — What Should I Do Next?</a></li>
-    <li><a href="/blog/posts/signs-a-child-needs-aba-therapy">Signs a Child Might Need ABA Therapy</a></li>
-    <li><a href="/blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025">🎃 Smiles, Costumes, and Community: Inside the On Target ABA Halloween Party 2025</a></li>
-    <li><a href="/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know">Understanding Medicaid ABA Therapy: What Parents Need to Know</a></li>
-    <li><a href="/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider">Finding the Right ABA Centers Near Me: What Parents Should Know Before Choosing a Provider</a></li>
-    <li><a href="/blog/posts/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress">How Long Is an ABA Session? What Parents Should Know About Therapy Time and Progress</a></li>
-    <li><a href="/blog/posts/homeschooling-or-traditional-school-for-a-child-with-autism-which-is-better">Homeschool or Traditional School for a Child with Autism — Which Is Better?</a></li>
-    <li><a href="/blog/posts/navigating-family-gatherings-how-to-handle-relatives-reactions-when-your-child-has-autism">Navigating Family Gatherings: How to Handle Relatives' Reactions When Your Child Has Autism</a></li>
-    <li><a href="/blog/posts/how-can-i-help-my-child-with-autism-enjoy-thanksgiving-a-parents-guide-to-stress-free-family-gatherings">How Can I Help My Child with Autism Enjoy Thanksgiving? A Parent's Guide to Stress-Free Family Gatherings</a></li>
-    <li><a href="/blog/posts/how-to-prepare-siblings-of-a-child-with-autism-building-understanding-empathy-and-connection">How to Prepare Siblings of a Child with Autism: Building Understanding, Empathy, and Connection</a></li>
-    <li><a href="/blog/posts/hope-and-progress-in-aba-what-every-parent-needs-to-know-about-their-childs-future">Will My Child Be Okay? Hope and Progress Through ABA Therapy</a></li>
-    <li><a href="/blog/posts/spirit-week-at-worthington-building-confidence-and-community-through-dress-up-fun">🎃Spirit Week at Worthington: Building Confidence and Community Through Dress-Up Fun</a></li>
-    <li><a href="/blog/posts/spirit-week-building-confidence-and-community-through-dress-up-fun">🎃Spirit Week at Reynoldsburg: Building Confidence and Community Through Dress-Up Fun</a></li>
-    <li><a href="/blog/posts/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together">ABA vs Speech Therapy for Autism: Understanding the Difference and Working Together</a></li>
-    <li><a href="/blog/posts/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child">Finding the Right ABA Agencies Near Me: How to Choose the Best Support for Your Child</a></li>
-    <li><a href="/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves">Teaching Self-Advocacy Skills in ABA Therapy: Helping Kids Speak Up for Themselves</a></li>
-    <li><a href="/blog/posts/when-should-aba-therapy-begin">When Should ABA Therapy Begin?</a></li>
-    <li><a href="/blog/posts/why-is-early-intervention-in-autism-important">Why Is Early Intervention in Autism Important?</a></li>
-    <li><a href="/blog/posts/inside-an-aba-session-what-parents-can-expect-from-day-one">Inside an ABA Session: What Parents Can Expect from Day One</a></li>
-    <li><a href="/blog/posts/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism">The Power of Early Intervention: How ABA Therapy Changes Futures for Children with Autism</a></li>
-    <li><a href="/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive">Building Social Skills Through ABA Therapy: Helping Kids Connect, Play, and Thrive</a></li>
-    <li><a href="/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support">Why Families Love In-Home ABA Therapy for Personalized Autism Support</a></li>
-    <li><a href="/blog/posts/how-technology-is-transforming-aba-therapy-for-children-with-autism">How Technology Is Transforming ABA Therapy for Children with Autism</a></li>
-    <li><a href="/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change">The Power of Reinforcement: How Positive ABA Strategies Motivate Real Change</a></li>
-    <li><a href="/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life">Beyond the Clinic: How ABA Therapy Builds Confidence in Everyday Life</a></li>
-    <li><a href="/blog/posts/communication-skills-in-aba-from-gestures-to-words-and-beyond">Teaching Communication in ABA: From Gestures to Words and Beyond</a></li>
-    <li><a href="/blog/posts/hands-on-learning-in-aba-how-making-energy-balls-supports-kids-in-the-autism-scholarship-program">Hands-On Learning in ABA: How Making Energy Balls Supports Kids in the Autism Scholarship Program</a></li>
-    <li><a href="/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy">ABA Therapy Routines And Why Consistency Matters</a></li>
-    <li><a href="/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy">From Meltdowns to Milestones: Understanding Behavior in ABA Therapy</a></li>
-    <li><a href="/blog/posts/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day">Home Meets Therapy: Simple ABA Strategies Parents Can Use Every Day</a></li>
-    <li><a href="/blog/posts/how-to-advocate-for-your-child-during-iep-meetings">How to Advocate for Your Child During IEP Meetings</a></li>
-    <li><a href="/blog/posts/aba-therapy-supports-whole-family">How ABA Therapy Supports the Whole Family—Not Just the Child</a></li>
-    <li><a href="/blog/posts/what-to-expect-starting-aba-therapy">What to Expect When Starting ABA Therapy: A Parent's Step-by-Step Guide</a></li>
-  </ul>
+          <div class="ba-cat" id="cat-aba-therapy-basics">
+            <h3>ABA Therapy Basics</h3>
+            <ul>
+              <li><a href="/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today">10 Ways to Build Your Autistic Child's Independence — Starting Today</a></li>
+              <li><a href="/blog/posts/a-parents-guide-to-visiting-disneyland-with-a-child-with-autism">A Parent's Guide to Visiting Disneyland With a Child With Autism</a></li>
+              <li><a href="/blog/posts/aba-therapy-sensory-play-how-it-works-and-how-to-tell-your-child-is-making-progress">ABA Therapy &amp; Sensory Play: How It Works and How to Tell Your Child Is Making Progress</a></li>
+              <li><a href="/blog/posts/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider">ABA Therapy Ethics: What Every Family Should Know Before Choosing a Provider</a></li>
+              <li><a href="/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths">ABA Therapy Myths vs. Facts: What Every Parent Needs to Know</a></li>
+              <li><a href="/blog/posts/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it">ABA Therapy Was Not Created for Autism — And It’s Not Exclusive to It</a></li>
+              <li><a href="/blog/posts/aba-for-adhd">ABA Therapy for ADHD</a></li>
+              <li><a href="/blog/posts/aba-therapy-for-anxiety">ABA Therapy for Anxiety</a></li>
+              <li><a href="/blog/posts/aba-therapy-for-down-syndrome">ABA Therapy for Down Syndrome: Is It Effective?</a></li>
+              <li><a href="/blog/posts/aba-therapy-vs-play-therapy">ABA Therapy vs Play Therapy: Key Differences Explained</a></li>
+              <li><a href="/blog/posts/autism-accommodations-in-school-support-without-stigma">Autism Accommodations in School: Support Without Stigma</a></li>
+              <li><a href="/blog/posts/autism-picky-eating-tips-a-supportive-guide-for-parents-from-on-target-aba">Autism Picky Eating Tips: A Supportive Guide for Parents From On Target ABA</a></li>
+              <li><a href="/blog/posts/autism-and-driving-what-families-need-to-know">Autism and Driving: What Families Need to Know</a></li>
+              <li><a href="/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support">Autism and Mental Health: Understanding Co-Occurring Conditions and How to Get Support</a></li>
+              <li><a href="/blog/posts/autism-and-pets-how-animals-support-emotional-social-sensory-growth">Autism and Pets — How Animals Support Emotional, Social &amp; Sensory Growth</a></li>
+              <li><a href="/blog/posts/autism-and-sleep-why-children-struggle-and-what-actually-helps">Autism and Sleep: Why Children Struggle and What Actually Helps</a></li>
+              <li><a href="/blog/posts/autism-and-trains-why-so-many-autistic-children-love-them-and-how-to-use-that-love">Autism and Trains: Why So Many Autistic Children Love Them — and How to Use That Love</a></li>
+              <li><a href="/blog/posts/beyond-the-myths-an-educational-guide-to-understanding-the-autism-spectrum">Beyond the Myths: An Educational Guide to Understanding the Autism Spectrum</a></li>
+              <li><a href="/blog/posts/can-i-cancel-aba-therapy-what-parents-need-to-know-before-making-a-decision">Can I Cancel ABA Therapy? What Parents Need to Know Before Making a Decision</a></li>
+              <li><a href="/blog/posts/co-occurring-conditions-in-autism-the-truth-about-diagnostic-overshadowing">Co-Occurring Conditions in Autism: The Truth About Diagnostic Overshadowing</a></li>
+              <li><a href="/blog/posts/early-autism-screening-why-it-matters-and-how-to-get-started">Early Autism Screening: Why It Matters and How to Get Started</a></li>
+              <li><a href="/blog/posts/early-signs-symptoms-of-autism">Early Signs and Symptoms of Autism in Infants</a></li>
+              <li><a href="/blog/posts/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know">Early Signs of Autism in Toddlers: What Parents in Ohio and Utah Should Know</a></li>
+              <li><a href="/blog/posts/early-signs-of-autism-a-parent-friendly-guide-to-understanding-development">Early Signs of Autism: A Parent-Friendly Guide to Understanding Development</a></li>
+              <li><a href="/blog/posts/emotion-cards-in-aba-therapy-how-parents-can-introduce-them-at-home">Emotion Cards in ABA Therapy: How Parents Can Introduce Them at Home</a></li>
+              <li><a href="/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings">Emotional Regulation in ABA Therapy: Helping Children Manage Big Feelings</a></li>
+              <li><a href="/blog/posts/fct-in-aba-therapy-how-to-replace-meltdowns-with-meaningful-communication">FCT in ABA Therapy: How to Replace Meltdowns with Meaningful Communication</a></li>
+              <li><a href="/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider">Finding the Right ABA Centers Near Me: What Parents Should Know Before Choosing a Provider</a></li>
+              <li><a href="/blog/posts/floortime-vs-aba">Floortime vs ABA: Which Therapy Works Best for Autism</a></li>
+              <li><a href="/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy">From Meltdowns to Milestones: Understanding Behavior in ABA Therapy</a></li>
+              <li><a href="/blog/posts/functional-behavior-assessment">Functional Behavior Assessment (FBA): A Parent’s Guide</a></li>
+              <li><a href="/blog/posts/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day">Home Meets Therapy: Simple ABA Strategies Parents Can Use Every Day</a></li>
+              <li><a href="/blog/posts/how-aba-helps-children-with-autism-manage-big-feelings">How ABA Helps Children With Autism Manage Big Feelings</a></li>
+              <li><a href="/blog/posts/how-aba-therapy-helps-children-build-communication-skills">How ABA Therapy Helps Children Build Communication Skills</a></li>
+              <li><a href="/blog/posts/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress">How Long Is an ABA Session? What Parents Should Know About Therapy Time and Progress</a></li>
+              <li><a href="/blog/posts/how-play-based-aba-supports-real-world-learning">How Play-Based ABA Supports Real-World Learning</a></li>
+              <li><a href="/blog/posts/how-to-become-a-certified-rbt">How to Become a Certified RBT</a></li>
+              <li><a href="/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism">How to Create a Calm Home Environment for a Child With Autism</a></li>
+              <li><a href="/blog/posts/how-to-encourage-independence-in-a-child-with-autism-a-parent-friendly-guide">How to Encourage Independence in a Child With Autism: A Parent-Friendly Guide</a></li>
+              <li><a href="/blog/posts/how-to-prepare-siblings-of-a-child-with-autism-building-understanding-empathy-and-connection">How to Prepare Siblings of a Child with Autism: Building Understanding, Empathy, and Connection</a></li>
+              <li><a href="/blog/posts/how-to-talk-to-your-childs-teacher-about-aba-therapy">How to Talk to Your Child's Teacher About ABA Therapy: A Parent's Guide</a></li>
+              <li><a href="/blog/posts/inside-an-aba-session-what-parents-can-expect-from-day-one">Inside an ABA Session: What Parents Can Expect from Day One</a></li>
+              <li><a href="/blog/posts/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age">Life Skills and Autism: A Complete Guide to Building Independence at Every Age</a></li>
+              <li><a href="/blog/posts/making-life-easier-with-visual-supports-how-they-help-children-with-autism-thrive">Making Life Easier With Visual Supports: How They Help Children With Autism Thrive</a></li>
+              <li><a href="/blog/posts/mitochondrial-disease-autism-what-parents-should-know">Mitochondrial Disease &amp; Autism: Understanding the Connection</a></li>
+              <li><a href="/blog/posts/navigating-family-gatherings-how-to-handle-relatives-reactions-when-your-child-has-autism">Navigating Family Gatherings: How to Handle Relatives' Reactions When Your Child Has Autism</a></li>
+              <li><a href="/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system">PECS for Autism: A Parent's Guide to the Picture Exchange Communication System</a></li>
+              <li><a href="/blog/posts/parent-led-strategies-to-support-communication-in-children-with-autism">Parent-Led Strategies to Support Communication in Children with Autism</a></li>
+              <li><a href="/blog/posts/why-physical-fitness-matters-for-autistic-children">Physical Fitness and Autism: How Movement Supports Learning</a></li>
+              <li><a href="/blog/posts/planning-and-ongoing-assessment-in-aba-therapy">Planning and Ongoing Assessment in ABA Therapy</a></li>
+              <li><a href="/blog/posts/preference-assessment-aba">Preference Assessments in ABA: What Motivates Your Child?</a></li>
+              <li><a href="/blog/posts/real-world-autism-interventions-how-aba-therapy-meets-children-where-they-actually-live">Real-World Autism Interventions: How ABA Therapy Meets Children Where They Actually Live</a></li>
+              <li><a href="/blog/posts/signs-of-autism-in-women-and-girls-what-to-know-and-why-it-matters">Signs of Autism in Women and Girls: What to Know and Why It Matters</a></li>
+              <li><a href="/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families">Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressed</a></li>
+              <li><a href="/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed">Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressedby the Numbers: What the Latest Data Means for Families</a></li>
+              <li><a href="/blog/posts/the-hidden-barriers-to-aba-therapy-what-families-are-really-up-against">The Hidden Barriers to ABA Therapy: What Families Are Really Up Against</a></li>
+              <li><a href="/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive">The Power of Routine in ABA Therapy — Why Predictability Helps Children Thrive</a></li>
+              <li><a href="/blog/posts/types-of-therapy-for-autism">Understand the Different Types of Therapy for Autism and The Alternatives to ABA</a></li>
+              <li><a href="/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know">Understanding Medicaid ABA Therapy: What Parents Need to Know</a></li>
+              <li><a href="/blog/posts/what-does-a-bcba-do">What Does a BCBA Do With My Child?</a></li>
+              <li><a href="/blog/posts/what-is-aba-therapy">What Is ABA Therapy?</a></li>
+              <li><a href="/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families">What Is Discrete Trial Training (DTT)? A Complete Guide for Autism Families</a></li>
+              <li><a href="/blog/posts/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families">What Is Pivotal Response Treatment (PRT)? A Complete Guide for Autism Families</a></li>
+              <li><a href="/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy">What Is a BCBA? Understanding the Clinical Heart of ABA Therapy</a></li>
+              <li><a href="/blog/posts/on-target-aba-blog-what-to-expect-when-getting-an-adult-autism-diagnosis">What to Expect When Getting an Adult Autism Diagnosis</a></li>
+              <li><a href="/blog/posts/when-aba-therapy-doesnt-look-like-therapy-and-why-thats-a-good-thing">When ABA Therapy Doesn't Look Like Therapy (And Why That's a Good Thing)</a></li>
+              <li><a href="/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains">When It Comes to Your Child's Progress, We Move Mountains</a></li>
+              <li><a href="/blog/posts/your-questions-about-aba-therapy-answered">Your Questions About ABA Therapy — Answered</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-clinic-updates">
+            <h3>Clinic Updates</h3>
+            <ul>
+              <li><a href="/blog/posts/bubble-music-party-how-on-target-abas-gahanna-el-center-kicked-off-autism-acceptance-month">Bubble &amp; Music Party: How On Target ABA's Gahanna EL Center Kicked Off Autism Acceptance Month</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-community-and-events">
+            <h3>Community &amp; Events</h3>
+            <ul>
+              <li><a href="/blog/posts/2025-autism-by-the-numbers-what-the-latest-data-means-for-families">2025 Autism by the Numbers: What the Latest Data Means for Families</a></li>
+              <li><a href="/blog/posts/a-look-back-at-autism-awareness-month-chuck-e-cheeses-sensory-sensitive-birthdays-and-what-inclusion-really-looks-like">A Look Back at Autism Awareness Month: Chuck E. Cheese’s Sensory Sensitive Birthdays and What Inclusion Really Looks Like</a></li>
+              <li><a href="/blog/posts/aba-therapy-in-public-settings-teaching-real-world-skills-that-last">ABA Therapy in Public Settings: Teaching Real-World Skills That Last</a></li>
+              <li><a href="/blog/posts/asd-inclusive-practices-supporting-autism-neurodivergence">ASD Inclusive Practices: Supporting Autism &amp; Neurodivergence</a></li>
+              <li><a href="/blog/posts/autism-religion-how-faith-communities-can-welcome-and-support-autistic-children">Autism &amp; Religion: How Faith Communities Can Welcome and Support Autistic Children</a></li>
+              <li><a href="/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond">Autism Stigma: What It Really Looks Like and How Families Can Respond</a></li>
+              <li><a href="/blog/posts/autism-and-relationships-how-to-build-stronger-connections-with-your-autistic-child">Autism and Relationships: How to Build Stronger Connections With Your Autistic Child</a></li>
+              <li><a href="/blog/posts/autism-and-siblings-how-to-support-the-whole-family">Autism and Siblings: How to Support the Whole Family</a></li>
+              <li><a href="/blog/posts/both-sides-of-autism-caregiving-the-reality-no-one-talks-about-enough">Both Sides of Autism Caregiving: The Reality No One Talks About Enough</a></li>
+              <li><a href="/blog/posts/building-peer-relationships-for-children-with-autism-how-aba-therapy-helps-kids-connect-communicate-and-thrive">Building Peer Relationships for Children With Autism: How ABA Therapy Helps Kids Connect, Communicate, and Thrive</a></li>
+              <li><a href="/blog/posts/chill-act-expo-salt-lake-city-2026-exhibitor-guide-to-building-local-trust">CHILL ACT Expo Salt Lake City 2026: Exhibitor Guide to Building Local Trust</a></li>
+              <li><a href="/blog/posts/finding-your-community-a-guide-for-families-of-children-with-autism">Finding Your Community: A Guide for Families of Children With Autism</a></li>
+              <li><a href="/blog/posts/grief-and-autism-supporting-autistic-children-and-adults-through-loss">Grief and Autism: Supporting Autistic Children and Adults Through Loss</a></li>
+              <li><a href="/blog/posts/how-can-i-set-my-child-with-autism-up-for-success-in-adulthood">How Can I Set My Child With Autism Up for Success in Adulthood?</a></li>
+              <li><a href="/blog/posts/how-general-education-teachers-can-support-students-with-autism-a-complete-guide">How General Education Teachers Can Support Students with Autism: A Complete Guide</a></li>
+              <li><a href="/blog/posts/how-to-act-around-someone-with-autism-a-practical-guide-for-families-communities">How to Act Around Someone With Autism: A Practical Guide for Families &amp; Communities</a></li>
+              <li><a href="/blog/posts/long-distance-grandparenting-8-ways-to-stay-connected-with-your-grandchild-with-autism">Long-Distance Grandparenting: 8 Ways to Stay Connected with Your Grandchild with Autism</a></li>
+              <li><a href="/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers">Rest. Breathe. You've Got This: An Easter Message for Autism Caregivers</a></li>
+              <li><a href="/blog/posts/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids">Self Esteem in Autism: How to Build Confidence in Neurodivergent Kids</a></li>
+              <li><a href="/blog/posts/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism">Sharing a Diagnosis: How to Let People Know About Your Child’s Autism</a></li>
+              <li><a href="/blog/posts/summer-activities-for-autism-fun-sensory-safe-ideas-for-all-ages">Summer Activities for Autism: Fun &amp; Sensory-Safe Ideas for All Ages</a></li>
+              <li><a href="/blog/posts/teaching-kindness-helping-children-understand-and-support-kids-with-special-needs">Teaching Kindness: Helping Children Understand and Support Kids With Special Needs</a></li>
+              <li><a href="/blog/posts/the-sensory-friendly-4th-of-july-playbook-strategic-holiday-support-most-families-have-never-tried">The Sensory-Friendly 4th of July Playbook: Strategic Holiday Support Most Families Have Never Tried</a></li>
+              <li><a href="/blog/posts/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence">What Is Autism, Really? Answering the Most Common Questions About ASD &amp; Neurodivergence</a></li>
+              <li><a href="/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children">Why Representation Matters: What the New Autism Barbie Means for Our Children</a></li>
+              <li><a href="/blog/posts/spirit-week-building-confidence-and-community-through-dress-up-fun">🎃Spirit Week at Reynoldsburg: Building Confidence and Community Through Dress-Up Fun</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-developmental-milestones">
+            <h3>Developmental Milestones</h3>
+            <ul>
+              <li><a href="/blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism">7 Potty Training Tips for Nonverbal Kids with Autism</a></li>
+              <li><a href="/blog/posts/7-ways-to-help-a-child-with-nonverbal-autism-learn-to-communicate">7 Ways to Help a Child With Nonverbal Autism Learn to Communicate</a></li>
+              <li><a href="/blog/posts/a-transformed-life-for-children-with-autism-what-healing-really-looks-like">A Transformed Life for Children With Autism: What Healing Really Looks Like</a></li>
+              <li><a href="/blog/posts/aac-awareness-month-blog-every-voice-deserves-to-be-heard">AAC Awareness Month Blog: Every Voice Deserves to Be Heard</a></li>
+              <li><a href="/blog/posts/aba-therapy-and-potty-training-what-parents-should-expect">ABA Therapy and Potty Training: What Parents Should Expect</a></li>
+              <li><a href="/blog/posts/autism-barbie-what-advocacy-groups-are-saying-and-why-it-matters-for-your-child">Autism Barbie: What Advocacy Groups Are Saying and Why It Matters for Your Child</a></li>
+              <li><a href="/blog/posts/autism-hygiene-tips-sensory-hacks-and-daily-routines-most-families-have-never-tried">Autism Hygiene Tips: Sensory Hacks and Daily Routines Most Families Have Never Tried</a></li>
+              <li><a href="/blog/posts/autism-self-awareness-how-to-tell-your-child-theyre-autistic-and-why-it-matters">Autism Self-Awareness: How to Tell Your Child They’re Autistic (and Why It Matters)</a></li>
+              <li><a href="/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges">Autism Sleep Help — A Gentle Guide for Parents Navigating Bedtime Challenges</a></li>
+              <li><a href="/blog/posts/autism-and-anxiety-understanding-the-connection-and-supporting-your-child-for-the-future">Autism and Anxiety: Understanding the Connection and Supporting Your Child for the Future</a></li>
+              <li><a href="/blog/posts/autism-and-art-6-practical-creative-hacks-for-sensory-regulation-communication">Autism and Art: 6 Practical Creative Hacks for Sensory Regulation &amp; Communication</a></li>
+              <li><a href="/blog/posts/autism-and-eye-contact-what-every-family-needs-to-know">Autism and Eye Contact: What Every Family Needs to Know</a></li>
+              <li><a href="/blog/posts/autism-and-friendships-how-to-help-your-child-build-real-connections">Autism and Friendships: How to Help Your Child Build Real Connections</a></li>
+              <li><a href="/blog/posts/autism-and-heart-health-what-new-research-means-for-your-childs-long-term-wellbeing">Autism and Heart Health: What New Research Means for Your Child's Long-Term Wellbeing</a></li>
+              <li><a href="/blog/posts/autism-and-music-5-therapeutic-sound-hacks-every-parent-should-try">Autism and Music: 5 Therapeutic Sound Hacks Every Parent Should Try</a></li>
+              <li><a href="/blog/posts/autism-and-school-your-childs-rights-a-complete-guide-for-families">Autism and School: Your Child's Rights — A Complete Guide for Families</a></li>
+              <li><a href="/blog/posts/autism-and-work-building-skills-today-for-your-childs-future-career">Autism and Work: Building Skills Today for Your Child’s Future Career</a></li>
+              <li><a href="/blog/posts/being-an-autistic-parent-strengths-challenges-and-support">Being an Autistic Parent: Strengths, Challenges, and Support</a></li>
+              <li><a href="/blog/posts/best-sports-for-autistic-children-adaptive-athletics-and-sensory-tips">Best Sports for Autistic Children: Adaptive Athletics and Sensory Tips</a></li>
+              <li><a href="/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life">Beyond the Clinic: How ABA Therapy Builds Confidence in Everyday Life</a></li>
+              <li><a href="/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy">Building Confidence in Children With Autism Through ABA Therapy</a></li>
+              <li><a href="/blog/posts/building-confidence-in-children-with-autism-small-steps-that-lead-to-big-growth">Building Confidence in Children With Autism: Small Steps That Lead to Big Growth</a></li>
+              <li><a href="/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive">Building Social Skills Through ABA Therapy: Helping Kids Connect, Play, and Thrive</a></li>
+              <li><a href="/blog/posts/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success">College Transition Support for Students With Autism &amp; ADHD: How Families Can Prepare for Success</a></li>
+              <li><a href="/blog/posts/communication-in-asd-a-parents-guide-to-unlocking-your-childs-voice">Communication in ASD: A Parent’s Guide to Unlocking Your Child’s Voice</a></li>
+              <li><a href="/blog/posts/executive-functioning-and-autism-what-it-is-why-it-matters-and-how-aba-therapy-helps">Executive Functioning and Autism: What It Is, Why It Matters, and How ABA Therapy Helps</a></li>
+              <li><a href="/blog/posts/gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck">Gross Motor Skills in ASD: Uncovering the Hidden Coordination Bottleneck</a></li>
+              <li><a href="/blog/posts/helping-children-with-autism-get-ready-for-the-school-bus">Helping Children With Autism Get Ready for the School Bus</a></li>
+              <li><a href="/blog/posts/homeschooling-or-traditional-school-for-a-child-with-autism-which-is-better">Homeschool or Traditional School for a Child with Autism — Which Is Better?</a></li>
+              <li><a href="/blog/posts/how-aba-therapy-builds-executive-function-skills-in-children-with-autism">How ABA Therapy Builds Executive Function Skills in Children with Autism</a></li>
+              <li><a href="/blog/posts/how-can-i-help-my-child-with-autism-enjoy-thanksgiving-a-parents-guide-to-stress-free-family-gatherings">How Can I Help My Child with Autism Enjoy Thanksgiving? A Parent's Guide to Stress-Free Family Gatherings</a></li>
+              <li><a href="/blog/posts/how-long-does-it-take-for-aba-therapy-to-work">How Long Does It Take for ABA Therapy to Work?</a></li>
+              <li><a href="/blog/posts/how-technology-is-transforming-aba-therapy-for-children-with-autism">How Technology Is Transforming ABA Therapy for Children with Autism</a></li>
+              <li><a href="/blog/posts/how-to-help-your-child-with-autism-build-independence-at-home">How to Help Your Child With Autism Build Independence at Home</a></li>
+              <li><a href="/blog/posts/how-to-talk-to-an-autistic-teenager-a-guide-for-parents-educators-and-caregivers">How to Talk to an Autistic Teenager: A Guide for Parents, Educators, and Caregivers</a></li>
+              <li><a href="/blog/posts/is-my-child-making-progress-a-parents-guide-to-understanding-aba-data">Is My Child Making Progress? A Parent's Guide to Understanding ABA Data</a></li>
+              <li><a href="/blog/posts/neurodiversity-at-work-how-to-build-an-inclusive-high-performing-workplace">Neurodiversity at Work: How to Build an Inclusive, High-Performing Workplace</a></li>
+              <li><a href="/blog/posts/parent-training-in-aba-therapy-building-success-beyond-the-session">Parent Training in ABA Therapy: Building Success Beyond the Session</a></li>
+              <li><a href="/blog/posts/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team">Parent-Teacher Communication for Autism — How to Build a Supportive Team</a></li>
+              <li><a href="/blog/posts/communication-skills-in-aba-from-gestures-to-words-and-beyond">Teaching Communication in ABA: From Gestures to Words and Beyond</a></li>
+              <li><a href="/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves">Teaching Self-Advocacy Skills in ABA Therapy: Helping Kids Speak Up for Themselves</a></li>
+              <li><a href="/blog/posts/traveling-with-a-child-who-has-autism-how-aba-therapy-helps-families-prepare-adapt-enjoy-the-journey">Traveling With a Child Who Has Autism: How ABA Therapy Helps Families Prepare, Adapt &amp; Enjoy the Journey</a></li>
+              <li><a href="/blog/posts/unlocking-autism-and-critical-thinking-5-powerful-problem-solving-strategies-for-autistic-kids">Unlocking Autism and Critical Thinking: 5 Powerful Problem-Solving Strategies for Autistic Kids</a></li>
+              <li><a href="/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive">Visual Schedules in ABA Therapy: How They Help Children With Autism Thrive</a></li>
+              <li><a href="/blog/posts/what-to-do-when-your-child-resists-new-foods-aba-tips-for-picky-eating">What to Do When Your Child Resists New Foods: ABA Tips for Picky Eating</a></li>
+              <li><a href="/blog/posts/why-data-matters-in-aba-therapy-turning-small-wins-into-big-results">Why Data Matters in ABA Therapy: Turning Small Wins into Big Results</a></li>
+              <li><a href="/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support">Why Families Love In-Home ABA Therapy for Personalized Autism Support</a></li>
+              <li><a href="/blog/posts/why-my-child-with-autism-screams-4-hidden-reasons-behavioral-fixes">Why My Child With Autism Screams: 4 Hidden Reasons &amp; Behavioral Fixes</a></li>
+              <li><a href="/blog/posts/hope-and-progress-in-aba-what-every-parent-needs-to-know-about-their-childs-future">Will My Child Be Okay? Hope and Progress Through ABA Therapy</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-early-intervention">
+            <h3>Early Intervention</h3>
+            <ul>
+              <li><a href="/blog/posts/does-my-child-really-need-aba-therapy-or-something-else">Does My Child Really Need ABA Therapy or Something Else?</a></li>
+              <li><a href="/blog/posts/my-child-might-have-autism-what-should-i-do-next">My Child Might Have Autism — What Should I Do Next?</a></li>
+              <li><a href="/blog/posts/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child">The Benefits of Early Autism Diagnosis: Why Early Answers Matter for Your Child</a></li>
+              <li><a href="/blog/posts/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism">The Power of Early Intervention: How ABA Therapy Changes Futures for Children with Autism</a></li>
+              <li><a href="/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change">The Power of Reinforcement: How Positive ABA Strategies Motivate Real Change</a></li>
+              <li><a href="/blog/posts/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress">The Role of Play in ABA Therapy: How Fun Builds Real Progress</a></li>
+              <li><a href="/blog/posts/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on">Understanding Autism and Aggression: A Parent-Friendly Guide to What's Really Going On</a></li>
+              <li><a href="/blog/posts/when-should-aba-therapy-begin">When Should ABA Therapy Begin?</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-getting-started-with-aba">
+            <h3>Getting Started with ABA</h3>
+            <ul>
+              <li><a href="/blog/posts/aba-assessments-what-are-they-used-for">ABA Assessments: What Are They Used For?</a></li>
+              <li><a href="/blog/posts/aba-interventions-for-elopement">ABA Interventions for Elopement</a></li>
+              <li><a href="/blog/posts/aba-therapy-and-apraxia">ABA Therapy and Apraxia: Can ABA Help With Speech Deficits?</a></li>
+              <li><a href="/blog/posts/occupational-therapy-vs-aba">ABA vs OT: Which Therapy Works Best for Autism?</a></li>
+              <li><a href="/blog/posts/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together">ABA vs Speech Therapy for Autism: Understanding the Difference and Working Together</a></li>
+              <li><a href="/blog/posts/antecedent-behavior-consequence">Antecedent-Behavior-Consequence: The ABCs of Behavior in ABA Therapy</a></li>
+              <li><a href="/blog/posts/autism-doctor-visit-tips-how-to-help-your-child-feel-safe-prepared-supported">Autism Doctor Visit Tips — How to Help Your Child Feel Safe, Prepared &amp; Supported</a></li>
+              <li><a href="/blog/posts/can-parents-be-involved-in-aba-therapy-sessions-the-collaborative-care-guide">Can Parents Be Involved in ABA Therapy Sessions? The Collaborative Care Guide</a></li>
+              <li><a href="/blog/posts/does-aba-therapy-replace-school">Does ABA Therapy Replace School?</a></li>
+              <li><a href="/blog/posts/fidgets-in-aba-therapy-how-sensory-tools-help-kids-focus-and-learn">Fidgets in ABA Therapy: How Sensory Tools Help Kids Focus and Learn</a></li>
+              <li><a href="/blog/posts/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child">Finding the Right ABA Agencies Near Me: How to Choose the Best Support for Your Child</a></li>
+              <li><a href="/blog/posts/functional-communication-training">Functional Communication Training: Giving Kids a Voice</a></li>
+              <li><a href="/blog/posts/how-aba-centers-keep-children-safe-inside-safety-protocols-supervision-and-staff-training">How ABA Centers Keep Children Safe: Inside Safety Protocols, Supervision, and Staff Training</a></li>
+              <li><a href="/blog/posts/aba-therapy-supports-whole-family">How ABA Therapy Supports the Whole Family—Not Just the Child</a></li>
+              <li><a href="/blog/posts/how-to-advocate-for-your-child-during-iep-meetings">How to Advocate for Your Child During IEP Meetings</a></li>
+              <li><a href="/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide">How to Get Started with ABA Therapy at On Target ABA: A Step-by-Step Guide</a></li>
+              <li><a href="/blog/posts/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads">Looking for an IEP Advocate in Salt Lake City? What They Do &amp; Local Leads</a></li>
+              <li><a href="/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help">Meltdowns vs. Tantrums: What's the Difference and How ABA Can Help</a></li>
+              <li><a href="/blog/posts/myths-about-aba-therapy-what-parents-should-really-know">Myths About ABA Therapy: What Parents Should Really Know</a></li>
+              <li><a href="/blog/posts/reaching-6th-grade-at-a-preschool-reading-level-a-parents-action-guide">Reaching 6th Grade at a Preschool Reading Level: A Parent’s Action Guide</a></li>
+              <li><a href="/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help">Sensory Issues in Autism: Understanding Sensory Processing and How to Help</a></li>
+              <li><a href="/blog/posts/the-first-week-of-aba-therapy-what-parents-can-expect">The First Week of ABA Therapy: What Parents Can Expect</a></li>
+              <li><a href="/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained">Understanding the ABCs of Behavior in ABA Therapy: Antecedent, Behavior, and Consequence Explained</a></li>
+              <li><a href="/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare">Understanding the Autism Diagnosis Process: What Parents Can Expect and How to Prepare</a></li>
+              <li><a href="/blog/posts/what-causes-autism-understanding-the-science-behind-autism-spectrum-disorder">What Causes Autism? Understanding the Science Behind Autism Spectrum Disorder</a></li>
+              <li><a href="/blog/posts/what-does-a-typical-day-in-aba-therapy-look-like">What Does a Typical Day in ABA Therapy Look Like?</a></li>
+              <li><a href="/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter">What Is a BCBA and Why Does Their Caseload Size Actually Matter?</a></li>
+              <li><a href="/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child">What Is an Autism Scholarship Program (ASP) and How Can It Help Your Child?</a></li>
+              <li><a href="/blog/posts/what-most-people-dont-know-about-kids-who-do-aba-therapy">What Most People Don’t Know About Kids Who Do ABA Therapy</a></li>
+              <li><a href="/blog/posts/what-progress-actually-looks-like-in-aba-beyond-big-milestones">What Progress Actually Looks Like in ABA (Beyond Big Milestones)</a></li>
+              <li><a href="/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait">What to Do While You're on an ABA Waitlist (And Why You Don't Have To Wait)</a></li>
+              <li><a href="/blog/posts/what-to-expect-starting-aba-therapy">What to Expect When Starting ABA Therapy: A Parent's Step-by-Step Guide</a></li>
+              <li><a href="/blog/posts/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing-in-utah">Where Can I Get an Autism Diagnosis in Utah? A Salt Lake Valley Parent's Guide</a></li>
+              <li><a href="/blog/posts/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing">Where Can I Get an Autism Diagnosis? A Parent's Guide to Autism Testing</a></li>
+              <li><a href="/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team">Who Works With My Child in ABA Therapy? Understanding the ABA Therapy Team</a></li>
+              <li><a href="/blog/posts/why-early-aba-therapy-matters-the-benefits-of-starting-young">Why Early ABA Therapy Matters: The Benefits of Starting Young</a></li>
+              <li><a href="/blog/posts/why-more-women-are-being-diagnosed-with-autism-later-in-life">Why More Women Are Being Diagnosed with Autism Later in Life</a></li>
+              <li><a href="/blog/posts/if-my-child-can-talk-they-dont-need-aba-why-this-myth-is-holding-families-back">\\\\\\\"If My Child Can Talk, They Don't Need ABA\\\\\\\" — Why This Myth Is Holding Families Back</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-insurance-and-funding">
+            <h3>Insurance &amp; Funding</h3>
+            <ul>
+              <li><a href="/blog/posts/autism-grants-for-families-financial-help-and-support-options-explained">Autism Grants for Families: Financial Help and Support Options Explained</a></li>
+              <li><a href="/blog/posts/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know">Does Insurance Cover ABA Therapy? Everything Ohio and Utah Families Need to Know</a></li>
+              <li><a href="/blog/posts/estimated-expenses-for-aba-therapy-in-ohio-a-parents-guide">Estimated Expenses for ABA Therapy in Ohio: A Parent's Guide</a></li>
+              <li><a href="/blog/posts/how-much-does-aba-therapy-cost-in-2026-a-parents-financial-guide">How Much Does ABA Therapy Cost in 2026? A Parent’s Financial Guide</a></li>
+              <li><a href="/blog/posts/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage">Navigating Medicaid and Commercial Insurance for ABA Therapy Coverage</a></li>
+              <li><a href="/blog/posts/what-ohios-autism-scholarship-program-covers-and-how-to-use-it-for-aba-therapy">What Ohio's Autism Scholarship Program Covers — and How to Use It for ABA Therapy</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-life-at-on-target-aba">
+            <h3>Life at On Target ABA</h3>
+            <ul>
+              <li><a href="/blog/posts/a-fresh-start-new-year-inspiration-for-parents-of-children-with-autism">A Fresh Start: New Year Inspiration for Parents of Children With Autism</a></li>
+              <li><a href="/blog/posts/aba-therapy-vs-cbt">ABA Therapy vs CBT: Key Differences Explained</a></li>
+              <li><a href="/blog/posts/hands-on-learning-in-aba-how-making-energy-balls-supports-kids-in-the-autism-scholarship-program">Hands-On Learning in ABA: How Making Energy Balls Supports Kids in the Autism Scholarship Program</a></li>
+              <li><a href="/blog/posts/how-aba-therapy-supports-reading-skills-in-children-with-autism">How ABA Therapy Supports Reading Skills in Children with Autism</a></li>
+              <li><a href="/blog/posts/how-to-become-an-rbt-a-complete-guide-to-working-as-a-registered-behavior-technician">How to Become an RBT: A Complete Guide to Working as a Registered Behavior Technician</a></li>
+              <li><a href="/blog/posts/mismatch-shoe-tuesday-how-on-target-aba-celebrated-autism-awareness-acceptance-week">Mismatch Shoe Tuesday: How On Target ABA Celebrated Autism Awareness &amp; Acceptance Week</a></li>
+              <li><a href="/blog/posts/more-than-therapy-the-culture-behind-on-target-aba">More Than Therapy: The Culture Behind On Target ABA</a></li>
+              <li><a href="/blog/posts/movie-night-at-on-target-aba-a-sensory-friendly-experience-that-builds-skills">Movie Night at On Target ABA — A Sensory-Friendly Experience That Builds Skills</a></li>
+              <li><a href="/blog/posts/pajama-day-holiday-tree-decorating-a-fun-meaningful-learning-experience-at-on-target-aba">Pajama Day &amp; Holiday Tree Decorating — A Fun, Meaningful Learning Experience at On Target ABA</a></li>
+              <li><a href="/blog/posts/simple-everyday-tips-to-make-life-easier-for-families-of-children-with-autism-in-2026">Simple Everyday Tips to Make Life Easier for Families of Children With Autism in 2026</a></li>
+              <li><a href="/blog/posts/to-the-mothers-who-move-mountains-a-mothers-day-letter-from-on-target-aba">To the Mothers Who Move Mountains: A Mother's Day Letter from On Target ABA</a></li>
+              <li><a href="/blog/posts/what-really-happens-in-aba-therapy-same-moment-different-lens">What Really Happens in ABA Therapy: Same Moment, Different Lens</a></li>
+              <li><a href="/blog/posts/why-a-simple-game-of-bowling-is-actually-serious-therapy-turn-taking-and-pretend-play-in-aba">Why a Simple Game of Bowling Is Actually Serious Therapy: Turn-Taking and Pretend Play in ABA</a></li>
+              <li><a href="/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point">Why the Best ABA Therapy Feels Like Play (And Why That's the Point)</a></li>
+              <li><a href="/blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy">🌿 Finding Calm: How Downtime Supports Progress in ABA Therapy</a></li>
+              <li><a href="/blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025">🎃 Smiles, Costumes, and Community: Inside the On Target ABA Halloween Party 2025</a></li>
+              <li><a href="/blog/posts/spirit-week-at-worthington-building-confidence-and-community-through-dress-up-fun">🎃Spirit Week at Worthington: Building Confidence and Community Through Dress-Up Fun</a></li>
+              <li><a href="/blog/posts/color-connection-confidence-how-group-coloring-activities-support-growth-in-aba-therapy">🖍️ Color, Connection &amp; Confidence: How Group Coloring Activities Support Growth in ABA Therapy</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-parent-resources">
+            <h3>Parent Resources</h3>
+            <ul>
+              <li><a href="/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism">8 Practical Tips for Daily Life When Caring for a Child with Autism</a></li>
+              <li><a href="/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy">ABA Therapy Routines And Why Consistency Matters</a></li>
+              <li><a href="/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child">ABA Therapy at Home vs. Center vs. School: Which Setting Is Right for My Child?</a></li>
+              <li><a href="/blog/posts/adult-autism-diagnosis-in-utah-selecthealth-medicaid-resource-guide">Adult Autism Diagnosis in Utah: SelectHealth Medicaid Resource Guide</a></li>
+              <li><a href="/blog/posts/are-more-children-being-diagnosed-with-autism-understanding-asd-prevalence">Are More Children Being Diagnosed with Autism? Understanding ASD Prevalence</a></li>
+              <li><a href="/blog/posts/autism-nutrition-support-when-to-seek-a-dietitian-how-to-help-your-child-thrive">Autism Nutrition Support: When to Seek a Dietitian &amp; How to Help Your Child Thrive</a></li>
+              <li><a href="/blog/posts/autism-parenting-hacks-practical-tips-most-families-have-never-tried">Autism Parenting Hacks: Practical Tips Most Families Have Never Tried</a></li>
+              <li><a href="/blog/posts/autism-summer-to-fall-transition-4-back-to-school-parenting-hacks">Autism Summer to Fall Transition: 4 Back-to-School Parenting Hacks</a></li>
+              <li><a href="/blog/posts/autism-and-nutrition-understanding-feeding-challenges-and-how-to-help-your-child-thrive">Autism and Nutrition: Understanding Feeding Challenges and How to Help Your Child Thrive</a></li>
+              <li><a href="/blog/posts/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most">Break Cards in ABA Therapy: Giving Children a Voice When They Need It Most</a></li>
+              <li><a href="/blog/posts/caring-without-burning-out-a-parents-guide-to-supporting-a-child-with-autism-and-yourself">Caring Without Burning Out: A Parent's Guide to Supporting a Child With Autism and Yourself</a></li>
+              <li><a href="/blog/posts/caring-for-a-child-with-autism-during-a-fever-a-parents-guide">Caring for a Child with Autism During a Fever: A Parent’s Guide</a></li>
+              <li><a href="/blog/posts/common-behaviors-in-kids-with-autism-what-they-mean-why">Common Behaviors in Kids With Autism: What They Mean &amp; Why</a></li>
+              <li><a href="/blog/posts/do-vaccines-cause-autism-what-the-science-actually-says">Do Vaccines Cause Autism? What the Science Actually Says</a></li>
+              <li><a href="/blog/posts/doctor-visits-for-children-with-autism-a-reassuring-guide-for-parents">Doctor Visits for Children with Autism: A Reassuring Guide for Parents</a></li>
+              <li><a href="/blog/posts/early-autism-screening">Early Autism Screening for Children</a></li>
+              <li><a href="/blog/posts/early-diagnosis-autism">Early Diagnosis of Autism: A Closer Look</a></li>
+              <li><a href="/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism">From First Concern to Action: What to Do When You Suspect Your Child May Have Autism</a></li>
+              <li><a href="/blog/posts/holiday-air-travel-with-autistic-children-tips-to-make-the-journey-smoother">Holiday Air Travel with Autistic Children: Tips to Make the Journey Smoother</a></li>
+              <li><a href="/blog/posts/how-to-prepare-for-an-autism-assessment">How to Prepare for an Autism Assessment as a Parent</a></li>
+              <li><a href="/blog/posts/how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know">How to Talk to Your Child's School About Autism: IEP Tips, Scripts, and Everything You Need to Know</a></li>
+              <li><a href="/blog/posts/idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights">IDEA and Autism: What Parents Need to Know About Your Child’s Education Rights</a></li>
+              <li><a href="/blog/posts/is-aba-therapy-too-much-for-my-child-understanding-aba-therapy-schedules-preventing-burnout">Is ABA Therapy Too Much for My Child? Understanding ABA Therapy Schedules &amp; Preventing Burnout</a></li>
+              <li><a href="/blog/posts/is-cocomelon-overstimulating-low-stimulation-shows-for-kids">Is Cocomelon Overstimulating? Low Stimulation Shows for Kids</a></li>
+              <li><a href="/blog/posts/neurodivergence-and-coffee-what-caffeine-really-does-for-adhd-and-autistic-brains">Neurodivergence and Coffee: What Caffeine Really Does for ADHD and Autistic Brains</a></li>
+              <li><a href="/blog/posts/pets-and-autism-crucial-tips-for-choosing-the-right-animal-companion">Pets and Autism: Crucial Tips for Choosing the Right Animal Companion</a></li>
+              <li><a href="/blog/posts/preparing-neurodivergent-kids-for-the-holidays-a-family-guide">Preparing Neurodivergent Kids for the Holidays: A Family Guide</a></li>
+              <li><a href="/blog/posts/questioned-autism-diagnosis-for-dspd-eligibility-navigating-the-re-evaluation-fear">Questioned Autism Diagnosis for DSPD Eligibility: Navigating the Re-Evaluation Fear</a></li>
+              <li><a href="/blog/posts/rainy-and-snowy-day-activities-for-neurodivergent-kids-a-parents-guide">Rainy and Snowy Day Activities for Neurodivergent Kids: A Parent’s Guide</a></li>
+              <li><a href="/blog/posts/reframe-the-discipline-7-practical-autism-redirection-hacks-most-families-overlook">Reframe the Discipline: 7 Practical Autism Redirection Hacks Most Families Overlook</a></li>
+              <li><a href="/blog/posts/signs-a-child-needs-aba-therapy">Signs a Child Might Need ABA Therapy</a></li>
+              <li><a href="/blog/posts/signs-of-autism-in-kids">Signs of Autism in Kids: Early Indicators Every Parent Should Know</a></li>
+              <li><a href="/blog/posts/the-autism-response-team-a-free-resource-every-autism-family-should-know-about">The Autism Response Team: A Free Resource Every Autism Family Should Know About</a></li>
+              <li><a href="/blog/posts/the-caregiver-skills-training-program-a-free-evidence-based-resource">The Caregiver Skills Training Program: A Free, Evidence-Based Resource</a></li>
+              <li><a href="/blog/posts/why-does-my-child-with-autism-throw-things">Throwing Toys in Autism: Why Does My Child With Autism Throw Things?</a></li>
+              <li><a href="/blog/posts/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy">Understanding ABA Data: A Parent's Guide to Tracking Progress in ABA Therapy</a></li>
+              <li><a href="/blog/posts/virtual-activities-for-kids-with-autism-the-complete-guide-for-families">Virtual Activities for Kids with Autism: The Complete Guide for Families</a></li>
+              <li><a href="/blog/posts/what-is-extended-school-year-esy-a-complete-guide-for-families-of-children-with-autism">What Is Extended School Year (ESY)? A Complete Guide for Families of Children with Autism</a></li>
+              <li><a href="/blog/posts/what-is-the-best-medicine-for-autism-aggression">What Is the Best Medicine for Autism Aggression? A Parent's Guide</a></li>
+              <li><a href="/blog/posts/why-does-my-child-with-autism-throw-things-understanding-and-addressing-throwing-behavior">Why Does My Child with Autism Throw Things? Understanding and Addressing Throwing Behavior</a></li>
+              <li><a href="/blog/posts/why-is-early-intervention-in-autism-important">Why Is Early Intervention in Autism Important?</a></li>
+              <li><a href="/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference">Why Parent Training in ABA Therapy Makes All the Difference</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-specialized-programs">
+            <h3>Specialized Programs</h3>
+            <ul>
+              <li><a href="/blog/posts/bcbs-aba-copay-question-double-copays-for-split-rbt-shifts">BCBS ABA Copay Question: Double Copays for Split RBT Shifts?</a></li>
+              <li><a href="/blog/posts/fecal-smearing-in-toddlers-causes-aba-based-solutions">Fecal Smearing in Toddlers: Causes &amp; ABA-Based Solutions</a></li>
+              <li><a href="/blog/posts/math-for-kids-with-autism-10-strategies-that-work-at-home-and-in-therapy">Math for Kids with Autism: 10 Strategies That Work at Home and in Therapy</a></li>
+              <li><a href="/blog/posts/signs-of-dyslexia-in-children-what-parents-should-know">Signs of Dyslexia in Children: What Parents Should Know</a></li>
+              <li><a href="/blog/posts/special-needs-school-placement-navigating-autism-and-epilepsy-in-education">Special Needs School Placement: Navigating Autism and Epilepsy in Education</a></li>
+              <li><a href="/blog/posts/vaccines-and-autism-regression-navigating-wellness-checkups-with-peace-of-mind">Vaccines and Autism Regression: Navigating Wellness Checkups with Peace of Mind</a></li>
+              <li><a href="/blog/posts/violent-autistic-behavior-in-teenagers-crisis-resources-and-parenting-strategies">Violent Autistic Behavior in Teenagers: Crisis Resources and Parenting Strategies</a></li>
+              <li><a href="/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families">What Is Natural Environment Teaching (NET)? A Complete Guide for Autism Families</a></li>
+              <li><a href="/blog/posts/what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares">What is PANS/PANDAS? A Caregiver’s Guide to Inflammatory Brain Flares</a></li>
+            </ul>
+          </div>
+          <div class="ba-cat" id="cat-success-stories-and-communication">
+            <h3>Success Stories &amp; Communication</h3>
+            <ul>
+              <li><a href="/blog/posts/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy">From Nonverbal to 100 Words: Real Stories of Communication Breakthroughs in ABA Therapy</a></li>
+            </ul>
+          </div>
 <!-- blog-links-end -->
-</nav>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
 
 <!-- START HERE -->
 <section class="py-10 bg-white border-b border-line">
