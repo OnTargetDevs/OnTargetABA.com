@@ -77,39 +77,47 @@
   html.post-ready #loading { display: none; }
   html.post-ready #article { display: block; }
 
-  /* One grid for the header block, hero and article: on desktop a TOC rail
-     and the reading column, so title, hero and body share one left edge. */
-  .post-shell { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; position: relative; }
+  /* One grid for the header and the article: the reading column on the
+     left (header block and body share its left edge) and, on desktop, a
+     right rail that holds the hero beside the header and the sticky TOC
+     beside the article. */
+  .post-shell { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; position: relative; }
   @media (min-width: 1024px) {
-    .post-shell { display: grid; grid-template-columns: 14rem minmax(0, 1fr); column-gap: 3.5rem; }
-    .post-head, .post-hero-figure, .post-main { grid-column: 2; }
-    .post-hero-figure { grid-row: 1; }
-    .toc-aside, .post-main { grid-row: 2; }
+    .post-shell { display: grid; grid-template-columns: minmax(0, 48rem) 17rem;
+                  column-gap: 3.5rem; justify-content: center; }
+    .post-head, .post-main { grid-column: 1; }
+    .post-hero-figure, .toc-aside { grid-column: 2; }
+    .post-head, .post-main, .post-hero-figure, .toc-aside { grid-row: 1; }
+    .post-band .post-shell { align-items: center; }
   }
-  .post-band .post-shell { padding-top: 1.5rem; padding-bottom: 2.25rem; }
-  @media (min-width: 1024px) { .post-band .post-shell { padding-top: 2rem; padding-bottom: 2.75rem; } }
+  .post-band .post-shell { padding-top: 1.5rem; padding-bottom: 1.75rem; }
+  @media (min-width: 1024px) { .post-band .post-shell { padding-top: 1.75rem; padding-bottom: 2rem; } }
   .post-title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; color: var(--c-ink);
-                font-size: clamp(2rem, 1.4rem + 2.4vw, 2.85rem); line-height: 1.1;
+                font-size: clamp(2rem, 1.5rem + 1.9vw, 2.6rem); line-height: 1.12;
                 letter-spacing: -.015em; margin: 0 0 .85rem; text-wrap: balance; }
-  .post-excerpt { font-size: 1.125rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 68ch; margin: 0; }
+  .post-excerpt { font-size: 1.0625rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 68ch; margin: 0; }
   .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .9rem;
                margin-top: 1rem; font-size: 1rem; color: var(--c-ink-soft); }
   .post-meta [data-sep]::before { content: "\00b7"; margin-right: .9rem; color: var(--c-ink-soft); }
   .post-meta .post-author { color: var(--c-ink); font-weight: 600; }
   .post-cat-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .85rem; }
 
-  /* Hero: capped so the article starts above the fold (16:9 up to 340px
-     on desktop, 220px on phones), cropped with object-fit. */
-  .post-hero-figure { margin: -1.25rem 0 0; position: relative; z-index: 10; }
-  .post-hero-figure .frame { border-radius: 1.25rem; overflow: hidden; box-shadow: var(--shadow-pop);
+  /* Hero: never taller than 220px on phones / 300px on tablets (16:9,
+     cropped); on desktop it sits in the right rail beside the title, so
+     the article starts above the fold. */
+  .post-hero-figure { margin: 1.25rem 0 0; }
+  .post-hero-figure .frame { width: 100%; border-radius: 1.25rem; overflow: hidden; box-shadow: var(--shadow-pop);
                              background: var(--c-sage-soft); aspect-ratio: 16 / 9; max-height: 220px; }
   @media (min-width: 640px) { .post-hero-figure .frame { max-height: 300px; } }
-  @media (min-width: 1024px) { .post-hero-figure .frame { max-height: 340px; } }
+  @media (min-width: 1024px) {
+    .post-hero-figure { margin: 0; }
+    .post-hero-figure .frame { aspect-ratio: 4 / 3; max-height: none; }
+  }
   .post-hero-figure img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
-  .post-main { min-width: 0; padding: 2rem 0 3rem; }
-  @media (min-width: 1024px) { .post-main { padding-top: 2.5rem; } }
-  .toc-aside { padding-top: 2.5rem; }
+  .post-main { min-width: 0; padding: 1.75rem 0 3rem; }
+  @media (min-width: 1024px) { .post-main { padding-top: 2rem; } }
+  .toc-aside { padding-top: 2rem; }
 
   /* "AI Summary" section of a post, shown as a callout. */
   .post-prose .post-summary { margin: 0 0 2em; padding: 1.1rem 1.25rem 1.2rem; background: #fff;
@@ -334,18 +342,17 @@
           <span id="post-read-time" data-sep hidden><span data-rt></span></span>
         </div>
       </div>
+      <!-- Hero image: box reserved up front (fixed ratio), so it never shifts the page -->
+      <figure id="post-hero-wrap" class="post-hero-figure" hidden>
+        <div class="frame">
+          <img id="post-hero-img" alt="" width="1024" height="576" fetchpriority="low" decoding="async">
+        </div>
+      </figure>
     </div>
   </header>
 
   <div class="post-shell">
-    <!-- Hero image: 16:9 box, height-capped, reserved up front so it never shifts the page -->
-    <figure id="post-hero-wrap" class="post-hero-figure" hidden>
-      <div class="frame">
-        <img id="post-hero-img" alt="" width="1024" height="576" fetchpriority="low" decoding="async">
-      </div>
-    </figure>
-
-    <!-- TOC rail (desktop) -->
+    <!-- TOC (desktop right rail) -->
     <aside class="toc-aside" aria-label="On this page">
       <div class="toc-side" id="toc-side" hidden>
         <p class="toc-title">On this page</p>
