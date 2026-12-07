@@ -14,8 +14,10 @@
 #   4. Fetch self-hosted webfonts (idempotent) and sweep HTML to remove
 #      Google Fonts requests + inject the preload tag.
 #   5. Sweep HTML for the skip-to-content accessibility link.
-#   6. Re-generate sitemap.xml from index.json + the static-page registry
-#   7. Push fresh URLs to IndexNow (Bing / Yandex / Seznam / Naver)
+#   6. Copy the built blog/post.html to blog/posts/<slug>.html per post,
+#      with that post's title/description/og tags in the raw head
+#   7. Re-generate sitemap.xml from index.json + the static-page registry
+#   8. Push fresh URLs to IndexNow (Bing / Yandex / Seznam / Naver)
 #
 # The IndexNow ping is non-fatal: if the API is down or rate-limits the
 # deploy still succeeds. Pass `--all` (via SITEMAP_FULL_PING=1) on first
@@ -54,6 +56,9 @@ node scripts/build-tailwind.mjs
 
 echo "==> Optimizing pages (Tailwind stylesheet link + preload/prefetch)..."
 python3 scripts/optimize-pages.py
+
+echo "==> Writing a static page per blog post (link previews)..."
+python3 scripts/build-blog-pages.py
 
 echo "==> Building sitemap.xml + robots.txt..."
 python3 scripts/build-sitemap.py
