@@ -108,14 +108,20 @@
       404
     </div>
 
-    <div class="mt-4 eyebrow inline-flex"><span class="dot"></span> We can't find that page</div>
+    <div class="mt-4 eyebrow inline-flex"><span class="dot"></span> Page not found</div>
 
     <h1 class="mt-5 font-display text-[36px] sm:text-[48px] lg:text-[56px] leading-[1.05] font-700 tracking-tight">
-      Looks like we missed <span class="italic text-coral font-600">the target.</span>
+      We can't find <span class="italic text-coral font-600">that page.</span>
     </h1>
     <p class="mt-5 text-lg text-ink-soft max-w-xl mx-auto">
-      The page you were looking for may have been moved, renamed, or never existed. Don't worry &mdash; here's how to get back on track.
+      This page moved or no longer exists. The links below will get you where you need to go.
     </p>
+
+    <!-- Blog hint: shown by JS when the missing path looks like an old blog URL -->
+    <div id="blog-hint" class="hidden mt-6 inline-flex items-center gap-2 bg-teal-soft text-teal-deep rounded-full px-5 py-2.5 text-sm font-medium">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Looking for an article? <a href="/blog" class="underline font-semibold hover:text-teal ml-1">Browse the blog</a>
+    </div>
 
     <div class="mt-9 flex flex-wrap gap-3 justify-center">
       <a href="/" class="btn btn-coral">
@@ -129,70 +135,133 @@
   </div>
 </section>
 
-<!-- ============ HELPFUL LINKS ============ -->
+<!-- ============ MOST FAMILIES ARE LOOKING FOR ============ -->
 <section class="py-12 lg:py-20">
   <div class="max-w-5xl mx-auto px-5">
     <div class="text-center mb-10">
-      <div class="eyebrow inline-flex"><span class="dot"></span> Popular pages</div>
-      <h2 class="mt-4 font-display text-3xl sm:text-4xl font-700 tracking-tight">Try one of these instead</h2>
+      <div class="eyebrow inline-flex"><span class="dot"></span> Most families are looking for</div>
+      <h2 class="mt-4 font-display text-3xl sm:text-4xl font-700 tracking-tight">Start here</h2>
     </div>
 
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-      <a href="/our-services.html" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <a href="/our-services" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft min-h-[44px]">
         <div class="w-12 h-12 grid place-items-center rounded-2xl bg-coral-soft text-coral">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>
         </div>
         <h3 class="mt-4 font-display text-xl font-700">Our Services</h3>
-        <p class="mt-2 text-ink-soft text-sm">Center-based, in-home, and early intervention ABA programs.</p>
+        <p class="mt-2 text-ink-soft text-sm">Center-based, in-home, and early intervention ABA.</p>
       </a>
 
-      <a href="/autism-testing.html" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft">
+      <a href="/autism-testing" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft min-h-[44px]">
         <div class="w-12 h-12 grid place-items-center rounded-2xl bg-teal-soft text-teal-deep">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3 7-7"/><path d="M21 12A9 9 0 1 1 11.5 3"/></svg>
         </div>
         <h3 class="mt-4 font-display text-xl font-700">Autism Testing</h3>
-        <p class="mt-2 text-ink-soft text-sm">Compassionate autism evaluations with quick turnaround.</p>
+        <p class="mt-2 text-ink-soft text-sm">Compassionate evaluations with quick turnaround.</p>
       </a>
 
-      <a href="/locations.html" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft">
-        <div class="w-12 h-12 grid place-items-center rounded-2xl bg-sun-soft text-coral">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        </div>
-        <h3 class="mt-4 font-display text-xl font-700">Locations</h3>
-        <p class="mt-2 text-ink-soft text-sm">Utah and Ohio clinics. Find the one closest to your family.</p>
-      </a>
-
-      <a href="/about.html" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft">
-        <div class="w-12 h-12 grid place-items-center rounded-2xl bg-sage-soft text-teal-deep">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-        </div>
-        <h3 class="mt-4 font-display text-xl font-700">About Us</h3>
-        <p class="mt-2 text-ink-soft text-sm">Meet our team and learn what makes On Target ABA different.</p>
-      </a>
-
-      <a href="/insurance.html" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft">
+      <a href="/insurance" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft min-h-[44px]">
         <div class="w-12 h-12 grid place-items-center rounded-2xl bg-coral-soft text-coral">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-4-8-12V5l8-3 8 3v5c0 8-8 12-8 12z"/></svg>
         </div>
         <h3 class="mt-4 font-display text-xl font-700">Insurance</h3>
-        <p class="mt-2 text-ink-soft text-sm">Most major plans accepted. We'll verify coverage for you.</p>
+        <p class="mt-2 text-ink-soft text-sm">Most major plans accepted. We verify coverage for you.</p>
       </a>
 
-      <a href="/blog.html" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft">
+      <a href="/locations" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft min-h-[44px]">
+        <div class="w-12 h-12 grid place-items-center rounded-2xl bg-sun-soft text-coral">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3 class="mt-4 font-display text-xl font-700">Locations</h3>
+        <p class="mt-2 text-ink-soft text-sm">Utah and Ohio clinics. Find the one near you.</p>
+      </a>
+
+      <a href="/contact" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft min-h-[44px]">
+        <div class="w-12 h-12 grid place-items-center rounded-2xl bg-sage-soft text-teal-deep">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3 class="mt-4 font-display text-xl font-700">Contact</h3>
+        <p class="mt-2 text-ink-soft text-sm">Send a message or ask a question. We respond quickly.</p>
+      </a>
+
+      <a href="/faqs" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft min-h-[44px]">
         <div class="w-12 h-12 grid place-items-center rounded-2xl bg-teal-soft text-teal-deep">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+        </div>
+        <h3 class="mt-4 font-display text-xl font-700">FAQs</h3>
+        <p class="mt-2 text-ink-soft text-sm">Common questions about ABA, enrollment, and insurance.</p>
+      </a>
+
+      <a href="/blog" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft min-h-[44px]">
+        <div class="w-12 h-12 grid place-items-center rounded-2xl bg-coral-soft text-coral">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
         </div>
         <h3 class="mt-4 font-display text-xl font-700">Blog</h3>
-        <p class="mt-2 text-ink-soft text-sm">Practical guidance for families navigating autism and ABA.</p>
+        <p class="mt-2 text-ink-soft text-sm">Articles and guidance for families navigating autism.</p>
+      </a>
+
+      <a href="/careers" class="lift block rounded-3xl bg-white ring-1 ring-line p-6 shadow-soft min-h-[44px]">
+        <div class="w-12 h-12 grid place-items-center rounded-2xl bg-sage-soft text-teal-deep">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        </div>
+        <h3 class="mt-4 font-display text-xl font-700">Careers</h3>
+        <p class="mt-2 text-ink-soft text-sm">Join our team as an RBT, BCBA, or in a support role.</p>
       </a>
     </div>
+  </div>
+</section>
 
-    <div class="mt-10 text-center">
-      <p class="text-ink-soft">
-        Still stuck? Call us at
-        <a href="tel:8889895011" class="text-coral font-semibold underline decoration-coral/30 hover:decoration-coral">(888) 989-5011</a>
-        &mdash; we're happy to help.
-      </p>
+<!-- ============ LOCATIONS STRIP ============ -->
+<section class="py-10 lg:py-16 bg-white border-y border-line">
+  <div class="max-w-5xl mx-auto px-5">
+    <div class="text-center mb-8">
+      <div class="eyebrow inline-flex"><span class="dot"></span> Our clinics</div>
+      <h2 class="mt-3 font-display text-2xl sm:text-3xl font-700 tracking-tight">Find a location near you</h2>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-5">
+      <a href="/cleveland" class="lift block rounded-3xl bg-cream ring-1 ring-line p-6 shadow-soft">
+        <div class="w-10 h-10 grid place-items-center rounded-xl bg-teal text-white mb-4">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="font-display text-lg font-700">Cleveland, OH</div>
+        <div class="mt-1 text-ink-soft text-sm">Mayfield Village + Nela Park</div>
+      </a>
+      <a href="/columbus" class="lift block rounded-3xl bg-cream ring-1 ring-line p-6 shadow-soft">
+        <div class="w-10 h-10 grid place-items-center rounded-xl bg-teal text-white mb-4">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="font-display text-lg font-700">Columbus, OH</div>
+        <div class="mt-1 text-ink-soft text-sm">Airport + Reynoldsburg</div>
+      </a>
+      <a href="/salt-lake-city" class="lift block rounded-3xl bg-cream ring-1 ring-line p-6 shadow-soft">
+        <div class="w-10 h-10 grid place-items-center rounded-xl bg-teal text-white mb-4">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="font-display text-lg font-700">Salt Lake City, UT</div>
+        <div class="mt-1 text-ink-soft text-sm">Murray clinic</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CALL BLOCK ============ -->
+<section class="py-14 lg:py-20">
+  <div class="max-w-2xl mx-auto px-5 text-center">
+    <div class="rounded-3xl bg-ink text-white p-8 sm:p-12 shadow-xl">
+      <div class="w-14 h-14 mx-auto grid place-items-center rounded-2xl bg-coral mb-6">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+      </div>
+      <h2 class="font-display text-2xl sm:text-3xl font-700 tracking-tight">Still can't find what you need?</h2>
+      <p class="mt-3 text-white/75 text-lg">Our team can point you to the right place. Give us a call or send a quick message.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="tel:8889895011" class="btn bg-coral text-white hover:bg-coral-deep text-base justify-center min-h-[48px]">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          (888) 989-5011
+        </a>
+        <a href="/contact" class="btn bg-white/10 text-white border border-white/20 hover:bg-white/20 text-base justify-center min-h-[48px]">
+          Send a message
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -205,5 +274,14 @@
 <script src="/assets/js/header.js?v=01dd1709" defer></script>
 <script src="/assets/js/footer.js?v=01dd1709" defer></script>
 <script src="/assets/js/app.js?v=aa91bf35" defer></script>
+<script>
+(function(){
+  var p = window.location.pathname;
+  if (/\/blog\//.test(p) || /\/\d{4}\/\d{2}\//.test(p)) {
+    var el = document.getElementById('blog-hint');
+    if (el) { el.classList.remove('hidden'); el.classList.add('inline-flex'); }
+  }
+})();
+</script>
 </body>
 </html>
