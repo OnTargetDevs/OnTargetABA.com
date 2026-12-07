@@ -1,116 +1,117 @@
 /* about.html: page-only additions to the rd-* system in app.css */
 
-/* Hero cutout: the baked-in yellow arcs fade out at the sides and bottom instead of ending on a hard edge */
-.rd-about-cutout {
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 10%, #000 90%, transparent 100%), linear-gradient(180deg, #000 86%, transparent 100%);
-  -webkit-mask-composite: source-in;
-  mask-image: linear-gradient(90deg, transparent 0, #000 10%, #000 90%, transparent 100%), linear-gradient(180deg, #000 86%, transparent 100%);
-  mask-composite: intersect;
-}
+/* Calmer rhythm than the site default (104px) on this long page */
+@media (min-width: 768px) { .rd-page .rd-sec { padding-block: 84px; } }
 
-/* Four-kids cutout in the "why we exist" split */
-.rd-about-kids { width: 100%; max-width: 320px; }
-.rd-about-kids img { display: block; width: 100%; height: auto; }
+/* Hero: real photo, never wider than its source */
+.rd-about-heroart { width: min(70vw, 280px); }
+@media (min-width: 768px) { .rd-about-heroart { width: 100%; max-width: 480px; } }
 
-/* Mission quote on the dark band */
+/* "Why we started": the turn sentence carries the weight the old h3 had */
+.rd-about-turn { display: block; margin-top: 6px; font-weight: 700; color: var(--c-ink); }
+.rd-about-why { margin: 0; width: min(68vw, 260px); }
+.rd-about-why img { display: block; width: 100%; height: auto; border-radius: 50%; box-shadow: 0 0 0 8px var(--c-paper), 0 0 0 11px var(--c-teal-bright), var(--shadow-soft); }
+@media (min-width: 768px) { .rd-about-why { width: 100%; max-width: 400px; } }
+
+/* Mission + values on one dark band */
+.rd-about-mgrid { display: grid; gap: 8px; }
 .rd-about-quote {
   font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.45rem; line-height: 1.3;
-  letter-spacing: -0.015em; text-wrap: balance; max-width: 30ch; color: var(--c-cream); margin: 4px 0 28px;
+  letter-spacing: -0.015em; text-wrap: balance; max-width: 30ch; color: var(--c-cream); margin: 4px 0 20px;
 }
-
-/* Static cards (not links): no hover lift */
-.rd-page .rd-about-static, .rd-page .rd-about-svc--dark { padding-bottom: 22px; }
-.rd-page .rd-about-static:hover { transform: none; box-shadow: none; border-color: var(--c-line); }
-.rd-band .rd-about-svc--dark {
-  background: rgba(251,250,234,.06); border-color: rgba(251,250,234,.18); color: var(--c-cream);
+.rd-band .rd-about-label { font-weight: 700; color: var(--c-cream); margin-bottom: 4px; }
+.rd-about-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(251,250,234,.18); }
+.rd-about-list li {
+  display: grid; grid-template-columns: 22px minmax(0, 1fr); column-gap: 14px; padding: 14px 0;
+  border-bottom: 1px solid rgba(251,250,234,.18);
 }
-.rd-band .rd-about-svc--dark p { color: #D8E7E3; }
-.rd-band .rd-about-svc--dark:hover { transform: none; box-shadow: none; border-color: rgba(251,250,234,.18); }
-.rd-band .rd-rail__hint { color: #D8E7E3; }
-
-/* Small target dot on static cards (matches the rd-skill marker) */
-.rd-about-dot {
-  display: block; width: 26px; height: 26px; border-radius: 50%; margin-bottom: 4px;
-  background: radial-gradient(circle, var(--c-coral-bright) 0 26%, transparent 27% 48%, var(--c-teal-bright) 49% 64%, transparent 65%);
+.rd-about-list li::before {
+  content: ""; width: 22px; height: 22px; margin-top: 1px; border-radius: 50%; grid-row: span 2;
+  background: radial-gradient(circle, var(--c-coral-bright) 0 26%, transparent 27% 48%, var(--c-sun) 49% 64%, transparent 65%);
 }
-.rd-band .rd-about-dot { background: radial-gradient(circle, var(--c-coral-bright) 0 26%, transparent 27% 48%, var(--c-sun) 49% 64%, transparent 65%); }
-
-/* Founder monogram inside the ring disk */
-.rd-about-founder { width: 128px; justify-self: start; }
-.rd-about-mono {
-  position: absolute; inset: 14%; border-radius: 50%; display: grid; place-items: center;
-  font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 2.3rem; line-height: 1;
-  letter-spacing: -0.03em; color: var(--c-teal-deep);
-}
-
-/* Leadership cards */
-.rd-about-team { grid-auto-columns: 78%; }
-.rd-about-person {
-  display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%;
-  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; padding: 20px;
-  text-align: center;
-}
-.rd-about-person img { width: 160px; height: 160px; border-radius: 50%; margin-bottom: 8px; }
-.rd-about-person p:last-child { color: var(--c-ink-soft); line-height: 1.55; }
-
-/* Parent reviews: stacked on phones, masonry columns from 768 (.rd-reviews in app.css) */
-.rd-about-reviews .review-card { margin: 0; }
-.rd-about-reviews .review-meta { margin-top: auto; }
-.rd-about-more { margin-top: 8px; }
-.rd-about-center { text-align: left; }
-
-/* Center photos: real rooms, never shown wider than the 558px source */
-.rd-about-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: 100%; max-width: 558px; }
-.rd-about-photo { margin: 0; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-soft); background: var(--c-paper); }
-.rd-about-photo--wide { grid-column: 1 / -1; }
-.rd-about-photo img { display: block; width: 100%; height: auto; }
-.rd-about-photo:not(.rd-about-photo--wide) img { aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 35%; }
-
-/* Closing band secondary links */
-.rd-about-links { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 24px; }
-.rd-about-links .rd-textlink { color: var(--c-teal-deep); }
-.rd-about-nl { display: block; }
-
-/* Mission rings: top right corner, clear of the heading and the three cards */
+.rd-about-list h3, .rd-about-vgrid h4 { color: var(--c-cream); }
+.rd-about-list p, .rd-about-vgrid p { margin-top: 3px; line-height: 1.55; }
+.rd-about-values { margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(251,250,234,.18); }
+.rd-about-values__title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.5rem; letter-spacing: -0.015em; color: var(--c-cream); }
+.rd-about-values__lede { margin-top: 4px; }
+.rd-about-vgrid { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+.rd-about-vgrid li { padding-top: 12px; border-top: 2px solid var(--c-teal-bright); }
+.rd-about-vgrid li:nth-child(2) { border-top-color: var(--c-sun); }
+.rd-about-vgrid li:nth-child(3) { border-top-color: var(--c-coral-bright); }
+.rd-about-vgrid li:nth-child(4) { border-top-color: var(--c-sage); }
 .rd-about-mission .rd-close__rings { width: 210px; height: 210px; right: -125px; top: -125px; bottom: auto; }
 
-/* Founder: warm glows and the name in the display face */
-.rd-about-glow { position: relative; overflow: hidden; }
-.rd-about-glow > .rd-wrap { position: relative; z-index: 1; }
-.rd-about-glow__a { width: 380px; height: 380px; right: -140px; top: 40px; opacity: .3; }
-.rd-about-glow__b { width: 300px; height: 300px; left: -120px; bottom: -80px; opacity: .22; }
-.rd-about-name { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; letter-spacing: -0.02em; }
-.rd-about-name em { font-style: italic; color: var(--c-coral); }
+/* Goal: ages sit on their own line inside the lede */
+.rd-about-ages { display: block; margin-top: 6px; font-size: 1rem; color: var(--c-mute); }
 
-/* Phones: every card visible, stacked as compact rows */
+/* Center photos: real rooms at their natural size or smaller */
+.rd-about-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; width: 100%; max-width: 558px; }
+.rd-about-photo { margin: 0; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-soft); background: var(--c-paper); }
+.rd-about-photo--wide { grid-column: 1 / -1; border-radius: 20px; }
+.rd-about-photo img { display: block; width: 100%; height: auto; }
+.rd-about-photo:not(.rd-about-photo--wide) img { aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 40%; }
+
+/* Founder: one wide card, photo or monogram beside the credentials */
+.rd-about-founder {
+  display: grid; gap: 18px; margin-top: 28px; padding: 22px;
+  background: var(--c-cream); border: 1px solid var(--c-line); border-radius: 24px;
+}
+.rd-about-mono {
+  width: 88px; height: 88px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--c-sage-soft); box-shadow: 0 0 0 5px var(--c-paper), 0 0 0 8px var(--c-coral-bright), 0 0 0 13px var(--c-paper), 0 0 0 16px var(--c-teal-bright);
+  margin: 16px;
+  font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 2rem; line-height: 1; letter-spacing: -0.03em; color: var(--c-teal-deep);
+}
+@media (min-width: 768px) { .rd-about-mono { width: 160px; height: 160px; font-size: 3.4rem; } }
+.rd-about-name { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; letter-spacing: -0.02em; margin-top: 2px; }
+.rd-about-name em { font-style: italic; color: var(--c-coral); }
+.rd-about-founder__lede { color: var(--c-ink-soft); margin-top: 4px; }
+.rd-about-creds { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--c-line); }
+.rd-about-creds li { padding: 10px 0; border-bottom: 1px solid var(--c-line); }
+.rd-about-creds h4 { font-weight: 700; color: var(--c-ink); font-size: 1rem; line-height: 1.35; }
+.rd-about-creds p { color: var(--c-ink-soft); font-size: .95rem; line-height: 1.5; margin-top: 2px; }
+
+/* Leadership: compact photo-beside-text cards, same grid as the content above */
+.rd-about-team { display: grid; gap: 12px; margin-top: 12px; }
+.rd-about-person {
+  display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 16px; align-items: center;
+  background: var(--c-cream); border: 1px solid var(--c-line); border-radius: 20px; padding: 16px;
+}
+.rd-about-person img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; }
+.rd-about-person p:last-child { color: var(--c-ink-soft); line-height: 1.5; font-size: .95rem; margin-top: 2px; }
+
+/* Parent reviews: heading and the Google link share one line above the shared reviews row */
+.rd-about-rhead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; column-gap: 24px; }
+.rd-about-rhead .rd-h2 { margin-bottom: 0; }
+.rd-about-rhead + .ota-rv { margin-top: 1.25rem; }
+
+/* FAQ answer links: 44px tap height without changing the line */
+.rd-page .rd-faq__a a { padding-block: 12px; }
+
+/* Closing band secondary links: plain text, no arrows */
+.rd-about-links { display: flex; flex-wrap: wrap; justify-content: center; column-gap: 24px; }
+.rd-about-links .rd-textlink { color: var(--c-teal-deep); }
+.rd-about-close .btn-ghost { gap: .5rem; }
+.rd-about-nl { display: block; }
+
+/* Phones: service cards stacked as compact rows */
 @media (max-width: 767px) {
-  .rd-about-reviews { display: grid; gap: 12px; }
   .rd-about-stack {
     grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); gap: 10px;
     overflow: visible; scroll-snap-type: none; margin-inline: 0; padding: 0;
   }
   .rd-about-stack > .rd-svc { padding: 16px 18px; gap: 4px; }
-  .rd-about-stack > a.rd-svc { padding-bottom: 6px; }
-  .rd-page .rd-about-stack > .rd-about-static, .rd-page .rd-about-stack > .rd-about-svc--dark {
-    display: grid; grid-template-columns: 26px minmax(0, 1fr); column-gap: 14px; row-gap: 2px; padding-bottom: 16px;
-  }
-  .rd-about-stack .rd-about-dot { grid-row: 1 / span 2; margin-top: 1px; }
-  .rd-about-stack > .rd-about-person {
-    display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 16px; row-gap: 2px; align-content: center;
-    padding: 16px; text-align: left;
-  }
-  .rd-about-stack .rd-about-person img { grid-row: 1 / span 3; align-self: center; width: 84px; height: 84px; margin: 0; }
 }
 
 @media (min-width: 768px) {
-  .rd-about-mission .rd-close__rings { width: 560px; height: 560px; right: -190px; top: -250px; }
-  .rd-about-name { font-size: 2.25rem; }
-  .rd-about-rail--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .rd-about-kids { max-width: 560px; }
-  .rd-about-quote { font-size: 2.1rem; }
-  .rd-about-founder { width: 100%; max-width: 300px; justify-self: center; }
-  .rd-about-mono { font-size: 4.5rem; }
-  .rd-about-team { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-columns: auto; max-width: 1000px; margin-inline: auto; }
-  .rd-about-person img { width: 200px; height: 200px; }
-  .rd-about-center { text-align: center; }
+  .rd-about-mgrid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: clamp(40px, 6vw, 88px); align-items: start; }
+  .rd-about-quote { font-size: 2rem; margin-bottom: 0; }
+  .rd-about-mission .rd-close__rings { width: 520px; height: 520px; right: -230px; top: -260px; }
+  .rd-about-vgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+  .rd-about-founder { grid-template-columns: auto minmax(0, 1fr); column-gap: 36px; align-items: center; padding: 32px; }
+  .rd-about-creds { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
+  .rd-about-name { font-size: 2.1rem; }
+  .rd-about-team { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .rd-about-person { grid-template-columns: 96px minmax(0, 1fr); }
+  .rd-about-person img { width: 96px; height: 96px; }
 }
