@@ -40,7 +40,7 @@ The human brain naturally syncs its motor movements and internal rhythms to an e
 
 ## 2. Auditory Pairing: Boost Focus and Language Skills
 
-Many autistic individuals struggle with auditory processing speed. When multiple people are talking, or if instructions are too complex, the brain experiences a traffic jam. However, research highlighted by the [American Music Therapy Association](https://www.musictherapy.org/assets/1/7/MT_Autism_2012.pdf) shows that speech and music share overlapping neural networks, and music can often bypass traditional speech processing delays.
+Many autistic individuals struggle with auditory processing speed. When multiple people are talking, or if instructions are too complex, the brain experiences a traffic jam. However, research highlighted by the [American Music Therapy Association](https://web.archive.org/web/20261027074704/https://www.musictherapy.org/assets/1/7/MT_Autism_2012.pdf) shows that speech and music share overlapping neural networks, and music can often bypass traditional speech processing delays.
 
 If your child struggles to follow directions or engage in spontaneous language, pairing your words with a [melodic rhythm can significantly improve their retention](https://livingautism.com/music-therapy-autism/) and response rate.
 

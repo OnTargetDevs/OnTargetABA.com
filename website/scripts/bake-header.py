@@ -100,15 +100,124 @@ def render_crumbs(data: dict, slug: str, has_static: bool) -> str:
     )
 
 
-def nav_link_html(link: dict, active: str, mobile: bool = False) -> str:
-    is_active = link.get("section") == active or link.get("label") == active
-    base = "py-3 border-b border-line" if mobile else "link-uline hover:text-coral"
-    active_cls = (" text-coral font-bold" if mobile else " text-coral font-semibold") if is_active else ""
-    aria = ' aria-current="page"' if is_active else ""
-    return (
-        '<a data-nav-link href="' + esc(link.get("href")) + '"' + aria
-        + ' class="' + base + active_cls + '">' + esc(link.get("label")) + "</a>"
-    )
+ICONS = {
+    "services": '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>',
+    "insurance": '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/>',
+    "locations": '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+    "about": '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+    "blog": '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2Z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7Z"/>',
+}
+CHEV = '<svg class="ota-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>'
+
+
+def icon_svg(name) -> str:
+    if name not in ICONS:
+        return ""
+    return ('<svg class="ota-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" '
+            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + "</svg>")
+
+
+def id_for(label) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", str(label or "").lower()).strip("-")
+
+
+def href_to_path(href) -> str:
+    """Same as header.js hrefToPath()."""
+    if not href:
+        return ""
+    p = href
+    if p.endswith("/index.html"):
+        p = p[: -len("/index.html")]
+    elif p.endswith(".html"):
+        p = p[: -len(".html")]
+    return p or "/"
+
+
+def build_nav(data: dict) -> list:
+    """Same as header.js buildNav(): navGroups, plus any navLinks entry no menu covers."""
+    groups = data.get("navGroups") if isinstance(data.get("navGroups"), list) else []
+    flat = data.get("navLinks") or []
+    plain = lambda l: {"label": l.get("label"), "href": l.get("href"), "section": l.get("section")}
+    if not groups:
+        return [plain(l) for l in flat]
+    covered = set()
+    for g in groups:
+        if g.get("href"):
+            covered.add(href_to_path(g["href"]))
+        for it in g.get("items") or []:
+            if it.get("href"):
+                covered.add(href_to_path(it["href"]))
+    return groups + [plain(l) for l in flat if l.get("href") and href_to_path(l["href"]) not in covered]
+
+
+def group_active(e: dict, active: str, slug: str) -> bool:
+    return bool(active and active in (e.get("sections") or [])) or any(
+        it.get("href") and href_to_path(it["href"]) == slug for it in e.get("items") or [])
+
+
+def plain_active(e: dict, active: str) -> bool:
+    return bool(active) and (e.get("section") == active or e.get("label") == active)
+
+
+def items_html(items: list, slug: str, cls: str) -> str:
+    out = []
+    for it in items:
+        if it.get("heading"):
+            out.append('<li class="ota-dd-head">' + esc(it["heading"]) + "</li>")
+            continue
+        cur = ' aria-current="page"' if href_to_path(it.get("href")) == slug else ""
+        out.append('<li><a data-nav-link href="' + esc(it.get("href")) + '" class="' + cls + '"' + cur + ">"
+                   + esc(it.get("label")) + "</a></li>")
+    return "".join(out)
+
+
+def desktop_nav_html(nav: list, active: str, slug: str) -> str:
+    out = []
+    for e in nav:
+        if isinstance(e.get("items"), list):
+            i = "ota-dd-" + id_for(e.get("label"))
+            act = " is-active" if group_active(e, active, slug) else ""
+            out.append(
+                '<li class="ota-dd" data-dd>'
+                '<button type="button" class="ota-nav-item' + act + '" data-dd-toggle aria-expanded="false" aria-controls="' + i + '">'
+                + icon_svg(e.get("icon")) + "<span>" + esc(e.get("label")) + "</span>" + CHEV
+                + "</button>"
+                '<div class="ota-dd-menu" id="' + i + '" data-dd-menu><ul>' + items_html(e["items"], slug, "ota-dd-link") + "</ul></div>"
+                "</li>")
+        else:
+            act = plain_active(e, active)
+            out.append(
+                '<li><a data-nav-link href="' + esc(e.get("href")) + '" class="ota-nav-item' + (" is-active" if act else "") + '"'
+                + (' aria-current="page"' if act else "") + ">" + icon_svg(e.get("icon")) + "<span>" + esc(e.get("label")) + "</span></a></li>")
+    return '<ul class="ota-nav-list">' + "".join(out) + "</ul>"
+
+
+def mobile_nav_html(nav: list, active: str, slug: str) -> str:
+    out = []
+    for e in nav:
+        if isinstance(e.get("items"), list):
+            on = group_active(e, active, slug)
+            out.append(
+                '<details class="ota-mgrp"' + (" open" if on else "") + ">"
+                '<summary class="ota-mrow' + (" is-active" if on else "") + '">' + icon_svg(e.get("icon"))
+                + "<span>" + esc(e.get("label")) + "</span>" + CHEV + "</summary>"
+                '<ul class="ota-msub">' + items_html(e["items"], slug, "ota-mlink") + "</ul>"
+                "</details>")
+        else:
+            act = plain_active(e, active)
+            out.append(
+                '<a data-nav-link href="' + esc(e.get("href")) + '" class="ota-mrow' + (" is-active" if act else "") + '"'
+                + (' aria-current="page"' if act else "") + ">" + icon_svg(e.get("icon")) + "<span>" + esc(e.get("label")) + "</span></a>")
+    return "".join(out)
+
+
+def header_css() -> str:
+    """assets/css/header.css, comments stripped and whitespace collapsed, for inlining."""
+    css = (ROOT / "assets/css/header.css").read_text(encoding="utf-8")
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    css = re.sub(r"\s+", " ", css)
+    css = re.sub(r"\s*([{};])\s*", r"\1", css)
+    return '<style id="ota-hdr-css">' + css.strip() + "</style>"
 
 
 def render_announcement(a) -> str:
@@ -134,7 +243,7 @@ def render_announcement(a) -> str:
 
 def render_header(data: dict, slug: str) -> str:
     active = get_active_section(data, slug)
-    links = data.get("navLinks") or []
+    nav = build_nav(data)
     logo = data.get("logo") or {}
     cta = data.get("cta") or {}
     phone = cta.get("phone") or {}
@@ -147,24 +256,24 @@ def render_header(data: dict, slug: str) -> str:
         '<img src="' + esc(logo.get("src")) + '" alt="' + esc(logo.get("alt")) + '" width="734" height="120" fetchpriority="high"'
         ' class="ota-logo transition-transform group-hover:scale-[1.02]" />'
         "</a>"
-        '<nav class="ota-hdr-nav hidden xl:flex items-center text-[14px] whitespace-nowrap text-ink/85" aria-label="Primary">'
-        + "".join(nav_link_html(l, active) for l in links)
+        '<nav class="ota-hdr-nav hidden lg:flex items-center" aria-label="Primary">'
+        + desktop_nav_html(nav, active, slug)
         + "</nav>"
-        '<div class="hidden xl:flex items-center gap-2">'
+        '<div class="ota-hdr-cta hidden lg:flex items-center gap-2">'
         '<a href="' + esc(phone.get("href")) + '" class="btn btn-ghost text-sm">' + PHONE_SVG + " " + esc(phone.get("label")) + "</a>"
         '<a href="' + esc(primary.get("href")) + '" class="btn btn-coral text-sm">' + esc(primary.get("label")) + "</a>"
         "</div>"
-        '<button class="xl:hidden inline-grid place-items-center w-11 h-11 rounded-full bg-white shadow ring-1 ring-line" data-mnav-toggle aria-expanded="false" aria-label="Menu" style="margin-right: env(safe-area-inset-right, 0px);">'
+        '<button class="lg:hidden inline-grid place-items-center w-11 h-11 rounded-full bg-white shadow ring-1 ring-line" data-mnav-toggle aria-expanded="false" aria-label="Menu" style="margin-right: env(safe-area-inset-right, 0px);">'
         '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#08424C" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>'
         "</button>"
         "</div>"
-        '<div class="mnav xl:hidden absolute top-full left-0 right-0 bg-white border-y border-line shadow-lg" data-mnav-panel>'
-        '<div class="px-5 py-5 grid gap-1 text-[15px]">'
-        + "".join(nav_link_html(l, active, mobile=True) for l in links)
+        '<div class="mnav lg:hidden absolute top-full left-0 right-0 bg-white border-y border-line shadow-lg" data-mnav-panel>'
+        '<nav class="px-5 py-3 grid" aria-label="Menu">'
+        + mobile_nav_html(nav, active, slug)
         + '<div class="grid grid-cols-2 gap-2 mt-3">'
         '<a href="' + esc(phone.get("href")) + '" class="btn btn-ghost justify-center text-sm">Call</a>'
         '<a href="' + esc(primary.get("href")) + '" class="btn btn-coral justify-center text-sm">' + esc(primary.get("label")) + "</a>"
-        "</div></div></div>"
+        "</div></nav></div>"
         "</header>"
     )
 
@@ -189,6 +298,7 @@ def bake(html_file: Path, data: dict) -> str:
     nl = "\r\n" if "\r\n" in text else "\n"
     block = (
         START + nl
+        + header_css() + nl
         + render_announcement(data.get("announcementBar")) + nl
         + render_header(data, slug) + nl
         + (crumbs + nl if crumbs else "")

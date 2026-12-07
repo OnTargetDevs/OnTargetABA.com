@@ -36,18 +36,54 @@ running it once.
 ## The JSON-LD `@graph`
 
 Every page emits a `@graph` array of linked entities. Shared entities (the
-organization, the website, the four clinics) appear on every page; per-page
+organization, the website, the six clinics) appear on every page; per-page
 entities (`WebPage`, `BreadcrumbList`, page-type extras) vary.
 
 | Entity                                   | Where it appears | Why                                                     |
 |------------------------------------------|------------------|---------------------------------------------------------|
 | `Organization` / `MedicalBusiness` / `LocalBusiness` | All pages | The business identity; `@id` is `…/#organization`.      |
 | `WebSite`                                | All pages        | Site-level data + the SearchAction pointer.             |
-| `LocalBusiness` x 4 (Murray, Cleveland, Gahanna, Worthington) | All pages | Each clinic with address, phone, hours, geo.            |
-| `WebPage`                                | All pages        | Per-page metadata, links to the org + breadcrumb.       |
+| `MedicalClinic` x 6, nested in the organization's `department` | All pages | Each clinic with address, phone, hours, geo. One node per physical clinic; nothing else repeats them. |
+| `WebPage`                                | All pages        | Per-page metadata, links to the website + breadcrumb. `about` is the organization, or the page's own clinic(s) on location pages (see `clinics`). |
 | `BreadcrumbList`                         | All pages        | The chain the visual breadcrumb also renders from.      |
-| `Review` array + `AggregateRating`       | Home + autism-testing | Real Google reviews; surfaces star ratings in SERPs.  |
-| Per-page-type extras                     | Where applicable | E.g. `FAQPage` (faqs.html), `Service` (services pages), `MedicalProcedure` (autism-testing.html), `Article` (resource pages), `ContactPage` (contact.html). |
+| Per-page-type extras                     | Where applicable | E.g. `FAQPage` (faqs.html), `Service` (services and age pages), `MedicalProcedure` (autism-testing.html), `Article` (resource pages), `ContactPage` (contact.html). |
+
+The six clinics and their `@id`s: `#clinic-utah` (Murray), `#clinic-cleveland`
+(Mayfield Village), `#clinic-nelapark` (Nela Park, East Cleveland),
+`#clinic-airport-schoolage` (2760 Airport Dr), `#clinic-airport-earlylearners`
+(2740 Airport Dr) and `#clinic-reynoldsburg`. Each department `url` is the
+clinic's own page (`/murray-utah`, `/mayfield-ohio`, `/cleveland`,
+`/gahanna-ohio`, `/reynoldsburg-ohio`). Phone and hours must match what the
+pages show: a change to a clinic's phone or hours goes in its department entry
+in the same PR as the HTML change.
+
+Rules the script enforces:
+
+- **No HTML entities in JSON-LD.** JSON-LD is read as plain JSON, so `&amp;`
+  or `&mdash;` would show up literally. `unescape_ld()` decodes every string in
+  the graph before `json.dumps`. The HTML meta tags stay escaped. Keep new
+  schema-only names free of dashes (`On Target ABA Nela Park (Cleveland)`).
+- **No trailing slashes on site URLs** except the site root. Pages serves
+  `/about` and answers `/about/` with a 308, so every LD URL uses the clean
+  form (`clean_url()`).
+- **No Google Ads landing pages in LD.** Offers and links point at the organic
+  page (`/autism-testing`), never at `-lp-g*` or
+  `on-target-aba-autism-testing-*` pages.
+- **Breadcrumbs:** only the last crumb may be `None` and stand for the current
+  page. A middle crumb with no page of its own (`("Legal", None)`) still shows
+  in the visible breadcrumb but is left out of the `BreadcrumbList`.
+
+### Why there is no review or star-rating schema
+
+Until December 2026 the home and autism-testing pages emitted nine hand-picked
+on-site testimonials as `Review` nodes plus a 5.0 `AggregateRating` on the
+organization. Google's review-snippet rules treat reviews that a business
+picks and marks up about itself on its own site (on `LocalBusiness` and
+`Organization`) as self-serving and does not show stars for them; it can also
+treat the markup as spammy structured data. The `worstRating` of 5 also made
+the rating meaningless. The markup was removed. The visible testimonials on
+the pages are unchanged. Do not add it back; Google star ratings for a local
+business come from the Google Business Profile.
 
 Google uses the page-type entity to decide which rich result to attempt:
 `FAQPage` gets the FAQ expander, `MedicalProcedure` and `Service` can show
@@ -77,7 +113,8 @@ Fields:
 | `title`        | `<title>`, `og:title`, `twitter:title`, `WebPage.name`.                          |
 | `desc`         | `<meta name="description">`, `og:description`, `twitter:description`, `WebPage.description`. |
 | `keywords`     | `<meta name="keywords">` (ignored by Google, picked up by Bing in some cases).   |
-| `crumbs`       | Both the visual breadcrumb (rendered by `header.js`) and the JSON-LD `BreadcrumbList`. `None` slug = current page (no link). |
+| `crumbs`       | Both the visual breadcrumb (rendered by `header.js`) and the JSON-LD `BreadcrumbList`. `None` slug = no link; only the last crumb is kept in the LD with a `None` slug. |
+| `clinics`      | Optional list of clinic `@id` fragments (e.g. `["clinic-cleveland", "clinic-nelapark"]`). Sets `WebPage.about` to those clinics instead of the organization. Use it on every city or clinic page. |
 | `primary_type` | Switches in the page-type extra entity (`Service`, `FAQPage`, `MedicalProcedure`, `Article`, `ContactPage`, `AboutPage`, `LocalLocation`, &c.). |
 | `image`        | Optional OG share image; defaults to `assets/og/{slug}.svg` if it exists, otherwise the logo. |
 | `noindex`      | Optional `True` to emit `noindex,nofollow` (e.g. thank-you pages). |
@@ -95,8 +132,20 @@ Fields:
      structured Q&A).
    - Clinical procedures → `MedicalProcedure`.
    - Long-form parent articles → `Article`.
-   - City/clinic pages → `LocalLocation` (a custom mapping that emits
-     `LocalBusiness` + `Place` extras tied to the clinic).
+   - City/clinic pages → `LocalLocation` (or `WebPage`) plus a `clinics`
+     list. No clinic node is emitted per page; `WebPage.about` points at the
+     clinic in the organization's `department` list.
+   - Age or audience pages that describe a service → `Service`, plus an entry
+     in the `services` map in `per_page_extras()` (name, description from the
+     page's own facts, and `area` / `min_age` / `max_age` when they differ from
+     Ohio + Utah, ages 2 to 12). Pass `min_age=None` to leave out
+     `suggestedMinAge` when the page names no real lower age.
+   - `Article` pages take their headline from the page's `<h1>` (110
+     characters max) and their dates from `ARTICLE_DATES`: `datePublished` is
+     the first commit that added the page
+     (`git log --diff-filter=A --follow --format=%as -- website/<slug> | tail -1`)
+     and `dateModified` the latest real content change. Leave a date out
+     rather than guess.
 4. Make sure the `crumbs` chain matches the nav placement. The last entry
    should have `None` as the slug.
 5. Optional: drop a custom OG image at `website/assets/og/{slug}.svg` (or

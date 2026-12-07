@@ -3,8 +3,9 @@
    Fetches /assets/data/header.json and renders into
    <div id="site-header">:
      - announcement bar
-     - sticky nav (with active-page highlight)
-     - mobile slide-down panel
+     - sticky nav (with active-page highlight); navGroups render as
+       dropdown menus from 1024 px (wireDropdowns)
+     - mobile slide-down panel (menus fold open as <details>)
      - per-page breadcrumb
    Falls back silently (no markup, console.warn) if the fetch fails.
    Note: per-page SEO metadata is not managed by this admin; static
@@ -109,19 +110,100 @@
     );
   }
 
-  function navLinkHtml(link, activeSection, opts) {
-    const isActive = link.section === activeSection || link.label === activeSection;
-    const baseCls = opts && opts.mobile
-      ? 'py-3 border-b border-line'
-      : 'link-uline hover:text-coral';
-    const activeCls = isActive
-      ? (opts && opts.mobile ? ' text-coral font-bold' : ' text-coral font-semibold')
-      : '';
-    const ariaCurrent = isActive ? ' aria-current="page"' : '';
-    return (
-      '<a data-nav-link href="' + esc(link.href) + '"' + ariaCurrent +
-      ' class="' + baseCls + activeCls + '">' + esc(link.label) + '</a>'
-    );
+  // Thin outline icons beside each top-level menu word (stroke 1.9).
+  const ICONS = {
+    services: '<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>',
+    insurance: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/>',
+    locations: '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+    about: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+    blog: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2Z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7Z"/>'
+  };
+  const CHEV = '<svg class="ota-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+
+  function iconSvg(name) {
+    if (!ICONS[name]) return '';
+    return '<svg class="ota-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[name] + '</svg>';
+  }
+
+  function idFor(label) {
+    return String(label || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+
+  // navGroups (menus + plain links) when present; otherwise the flat navLinks list.
+  // A navLinks entry no menu covers is appended as a plain link, so a link
+  // added in /admin always shows.
+  function buildNav(headerData) {
+    const groups = Array.isArray(headerData.navGroups) ? headerData.navGroups : [];
+    const flat = headerData.navLinks || [];
+    if (!groups.length) return flat.map((l) => ({ label: l.label, href: l.href, section: l.section }));
+    const covered = {};
+    groups.forEach((g) => {
+      if (g.href) covered[hrefToPath(g.href)] = 1;
+      (g.items || []).forEach((it) => { if (it.href) covered[hrefToPath(it.href)] = 1; });
+    });
+    const extra = flat.filter((l) => l.href && !covered[hrefToPath(l.href)])
+      .map((l) => ({ label: l.label, href: l.href, section: l.section }));
+    return groups.concat(extra);
+  }
+
+  function groupState(entry, activeSection, slug) {
+    const items = entry.items || [];
+    const sections = entry.sections || [];
+    return (activeSection && sections.indexOf(activeSection) !== -1) ||
+      items.some((it) => it.href && hrefToPath(it.href) === slug);
+  }
+
+  function plainActive(entry, activeSection) {
+    return !!activeSection && (entry.section === activeSection || entry.label === activeSection);
+  }
+
+  function itemsHtml(items, slug, linkCls) {
+    return items.map((it) => {
+      if (it.heading) return '<li class="ota-dd-head">' + esc(it.heading) + '</li>';
+      const cur = hrefToPath(it.href) === slug ? ' aria-current="page"' : '';
+      return '<li><a data-nav-link href="' + esc(it.href) + '" class="' + linkCls + '"' + cur + '>' + esc(it.label) + '</a></li>';
+    }).join('');
+  }
+
+  function desktopNavHtml(nav, activeSection, slug) {
+    return '<ul class="ota-nav-list">' + nav.map((e) => {
+      if (Array.isArray(e.items)) {
+        const id = 'ota-dd-' + idFor(e.label);
+        const act = groupState(e, activeSection, slug) ? ' is-active' : '';
+        return (
+          '<li class="ota-dd" data-dd>' +
+            '<button type="button" class="ota-nav-item' + act + '" data-dd-toggle aria-expanded="false" aria-controls="' + id + '">' +
+              iconSvg(e.icon) + '<span>' + esc(e.label) + '</span>' + CHEV +
+            '</button>' +
+            '<div class="ota-dd-menu" id="' + id + '" data-dd-menu><ul>' + itemsHtml(e.items, slug, 'ota-dd-link') + '</ul></div>' +
+          '</li>'
+        );
+      }
+      const act = plainActive(e, activeSection);
+      return (
+        '<li><a data-nav-link href="' + esc(e.href) + '" class="ota-nav-item' + (act ? ' is-active' : '') + '"' +
+          (act ? ' aria-current="page"' : '') + '>' + iconSvg(e.icon) + '<span>' + esc(e.label) + '</span></a></li>'
+      );
+    }).join('') + '</ul>';
+  }
+
+  function mobileNavHtml(nav, activeSection, slug) {
+    return nav.map((e) => {
+      if (Array.isArray(e.items)) {
+        const on = groupState(e, activeSection, slug);
+        return (
+          '<details class="ota-mgrp"' + (on ? ' open' : '') + '>' +
+            '<summary class="ota-mrow' + (on ? ' is-active' : '') + '">' + iconSvg(e.icon) + '<span>' + esc(e.label) + '</span>' + CHEV + '</summary>' +
+            '<ul class="ota-msub">' + itemsHtml(e.items, slug, 'ota-mlink') + '</ul>' +
+          '</details>'
+        );
+      }
+      const act = plainActive(e, activeSection);
+      return (
+        '<a data-nav-link href="' + esc(e.href) + '" class="ota-mrow' + (act ? ' is-active' : '') + '"' +
+          (act ? ' aria-current="page"' : '') + '>' + iconSvg(e.icon) + '<span>' + esc(e.label) + '</span></a>'
+      );
+    }).join('');
   }
 
   function renderAnnouncement(announcement) {
@@ -146,8 +228,10 @@
     );
   }
 
-  function renderHeader(headerData, navLinks) {
+  function renderHeader(headerData) {
     const activeSection = getActiveSection(headerData);
+    const slug = pageSlug();
+    const nav = buildNav(headerData);
     const logo = headerData.logo || {};
     const cta = headerData.cta || {};
     const phone = cta.phone || {};
@@ -158,25 +242,25 @@
           '<a href="' + esc(logo.href || '/') + '" class="ota-logo-link flex items-center group" aria-label="' + esc(logo.alt || 'On Target ABA') + ' &mdash; home">' +
               '<img src="' + esc(logo.src) + '" alt="' + esc(logo.alt) + '" width="734" height="120" fetchpriority="high" class="ota-logo transition-transform group-hover:scale-[1.02]" />' +
           '</a>' +
-          '<nav class="ota-hdr-nav hidden xl:flex items-center text-[14px] whitespace-nowrap text-ink/85" aria-label="Primary">' +
-            navLinks.map((l) => navLinkHtml(l, activeSection)).join('') +
+          '<nav class="ota-hdr-nav hidden lg:flex items-center" aria-label="Primary">' +
+            desktopNavHtml(nav, activeSection, slug) +
           '</nav>' +
-          '<div class="hidden xl:flex items-center gap-2">' +
+          '<div class="ota-hdr-cta hidden lg:flex items-center gap-2">' +
             '<a href="' + esc(phone.href) + '" class="btn btn-ghost text-sm">' + phoneSvg + ' ' + esc(phone.label) + '</a>' +
             '<a href="' + esc(primary.href) + '" class="btn btn-coral text-sm">' + esc(primary.label) + '</a>' +
           '</div>' +
-          '<button class="xl:hidden inline-grid place-items-center w-11 h-11 rounded-full bg-white shadow ring-1 ring-line" data-mnav-toggle aria-expanded="false" aria-label="Menu" style="margin-right: env(safe-area-inset-right, 0px);">' +
+          '<button class="lg:hidden inline-grid place-items-center w-11 h-11 rounded-full bg-white shadow ring-1 ring-line" data-mnav-toggle aria-expanded="false" aria-label="Menu" style="margin-right: env(safe-area-inset-right, 0px);">' +
             '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#08424C" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>' +
           '</button>' +
         '</div>' +
-        '<div class="mnav xl:hidden absolute top-full left-0 right-0 bg-white border-y border-line shadow-lg" data-mnav-panel>' +
-          '<div class="px-5 py-5 grid gap-1 text-[15px]">' +
-            navLinks.map((l) => navLinkHtml(l, activeSection, { mobile: true })).join('') +
+        '<div class="mnav lg:hidden absolute top-full left-0 right-0 bg-white border-y border-line shadow-lg" data-mnav-panel>' +
+          '<nav class="px-5 py-3 grid" aria-label="Menu">' +
+            mobileNavHtml(nav, activeSection, slug) +
             '<div class="grid grid-cols-2 gap-2 mt-3">' +
               '<a href="' + esc(phone.href) + '" class="btn btn-ghost justify-center text-sm">Call</a>' +
               '<a href="' + esc(primary.href) + '" class="btn btn-coral justify-center text-sm">' + esc(primary.label) + '</a>' +
             '</div>' +
-          '</div>' +
+          '</nav>' +
         '</div>' +
       '</header>'
     );
@@ -192,7 +276,7 @@
     const own = document.body && document.body.getAttribute('data-mobile-cta-href');
     if (own && own.charAt(0) === '#') primary.href = own;
     return (
-      '<div class="xl:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur border-t border-line shadow-[0_-4px_18px_rgba(22,50,67,.08)]" data-mobile-cta' +
+      '<div class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur border-t border-line shadow-[0_-4px_18px_rgba(22,50,67,.08)]" data-mobile-cta' +
         ' style="padding-bottom: max(env(safe-area-inset-bottom), .625rem); padding-right: env(safe-area-inset-right); padding-left: env(safe-area-inset-left);">' +
         '<div class="grid grid-cols-2 gap-2 px-3 py-2.5 max-w-[640px] mx-auto">' +
           '<a href="' + esc(phone.href) + '" class="btn btn-ghost justify-center text-sm py-3" aria-label="Call ' + esc(phone.label) + '">' +
@@ -233,7 +317,7 @@
     if (!toggle || !panel) return;
 
     const focusableSel =
-      'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"]), input:not([disabled]), select:not([disabled])';
+      'a[href], summary, button:not([disabled]), [tabindex]:not([tabindex="-1"]), input:not([disabled]), select:not([disabled])';
     const getFocusable = () => Array.prototype.slice
       .call(panel.querySelectorAll(focusableSel))
       .filter((el) => el.offsetParent !== null || el === document.activeElement);
@@ -282,6 +366,10 @@
       if (isOpen) {
         // Defer one frame so the panel is laid out / visible before focusing.
         requestAnimationFrame(() => {
+          // Fit the panel between the header and the sticky call bar so every row scrolls into reach.
+          const bar = document.querySelector('[data-mobile-cta]');
+          const barH = bar && bar.offsetParent !== null ? bar.offsetHeight : 0;
+          panel.style.maxHeight = Math.max(200, window.innerHeight - panel.getBoundingClientRect().top - barH) + 'px';
           const items = getFocusable();
           if (items.length > 0) {
             try { items[0].focus(); } catch (_) {}
@@ -298,6 +386,86 @@
     obs.observe(panel, { attributes: true, attributeFilter: ['class'] });
   }
 
+  // Desktop menus: click or hover (with a short delay) opens; one open at a
+  // time; Esc, a click outside or focus leaving closes. A keyboard open moves
+  // focus to the first link; arrow keys move between links.
+  function wireDropdowns() {
+    const header = document.querySelector('header.nav-bar');
+    if (!header) return;
+    header.classList.add('ota-js');
+    const dds = Array.prototype.slice.call(header.querySelectorAll('[data-dd]'));
+    if (!dds.length) return;
+    const canHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    let openDd = null;
+    const links = (dd) => Array.prototype.slice.call(dd.querySelectorAll('[data-dd-menu] a[href]'));
+    const btn = (dd) => dd.querySelector('[data-dd-toggle]');
+
+    function close(dd, refocus) {
+      if (!dd) return;
+      clearTimeout(dd._t);
+      dd.classList.remove('is-open');
+      dd._hover = false;
+      btn(dd).setAttribute('aria-expanded', 'false');
+      if (openDd === dd) openDd = null;
+      if (refocus) btn(dd).focus();
+    }
+    function open(dd, focusFirst, byHover) {
+      if (openDd && openDd !== dd) close(openDd);
+      clearTimeout(dd._t);
+      dd.classList.add('is-open');
+      dd._hover = !!byHover;
+      btn(dd).setAttribute('aria-expanded', 'true');
+      openDd = dd;
+      if (focusFirst) { const l = links(dd); if (l.length) l[0].focus(); }
+    }
+
+    dds.forEach((dd) => {
+      const b = btn(dd);
+      b.addEventListener('click', (e) => {
+        const isOpen = dd.classList.contains('is-open');
+        // A click right after a hover-open keeps the menu open instead of shutting it.
+        if (isOpen && dd._hover) { dd._hover = false; return; }
+        if (isOpen) close(dd); else open(dd, e.detail === 0);
+      });
+      b.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown') { e.preventDefault(); open(dd, true); }
+      });
+      dd.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' || e.key === 'Esc') {
+          if (dd.classList.contains('is-open')) { e.preventDefault(); close(dd, true); }
+          return;
+        }
+        if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+        const l = links(dd);
+        const i = l.indexOf(document.activeElement);
+        if (i === -1) return;
+        e.preventDefault();
+        l[(i + (e.key === 'ArrowDown' ? 1 : l.length - 1)) % l.length].focus();
+      });
+      dd.addEventListener('focusout', (e) => {
+        if (e.relatedTarget && !dd.contains(e.relatedTarget)) close(dd);
+      });
+      if (canHover) {
+        dd.addEventListener('mouseenter', () => {
+          clearTimeout(dd._t);
+          if (dd.classList.contains('is-open')) return;
+          dd._t = setTimeout(() => open(dd, false, true), 120);
+        });
+        dd.addEventListener('mouseleave', () => {
+          clearTimeout(dd._t);
+          if (!dd.classList.contains('is-open')) return;
+          dd._t = setTimeout(() => close(dd), 300);
+        });
+      }
+    });
+    document.addEventListener('click', (e) => {
+      if (openDd && !openDd.contains(e.target)) close(openDd);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (openDd && (e.key === 'Escape' || e.key === 'Esc') && !openDd.contains(document.activeElement)) close(openDd);
+    });
+  }
+
   function mountMobileCta(headerData) {
     // Sticky mobile CTA: append once, after the rest of the body's
     // already-rendered footer/leadbot, so it floats above them.
@@ -307,7 +475,7 @@
     document.body.appendChild(stick.firstElementChild);
     // Add bottom padding to clear the sticky bar on mobile only.
     const style = document.createElement('style');
-    style.textContent = '@media (max-width: 1279.98px) { body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); } }';
+    style.textContent = '@media (max-width: 1023.98px) { body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); } }';
     document.head.appendChild(style);
   }
 
@@ -318,6 +486,7 @@
     if (inline) {
       try { data = JSON.parse(inline.textContent) || {}; } catch (e) { /* defaults */ }
     }
+    wireDropdowns();
     wireMobileNavFocus();
     mountMobileCta(data);
     return;
@@ -325,12 +494,19 @@
 
   loadHeaderData()
     .then((headerData) => {
-      const navLinks = headerData.navLinks || [];
       const html =
         renderAnnouncement(headerData.announcementBar) +
-        renderHeader(headerData, navLinks) +
+        renderHeader(headerData) +
         renderCrumbs(headerData);
+      if (!document.getElementById('ota-hdr-css')) {
+        const css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = '/assets/css/header.css';
+        css.id = 'ota-hdr-css';
+        document.head.appendChild(css);
+      }
       slot.outerHTML = html;
+      wireDropdowns();
       wireMobileNavFocus();
       mountMobileCta(headerData);
     })
