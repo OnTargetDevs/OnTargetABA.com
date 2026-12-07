@@ -28,6 +28,10 @@
         {
           "href": "/autism-testing",
           "label": "Autism Testing"
+        },
+        {
+          "href": "/school-based-aba-therapy",
+          "label": "School-Based ABA"
         }
       ]
     },
@@ -41,6 +45,10 @@
         {
           "href": "/our-process",
           "label": "Our Process"
+        },
+        {
+          "href": "/clinical-philosophy",
+          "label": "Clinical Philosophy"
         },
         {
           "href": "/meet-the-team",
