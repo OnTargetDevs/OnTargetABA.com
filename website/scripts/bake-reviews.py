@@ -68,7 +68,11 @@ def main():
         with open(path, encoding="utf-8", newline="") as fh:
             src = fh.read()
         eol = "\r\n" if "\r\n" in src else "\n"
-        if len(BLOCK_RE.findall(src)) != 1:
+        blocks = len(BLOCK_RE.findall(src))
+        if blocks == 0:
+            print(f"bake-reviews: skip {name}, no {START} block yet")
+            continue
+        if blocks != 1:
             sys.exit(f"bake-reviews: {name} needs exactly one {START} ... {END} block")
         rendered = block(page_ids(own, data), reviews).replace("\n", eol)
         out = BLOCK_RE.sub(lambda _m: rendered, src)
