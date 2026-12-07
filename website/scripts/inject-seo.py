@@ -793,6 +793,7 @@ def faq_extras() -> list[dict]:
             continue
         a = html.unescape(re.sub(r"<[^>]+>", " ", a_match.group(1)))
         a = re.sub(r"\s+", " ", a).strip()
+        a = re.sub(r"\s+([.,;:!?)])", r"\1", a)
         if q and a:
             qa.append((q, a))
     if not qa:
