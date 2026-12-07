@@ -14,6 +14,33 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Changed
+
+- no idle Jotform connections on non-form pages; drop LeadTrap prefetch
+- preload the Fraunces weight the hero h1 actually uses (600)
+
+### Fixed
+
+- blog search box has an accessible name
+- stop injecting favicon links a page already declares
+- web app manifest uses the 2026 colors
+- homepage location cards keep their own focus glow, no extra ring
+- keyboard focus ring is visible on light and dark sections
+- breadcrumb links get a 44 px tap area on every inner page
+- phone menu items and bottom Call/Get Started bar reach 44 px
+- Contact's inline phone numbers get a 44 px tap area
+- footer legal links meet the 24 px minimum tap target
+- blog posts no longer ship a /blog canonical in their raw HTML
+- the one bare "Learn more" link now says where it goes
+- share previews on the 3 pages that had no Open Graph or Twitter tags
+- Salt Lake City and Ohio-locations descriptions fit Google's snippet
+- canonical on the 3 pages that had none (school-based ABA + 2 notices)
+- search phrase first, brand last in 3 titles where Google cut the phrase
+- homepage and contact JSON-LD parse again; CI checks every page's JSON-LD
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Chore
 
 - scope shared-asset PR audits and cap the job at 90 minutes
