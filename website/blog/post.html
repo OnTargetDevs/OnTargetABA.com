@@ -77,35 +77,95 @@
   html.post-ready #loading { display: none; }
   html.post-ready #article { display: block; }
 
-  .post-hero-inner { max-width: 56rem; margin: 0 auto; padding: 2rem 1.25rem 2.5rem; position: relative; }
-  @media (min-width: 1024px) { .post-hero-inner { padding: 3.5rem 1.25rem 4.5rem; } }
-  .post-back { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px;
-               font-size: .875rem; font-weight: 600; color: var(--c-teal-deep); margin-bottom: .5rem; }
-  .post-back:hover { color: var(--c-coral); }
+  /* One grid for the header band and the article, filling wide screens
+     (side gutters 20-40px, content up to 1560px):
+       <1024     one column
+       1024+     left rail (hero in the band, sticky TOC beside the article) | article
+       1440+     adds a right rail (takeaways, call card, related posts)
+     The header block always shares the article's left edge. */
+  .post-shell { max-width: 1640px; margin: 0 auto; padding: 0 clamp(1.25rem, 2.5vw, 2.5rem); position: relative; }
+  @media (min-width: 1024px) {
+    .post-shell { display: grid; grid-template-columns: 15rem minmax(0, 1fr); column-gap: 3rem; }
+    .post-band .post-shell { align-items: center; }
+    .post-head, .post-main { grid-column: 2; }
+    .post-hero-figure, .toc-aside { grid-column: 1; }
+    .post-head, .post-main, .post-hero-figure, .toc-aside, .post-rail { grid-row: 1; }
+  }
+  @media (min-width: 1280px) { .post-shell { grid-template-columns: 16.25rem minmax(0, 1fr); } }
+  @media (min-width: 1440px) {
+    .post-shell { grid-template-columns: 16.25rem minmax(0, 1fr) 21rem; }
+    .post-head { grid-column: 2 / span 2; }
+    .post-rail { grid-column: 3; }
+  }
+  .post-band .post-shell { padding-top: 1.5rem; padding-bottom: 1.75rem; }
+  @media (min-width: 1024px) { .post-band .post-shell { padding-top: 1.75rem; padding-bottom: 2rem; } }
   .post-title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; color: var(--c-ink);
-                font-size: clamp(2rem, 1.35rem + 3vw, 3.5rem); line-height: 1.08;
-                letter-spacing: -.015em; margin: 0 0 1rem; text-wrap: balance; }
-  .post-excerpt { font-size: 1.125rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 42rem; margin: 0; }
+                font-size: clamp(2rem, 1.5rem + 1.9vw, 2.6rem); line-height: 1.12;
+                letter-spacing: -.015em; margin: 0 0 .85rem; text-wrap: balance; }
+  .post-excerpt { font-size: 1.0625rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 80ch; margin: 0; }
   .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .9rem;
-               margin-top: 1.25rem; font-size: .9rem; color: var(--c-mute); }
-  .post-meta [data-sep]::before { content: "\00b7"; margin-right: .9rem; color: var(--c-line); }
+               margin-top: 1rem; font-size: 1rem; color: var(--c-ink-soft); }
+  .post-meta [data-sep]::before { content: "\00b7"; margin-right: .9rem; color: var(--c-ink-soft); }
   .post-meta .post-author { color: var(--c-ink); font-weight: 600; }
-  .post-cat-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+  .post-cat-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .85rem; }
 
-  .post-hero-figure { max-width: 64rem; margin: -1rem auto 0; padding: 0 1.25rem; position: relative; z-index: 10; }
-  .post-hero-figure .frame { border-radius: 1.5rem; overflow: hidden; box-shadow: var(--shadow-pop);
-                             background: var(--c-sage-soft); aspect-ratio: 16 / 9; }
+  /* Hero: never taller than 220px on phones / 300px on tablets (16:9,
+     cropped); from 1024px it sits in the left rail beside the header text
+     (4:3, 180-195px tall), so the article starts above the fold. */
+  .post-hero-figure { margin: 1.25rem 0 0; }
+  .post-hero-figure .frame { width: 100%; border-radius: 1.25rem; overflow: hidden; box-shadow: var(--shadow-pop);
+                             background: var(--c-sage-soft); aspect-ratio: 16 / 9; max-height: 220px; }
+  @media (min-width: 640px) { .post-hero-figure .frame { max-height: 300px; } }
+  @media (min-width: 1024px) {
+    .post-hero-figure { margin: 0; }
+    .post-hero-figure .frame { aspect-ratio: 4 / 3; max-height: none; }
+  }
   .post-hero-figure img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
-  .post-layout { max-width: 72rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; display: grid; gap: 3rem; }
-  @media (min-width: 1024px) {
-    .post-layout { grid-template-columns: 220px minmax(0, 1fr); padding-top: 3.5rem; }
-  }
-  .post-main { min-width: 0; max-width: 46rem; }
+  .post-main { min-width: 0; padding: 1.75rem 0 3rem; }
+  @media (min-width: 1024px) { .post-main { padding-top: 2rem; } }
+  .toc-aside { padding-top: 2rem; }
 
-  /* Long-form article: ~68ch measure, 18px on phones, 19px on desktop. */
-  .post-prose { color: var(--c-ink-soft); font-size: 1.125rem; line-height: 1.75;
-                max-width: 68ch; overflow-wrap: break-word; }
+  /* Right rail (1440px+ only): takeaways, a sticky call card, related posts. */
+  .post-rail { display: none; }
+  @media (min-width: 1440px) {
+    .post-rail { display: flex; flex-direction: column; gap: 1.25rem; padding: 2rem 0 3rem; min-width: 0; }
+    .post-prose .post-summary { display: none; }
+    .post-prose > .post-summary:first-child + * { margin-top: 0; }
+  }
+  .rail-sticky { position: sticky; top: 6rem; display: flex; flex-direction: column; gap: 1.25rem; }
+  .rail-card { background: #fff; border: 1px solid var(--c-line); border-radius: 1rem; padding: 1.1rem 1.25rem 1.25rem; }
+  .rail-label { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+                color: var(--c-teal-deep); margin: 0 0 .6rem; }
+  .rail-summary { border-left: 4px solid var(--c-coral); color: var(--c-ink); font-size: 1rem; line-height: 1.65; }
+  .rail-summary-body > * + * { margin-top: .6em; }
+  .rail-summary-body a { color: var(--c-teal-deep); text-decoration: underline; text-underline-offset: 3px; }
+  .rail-cta { color: #fff; border: 0; background: linear-gradient(135deg, var(--c-teal-deep), var(--c-ink)); }
+  .rail-cta .rail-label { color: var(--c-sun); }
+  .rail-cta p { color: rgba(255,255,255,.85); font-size: .95rem; line-height: 1.55; margin: 0 0 1rem; }
+  .rail-cta strong { display: block; color: #fff; font-family: 'Fraunces', Georgia, serif; font-weight: 600;
+                     font-size: 1.35rem; line-height: 1.2; margin-bottom: .4rem; }
+  .rail-cta .btn { width: 100%; justify-content: center; min-height: 48px; }
+  .rail-cta .btn + .btn { margin-top: .6rem; }
+  .rail-related ul { display: grid; gap: .25rem; }
+  .rail-related a { display: block; padding: .5rem 0; font-size: .95rem; line-height: 1.4; font-weight: 600;
+                    color: var(--c-ink); border-top: 1px solid var(--c-line); }
+  .rail-related li:first-child a { border-top: 0; }
+  .rail-related a:hover { color: var(--c-coral); }
+
+  /* "AI Summary" section of a post, shown as a callout. */
+  .post-prose .post-summary { margin: 0 0 2em; padding: 1.1rem 1.25rem 1.2rem; background: #fff;
+                              border: 1px solid var(--c-line); border-left: 4px solid var(--c-coral);
+                              border-radius: .5rem 1rem 1rem .5rem; color: var(--c-ink); }
+  .post-prose .post-summary > * + * { margin-top: .6em; }
+  .post-prose .post-summary-label { font-size: .8rem; font-weight: 700; letter-spacing: .12em;
+                                    text-transform: uppercase; color: var(--c-teal-deep); margin: 0; }
+
+  /* Long-form article: text lines capped at 80ch, 18px on phones, 19px on
+     desktop; images, tables and callouts use the full column width. */
+  .post-prose { color: var(--c-ink-soft); font-size: 1.125rem; line-height: 1.75; overflow-wrap: break-word; }
+  .post-prose > p, .post-prose > ul, .post-prose > ol, .post-prose > h2, .post-prose > h3,
+  .post-prose > h4, .post-prose > blockquote, .post-prose > pre, .post-prose > hr { max-width: 80ch; }
   @media (min-width: 1024px) { .post-prose { font-size: 1.1875rem; } }
   .post-prose > * + * { margin-top: 1.15em; }
   .post-prose h1 { display: none; }
@@ -155,16 +215,19 @@
   .post-prose tr:last-child td { border-bottom: 0; }
 
   /* Table of contents */
-  .toc-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em;
-               color: var(--c-mute); margin-bottom: .75rem; }
+  .toc-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em;
+               color: var(--c-ink-soft); margin-bottom: .75rem; }
   .toc-side { position: sticky; top: 6rem; max-height: calc(100vh - 8rem); overflow-y: auto; }
-  .toc-link { display: block; padding: .4rem .7rem .4rem 1rem; font-size: 13.5px; line-height: 1.4;
-              color: var(--c-mute); border-left: 2px solid transparent; border-radius: 0 6px 6px 0;
-              transition: color .15s, border-color .15s, background .15s; }
-  .toc-link:hover { color: var(--c-ink); background: var(--c-cream); }
-  .toc-link.toc-h3 { padding-left: 1.9rem; font-size: 12.5px; }
-  .toc-link.active { color: var(--c-teal-deep); font-weight: 600;
-                     border-left-color: var(--c-coral); background: var(--c-cream); }
+  .toc-link { display: block; padding: .45rem .7rem .45rem 1rem; font-size: 15px; line-height: 1.45;
+              color: var(--c-ink-soft); border-left: 3px solid transparent;
+              border-radius: 0 6px 6px 0; transition: color .15s, border-color .15s, background .15s; }
+  #toc-nav { border-left: 2px solid var(--c-line); }
+  .toc-side .toc-link { margin-left: -2px; }
+  .toc-side .toc-link span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .toc-link:hover { color: var(--c-ink); background: rgba(8,66,76,.05); }
+  .toc-link.toc-h3 { padding-left: 1.9rem; font-size: 14.5px; }
+  .toc-link.active { color: var(--c-ink); font-weight: 700;
+                     border-left-color: var(--c-coral); background: rgba(8,66,76,.07); }
   .toc-mobile { margin-bottom: 2rem; background: #fff; border: 1px solid var(--c-line);
                 border-radius: .9rem; overflow: hidden; }
   .toc-mobile summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem;
@@ -283,11 +346,12 @@
 <div id="progress" aria-hidden="true"></div>
 
 <main id="main-content">
-<!-- Loading state (template only: pre-rendered posts hide it via html.post-ready) -->
+<!-- loading-start: template only (unknown slug, ?slug= form); the build leaves it out of pre-rendered posts -->
 <div id="loading" class="max-w-3xl mx-auto px-5 py-24 text-center">
   <div class="inline-block w-10 h-10 rounded-full border-2 border-line border-t-coral spin"></div>
   <p class="mt-4 text-mute">Loading article&hellip;</p>
 </div>
+<!-- loading-end -->
 
 <!-- Not found state -->
 <div id="notfound" class="hidden max-w-3xl mx-auto px-5 py-24 text-center">
@@ -298,40 +362,37 @@
 
 <!-- ============ ARTICLE ============ -->
 <article id="article" class="hidden" aria-labelledby="post-title">
-  <header class="hero-bg relative overflow-hidden">
+  <header class="post-band hero-bg relative overflow-hidden">
     <div class="blob blob-coral w-[360px] h-[360px] -left-32 top-40" aria-hidden="true"></div>
     <div class="blob blob-sun w-[320px] h-[320px] -right-32 -top-10" aria-hidden="true"></div>
-    <div class="post-hero-inner">
-      <a href="/blog" class="post-back">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 19l-7-7 7-7"/></svg>
-        All articles
-      </a>
-      <div class="post-cat-row">
-        <span id="post-category" class="eyebrow" hidden><span class="dot"></span> <span data-cat></span></span>
+    <div class="post-shell">
+      <div class="post-head">
+        <div class="post-cat-row">
+          <span id="post-category" class="eyebrow" hidden><span class="dot"></span> <span data-cat></span></span>
+        </div>
+        <h1 id="post-title" class="post-title"></h1>
+        <p id="post-excerpt" class="post-excerpt"></p>
+        <div class="post-meta">
+          <span>By <span id="post-author" class="post-author">On Target ABA</span></span>
+          <time id="post-date" data-sep datetime=""></time>
+          <span id="post-read-time" data-sep hidden><span data-rt></span></span>
+        </div>
       </div>
-      <h1 id="post-title" class="post-title"></h1>
-      <p id="post-excerpt" class="post-excerpt"></p>
-      <div class="post-meta">
-        <span>By <span id="post-author" class="post-author">On Target ABA</span></span>
-        <time id="post-date" data-sep datetime=""></time>
-        <span id="post-read-time" data-sep hidden><span data-rt></span></span>
-      </div>
+      <!-- Hero image: box reserved up front (fixed ratio), so it never shifts the page -->
+      <figure id="post-hero-wrap" class="post-hero-figure" hidden>
+        <div class="frame">
+          <img id="post-hero-img" alt="" width="1024" height="576" fetchpriority="low" decoding="async">
+        </div>
+      </figure>
     </div>
   </header>
 
-  <!-- Hero image: 16:9 box reserved up front, so it never shifts the page -->
-  <figure id="post-hero-wrap" class="post-hero-figure" hidden>
-    <div class="frame">
-      <img id="post-hero-img" alt="" width="1024" height="576" fetchpriority="low" decoding="async">
-    </div>
-  </figure>
-
-  <div class="post-layout">
-    <!-- TOC sidebar (desktop) -->
+  <div class="post-shell">
+    <!-- TOC (desktop right rail) -->
     <aside class="toc-aside" aria-label="On this page">
       <div class="toc-side" id="toc-side" hidden>
         <p class="toc-title">On this page</p>
-        <nav id="toc-nav" class="border-l border-line" aria-label="Table of contents"></nav>
+        <nav id="toc-nav" aria-label="Table of contents"></nav>
       </div>
     </aside>
 
@@ -379,6 +440,26 @@
         </div>
       </div>
     </div>
+
+    <!-- Right rail (1440px+): takeaways, call card, related posts -->
+    <aside class="post-rail" aria-label="Article extras">
+      <section id="rail-summary" class="rail-card rail-summary" aria-label="Key takeaways" hidden>
+        <p class="rail-label">Key takeaways</p>
+        <div id="rail-summary-body" class="rail-summary-body"></div>
+      </section>
+      <div class="rail-sticky">
+        <div class="rail-card rail-cta">
+          <p class="rail-label">Quality care without the wait</p>
+          <p><strong>Ready to get started?</strong>Most families start in under 72 hours. We'll verify your insurance and help you skip the wait.</p>
+          <a href="tel:8889895011" class="btn btn-sun">Call (888) 989-5011</a>
+          <a href="/contact.html" class="btn btn-ghost text-white border-white/30 hover:bg-white/10">Get started today</a>
+        </div>
+        <nav id="rail-related" class="rail-card rail-related" aria-label="Keep reading" hidden>
+          <p class="rail-label">Keep reading</p>
+          <ul id="rail-related-list"></ul>
+        </nav>
+      </div>
+    </aside>
   </div>
 
   <!-- Related posts -->
@@ -400,18 +481,20 @@
 <script src="/assets/js/app.js?v=aa91bf35" defer></script>
 <script src="/assets/vendor/marked-12.0.2.min.js" defer></script>
 <script src="/assets/vendor/purify-3.0.8.min.js" defer></script>
+<script src="/assets/js/post-shape.js" defer></script>
 <!-- post-data -->
 <script>
 /* ============================================================
    Blog post renderer.
    - Slug from /blog/posts/{slug} (or the legacy ?slug= form).
-   - Post data: the build (scripts/build-blog-pages.py) embeds the
-     frontmatter, markdown body and related posts as JSON in
-     #post-data and pre-fills the hero, so the title, excerpt and
-     hero image paint with the HTML. Without it (unknown slug, the
-     ?slug= form) the markdown is fetched from /assets/blog/{slug}.md.
-   - The body renders via marked + DOMPurify (deferred, self-hosted),
-     after DOMContentLoaded. TOC, auto-links and related posts follow.
+   - Pre-rendered (/blog/posts/{slug}, #post-content[data-prerendered]):
+     the build (scripts/build-blog-pages.py + render-blog-posts.mjs)
+     wrote the article, TOC, header and related posts into the HTML.
+     This script only adds behaviour (TOC highlight, progress bar,
+     broken-image handling); it never re-renders the article.
+   - Otherwise (unknown slug, the ?slug= form) the markdown is fetched
+     from /assets/blog/{slug}.md and rendered via marked + DOMPurify +
+     post-shape.js (deferred, self-hosted), the same code the build runs.
    ============================================================ */
 (function () {
   'use strict';
@@ -472,13 +555,6 @@
     }[c]));
   }
 
-  function slugify(s) {
-    return (s || '').toLowerCase().trim()
-      .replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').slice(0, 80);
-  }
-
-  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-
   function formatDate(iso) {
     if (!iso) return '';
     const d = new Date(iso + 'T00:00:00Z');
@@ -486,14 +562,9 @@
     return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
   }
 
-  function idle(fn) {
-    if ('requestIdleCallback' in window) requestIdleCallback(fn, { timeout: 1500 });
-    else setTimeout(fn, 1);
-  }
-
   function showNotFound() {
     document.documentElement.classList.remove('post-ready');
-    els.loading.classList.add('hidden');
+    if (els.loading) els.loading.classList.add('hidden');
     els.article.classList.add('hidden');
     els.notfound.classList.remove('hidden');
     // A 200-status "not found" must not be indexed as thin content.
@@ -594,7 +665,6 @@
     window.__otaPostTitle = meta.title || '';
     const last = document.querySelector('nav[aria-label="Breadcrumb"] [aria-current="page"]');
     if (last && last.textContent !== title) last.textContent = title;
-    if (els.excerpt.textContent !== (meta.excerpt || '')) els.excerpt.textContent = meta.excerpt || '';
     if (meta.author && els.author) els.author.textContent = meta.author;
     if (meta.date) {
       els.date.textContent = formatDate(meta.date);
@@ -613,110 +683,56 @@
       els.heroImg.alt = meta.title || '';
       els.heroWrap.hidden = false;
     }
+  }
+
+  function watchImages() {
     els.heroImg.addEventListener('error', () => { els.heroWrap.hidden = true; });
     if (els.heroImg.complete && els.heroImg.getAttribute('src') && !els.heroImg.naturalWidth) els.heroWrap.hidden = true;
+    els.content.querySelectorAll('img').forEach(img => {
+      const hide = () => { (img.closest('figure') || img).style.display = 'none'; };
+      img.addEventListener('error', hide);
+      if (img.complete && !img.naturalWidth && img.getAttribute('src')) hide();
+    });
+    els.relatedGrid.querySelectorAll('img').forEach(img => {
+      img.addEventListener('error', () => { img.parentElement.remove(); });
+    });
   }
 
-  function renderMarkdown(body) {
+  // Template path only: marked + DOMPurify, then the same shaping the
+  // build applies (assets/js/post-shape.js).
+  function renderArticle(body, meta) {
+    let html;
     if (typeof marked !== 'undefined' && typeof DOMPurify !== 'undefined') {
       marked.setOptions({ gfm: true, breaks: false });
-      return DOMPurify.sanitize(marked.parse(body || ''), { ADD_ATTR: ['target', 'rel'] });
+      html = DOMPurify.sanitize(marked.parse(body || ''), { ADD_ATTR: ['target', 'rel'] });
+    } else {
+      // The vendor scripts failed to load: show the text as plain paragraphs.
+      html = String(body || '').split(/\n\s*\n/).map(p => p.trim())
+        .filter(Boolean).map(p => '<p>' + escapeHtml(p.replace(/^#+\s*/, '')) + '</p>').join('');
     }
-    // The vendor scripts failed to load: show the text as plain paragraphs.
-    return String(body || '').split(/\n\s*\n/).map(p => p.trim())
-      .filter(Boolean).map(p => '<p>' + escapeHtml(p.replace(/^#+\s*/, '')) + '</p>').join('');
+    if (window.OTAPostShape) return window.OTAPostShape.shape(html, meta, location.host);
+    return { html, toc: [], excerpt: meta.excerpt || '', summary: '' };
   }
 
-  // Structure-only tidy-up; the post's words are never changed.
-  function shapeContent(root, meta) {
-    const first = root.firstElementChild;
-    if (first && first.tagName === 'H1' && norm(first.textContent) === norm(meta.title)) first.remove();
-    // Headings that come before the first h2 (e.g. "AI Summary" as h3)
-    // would skip a level after the h1, so they become h2.
-    for (const h of Array.from(root.querySelectorAll('h1, h2, h3, h4, h5, h6'))) {
-      if (h.tagName === 'H1' || h.tagName === 'H2') break;
-      const h2 = document.createElement('h2');
-      for (const a of h.attributes) h2.setAttribute(a.name, a.value);
-      h2.innerHTML = h.innerHTML;
-      h.replaceWith(h2);
-    }
-    root.querySelectorAll('h1').forEach(h => {
-      const h2 = document.createElement('h2');
-      for (const a of h.attributes) h2.setAttribute(a.name, a.value);
-      h2.innerHTML = h.innerHTML;
-      h.replaceWith(h2);
-    });
-    root.querySelectorAll('table').forEach(t => {
-      if (t.parentElement && t.parentElement.classList.contains('table-wrap')) return;
-      const wrap = document.createElement('div');
-      wrap.className = 'table-wrap';
-      wrap.setAttribute('role', 'region');
-      wrap.setAttribute('tabindex', '0');
-      const cap = t.querySelector('caption');
-      wrap.setAttribute('aria-label', cap ? cap.textContent : 'Table');
-      t.replaceWith(wrap);
-      wrap.appendChild(t);
-    });
-    root.querySelectorAll('img').forEach(img => {
-      img.loading = 'lazy';
-      img.decoding = 'async';
-      if (!img.hasAttribute('alt')) img.alt = '';
-      img.addEventListener('error', () => {
-        const fig = img.closest('figure');
-        (fig || img).style.display = 'none';
-      });
-      // A markdown image title ![alt](src "caption") becomes a visible caption.
-      const caption = img.getAttribute('title');
-      if (caption && !img.closest('figure')) {
-        const host = img.parentElement && img.parentElement.tagName === 'P' && img.parentElement.childNodes.length === 1
-          ? img.parentElement : img;
-        const fig = document.createElement('figure');
-        const fc = document.createElement('figcaption');
-        fc.textContent = caption;
-        host.replaceWith(fig);
-        fig.appendChild(img);
-        fig.appendChild(fc);
-      }
-    });
-    root.querySelectorAll('a[href^="http"]').forEach(a => {
-      try {
-        const u = new URL(a.getAttribute('href'), location.href);
-        if (u.host !== location.host && !u.host.includes('ontargetaba.com')) {
-          a.target = '_blank';
-          a.rel = 'noopener noreferrer';
-        }
-      } catch (_) {}
-    });
-  }
-
-  function buildToc(content) {
-    const headings = Array.from(content.querySelectorAll('h2, h3'));
-    const used = new Set();
-    let items = headings.map((h, i) => {
-      const s = slugify(h.textContent) || ('section-' + i);
-      let uniq = s, n = 1;
-      while (used.has(uniq)) uniq = s + '-' + (++n);
-      used.add(uniq);
-      h.id = uniq;
-      return { id: uniq, text: h.textContent || '', tag: h.tagName.toLowerCase(), el: h };
-    });
-    const h2Count = items.filter(it => it.tag === 'h2').length;
-    if (h2Count < 3) return;
-    if (items.length > 14) items = items.filter(it => it.tag === 'h2');
-
-    const html = items.map(it => (
-      '<a class="toc-link' + (it.tag === 'h3' ? ' toc-h3' : '') + '" href="#' + it.id + '">' + escapeHtml(it.text) + '</a>'
-    )).join('');
+  function showToc(toc) {
+    if (!toc.length || !window.OTAPostShape) return;
+    const html = window.OTAPostShape.tocHtml(toc);
     els.tocNav.innerHTML = html;
     els.tocMobileNav.innerHTML = html;
     els.tocSide.hidden = false;
     els.tocMobile.hidden = false;
+  }
+
+  // TOC behaviour for either path: close the phone TOC on pick, and
+  // highlight the section being read.
+  function activateToc() {
+    if (els.tocMobile.hidden) return;
     els.tocMobileNav.addEventListener('click', e => {
       if (e.target.closest('a')) els.tocMobile.open = false;
     });
-
     if (!('IntersectionObserver' in window)) return;
     const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+    const ids = new Set(tocLinks.map(l => decodeURIComponent(l.getAttribute('href').slice(1))));
     const obs = new IntersectionObserver(entries => {
       entries.forEach(e => {
         if (!e.isIntersecting) return;
@@ -724,7 +740,7 @@
         tocLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === href));
       });
     }, { rootMargin: '-25% 0px -65% 0px', threshold: 0 });
-    items.forEach(it => obs.observe(it.el));
+    ids.forEach(id => { const h = document.getElementById(id); if (h) obs.observe(h); });
   }
 
   function setShareLinks(meta) {
@@ -750,69 +766,6 @@
     update();
   }
 
-  // Wrap the FIRST occurrence of each key phrase (case-insensitive, word
-  // boundary) in a link to the matching page. Skips existing links, code
-  // and headings. One link per phrase across the whole article.
-  const INTERNAL_LINK_MAP = [
-    ['ABA therapy',         '/our-services'],
-    ['autism testing',      '/autism-testing'],
-    ['autism evaluation',   '/autism-testing'],
-    ['BCBA',                '/our-process'],
-    ['early intervention',  '/early-intervention-autism-program'],
-    ['in-home ABA',         '/in-home-aba-therapy'],
-    ['center-based ABA',    '/center-based-aba-therapy'],
-    ['Salt Lake City',      '/murray-utah'],
-    ['Murray',              '/murray-utah'],
-    ['Cleveland',           '/locations'],
-    ['Columbus',            '/locations'],
-    ['insurance',           '/insurance'],
-  ];
-
-  function addInternalLinks(rootEl, map) {
-    const SKIP = new Set(['A', 'CODE', 'PRE', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'FIGCAPTION']);
-    const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const pending = map.map(([phrase, url]) => ({ phrase, url, re: new RegExp('\\b' + escapeRe(phrase) + '\\b', 'i') }));
-    const nodes = [];
-    const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, {
-      acceptNode(n) {
-        if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-        for (let p = n.parentNode; p && p !== rootEl; p = p.parentNode) {
-          if (p.nodeType === 1 && SKIP.has(p.tagName)) return NodeFilter.FILTER_REJECT;
-        }
-        return NodeFilter.FILTER_ACCEPT;
-      },
-    });
-    let cur;
-    while ((cur = walker.nextNode())) nodes.push(cur);
-
-    for (const node of nodes) {
-      if (!pending.length) break;
-      let remaining = node.nodeValue;
-      const frag = document.createDocumentFragment();
-      let mutated = false;
-      while (remaining.length && pending.length) {
-        let best = -1, bestIdx = -1, bestLen = 0;
-        pending.forEach((p, i) => {
-          const m = p.re.exec(remaining);
-          if (m && (bestIdx === -1 || m.index < bestIdx)) { best = i; bestIdx = m.index; bestLen = m[0].length; }
-        });
-        if (best === -1) break;
-        mutated = true;
-        if (bestIdx > 0) frag.appendChild(document.createTextNode(remaining.slice(0, bestIdx)));
-        const a = document.createElement('a');
-        a.href = pending[best].url;
-        a.textContent = remaining.substr(bestIdx, bestLen);
-        frag.appendChild(a);
-        pending.splice(best, 1);
-        remaining = remaining.slice(bestIdx + bestLen);
-      }
-      if (mutated) {
-        if (remaining) frag.appendChild(document.createTextNode(remaining));
-        node.parentNode.replaceChild(frag, node);
-      }
-    }
-  }
-
   function renderRelated(picks) {
     if (!picks || !picks.length) return;
     els.relatedGrid.innerHTML = picks.slice(0, 3).map(p => (
@@ -830,6 +783,12 @@
       img.addEventListener('error', () => { img.parentElement.remove(); });
     });
     els.related.hidden = false;
+    const rail = $('rail-related');
+    if (rail) {
+      $('rail-related-list').innerHTML = picks.slice(0, 3).map(p =>
+        '<li><a href="/blog/posts/' + encodeURIComponent(p.slug) + '">' + escapeHtml(p.title) + '</a></li>').join('');
+      rail.hidden = false;
+    }
   }
 
   // Same category first, nearest in date; then the newest others.
@@ -844,7 +803,6 @@
   }
 
   function loadRelated(meta) {
-    if (pre && Array.isArray(pre.related)) { renderRelated(pre.related); return; }
     const go = () => fetch('/assets/blog/index.json')
       .then(r => r.ok ? r.json() : null)
       .then(idx => { if (idx && Array.isArray(idx.posts)) renderRelated(pickRelated(idx.posts, slug, meta.category, meta.date)); })
@@ -856,38 +814,51 @@
     io.observe(els.related.parentElement.querySelector('.post-share') || els.related);
   }
 
-  const source = pre
-    ? Promise.resolve({ meta: pre.meta, body: pre.body })
-    : fetch('/assets/blog/' + slug + '.md')
-        .then(r => { if (!r.ok) throw new Error('not found: ' + r.status); return r.text(); })
-        .then(parseFrontmatter);
+  const safe = (fn, label) => {
+    try { fn(); } catch (e) { console.warn('post enrichment failed (' + label + '):', e); }
+  };
+
+  if (pre && els.content.hasAttribute('data-prerendered')) {
+    window.__otaPostTitle = pre.meta.title || '';
+    safe(() => watchImages(), 'images');
+    safe(() => activateToc(), 'toc');
+    safe(() => setProgressBar(), 'progress');
+    return;
+  }
+
+  const source = fetch('/assets/blog/' + slug + '.md')
+    .then(r => { if (!r.ok) throw new Error('not found: ' + r.status); return r.text(); })
+    .then(parseFrontmatter);
   const domReady = new Promise(res => {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', res, { once: true });
     else res();
   });
 
-  if (pre) { try { fillHeader(pre.meta); } catch (_) {} }
-
   Promise.all([source, domReady])
     .then(([{ meta, body }]) => {
       fillHeader(meta);
-      els.content.innerHTML = renderMarkdown(body);
+      const r = renderArticle(body, meta);
+      els.content.innerHTML = r.html;
+      els.excerpt.textContent = r.excerpt;
+      els.excerpt.hidden = !r.excerpt;
       // Show the article BEFORE the optional enrichments, so a bug in one
       // of them can't reach .catch() and mark a real post noindex.
       els.loading.classList.add('hidden');
       els.article.classList.remove('hidden');
       document.documentElement.classList.add('post-ready');
 
-      const safe = (fn, label) => {
-        try { fn(); } catch (e) { console.warn('post enrichment failed (' + label + '):', e); }
-      };
-      safe(() => shapeContent(els.content, meta), 'shape');
-      safe(() => buildToc(els.content), 'toc');
-      if (!pre) safe(() => applySeo(meta), 'seo');
+      safe(() => watchImages(), 'images');
+      safe(() => showToc(r.toc), 'toc');
+      safe(() => {
+        if (!r.summaryHtml) return;
+        $('rail-summary-body').innerHTML = r.summaryHtml;
+        $('rail-summary').hidden = false;
+      }, 'rail-summary');
+      safe(() => activateToc(), 'toc-behaviour');
+      safe(() => applySeo(meta), 'seo');
       safe(() => setShareLinks(meta), 'share');
       safe(() => setProgressBar(), 'progress');
       safe(() => loadRelated(meta), 'related');
-      idle(() => safe(() => addInternalLinks(els.content, INTERNAL_LINK_MAP), 'links'));
       if (location.hash.length > 1) {
         const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
         if (target) target.scrollIntoView();
