@@ -16,6 +16,17 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Changed
 
+- pre-render post pages and give posts an easier read
+
+### Fixed
+
+- keep heading order and use one Fraunces weight on posts
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Changed
+
 - faster first paint and LCP site-wide
 
 ### Docs
