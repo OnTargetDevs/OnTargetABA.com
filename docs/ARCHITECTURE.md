@@ -113,6 +113,7 @@ changes is a no-op.
 | 4 | `setup-fonts.sh`                     | Downloads woff2 files. Skips files that already exist.                   |
 | 5 | `selfhost-fonts.mjs`                 | Strips Google Fonts `<link>` tags, injects `<link rel="preload">`.       |
 | 6 | `add-skip-link.mjs`                  | Inserts the skip-to-content link as the first child of `<body>`.         |
+| 6b | `build-blog-pages.py`               | Copies the finished `blog/post.html` to `blog/posts/{slug}.html` per post with its own head meta (runs after `optimize-pages.py`). |
 | 7 | `build-sitemap.py`                   | Reads `index.json` + the static-page registry, emits `sitemap.xml`.      |
 | 8 | `indexnow-ping.py`                   | Reads `sitemap.xml`; pings recent URLs to api.indexnow.org.              |
 
@@ -139,10 +140,15 @@ The blog is one HTML template plus markdown source files. Adding a post is
 - **Renderer:** `blog/post.html` &mdash; loads `marked.min.js` + `DOMPurify` from
   a CDN, reads the slug from the URL, fetches the matching `.md`, renders it.
 - **Listing:** `blog.html` &mdash; fetches `index.json`, paints the cards.
-- **Pretty URLs:** `/blog/posts/{slug}` is rewritten to `/blog/post` (no `.html`)
-  by `_redirects` with a 200 (rewrite, not redirect). Using `/blog/post.html`
-  as the destination would trigger CF Pages' auto-strip and turn the rewrite
-  into a 308 that drops the slug &mdash; hence the extensionless form.
+- **Pretty URLs:** `/blog/posts/{slug}` is a real file. `build-blog-pages.py`
+  (run last among the HTML steps in `build.sh`) copies the built `post.html`
+  to `blog/posts/{slug}.html` per post with that post's title, description,
+  canonical, `og:*` and `twitter:*` in the raw head, so link previews
+  (Facebook, LinkedIn, iMessage; none run JS) show the post. CF Pages serves
+  it at the extensionless URL and 308s `/{slug}/` and `/{slug}.html` to it.
+  Unknown slugs get `blog/posts/404.html` (the unchanged template, HTTP 404),
+  which shows "Post not found" and sets noindex. `_redirects` must not carry a
+  `/blog/posts/*` rewrite: on CF Pages a 200 rewrite beats a static file.
 
 That's the entire blog &mdash; 161 markdown files and one template.
 
@@ -254,9 +260,10 @@ A user types `https://ontargetaba.com/blog/posts/aba-therapy-explained`:
 1. Cloudflare edge receives the request, hits the catch-all admin Function
    first. The visitor has no admin JWT, the path isn't a draft, so the
    Function passes through.
-2. CF Pages applies `_redirects`. The pattern `/blog/posts/*` matches and
-   rewrites to `/blog/post` (200, internal).
-3. CF Pages resolves `/blog/post` to `/blog/post.html` from the deploy.
+2. CF Pages applies `_redirects`; no rule matches a current post slug.
+3. CF Pages serves the build-time file `blog/posts/aba-therapy-explained.html`
+   (its head already carries the post's title and og tags). An unknown slug
+   gets `blog/posts/404.html` instead.
 4. The browser receives the HTML. The inlined `<script>` for Tailwind config
    runs; `header.js`, `footer.js`, and the marked/DOMPurify libs all begin
    loading.
