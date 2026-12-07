@@ -919,7 +919,7 @@ body {
 
 /* ---- Card links: the whole card is one link named by its title (aria-labelledby). ---- */
 .rd-cardlink { position: relative; cursor: pointer; outline: 2px solid transparent; outline-offset: -2px;
-  transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s cubic-bezier(.2,.7,.2,1), outline-color .2s; }
+  transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s cubic-bezier(.2,.7,.2,1); }
 .rd-cardlink:hover { transform: translateY(-4px); box-shadow: var(--shadow-pop); outline-color: var(--c-teal-bright); }
 .rd-cardlink:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 3px; box-shadow: 0 0 0 6px var(--c-sun); }
 @media (prefers-reduced-motion: reduce) { .rd-cardlink, .rd-cardlink:hover { transition: none; transform: none; } }
