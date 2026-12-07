@@ -47,10 +47,11 @@ a.rd-textlink[href="#verify"] { margin-top: 16px; }
 .rd-ins-tile:hover .rd-ins-plate { box-shadow: 0 0 0 3px var(--c-sun); }
 .rd-ins-tile:hover .rd-ins-name { color: var(--c-coral); }
 .rd-ins-tile:focus-visible { outline: 3px solid var(--c-sun); outline-offset: 3px; box-shadow: 0 0 0 3px var(--c-ink); border-radius: 14px; }
-.rd-ins-ask a.rd-ins-asklink { padding-block: 10px; color: var(--c-sun); text-decoration: underline; text-underline-offset: 3px; }
-.rd-ins-ask a.rd-ins-asklink:hover { color: #fff; }
+.rd-ins-ask ul:has(> li > .rd-ins-asklink) { gap: 0; margin-block: 2px 8px; }
+.rd-ins-ask a.rd-ins-asklink { display: block; padding-block: 10px; color: inherit; text-decoration: none; border-radius: 6px; }
+.rd-ins-ask a.rd-ins-asklink strong { text-decoration: underline; text-underline-offset: 3px; }
 .rd-ins-ask a.rd-ins-asklink:hover strong { color: #fff; }
-.rd-ins-ask a.rd-ins-asklink:focus-visible { outline: 3px solid var(--c-sun); outline-offset: 3px; box-shadow: none; border-radius: 4px; }
+.rd-ins-ask a.rd-ins-asklink:focus-visible { outline: 3px solid var(--c-sun); outline-offset: 2px; box-shadow: none; }
 
 /* Plans with conditions: dark card, yellow call button */
 .rd-ins-ask { margin-top: 12px; padding: 20px 18px; border-radius: 20px; background: var(--c-ink); color: var(--c-cream); }
