@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Chore
+
+- scope shared-asset PR audits and cap the job at 90 minutes
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Added
 
 - every lead keeps its ad source: fbclid, and the chat's attribution rule on every page
