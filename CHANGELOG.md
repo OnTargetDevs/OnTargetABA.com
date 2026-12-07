@@ -16,6 +16,20 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- parent meetings with the BCBA, up to weekly, replace the parent portal card
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
+- late diagnosis and ABA vs speech pages answer the parent's question first
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
 - fill wide screens: TOC rail left, article, right rail at 1440+
 
 ### Changed

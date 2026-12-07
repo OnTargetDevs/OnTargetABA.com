@@ -101,7 +101,7 @@ Sessions typically happen:
 * Daycare-based, providing ABA support in a familiar childcare setting
 * Or a combination, depending on your child's needs
 
-You can explore our flexible therapy formats [here](/our-services).
+You can explore [our flexible therapy formats](/our-services).
 
 ### Step 7: Ongoing Support, Parent Coaching & Progress Updates
 

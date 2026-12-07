@@ -85,3 +85,20 @@ div.rd-svc:hover { transform: none; box-shadow: none; border-color: var(--c-line
 /* Center finder beside its heading */
 .rd-lad-finder { margin-top: 20px; }
 @media (min-width: 768px) { .rd-lad-finder { margin-top: 8px; } }
+
+/* ---- 12/07 search + parent upgrade ---- */
+/* Quick-answer prose: short paragraphs, readable width */
+.rd-lad-prose { display: grid; gap: 14px; margin-top: 16px; }
+.rd-lad-prose p { font-size: 1.0625rem; line-height: 1.65; color: var(--c-ink-soft); max-width: 65ch; text-wrap: pretty; }
+
+/* Inline "read more" links under a section */
+.rd-lad-links { display: flex; flex-wrap: wrap; column-gap: 24px; row-gap: 0; margin-top: 12px; }
+
+/* "Helpful to bring" note under the evaluation steps */
+.rd-lad-tip { max-width: 720px; background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 20px; padding: 18px 20px; margin-top: 8px; }
+.rd-lad-tip p { margin-top: 6px; line-height: 1.6; color: var(--c-ink-soft); }
+
+/* Keep-reading cards: one column on phones, 2 then 4 across */
+@media (max-width: 767.98px) {
+  .rd-rail.rd-lad-reads { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); overflow: visible; margin-inline: 0; padding: 0; gap: 12px; }
+}

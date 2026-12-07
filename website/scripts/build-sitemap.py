@@ -24,6 +24,8 @@ SITE = (os.environ.get("SITE_DOMAIN") or "https://ontargetaba.com").rstrip("/")
 SITEMAP_PATH = ROOT / "sitemap.xml"
 ROBOTS_PATH = ROOT / "robots.txt"
 INDEX_JSON = ROOT / "assets" / "blog" / "index.json"
+REDIRECTS_PATH = ROOT / "_redirects"
+REDIRECT_STATUSES = {"301", "302", "308"}
 
 # (path, priority, changefreq) — paths are URLs without the .html
 # Thank-you confirmations are intentionally skipped (noindex'd in
@@ -47,6 +49,7 @@ STATIC_PAGES = [
     ("/contact",                          "0.85", "monthly"),
     ("/pre-intake-form",                  "0.8",  "monthly"),
     ("/aba-therapy-guide",                "0.7",  "monthly"),
+    ("/aba-glossary",                     "0.65", "monthly"),
     ("/careers",                          "0.7",  "monthly"),
     ("/become-an-rbt",                    "0.65", "monthly"),
     ("/rbt-jobs",                         "0.65", "monthly"),
@@ -111,6 +114,24 @@ def url_node(loc: str, lastmod: str, changefreq: str, priority: str) -> str:
     )
 
 
+def norm_path(path: str) -> str:
+    return path.rstrip("/") or "/"
+
+
+def load_redirect_sources() -> set[str]:
+    """Source paths _redirects sends elsewhere; the sitemap must not list them."""
+    if not REDIRECTS_PATH.exists():
+        return set()
+    sources: set[str] = set()
+    for line in REDIRECTS_PATH.read_text(encoding="utf-8-sig").splitlines():
+        fields = line.split()
+        if len(fields) < 3 or fields[0].startswith("#"):
+            continue
+        if fields[2] in REDIRECT_STATUSES:
+            sources.add(norm_path(fields[0]))
+    return sources
+
+
 def load_blog_posts() -> list[dict]:
     if not INDEX_JSON.exists():
         print(f"  ! {INDEX_JSON.relative_to(ROOT)} missing; "
@@ -126,6 +147,7 @@ def load_blog_posts() -> list[dict]:
 
 def main() -> int:
     today = today_iso()
+    redirected = load_redirect_sources()
 
     parts: list[str] = []
     parts.append('<?xml version="1.0" encoding="UTF-8"?>\n')
@@ -135,6 +157,9 @@ def main() -> int:
     static_count = 0
     for path, priority, changefreq in STATIC_PAGES:
         if path in SKIP:
+            continue
+        if norm_path(path) in redirected:
+            print(f"  - skipped (redirect source): {path}")
             continue
         loc = SITE if path == "/" else SITE + path
         parts.append(url_node(loc, today, changefreq, priority))
@@ -146,6 +171,9 @@ def main() -> int:
     for p in posts:
         slug = (p.get("slug") or "").strip()
         if not slug:
+            continue
+        if norm_path(f"/blog/posts/{slug}") in redirected:
+            print(f"  - skipped (redirect source): /blog/posts/{slug}")
             continue
         lastmod = (p.get("date") or today).strip() or today
         loc = f"{SITE}/blog/posts/{slug}"
