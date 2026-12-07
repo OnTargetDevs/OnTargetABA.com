@@ -9,14 +9,15 @@ to blog/posts/<slug>.html for every post in assets/blog/index.json, with the
 post's own title, description, canonical, og:*, twitter:* and BlogPosting +
 BreadcrumbList JSON-LD already in the head.
 
-The body is pre-filled too, so the post paints without waiting on JS: the
-h1, excerpt, author/date/read-time line, category, breadcrumb and hero image
-are in the HTML (the h1 and excerpt are the mobile LCP; the hero sits just
-below the fold, so it is not preloaded), and the post's frontmatter, markdown body
-and three related posts are embedded as JSON in <script id="post-data">.
-post.html's script renders the markdown from that JSON instead of fetching
-assets/blog/<slug>.md and index.json. The template itself still works alone
-(it fetches when #post-data is absent). Slugs with no file get
+The body is pre-rendered too, so the post paints complete with no JS and
+no loader: the h1, excerpt (trimmed to whole sentences), author/date/read
+time, category, breadcrumb, hero image, the article HTML, the table of
+contents, share links and three related posts. The markdown is rendered in
+one Node run by render-blog-posts.mjs (vendored marked + assets/js/post-shape.js,
+the code post.html runs in the browser). Pre-rendered pages drop the loader
+markup and the marked/DOMPurify/post-shape script tags; <script id="post-data">
+keeps only the slug and frontmatter. If Node fails, a post gets the
+head-only page and renders in the browser as before. Slugs with no file get
 blog/posts/404.html, an unchanged copy of the template, which shows its
 "Post not found" page.
 _redirects must not rewrite /blog/posts/*: on CF Pages that rule beats a
@@ -30,9 +31,11 @@ from __future__ import annotations
 import html
 import json
 import re
+import subprocess
 import sys
 import time
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "blog" / "post.html"
@@ -162,14 +165,61 @@ def jsonld_for(meta: dict, url: str, image: str) -> str:
     return json_for_script({"@context": "https://schema.org", "@graph": [posting, crumbs]})
 
 
-def render_body(rest: str, post: dict, meta: dict, body: str, related: list[dict]) -> str:
-    """Pre-fill the article hero and embed the post data (see module docstring)."""
+def related_html(picks: list[dict]) -> str:
+    """Same cards as renderRelated() in blog/post.html."""
+    cards = []
+    for p in picks[:3]:
+        thumb = (f'<div class="thumb"><img src="{esc(p["hero_image"])}" alt="" loading="lazy" decoding="async" '
+                 f'width="400" height="225"></div>') if p.get("hero_image") else ""
+        cat = f'<div class="cat">{esc(p["category"])}</div>' if p.get("category") else ""
+        exc = f'<p>{esc(p["excerpt"])}</p>' if p.get("excerpt") else ""
+        cards.append(f'<a href="/blog/posts/{quote(p["slug"])}" class="related-card">{thumb}<div class="body">'
+                     f'{cat}<h3>{esc(p.get("title", ""))}</h3>{exc}<div class="more">Read article &rarr;</div></div></a>')
+    return "".join(cards)
+
+
+def render_body(rest: str, post: dict, meta: dict, art: dict, related: list[dict]) -> str:
+    """Write the rendered article, header, TOC, share links and related posts into the page."""
     title = (meta.get("title") or post["title"]).strip()
     hero = (meta.get("hero_image") or "").strip()
+    url = f"{ORIGIN}/blog/posts/{post['slug']}"
+    a, b = rest.find("<!-- loading-start"), rest.find("<!-- loading-end -->")
+    if a < 0 or b < a:
+        raise SystemExit("build-blog-pages: blog/post.html has no loading-start/loading-end markers")
+    rest = rest[:a] + rest[b + len("<!-- loading-end -->"):]
+    rest = sub_once(rest, '<article id="article" class="hidden"', '<article id="article"', "#article")
     rest = sub_once(rest, '<h1 id="post-title" class="post-title"></h1>',
                     f'<h1 id="post-title" class="post-title">{esc(title)}</h1>', "#post-title")
+    excerpt = art.get("excerpt") or ""
     rest = sub_once(rest, '<p id="post-excerpt" class="post-excerpt"></p>',
-                    f'<p id="post-excerpt" class="post-excerpt">{esc(meta.get("excerpt", ""))}</p>', "#post-excerpt")
+                    f'<p id="post-excerpt" class="post-excerpt">{esc(excerpt)}</p>' if excerpt
+                    else '<p id="post-excerpt" class="post-excerpt" hidden></p>', "#post-excerpt")
+    rest = sub_once(rest, '<div id="post-content" class="post-prose"></div>',
+                    f'<div id="post-content" class="post-prose" data-prerendered>{art["html"]}</div>', "#post-content")
+    if art.get("toc_html"):
+        rest = sub_once(rest, '<div class="toc-side" id="toc-side" hidden>', '<div class="toc-side" id="toc-side">', "#toc-side")
+        rest = sub_once(rest, '<nav id="toc-nav" aria-label="Table of contents"></nav>',
+                        f'<nav id="toc-nav" aria-label="Table of contents">{art["toc_html"]}</nav>', "#toc-nav")
+        rest = sub_once(rest, '<details id="toc-mobile" class="toc-mobile" hidden>', '<details id="toc-mobile" class="toc-mobile">', "#toc-mobile")
+        rest = sub_once(rest, '<nav id="toc-mobile-nav" aria-label="Table of contents"></nav>',
+                        f'<nav id="toc-mobile-nav" aria-label="Table of contents">{art["toc_html"]}</nav>', "#toc-mobile-nav")
+    shares = {
+        "share-fb": "https://www.facebook.com/sharer/sharer.php?u=" + quote(url, safe=""),
+        "share-tw": "https://twitter.com/intent/tweet?url=" + quote(url, safe="") + "&text=" + quote(title, safe=""),
+        "share-li": "https://www.linkedin.com/sharing/share-offsite/?url=" + quote(url, safe=""),
+    }
+    if meta.get("source_url"):
+        shares["post-source"] = meta["source_url"]
+    for el_id, href in shares.items():
+        rest = sub_once(rest, f'<a id="{el_id}" href="#"', f'<a id="{el_id}" href="{esc(href)}"', f"#{el_id}")
+    if related:
+        rest = sub_once(rest, 'aria-labelledby="related-heading" hidden>', 'aria-labelledby="related-heading">', "#related-section")
+        rest = sub_once(rest, '<div id="related-grid" class="related-grid"></div>',
+                        f'<div id="related-grid" class="related-grid">{related_html(related)}</div>', "#related-grid")
+    for tag in ('<script src="/assets/vendor/marked-12.0.2.min.js" defer></script>\n',
+                '<script src="/assets/vendor/purify-3.0.8.min.js" defer></script>\n',
+                '<script src="/assets/js/post-shape.js" defer></script>\n'):
+        rest = sub_once(rest, tag, "", tag.strip())
     if meta.get("author"):
         rest = sub_once(rest, '<span id="post-author" class="post-author">On Target ABA</span>',
                         f'<span id="post-author" class="post-author">{esc(meta["author"])}</span>', "#post-author")
@@ -193,7 +243,7 @@ def render_body(rest: str, post: dict, meta: dict, body: str, related: list[dict
     crumb = 'aria-current="page">Article</span>'
     if rest.count(crumb) == 1:
         rest = rest.replace(crumb, f'aria-current="page">{esc(title)}</span>', 1)
-    data = {"slug": post["slug"], "meta": meta, "body": body, "related": related}
+    data = {"slug": post["slug"], "meta": meta}
     return sub_once(rest, "<!-- post-data -->",
                     f'<script id="post-data" type="application/json">{json_for_script(data)}</script>',
                     "<!-- post-data --> marker")
@@ -257,6 +307,25 @@ def render(head: str, post: dict, meta: dict) -> str:
     return sub_once(head, '<html lang="en">', '<html lang="en" class="post-ready">', '<html lang="en">')
 
 
+def render_articles(sources: dict[str, tuple[dict, str]]) -> dict[str, dict]:
+    """Markdown -> article HTML for every post, in one Node run (render-blog-posts.mjs)."""
+    if not sources:
+        return {}
+    payload = json.dumps([{"slug": s, "meta": m, "body": b} for s, (m, b) in sources.items()], ensure_ascii=False)
+    try:
+        proc = subprocess.run(["node", str(ROOT / "scripts" / "render-blog-posts.mjs")],
+                              input=payload.encode("utf-8"), capture_output=True, timeout=300, check=True)
+        out = json.loads(proc.stdout.decode("utf-8"))
+    except (OSError, subprocess.SubprocessError, ValueError) as exc:
+        detail = getattr(exc, "stderr", b"") or b""
+        print(f"  ! WARNING: article pre-render failed ({exc}); posts fall back to rendering in the browser. "
+              f"{detail.decode('utf-8', 'replace')[-800:]}")
+        return {}
+    if out.get("raw_html_escaped"):
+        print(f"  ! {out['raw_html_escaped']} raw HTML block(s) in post markdown were escaped (shown as text)")
+    return out.get("posts", {})
+
+
 def main() -> int:
     started = time.perf_counter()
     template = TEMPLATE.read_text(encoding="utf-8")
@@ -273,19 +342,30 @@ def main() -> int:
     for stale in OUT_DIR.glob("*.html"):
         stale.unlink()
 
-    written = skipped = total_bytes = 0
+    usable, sources = [], {}
     for post in posts:
         slug = (post.get("slug") or "").strip()
         if not SLUG_RE.fullmatch(slug) or not (post.get("title") or "").strip():
             print(f"  ! skipped post with unusable slug/title: {slug!r}")
-            skipped += 1
             continue
+        usable.append(post)
         md_path = BLOG_DIR / f"{slug}.md"
         if md_path.is_file():
-            meta, body = parse_post(md_path.read_text(encoding="utf-8"))
-            page = render(head, post, meta) + render_body(rest, post, meta, body, pick_related(posts, post))
+            sources[slug] = parse_post(md_path.read_text(encoding="utf-8"))
         else:
             print(f"  ! {slug}: no assets/blog/{slug}.md; writing the head-only page")
+
+    rendered = render_articles(sources)
+    written = total_bytes = 0
+    skipped = len(posts) - len(usable)
+    for post in usable:
+        slug = post["slug"].strip()
+        art = rendered.get(slug)
+        if art is not None:
+            meta = sources[slug][0]
+            page = render(head, post, meta) + render_body(rest, post, meta, art, pick_related(posts, post))
+        else:
+            # No article HTML: the template's JS fetches and renders the post.
             page = render(head, post, {}) + rest
         data = page.encode("utf-8")
         (OUT_DIR / f"{slug}.html").write_bytes(data)
@@ -297,8 +377,8 @@ def main() -> int:
     (OUT_DIR / "404.html").write_bytes(template.encode("utf-8"))
 
     elapsed = time.perf_counter() - started
-    print(f"  + blog/posts: {written} pages ({total_bytes / 1_048_576:.1f} MiB), "
-          f"{skipped} skipped, {elapsed:.2f}s")
+    print(f"  + blog/posts: {written} pages, {len(rendered)} pre-rendered "
+          f"({total_bytes / 1_048_576:.1f} MiB), {skipped} skipped, {elapsed:.2f}s")
     return 0
 
 

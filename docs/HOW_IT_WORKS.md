@@ -86,26 +86,38 @@ Concrete example: `https://ontargetaba.com/blog/posts/aba-therapy-explained`.
    `index.json`, copied from the finished `blog/post.html`. `_redirects` has
    no `/blog/posts/*` rewrite: on CF Pages a rewrite beats the static file.
    Unknown slugs get `blog/posts/404.html`, the plain template.
-2. **Pre-filled HTML.** Each per-post file already carries the post's title,
-   description, canonical, og/twitter tags, `BlogPosting` + `BreadcrumbList`
-   JSON-LD, the hero (h1, excerpt, author, date, read time, category, hero
-   image), the breadcrumb title, and `<html class="post-ready">`, which shows
-   the article and hides the loader with no JS. The post's frontmatter,
-   markdown body and three related posts are embedded as JSON in
-   `<script id="post-data" type="application/json">`.
-3. **Render.** `marked` and `DOMPurify` are self-hosted
-   (`/assets/vendor/marked-12.0.2.min.js`, `/assets/vendor/purify-3.0.8.min.js`,
-   byte-identical to the jsDelivr files the page used to load) and `defer`red.
-   On `DOMContentLoaded` the inline renderer parses the embedded markdown,
-   sanitises it, drops a leading `# Title` that repeats the h1, wraps tables
-   in a scrollable box, turns a markdown image title into a `<figcaption>`,
-   builds the table of contents (3+ h2s), and shows the related cards. Key
-   phrases are auto-linked to service pages in an idle callback.
-4. **Fallback.** Without `#post-data` (the template itself, the legacy
-   `/blog/post.html?slug=` form) the script fetches
-   `/assets/blog/<slug>.md`, fills the hero and head tags itself, and fetches
-   `index.json` for related posts only when the reader nears the end.
-   A missing post shows "Post not found" and sets `noindex`.
+2. **Pre-rendered HTML.** Each per-post file already carries the post's
+   title, description, canonical, og/twitter tags, `BlogPosting` +
+   `BreadcrumbList` JSON-LD, the header block (h1, excerpt, author, date,
+   read time, category, hero image), the breadcrumb title, **the article
+   itself**, the table of contents, share links and three related-post
+   cards. There is no loader in the file and the article is visible in the
+   first paint. The markdown is rendered at build time by
+   `scripts/render-blog-posts.mjs` (Node, no npm deps): the vendored
+   `marked` 12.0.2 (gfm, no breaks), raw HTML in the markdown escaped, then
+   `assets/js/post-shape.js`: drops a leading `# Title` that repeats the h1,
+   turns the first "AI Summary" section (`## 🧠 AI Summary:`, `### AI Summary`,
+   `## AI Summary`, `### AI Summary:`, `## 🧠 Summary:`) into a "Key takeaways"
+   callout kept out of the TOC, makes headings before the first h2 into h2s,
+   wraps tables in a scrollable box, turns a markdown image title into a
+   `<figcaption>`, drops unsafe URL schemes, opens off-site links in a new
+   tab, gives h2/h3 ids and builds the TOC (3+ h2s), and links the first
+   mention of key phrases to service pages. The header excerpt is trimmed to
+   its last full sentence and left out when the summary callout repeats it.
+3. **Behaviour only.** On a pre-rendered page (`#post-content[data-prerendered]`)
+   the inline script never re-renders: it wires the TOC highlight, the
+   phone TOC, the reading progress bar and broken-image handling. marked,
+   DOMPurify and post-shape.js are not loaded. `<script id="post-data">`
+   carries only the slug and frontmatter.
+4. **Fallback.** The template itself (`blog/posts/404.html` for unknown
+   slugs, the legacy `/blog/post.html?slug=` form) fetches
+   `/assets/blog/<slug>.md` and renders it in the browser with marked +
+   DOMPurify + the same `post-shape.js`, fills the header and head tags,
+   and fetches `index.json` for related posts only when the reader nears
+   the end. A missing post shows "Post not found" and sets `noindex`. If
+   Node fails during the build, the post pages fall back to this path.
+5. **Prefetch.** `/blog` and every post carry a speculation rule
+   (`optimize-pages.py`) that prefetches `/blog/posts/*` on hover or press.
 
 Adding or editing a post is still just the `.md` file; the build does the rest.
 
