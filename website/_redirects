@@ -220,15 +220,17 @@
 /blog/:slug    /blog/posts/:slug   301
 
 # =============================================================
-# Pretty blog URLs: /blog/posts/{slug} serves /blog/post.html while
-# keeping the slug in the URL bar.
+# Pretty blog URLs: /blog/posts/{slug} is a real file. The build
+# (scripts/build-blog-pages.py) writes blog/posts/{slug}.html for every
+# post, with the post's own title/description/og tags in the raw HTML so
+# link previews work without JS; CF Pages serves it at the extensionless
+# URL and 308s /blog/posts/{slug}/ and .html to it.
 #
-# IMPORTANT: destination is `/blog/post` (no .html). CF Pages auto-
-# strips `.html` from any URL it serves directly — if we used
-# `/blog/post.html` here, the auto-strip would turn this rewrite into
-# a 308 redirect to `/blog/post`, dropping the slug. The extensionless
-# form makes CF Pages internally resolve `/blog/post` to `/blog/post.html`
-# without changing the URL.
+# There is deliberately NO `/blog/posts/*` rewrite here any more: on CF
+# Pages a 200 rewrite in _redirects wins over a static file at the same
+# path (verified on a preview deploy 2026-12-06: with the files deployed,
+# every post still served the generic template). An unknown slug falls
+# through to blog/posts/404.html, a copy of blog/post.html that CF Pages
+# serves as the nearest 404 page; its JS shows "Post not found" and sets
+# noindex, now with a real 404 status.
 # =============================================================
-/blog/posts/*   /blog/post   200
-/blog/posts/*/  /blog/post   200

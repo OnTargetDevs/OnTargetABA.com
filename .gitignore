@@ -22,3 +22,6 @@ website/.dev.vars.*
 node_modules/
 .lighthouseci/
 __pycache__/
+
+# Build output: per-post static pages (website/scripts/build-blog-pages.py)
+website/blog/posts/

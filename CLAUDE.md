@@ -142,11 +142,12 @@ the CF dashboard) to ping every URL after a large content change.
 
 ### Routing files (CF Pages reads these from the deploy root)
 
-- **`_redirects`** — rewrites `/blog/posts/{slug}` → `/blog/post` (status 200).
-  **Do not** use `/blog/post.html` as the destination: CF Pages strips
-  `.html` from anything it serves, which would turn the rewrite into a
-  308 redirect and drop the slug. The extensionless destination resolves
-  to `/blog/post.html` internally without changing the URL bar.
+- **`_redirects`** — has **no** `/blog/posts/*` rewrite. Each post is a real
+  file, `blog/posts/{slug}.html`, written at build time by
+  `build-blog-pages.py`; an unknown slug gets `blog/posts/404.html` (the
+  template, served by CF Pages as the nearest 404). **Do not** add a
+  `/blog/posts/*` 200 rewrite back: on CF Pages it wins over the static
+  files and every post loses its own link preview.
 - **`_headers`** — security headers (CSP-lite), correct MIME types for
   `sitemap.xml` / `robots.txt` / the IndexNow key file, long cache for
   immutable images, short cache for blog markdown.
@@ -179,6 +180,7 @@ the CF dashboard) to ping every URL after a large content change.
 | `inject-seo.py` | Re-injects schema.org JSON-LD `@graph` + OpenGraph + Twitter + canonical meta into every page. Idempotent (uses `<!-- auto-seo-start -->` / `<!-- auto-seo-end -->` markers). Visual breadcrumbs are now rendered by `assets/js/header.js` and no longer injected here. |
 | `bake-header.py` | Runs in `build.sh` right after `inject-seo.py`. Renders the header `header.js` would draw (announcement bar, nav with the page's active link, mobile panel, breadcrumb when the page has no static one) from `assets/data/header.json` into every page that loads `header.js`, replacing `<div id="site-header"></div>`. Idempotent (`<!-- ota-header-baked-start -->` / `-end -->`); moves an `auto-crumb` block that `inject-seo.py` dropped inside the baked block back out. `header.js` sees `header[data-ota-baked]` and only wires the menu and the sticky call bar. Admin header edits (a PR to `header.json`) are baked by the next deploy; re-run it locally after editing `header.json` or the markup in `header.js` (keep the two in step). |
 | `build-blog-index.py` | Generates `assets/blog/index.json` from `assets/blog/*.md` frontmatter. |
+| `build-blog-pages.py` | Runs in `build.sh` after `optimize-pages.py`. Copies the fully built `blog/post.html` to `blog/posts/{slug}.html` for every post in `index.json`, with that post's title, description, canonical, `og:*` and `twitter:*` (image = absolute `hero_image`, else `og-default-2026.png`) in the raw head, so Facebook/LinkedIn/iMessage previews work without JS. Body and scripts are unchanged. Also writes `blog/posts/404.html` (unchanged template) for unknown slugs. Output is git-ignored. |
 | `build-sitemap.py` | Reads `index.json` + the static-page registry → emits `sitemap.xml` and `robots.txt`. |
 | `indexnow-ping.py` | Submits recent (last 14d) URLs from `sitemap.xml` to api.indexnow.org. `--all` pings every URL. |
 | `embed-jotforms.py` | Swaps placeholder forms for real Jotform `jsform` embeds. Idempotent. |
@@ -190,7 +192,9 @@ the CF dashboard) to ping every URL after a large content change.
 `optimize-pages.py` MUST run *after* every HTML-touching script
 (`inject-seo`, `selfhost-fonts`, `add-skip-link`) or its idempotent
 markers can be clobbered. `build.sh` orders it correctly between
-`add-skip-link.mjs` and `build-sitemap.py` — don't reorder.
+`add-skip-link.mjs` and `build-sitemap.py` — don't reorder. The one HTML
+writer after it is `build-blog-pages.py`, which only copies the finished
+`blog/post.html`, so it must stay last.
 
 For end-to-end common-issue diagnosis (1101, redirect_uri_mismatch,
 NXDOMAIN caching, empty `build_command`, wrangler-login deadlocks),
@@ -256,7 +260,7 @@ right column already hosts location cards. Build order in `build.sh`:
 ## Things the user has corrected / preferred
 
 - **Real customer reviews only** — don't fabricate testimonials. Currently in the marquee (sources are real Google reviews provided by the user): S. R., A. D., C. S., D. M., Carmen E., Jack M., **Andreana Tadaj**, **Ruchie Kaplan** (Cleveland), **Zi Zi World Tarpeh** (Columbus airport).
-- **Markdown blog rendering at runtime** — don't generate 161 static HTML files. Use the single `blog/post.html` template + the `marked.js`/DOMPurify pattern, like Agudah-MD.
+- **Markdown blog rendering at runtime** — the single `blog/post.html` template + the `marked.js`/DOMPurify pattern, like Agudah-MD. Never commit per-post HTML. The build-time copies in `blog/posts/` (2026-12-06) differ from the template only in head meta tags, for link previews; edit the template, never the copies.
 - **No puzzle-piece imagery** for autism content — the autism community has moved away from it. Stick to the brand's target/bullseye + warm photography.
 - **HTML entities for arrows / em-dashes / quotes** in body text — protects against mojibake when a CDN or server picks the wrong charset. `fix-encoding.ps1` enforces this.
 - **Move tools to `scripts/`** — keep the website folder clean of `.ps1` / `.py` build artifacts.
