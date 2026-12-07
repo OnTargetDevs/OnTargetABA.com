@@ -16,6 +16,17 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- legal links move up; bottom bar is one line; credit to shalomkarr.com
+
+### Fixed
+
+- only one 'Built by' credit after the .com switch
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
 - static page per post so shared links show the post's own preview
 
 ### Fixed
