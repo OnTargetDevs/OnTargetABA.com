@@ -49,8 +49,7 @@ def block(ids, reviews):
 
 
 def page_ids(own, data):
-    ids = list(dict.fromkeys(own + data["fill_order"]))
-    return ids[: data["max_per_page"]]
+    return list(dict.fromkeys(own + data["fill_order"] + list(data["reviews"])))
 
 
 def main():
