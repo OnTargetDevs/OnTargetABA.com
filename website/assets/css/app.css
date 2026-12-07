@@ -508,9 +508,12 @@ body {
 }
 
 /* =========== Focus =========== */
+/* Two-tone ring: sun alone is 1.6:1 on the light pages, ink alone vanishes
+   on the dark bands; together one ring always clears 3:1 (WCAG 1.4.11). */
 :focus-visible {
   outline: 3px solid var(--c-sun);
   outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--c-ink);
   border-radius: 6px;
 }
 
@@ -1237,7 +1240,7 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 }
 .rd-home-loc__name a { color: inherit; text-decoration: none; }
 .rd-home-loc__name a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
-.rd-home-loc__name a:focus-visible { outline: none; }
+.rd-home-loc__name a:focus-visible { outline: none; box-shadow: none; }
 .rd-home-loc:focus-within { box-shadow: 0 0 0 3px var(--c-teal-bright); }
 .rd-home-loc__addr { margin-top: 8px; font-size: .92rem; line-height: 1.5; color: var(--c-ink-soft); }
 .rd-home-loc .rd-home-hrs { margin-bottom: 18px; }

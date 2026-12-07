@@ -62,7 +62,7 @@
     const cols = columns.map((c, i) => renderColumn(c, i === 3 || /location/i.test(c.title))).join('');
 
     const legal = legalLinks.map((l) =>
-      '<a href="' + esc(l.href) + '" class="hover:text-white">' + esc(l.label) + '</a>'
+      '<a href="' + esc(l.href) + '" class="inline-block py-1 hover:text-white">' + esc(l.label) + '</a>'
     ).join('');
 
     return (

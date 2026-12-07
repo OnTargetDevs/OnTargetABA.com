@@ -8,8 +8,8 @@
   "orientation": "portrait",
   "lang": "en-US",
   "dir": "ltr",
-  "theme_color": "#00B7EA",
-  "background_color": "#FAF5E6",
+  "theme_color": "#08424C",
+  "background_color": "#FBFAEA",
   "categories": ["health", "medical", "education"],
   "icons": [
     {

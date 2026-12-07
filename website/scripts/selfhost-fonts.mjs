@@ -65,17 +65,16 @@ for (const path of files) {
   html = html.replace(PRECONNECT_GSTATIC, '');
   html = html.replace(GFONTS_STYLESHEET, '');
 
-  // Preload the Fraunces weight the first paint actually uses. The display
-  // headings (hero h1 included — the mobile LCP element) all render at
-  // Fraunces 400, because the `font-700`/`font-600` utility classes are
-  // no-ops in this build. Pages shipped a preload for fraunces-700.woff2,
-  // a byte-identical copy of the variable master but a DIFFERENT URL, so it
-  // never satisfied the 400 request — the real font swapped in late and the
-  // h1 reflow shoved the hero subhead/CTAs/stats down (~0.14 CLS under
-  // throttling). Repoint the preload to the 400 file. Idempotent.
+  // Preload the Fraunces weight the hero h1 (the mobile LCP element) actually
+  // uses. Each weight is a different URL, so a preload only helps if it names
+  // that exact file. Measured 2026-12-06 at 390 px on 10 pages: the h1
+  // renders at Fraunces 600 on 8 of 10 (/, /about, /insurance,
+  // /autism-testing, /our-services, /careers, /columbus, /faqs; 400 only on
+  // /contact and /blog), and the old 400 preload went unused on 5 of 10.
+  // Repoint any 700/400 preload to the 600 file. Idempotent.
   html = html.replace(
-    /(<link rel="preload" as="font" type="font\/woff2" crossorigin href="(?:\.\.\/|\/)?assets\/fonts\/)fraunces-700(\.woff2">)/g,
-    '$1fraunces-400$2',
+    /(<link rel="preload" as="font" type="font\/woff2" crossorigin href="(?:\.\.\/|\/)?assets\/fonts\/)fraunces-(?:700|400)(\.woff2">)/g,
+    '$1fraunces-600$2',
   );
 
   // Idempotent preload injection. Insert immediately before the
