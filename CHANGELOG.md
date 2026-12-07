@@ -14,6 +14,17 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Changed
+
+- faster first paint and LCP site-wide
+
+### Docs
+
+- measured causes, before/after and owner decisions for #135
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Added
 
 - legal links move up; bottom bar is one line; credit to shalomkarr.com
