@@ -435,16 +435,21 @@ body {
 }
 
 /* =========== Mobile nav slide =========== */
+/* visibility keeps the closed panel's links out of the Tab order; it flips
+   after the fade-out and at once on open, so the fade still plays both ways. */
 .mnav {
   transform: translateY(-12px);
   opacity: 0;
   pointer-events: none;
-  transition: opacity .25s ease, transform .25s ease;
+  visibility: hidden;
+  transition: opacity .25s ease, transform .25s ease, visibility 0s linear .25s;
 }
 .mnav.open {
   transform: translateY(0);
   opacity: 1;
   pointer-events: auto;
+  visibility: visible;
+  transition: opacity .25s ease, transform .25s ease, visibility 0s;
 }
 
 /* =========== Subtle grid background =========== */
@@ -898,8 +903,8 @@ body {
 }
 
 /* ---- Buttons: 52px tall, full-width pair on phones ---- */
-.rd-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.rd-actions .btn { justify-content: center; min-height: 52px; font-size: 1rem; padding-inline: .8rem; }
+.rd-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.rd-actions .btn { flex: 1 1 auto; justify-content: center; min-height: 52px; font-size: 1rem; padding-inline: .8rem; }
 .rd-band .btn-ghost { color: var(--c-cream); border-color: rgba(251,250,234,.4); }
 .rd-band .btn-ghost:hover { background: rgba(251,250,234,.1); }
 .rd-textlink { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; font-weight: 700; color: var(--c-coral); }
@@ -1132,7 +1137,7 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 }
 @media (min-width: 1024px) { .rd-skills--grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .rd-split > *, .rd-hero__grid > * { min-width: 0; }
-.rd-actions .btn { white-space: normal; text-align: center; line-height: 1.2; }
+.rd-actions .btn { text-align: center; line-height: 1.2; }
 .rd-reviews { align-items: start; }
 .rd-split__media--team { max-width: 380px; }
 @media (max-width: 767.98px) {
@@ -1147,7 +1152,16 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 .rd-ticker { overflow: hidden; margin-top: 28px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
 .rd-ticker__track { display: flex; align-items: center; width: max-content; gap: 56px; animation: rd-ticker 60s linear infinite; }
 .rd-ticker__track img { height: 40px; width: auto; max-width: 150px; object-fit: contain; flex: none; }
-.rd-ticker__track img[src*="logo-select-health-medicaid"] { max-width: 196px; }
+/* Optical sizing: wide wordmarks get shorter, compact marks taller, so each logo carries about the same visual weight */
+.rd-ticker__track img[src*="logo-select-health-medicaid"] { height: 38px; max-width: 196px; }
+.rd-ticker__track img[src*="logo-aetna"] { height: 60px; }
+.rd-ticker__track img[src*="logo-ambetter"] { height: 46px; }
+.rd-ticker__track img[src*="logo-emihealth"] { height: 38px; max-width: 160px; }
+.rd-ticker__track img[src*="logo-champva"] { height: 37px; max-width: 160px; }
+.rd-ticker__track img[src*="logo-humana"] { height: 30px; max-width: 180px; }
+.rd-ticker__track img[src*="logo-healthchoice"] { height: 38px; max-width: 200px; }
+.rd-ticker__track img[src*="logo-medical-mutual"] { height: 36px; max-width: 210px; }
+.rd-ticker__track img[src*="logo-healthplans"] { height: 32px; max-width: 190px; }
 .rd-ticker:hover .rd-ticker__track { animation-play-state: paused; }
 @keyframes rd-ticker { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 28px)); } }
 @media (prefers-reduced-motion: reduce) { .rd-ticker__track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; gap: 24px 32px; padding-inline: 20px; } .rd-ticker__track img[aria-hidden="true"] { display: none; } .rd-ticker { -webkit-mask-image: none; mask-image: none; } }
@@ -1187,7 +1201,7 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
   margin-top: 8px; font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 1.5rem; line-height: 1.15;
   letter-spacing: -0.01em; color: var(--c-ink); text-wrap: balance;
 }
-.rd-home-loc__name a { color: inherit; text-decoration: none; }
+.rd-home-loc__name a { color: inherit; text-decoration: none; display: inline-block; padding-block: .55rem; margin-block: -.55rem; }
 .rd-home-loc__name a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
 .rd-home-loc__name a:focus-visible { outline: none; box-shadow: none; }
 .rd-home-loc:focus-within { box-shadow: 0 0 0 3px var(--c-teal-bright); }
@@ -1265,3 +1279,17 @@ p a[href^="tel:"], li a[href^="tel:"], .rd-nobr { white-space: nowrap; }
 
 /* Swipeable review rails are tab stops so keyboard users can scroll them */
 .rd-rail[tabindex]:focus-visible { outline: 3px solid var(--c-ink); outline-offset: -3px; border-radius: 16px; }
+
+/* Shared footer on phones: 44 px link targets, and the four link columns sit two across so the
+   taller links do not lengthen the page. :has() keeps it off the ad landing pages' own <footer>. */
+@media (max-width: 767.98px) {
+  footer:has(nav[aria-label="Legal"]) > div:first-child { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; row-gap: 32px; }
+  footer:has(nav[aria-label="Legal"]) > div:first-child > :first-child { grid-column: 1 / -1; }
+  footer:has(nav[aria-label="Legal"]) a { display: inline-flex; flex-direction: column; justify-content: center; min-height: 44px; }
+  footer:has(nav[aria-label="Legal"]) a[href^="tel:"], footer:has(nav[aria-label="Legal"]) a[target="_blank"] { flex-direction: row; align-items: center; }
+  footer:has(nav[aria-label="Legal"]) ul.text-sm a { display: block; padding-block: 2px; }
+  footer:has(nav[aria-label="Legal"]) .space-y-2\.5:not(.text-sm) > :not([hidden]) ~ :not([hidden]) { margin-top: 0; }
+  footer:has(nav[aria-label="Legal"]) nav[aria-label="Legal"] { row-gap: 0; }
+  footer:has(nav[aria-label="Legal"]) nav[aria-label="Legal"] a { padding-block: 0; }
+  footer:has(nav[aria-label="Legal"]) .link-uline::after { bottom: 8px; bottom: calc((100% - 1lh) / 2 - 2px); }
+}

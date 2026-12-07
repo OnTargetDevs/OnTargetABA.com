@@ -14,6 +14,43 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Chore
+
+- drop false alarms and fit the report in one issue
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Fixed
+
+- replace dead outbound links found by CI link check (run 47782168825)
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
+- group the desktop nav into four menus with larger type
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
+- put the four-kids photo beside "Why Ohio families choose On Target"
+- put the four-kids photo beside "Why do families choose On Target ABA?"
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Fixed
+
+- tune ticker logo heights after the side-by-side check
+- closed mobile menu leaves the tab order; 44 px phone tap targets; CTA pairs stay on one line
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Changed
 
 - pre-render post pages and give posts an easier read

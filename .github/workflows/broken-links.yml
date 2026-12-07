@@ -55,7 +55,6 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
-            --verbose
             --no-progress
             --max-retries 2
             --retry-wait-time 5
@@ -68,6 +67,10 @@ jobs:
             --exclude '^https://(www\.)?linkedin\.com/'
             --exclude '^https://(www\.)?instagram\.com/'
             --exclude '^https://(www\.)?facebook\.com/'
+            --exclude "'%20\+%20"
+            --exclude '^https://www\.google\.com/maps/'
+            --exclude '^https://www\.cdc\.gov/'
+            --exclude '^https://www\.hhs\.gov/'
             ${{ steps.target.outputs.urls }}
           fail: false
           output: ./lychee-report.md
@@ -117,7 +120,10 @@ jobs:
             printf 'Run: %s\n\n' "$RUN_URL"
             printf '```\n'
             if [ -s ./lychee-report.md ]; then
-              cat ./lychee-report.md
+              head -c 60000 ./lychee-report.md
+              if [ "$(wc -c < ./lychee-report.md)" -gt 60000 ]; then
+                printf '\n... report cut at 60,000 characters (GitHub issue limit); full report in the run logs.\n'
+              fi
             else
               printf 'See run logs for details.\n'
             fi

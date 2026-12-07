@@ -809,5 +809,151 @@
     "/locations/aba-therapy-in-ohio": "Locations",
     "/blog/wp_mapit_map/ohio-map": "Locations",
     "/blog/wp_mapit_map/utah-map": "Locations"
-  }
+  },
+  "navGroups": [
+    {
+      "label": "Services",
+      "icon": "services",
+      "sections": [
+        "Services",
+        "Autism Testing"
+      ],
+      "items": [
+        {
+          "label": "All services",
+          "href": "/our-services"
+        },
+        {
+          "label": "Center-Based ABA",
+          "href": "/center-based-aba-therapy"
+        },
+        {
+          "label": "In-Home ABA",
+          "href": "/in-home-aba-therapy"
+        },
+        {
+          "label": "School-Based ABA",
+          "href": "/school-based-aba-therapy"
+        },
+        {
+          "label": "Early Intervention",
+          "href": "/early-intervention-autism-program"
+        },
+        {
+          "label": "Autism Testing",
+          "href": "/autism-testing"
+        }
+      ]
+    },
+    {
+      "label": "Insurance & cost",
+      "icon": "insurance",
+      "sections": [
+        "Insurance",
+        "Autism Scholarship"
+      ],
+      "items": [
+        {
+          "label": "Insurance",
+          "href": "/insurance"
+        },
+        {
+          "label": "Autism Scholarship",
+          "href": "/autism-scholarship-program-ohio"
+        },
+        {
+          "label": "Cost of Autism Evaluation",
+          "href": "/cost-of-autism-evaluation"
+        }
+      ]
+    },
+    {
+      "label": "Locations",
+      "icon": "locations",
+      "sections": [
+        "Locations"
+      ],
+      "items": [
+        {
+          "label": "All locations",
+          "href": "/locations"
+        },
+        {
+          "heading": "Utah"
+        },
+        {
+          "label": "Salt Lake City",
+          "href": "/salt-lake-city"
+        },
+        {
+          "label": "Murray, UT",
+          "href": "/murray-utah"
+        },
+        {
+          "heading": "Ohio"
+        },
+        {
+          "label": "Cleveland",
+          "href": "/cleveland"
+        },
+        {
+          "label": "Mayfield, OH",
+          "href": "/mayfield-ohio"
+        },
+        {
+          "label": "Columbus",
+          "href": "/columbus"
+        },
+        {
+          "label": "Gahanna, OH",
+          "href": "/gahanna-ohio"
+        },
+        {
+          "label": "Reynoldsburg, OH",
+          "href": "/reynoldsburg-ohio"
+        }
+      ]
+    },
+    {
+      "label": "About",
+      "icon": "about",
+      "sections": [
+        "About",
+        "FAQs",
+        "Careers"
+      ],
+      "items": [
+        {
+          "label": "About On Target ABA",
+          "href": "/about"
+        },
+        {
+          "label": "Meet the Team",
+          "href": "/meet-the-team"
+        },
+        {
+          "label": "Clinical Philosophy",
+          "href": "/clinical-philosophy"
+        },
+        {
+          "label": "Our Process",
+          "href": "/our-process"
+        },
+        {
+          "label": "FAQs",
+          "href": "/faqs"
+        },
+        {
+          "label": "Careers",
+          "href": "/careers"
+        }
+      ]
+    },
+    {
+      "label": "Blog",
+      "icon": "blog",
+      "href": "/blog",
+      "section": "Blog"
+    }
+  ]
 }

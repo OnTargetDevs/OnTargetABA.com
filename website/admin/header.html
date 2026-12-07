@@ -119,6 +119,9 @@ tailwind.config = {
           <button class="btn btn-ghost btn-sm" type="button" data-add="navLinks">+ Add link</button>
         </div>
         <div class="admin-card__body">
+          <p class="admin-muted" style="font-size:0.85rem;margin-bottom:0.85rem;">
+            The menus on the site (Services, Insurance &amp; cost, Locations, About) come from <code>navGroups</code> in header.json. A link you add here that no menu lists shows as its own item next to Blog.
+          </p>
           <div class="repeater" data-repeater="navLinks"></div>
         </div>
       </section>

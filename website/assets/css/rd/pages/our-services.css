@@ -67,6 +67,7 @@
 .rd-os-prog__pill { display: inline-flex; padding: .25rem .7rem; border-radius: 999px; font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; background: rgba(255,255,255,.18); }
 .rd-os-prog--sun .rd-os-prog__pill { background: var(--c-ink); color: #fff; }
 .rd-os-prog--white .rd-os-prog__pill { background: var(--c-coral-soft); color: var(--c-coral); }
+.rd-os-prog--coral .rd-os-prog__pill { background: rgba(8,66,76,.32); }
 .rd-os-prog__h { font-size: 1.45rem; font-weight: 600; line-height: 1.15; text-wrap: balance; }
 .rd-os-prog p { line-height: 1.55; color: rgba(255,255,255,.9); }
 .rd-os-prog--sun p, .rd-os-prog--white p { color: var(--c-ink-soft); }
@@ -78,6 +79,16 @@ a.rd-os-prog__more { text-decoration: underline; text-underline-offset: 3px; }
   .rd-os-prog { padding: 32px 30px 24px; min-height: 300px; }
   .rd-os-prog__h { font-size: 1.9rem; }
 }
+
+/* ---- ABA by age and need: compact link cards under the programs ---- */
+.rd-os-ages { margin-top: 3.5rem; }
+.rd-os-prog--age { padding: 20px 20px 12px; }
+.rd-os-prog--age .rd-os-prog__h { font-size: 1.25rem; }
+@media (min-width: 768px) {
+  .rd-os-progs--ages .rd-os-prog { min-height: 0; padding: 26px 26px 16px; }
+  .rd-os-progs--ages .rd-os-prog__h { font-size: 1.45rem; }
+}
+@media (min-width: 1100px) { .rd-os-progs--ages { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* ---- Why families choose us: three equal cards ---- */
 .rd-os-why { display: grid; gap: 14px; }

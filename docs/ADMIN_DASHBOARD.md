@@ -205,7 +205,8 @@ The header has three sections, all in `assets/data/header.json`:
 |----------------------|-------------------------------------------------------------------------|
 | `announcement.text`  | The sun-yellow announcement bar across the top.                         |
 | `announcement.link`  | Where the bar links to. Leave empty for no link.                        |
-| `nav[]`              | The desktop + mobile nav. Each item is `{ label, href, children? }`.    |
+| `navLinks[]`         | The flat link list the form edits (`{ label, href, section }`). Any entry no menu in `navGroups` covers shows as a plain top-level link. |
+| `navGroups[]`        | The menus (2026-12-07): `{ label, icon, sections[], items[] }` opens a dropdown (desktop, 1024 px and up) or a fold-open row (phones); an item is `{ label, href }` or a small `{ heading }`. `{ label, icon, href, section }` is a plain link. `sections` lists the `activeSectionMap` values that light the menu up. Not in the form yet: edit the JSON. |
 | `cta`                | The coral "Get started" button in the top right.                        |
 | `breadcrumbs`        | A map of `{ slug -> [(label, href), ...] }` used by `header.js` to render the visual breadcrumb above each page. |
 
