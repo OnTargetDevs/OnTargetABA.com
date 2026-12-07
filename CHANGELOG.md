@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Chore
+
+- drop false alarms and fit the report in one issue
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Fixed
 
 - replace dead outbound links found by CI link check (run 47782168825)
