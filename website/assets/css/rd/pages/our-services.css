@@ -85,6 +85,15 @@ a.rd-os-prog__more { text-decoration: underline; text-underline-offset: 3px; }
 .rd-os-why__card p { margin-top: 4px; color: var(--c-ink-soft); line-height: 1.55; }
 @media (min-width: 768px) { .rd-os-why { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
 
+/* Four-kids cutout (shared with About) standing on a soft teal arch */
+.rd-os-kids { position: relative; isolation: isolate; width: min(84vw, 330px); margin: 28px auto 0; padding-inline: 5%; }
+.rd-os-kids::before { content: ""; position: absolute; z-index: -1; inset: 14% 0 0; border-radius: 999px 999px 24px 24px; background: var(--c-teal-soft); }
+.rd-os-kids img { display: block; width: 100%; height: auto; aspect-ratio: 1200/799; }
+@media (min-width: 768px) {
+  .rd-os-why-head { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 32px; align-items: end; }
+  .rd-os-kids { width: 100%; max-width: 460px; margin: 0; justify-self: end; }
+}
+
 /* ---- Flexible scheduling: old beta's hours card ---- */
 .rd-os-sched { display: grid; gap: 28px; align-items: center; }
 .rd-os-hours { background: var(--c-cream); border-radius: 28px; padding: 22px 20px; box-shadow: 0 0 0 1px var(--c-line), 0 18px 40px -20px rgba(8,66,76,.25); }
