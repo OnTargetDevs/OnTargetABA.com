@@ -373,6 +373,39 @@
           "item": "https://ontargetaba.com/faqs/"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ontargetaba.com/faqs/#faqpage",
+      "mainEntity": [
+        {"@type":"Question","name":"What is ABA therapy?","acceptedAnswer":{"@type":"Answer","text":"Applied Behavior Analysis. Play-based therapy that builds communication, routines and play, one small step at a time."}},
+        {"@type":"Question","name":"What ages do you work with?","acceptedAnswer":{"@type":"Answer","text":"Ages 2\u20137. Older kids up to 12, case by case."}},
+        {"@type":"Question","name":"When should ABA therapy begin?","acceptedAnswer":{"@type":"Answer","text":"As early as possible. Early intervention works best; we often start at age 2."}},
+        {"@type":"Question","name":"How do I know if my child needs ABA therapy?","acceptedAnswer":{"@type":"Answer","text":"Usually a pediatrician recommends it after a diagnosis. Not sure? Call us at (888)\u00a0989-5011 and we\u2019ll talk it through."}},
+        {"@type":"Question","name":"Can we switch from another ABA provider?","acceptedAnswer":{"@type":"Answer","text":"Yes. With your okay we request records, so progress carries over."}},
+        {"@type":"Question","name":"Who can diagnose autism?","acceptedAnswer":{"@type":"Answer","text":"A developmental pediatrician or child psychologist. Your pediatrician can refer you."}},
+        {"@type":"Question","name":"Do you offer autism testing?","acceptedAnswer":{"@type":"Answer","text":"Yes, in Ohio and Utah, with short wait times. Licensed psychologists do the evaluations. Same team for testing and therapy."}},
+        {"@type":"Question","name":"What do I need to start ABA therapy?","acceptedAnswer":{"@type":"Answer","text":"The diagnosis report, your insurance details, and a doctor\u2019s referral if your plan asks."}},
+        {"@type":"Question","name":"Do you accept my insurance?","acceptedAnswer":{"@type":"Answer","text":"Most likely. Most plans must cover ABA for autism, with some exceptions. We check yours before you commit. See which plans we accept on our Insurance page."}},
+        {"@type":"Question","name":"Do you accept Medicaid?","acceptedAnswer":{"@type":"Answer","text":"Yes, many Medicaid plans in Ohio and Utah."}},
+        {"@type":"Question","name":"How much does ABA therapy cost?","acceptedAnswer":{"@type":"Answer","text":"It depends on your plan\u2019s copay and deductible. We walk you through it before you start."}},
+        {"@type":"Question","name":"What is the Ohio Autism Scholarship?","acceptedAnswer":{"@type":"Answer","text":"State funding that can pay for ABA at our Columbus Airport, Reynoldsburg and Mayfield (Cleveland) centers, with more coming soon."}},
+        {"@type":"Question","name":"Is there a waitlist for ABA therapy?","acceptedAnswer":{"@type":"Answer","text":"Wait times are short for testing and therapy. It depends on your center and schedule."}},
+        {"@type":"Question","name":"How soon can ABA therapy start?","acceptedAnswer":{"@type":"Answer","text":"Usually as soon as your insurance approves."}},
+        {"@type":"Question","name":"What hours are your centers open?","acceptedAnswer":{"@type":"Answer","text":"Monday to Friday, 8:00 AM to 5:00 PM. Hours vary by center."}},
+        {"@type":"Question","name":"What does a typical ABA therapy day look like?","acceptedAnswer":{"@type":"Answer","text":"Games and play, with goals behind every one. Many centers have a gym with swings and slides."}},
+        {"@type":"Question","name":"How long is the first ABA assessment?","acceptedAnswer":{"@type":"Answer","text":"Usually 1\u20132 hours, with a parent meeting."}},
+        {"@type":"Question","name":"How many hours a week is ABA therapy?","acceptedAnswer":{"@type":"Answer","text":"Your BCBA recommends hours after the assessment, often 10 or more a week."}},
+        {"@type":"Question","name":"How long does ABA therapy last?","acceptedAnswer":{"@type":"Answer","text":"As long as your child needs. Most step down to fewer hours over time."}},
+        {"@type":"Question","name":"How long until we see progress with ABA therapy?","acceptedAnswer":{"@type":"Answer","text":"Every child moves at their own pace. We track data every session and show you."}},
+        {"@type":"Question","name":"Why is ABA therapy controversial?","acceptedAnswer":{"@type":"Answer","text":"Early ABA was rigid. Ours is play-based, child-led and never pressure-driven."}},
+        {"@type":"Question","name":"What if my child doesn\u2019t like their therapist?","acceptedAnswer":{"@type":"Answer","text":"Warming up takes time. If the fit isn\u2019t right, we pair them with someone new."}},
+        {"@type":"Question","name":"What training do your ABA therapists get?","acceptedAnswer":{"@type":"Answer","text":"In-house RBT training, plus ongoing BCBA supervision."}},
+        {"@type":"Question","name":"Do you run background checks on therapists?","acceptedAnswer":{"@type":"Answer","text":"Yes, on every team member, before they work with children."}},
+        {"@type":"Question","name":"Do you offer in-home ABA therapy?","acceptedAnswer":{"@type":"Answer","text":"Yes, in northeast Ohio, in your own home."}},
+        {"@type":"Question","name":"Does an adult need to be home during in-home ABA therapy?","acceptedAnswer":{"@type":"Answer","text":"Yes. You don\u2019t have to stay in the room, and you\u2019re welcome to watch."}},
+        {"@type":"Question","name":"Do you offer school and daycare-based ABA?","acceptedAnswer":{"@type":"Answer","text":"Yes, in Ohio, at your child\u2019s school or daycare."}}
+      ]
     }
   ]
 }
@@ -463,6 +496,15 @@
       <a href="#locations" class="rd-chip">Locations</a>
     </nav>
 
+    <div class="rd-faqs-search" role="search">
+      <label for="faq-search" class="sr-only">Search FAQ questions</label>
+      <div class="rd-faqs-search__wrap">
+        <svg class="rd-faqs-search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <input id="faq-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search questions&hellip;" class="rd-faqs-search__input">
+        <span id="faq-search-count" class="rd-faqs-search__count" aria-live="polite" aria-atomic="true"></span>
+      </div>
+    </div>
+
     <div class="rd-hero__cta">
       <div class="rd-actions reveal">
         <a href="pre-intake-form.html" class="btn btn-coral"><span data-editable="primary-cta">Start intake</span></a>
@@ -532,23 +574,23 @@
       </div>
     </div>
     <div class="rd-faq">
-      <details class="reveal">
+      <details id="q-what-is-aba" class="reveal">
         <summary><h3 class="rd-h3">What is ABA therapy?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Applied Behavior Analysis. Play-based therapy that builds communication, routines and play, one small step at a time.</div>
       </details>
-      <details class="reveal reveal-delay-1">
+      <details id="q-ages" class="reveal reveal-delay-1">
         <summary><h3 class="rd-h3">What ages do you work with?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Ages 2&ndash;7. Older kids up to 12, case by case.</div>
       </details>
-      <details class="reveal reveal-delay-2">
+      <details id="q-when-to-start" class="reveal reveal-delay-2">
         <summary><h3 class="rd-h3">When should ABA therapy begin?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">As early as possible. Early intervention works best; we often start at age 2.</div>
       </details>
-      <details class="reveal reveal-delay-3">
+      <details id="q-do-i-need-aba" class="reveal reveal-delay-3">
         <summary><h3 class="rd-h3">How do I know if my child needs ABA therapy?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Usually a pediatrician recommends it after a diagnosis. Not sure? <a href="tel:8889895011">Call</a> and we&rsquo;ll talk it through.</div>
       </details>
-      <details class="reveal reveal-delay-4">
+      <details id="q-switch-provider" class="reveal reveal-delay-4">
         <summary><h3 class="rd-h3">Can we switch from another provider?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Yes. With your okay we request records, so progress carries over.</div>
       </details>
@@ -576,15 +618,15 @@
       </div>
     </div>
     <div class="rd-faq">
-      <details class="reveal">
+      <details id="q-who-diagnoses" class="reveal">
         <summary><h3 class="rd-h3">Who can diagnose autism?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a" data-editable="intro-paragraph">A developmental pediatrician or child psychologist. Your pediatrician can refer you.</div>
       </details>
-      <details class="reveal reveal-delay-1">
+      <details id="q-autism-testing" class="reveal reveal-delay-1">
         <summary><h3 class="rd-h3">Do you offer autism testing?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Yes, in Ohio and Utah, with short wait times. Licensed psychologists do the evaluations. Same team for testing and therapy.</div>
       </details>
-      <details class="reveal reveal-delay-2">
+      <details id="q-what-do-i-need" class="reveal reveal-delay-2">
         <summary><h3 class="rd-h3">What do I need to start therapy?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">The diagnosis report, your insurance details, and a doctor&rsquo;s referral if your plan asks.</div>
       </details>
@@ -611,19 +653,19 @@
         <a href="insurance.html" class="rd-textlink mt-2 reveal">See insurance we accept <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
       </div>
     <div class="rd-faq">
-      <details class="reveal">
+      <details id="q-accept-insurance" class="reveal">
         <summary><h3 class="rd-h3">Do you accept my insurance?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="rd-faq__a">Most likely. Most plans must cover ABA for autism, with some exceptions. We check yours before you commit.</div>
+        <div class="rd-faq__a">Most likely. Most plans must cover ABA for autism, with some exceptions. We check yours before you commit. <a href="insurance.html">See plans we accept</a>.</div>
       </details>
-      <details class="reveal reveal-delay-1">
+      <details id="q-accept-medicaid" class="reveal reveal-delay-1">
         <summary><h3 class="rd-h3">Do you accept Medicaid?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="rd-faq__a">Yes, many Medicaid plans in Ohio and Utah.</div>
+        <div class="rd-faq__a">Yes, many Medicaid plans in <a href="insurance-medicaid-ohio.html">Ohio</a> and <a href="insurance-medicaid-utah.html">Utah</a>.</div>
       </details>
-      <details class="reveal reveal-delay-2">
+      <details id="q-cost" class="reveal reveal-delay-2">
         <summary><h3 class="rd-h3">How much does ABA therapy cost?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="rd-faq__a">It depends on your plan&rsquo;s copay and deductible. We walk you through it before you start.</div>
+        <div class="rd-faq__a">It depends on your plan&rsquo;s copay and deductible. We walk you through it before you start. <a href="insurance.html">Insurance details</a>.</div>
       </details>
-      <details class="reveal reveal-delay-3">
+      <details id="q-ohio-scholarship" class="reveal reveal-delay-3">
         <summary><h3 class="rd-h3">What is the Ohio Autism Scholarship?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">State funding that can pay for ABA at our Columbus Airport, Reynoldsburg and Mayfield (Cleveland) centers, with more coming soon. <a href="autism-scholarship-program-ohio.html">Ohio Autism Scholarship</a>.</div>
       </details>
@@ -650,15 +692,15 @@
       </div>
     </div>
     <div class="rd-faq">
-      <details class="reveal">
+      <details id="q-waitlist" class="reveal">
         <summary><h3 class="rd-h3">Is there a waitlist?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Wait times are short for testing and therapy. It depends on your center and schedule.</div>
       </details>
-      <details class="reveal reveal-delay-1">
+      <details id="q-how-soon" class="reveal reveal-delay-1">
         <summary><h3 class="rd-h3">How soon can therapy start?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Usually as soon as your insurance approves.</div>
       </details>
-      <details class="reveal reveal-delay-2">
+      <details id="q-hours" class="reveal reveal-delay-2">
         <summary><h3 class="rd-h3">What hours are your centers open?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Monday to Friday. Hours vary by center; <a href="#locations">see each center</a>.</div>
       </details>
@@ -687,27 +729,27 @@
       </figure>
     </div>
     <div class="rd-faq">
-      <details class="reveal">
+      <details id="q-typical-day" class="reveal">
         <summary><h3 class="rd-h3">What does a typical day look like?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Games and play, with goals behind every one. Many centers have a gym with swings and slides.</div>
       </details>
-      <details class="reveal reveal-delay-1">
+      <details id="q-assessment-length" class="reveal reveal-delay-1">
         <summary><h3 class="rd-h3">How long is the first assessment?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Usually 1&ndash;2 hours, with a parent meeting.</div>
       </details>
-      <details class="reveal reveal-delay-2">
+      <details id="q-hours-per-week" class="reveal reveal-delay-2">
         <summary><h3 class="rd-h3">How many hours a week?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Your BCBA recommends hours after the assessment, often 10 or more a week.</div>
       </details>
-      <details class="reveal reveal-delay-3">
+      <details id="q-how-long" class="reveal reveal-delay-3">
         <summary><h3 class="rd-h3">How long does ABA therapy last?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">As long as your child needs. Most step down to fewer hours over time.</div>
       </details>
-      <details class="reveal reveal-delay-4">
+      <details id="q-progress" class="reveal reveal-delay-4">
         <summary><h3 class="rd-h3">How long until we see progress?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Every child moves at their own pace. We track data every session and show you.</div>
       </details>
-      <details class="reveal">
+      <details id="q-controversial" class="reveal">
         <summary><h3 class="rd-h3">Why is ABA therapy controversial?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Early ABA was rigid. Ours is play-based, child-led and never pressure-driven.</div>
       </details>
@@ -742,15 +784,15 @@
       </div>
     </div>
     <div class="rd-faq mt-10">
-      <details class="reveal">
+      <details id="q-therapist-fit" class="reveal">
         <summary><h3 class="rd-h3">What if my child doesn&rsquo;t like their therapist?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Warming up takes time. If the fit isn&rsquo;t right, we pair them with someone new.</div>
       </details>
-      <details class="reveal reveal-delay-1">
+      <details id="q-therapist-training" class="reveal reveal-delay-1">
         <summary><h3 class="rd-h3">What training do your therapists get?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">In-house RBT training, plus ongoing BCBA supervision.</div>
       </details>
-      <details class="reveal reveal-delay-2">
+      <details id="q-background-checks" class="reveal reveal-delay-2">
         <summary><h3 class="rd-h3">Do you run background checks?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Yes, on every team member, before they work with children.</div>
       </details>
@@ -802,15 +844,15 @@
     </div>
     <a href="locations.html" class="rd-textlink mt-4 reveal">All locations <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     <div class="rd-faq mt-10">
-      <details class="reveal">
+      <details id="q-in-home" class="reveal">
         <summary><h3 class="rd-h3">Do you offer <span class="rd-nobr">in-home</span> ABA therapy?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Yes, in northeast Ohio, in your own home. <a href="in-home-aba-therapy.html">In-home ABA</a>.</div>
       </details>
-      <details class="reveal reveal-delay-1">
+      <details id="q-adult-home" class="reveal reveal-delay-1">
         <summary><h3 class="rd-h3">Does an adult need to be home?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Yes. You don&rsquo;t have to stay in the room, and you&rsquo;re welcome to watch.</div>
       </details>
-      <details class="reveal reveal-delay-2">
+      <details id="q-school-daycare" class="reveal reveal-delay-2">
         <summary><h3 class="rd-h3">Do you offer school and daycare-based ABA?</h3><span class="rd-plus" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <div class="rd-faq__a">Yes, in Ohio, at your child&rsquo;s school or daycare. <a href="our-services.html#school">School-based ABA</a>.</div>
       </details>
@@ -857,5 +899,74 @@
   })();
 </script>
 <script src="/assets/js/rd/pages/cta-after-hero.js" defer></script>
+<script>
+/* FAQ page: search filter, aria-expanded sync, hash open */
+(function(){
+  var input   = document.getElementById('faq-search');
+  var counter = document.getElementById('faq-search-count');
+  if (!input) return;
+
+  /* Only target questions inside .rd-faq, not .rd-city location accordions */
+  var allDetails = Array.from(document.querySelectorAll('.rd-faq details'));
+
+  function textOf(el){ return el ? el.textContent : ''; }
+  function getText(d){
+    return textOf(d.querySelector('h3')) + ' ' + textOf(d.querySelector('.rd-faq__a'));
+  }
+
+  function filter(q){
+    q = q.trim().toLowerCase();
+    var vis = 0;
+    allDetails.forEach(function(d){
+      var show = !q || getText(d).toLowerCase().indexOf(q) !== -1;
+      d.classList.toggle('faq-hidden', !show);
+      if (show) vis++;
+    });
+    counter.textContent = q ? (vis + (vis === 1 ? ' answer' : ' answers')) : '';
+    /* Hide/show each .rd-faq container when all its questions are filtered */
+    document.querySelectorAll('.rd-faq').forEach(function(box){
+      var items = box.querySelectorAll('details');
+      if (!items.length) return;
+      var anyVis = Array.from(items).some(function(d){ return !d.classList.contains('faq-hidden'); });
+      box.style.display = anyVis ? '' : (q ? 'none' : '');
+    });
+  }
+
+  input.addEventListener('input', function(){ filter(this.value); });
+  /* Clear search on Escape */
+  input.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){ this.value = ''; filter(''); }
+  });
+
+  /* Sync aria-expanded on <summary> so screen readers announce state */
+  allDetails.forEach(function(d){
+    var s = d.querySelector('summary');
+    if (!s) return;
+    s.setAttribute('aria-expanded', d.open ? 'true' : 'false');
+    d.addEventListener('toggle', function(){
+      s.setAttribute('aria-expanded', d.open ? 'true' : 'false');
+    });
+  });
+
+  /* Open and scroll to a question when the URL hash targets its id */
+  function openFromHash(){
+    var hash = location.hash.slice(1);
+    if (!hash) return;
+    var el = document.getElementById(hash);
+    if (el && el.tagName === 'DETAILS'){
+      el.open = true;
+      /* Wait one frame so the browser has laid out the open panel */
+      requestAnimationFrame(function(){
+        var headerH = (document.querySelector('.nav-bar') || {}).offsetHeight || 72;
+        var top = el.getBoundingClientRect().top + window.scrollY - headerH - 12;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      });
+    }
+  }
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
+})();
+</script>
+
 </body>
 </html>
