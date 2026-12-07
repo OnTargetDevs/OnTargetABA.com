@@ -55,6 +55,10 @@
           "label": "Meet the Team"
         },
         {
+          "href": "/gallery",
+          "label": "Gallery"
+        },
+        {
           "href": "/locations",
           "label": "Locations"
         },

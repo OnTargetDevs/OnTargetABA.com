@@ -331,6 +331,13 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("About", "about.html"), ("Meet the Team", None)],
         "primary_type": "AboutPage",
     },
+    "gallery.html": {
+        "title": "Gallery: Real Photos From Our ABA Centers | On Target ABA",
+        "desc": "Real photos from inside On Target ABA centers: the play gym, therapy rooms, reception and family lobby at our Beta Drive center in Mayfield Village, Ohio.",
+        "keywords": "On Target ABA center photos, ABA center Mayfield Village, ABA clinic Cleveland photos, autism therapy center gallery",
+        "crumbs": [("Home", "index.html"), ("About", "about.html"), ("Gallery", None)],
+        "primary_type": "CollectionPage",
+    },
     "our-services.html": {
         "title": "ABA Therapy Programs &amp; Services | On Target ABA",
         "desc": "Center-based, in-home, school-based, and daycare-based ABA therapy. Early intervention and autism testing — all evidence-based, all family-focused.",
