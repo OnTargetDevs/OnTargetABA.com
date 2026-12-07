@@ -1014,8 +1014,13 @@ def resolve_og_image(slug: str) -> str:
     return default
 
 
+def clean_url(slug: str) -> str:
+    """Public URL for a flat page: /about.html -> /about (no trailing slash; Pages serves /about and 308s /about/)."""
+    return f"{SITE}/" if slug == "index.html" else f"{SITE}/{slug[:-5] if slug.endswith('.html') else slug}"
+
+
 def build_head_block(slug: str, page: dict) -> str:
-    page_url = f"{SITE}/" if slug == "index.html" else f"{SITE}/{slug.replace('.html', '/')}"
+    page_url = clean_url(slug)
     title = page["title"]
     desc = page["desc"]
     keywords = page.get("keywords", "")
@@ -1035,10 +1040,8 @@ def build_head_block(slug: str, page: dict) -> str:
     for i, (label, href) in enumerate(page["crumbs"], start=1):
         if href is None:
             item_url = page_url
-        elif href == "index.html":
-            item_url = f"{SITE}/"
         else:
-            item_url = f"{SITE}/{href.replace('.html', '/')}"
+            item_url = clean_url(href)
         crumb_items.append({
             "@type": "ListItem",
             "position": i,
