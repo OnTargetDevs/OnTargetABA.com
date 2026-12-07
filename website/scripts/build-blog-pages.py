@@ -212,7 +212,16 @@ def render_body(rest: str, post: dict, meta: dict, art: dict, related: list[dict
         shares["post-source"] = meta["source_url"]
     for el_id, href in shares.items():
         rest = sub_once(rest, f'<a id="{el_id}" href="#"', f'<a id="{el_id}" href="{esc(href)}"', f"#{el_id}")
+    if art.get("summary_html"):
+        rest = sub_once(rest, '<section id="rail-summary" class="rail-card rail-summary" aria-label="Key takeaways" hidden>',
+                        '<section id="rail-summary" class="rail-card rail-summary" aria-label="Key takeaways">', "#rail-summary")
+        rest = sub_once(rest, '<div id="rail-summary-body" class="rail-summary-body"></div>',
+                        f'<div id="rail-summary-body" class="rail-summary-body">{art["summary_html"]}</div>', "#rail-summary-body")
     if related:
+        items = "".join(f'<li><a href="/blog/posts/{quote(p["slug"])}">{esc(p.get("title", ""))}</a></li>' for p in related[:3])
+        rest = sub_once(rest, '<nav id="rail-related" class="rail-card rail-related" aria-label="Keep reading" hidden>',
+                        '<nav id="rail-related" class="rail-card rail-related" aria-label="Keep reading">', "#rail-related")
+        rest = sub_once(rest, '<ul id="rail-related-list"></ul>', f'<ul id="rail-related-list">{items}</ul>', "#rail-related-list")
         rest = sub_once(rest, 'aria-labelledby="related-heading" hidden>', 'aria-labelledby="related-heading">', "#related-section")
         rest = sub_once(rest, '<div id="related-grid" class="related-grid"></div>',
                         f'<div id="related-grid" class="related-grid">{related_html(related)}</div>', "#related-grid")

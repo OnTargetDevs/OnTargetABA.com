@@ -77,25 +77,32 @@
   html.post-ready #loading { display: none; }
   html.post-ready #article { display: block; }
 
-  /* One grid for the header and the article: the reading column on the
-     left (header block and body share its left edge) and, on desktop, a
-     right rail that holds the hero beside the header and the sticky TOC
-     beside the article. */
-  .post-shell { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; position: relative; }
+  /* One grid for the header band and the article, filling wide screens
+     (side gutters 20-40px, content up to 1560px):
+       <1024     one column
+       1024+     left rail (hero in the band, sticky TOC beside the article) | article
+       1440+     adds a right rail (takeaways, call card, related posts)
+     The header block always shares the article's left edge. */
+  .post-shell { max-width: 1640px; margin: 0 auto; padding: 0 clamp(1.25rem, 2.5vw, 2.5rem); position: relative; }
   @media (min-width: 1024px) {
-    .post-shell { display: grid; grid-template-columns: minmax(0, 48rem) 17rem;
-                  column-gap: 3.5rem; justify-content: center; }
-    .post-head, .post-main { grid-column: 1; }
-    .post-hero-figure, .toc-aside { grid-column: 2; }
-    .post-head, .post-main, .post-hero-figure, .toc-aside { grid-row: 1; }
+    .post-shell { display: grid; grid-template-columns: 15rem minmax(0, 1fr); column-gap: 3rem; }
     .post-band .post-shell { align-items: center; }
+    .post-head, .post-main { grid-column: 2; }
+    .post-hero-figure, .toc-aside { grid-column: 1; }
+    .post-head, .post-main, .post-hero-figure, .toc-aside, .post-rail { grid-row: 1; }
+  }
+  @media (min-width: 1280px) { .post-shell { grid-template-columns: 16.25rem minmax(0, 1fr); } }
+  @media (min-width: 1440px) {
+    .post-shell { grid-template-columns: 16.25rem minmax(0, 1fr) 21rem; }
+    .post-head { grid-column: 2 / span 2; }
+    .post-rail { grid-column: 3; }
   }
   .post-band .post-shell { padding-top: 1.5rem; padding-bottom: 1.75rem; }
   @media (min-width: 1024px) { .post-band .post-shell { padding-top: 1.75rem; padding-bottom: 2rem; } }
   .post-title { font-family: 'Fraunces', Georgia, serif; font-weight: 600; color: var(--c-ink);
                 font-size: clamp(2rem, 1.5rem + 1.9vw, 2.6rem); line-height: 1.12;
                 letter-spacing: -.015em; margin: 0 0 .85rem; text-wrap: balance; }
-  .post-excerpt { font-size: 1.0625rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 68ch; margin: 0; }
+  .post-excerpt { font-size: 1.0625rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 80ch; margin: 0; }
   .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .9rem;
                margin-top: 1rem; font-size: 1rem; color: var(--c-ink-soft); }
   .post-meta [data-sep]::before { content: "\00b7"; margin-right: .9rem; color: var(--c-ink-soft); }
@@ -103,8 +110,8 @@
   .post-cat-row { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: .85rem; }
 
   /* Hero: never taller than 220px on phones / 300px on tablets (16:9,
-     cropped); on desktop it sits in the right rail beside the title, so
-     the article starts above the fold. */
+     cropped); from 1024px it sits in the left rail beside the header text
+     (4:3, 180-195px tall), so the article starts above the fold. */
   .post-hero-figure { margin: 1.25rem 0 0; }
   .post-hero-figure .frame { width: 100%; border-radius: 1.25rem; overflow: hidden; box-shadow: var(--shadow-pop);
                              background: var(--c-sage-soft); aspect-ratio: 16 / 9; max-height: 220px; }
@@ -119,6 +126,33 @@
   @media (min-width: 1024px) { .post-main { padding-top: 2rem; } }
   .toc-aside { padding-top: 2rem; }
 
+  /* Right rail (1440px+ only): takeaways, a sticky call card, related posts. */
+  .post-rail { display: none; }
+  @media (min-width: 1440px) {
+    .post-rail { display: flex; flex-direction: column; gap: 1.25rem; padding: 2rem 0 3rem; min-width: 0; }
+    .post-prose .post-summary { display: none; }
+    .post-prose > .post-summary:first-child + * { margin-top: 0; }
+  }
+  .rail-sticky { position: sticky; top: 6rem; display: flex; flex-direction: column; gap: 1.25rem; }
+  .rail-card { background: #fff; border: 1px solid var(--c-line); border-radius: 1rem; padding: 1.1rem 1.25rem 1.25rem; }
+  .rail-label { font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+                color: var(--c-teal-deep); margin: 0 0 .6rem; }
+  .rail-summary { border-left: 4px solid var(--c-coral); color: var(--c-ink); font-size: 1rem; line-height: 1.65; }
+  .rail-summary-body > * + * { margin-top: .6em; }
+  .rail-summary-body a { color: var(--c-teal-deep); text-decoration: underline; text-underline-offset: 3px; }
+  .rail-cta { color: #fff; border: 0; background: linear-gradient(135deg, var(--c-teal-deep), var(--c-ink)); }
+  .rail-cta .rail-label { color: var(--c-sun); }
+  .rail-cta p { color: rgba(255,255,255,.85); font-size: .95rem; line-height: 1.55; margin: 0 0 1rem; }
+  .rail-cta strong { display: block; color: #fff; font-family: 'Fraunces', Georgia, serif; font-weight: 600;
+                     font-size: 1.35rem; line-height: 1.2; margin-bottom: .4rem; }
+  .rail-cta .btn { width: 100%; justify-content: center; min-height: 48px; }
+  .rail-cta .btn + .btn { margin-top: .6rem; }
+  .rail-related ul { display: grid; gap: .25rem; }
+  .rail-related a { display: block; padding: .5rem 0; font-size: .95rem; line-height: 1.4; font-weight: 600;
+                    color: var(--c-ink); border-top: 1px solid var(--c-line); }
+  .rail-related li:first-child a { border-top: 0; }
+  .rail-related a:hover { color: var(--c-coral); }
+
   /* "AI Summary" section of a post, shown as a callout. */
   .post-prose .post-summary { margin: 0 0 2em; padding: 1.1rem 1.25rem 1.2rem; background: #fff;
                               border: 1px solid var(--c-line); border-left: 4px solid var(--c-coral);
@@ -127,9 +161,11 @@
   .post-prose .post-summary-label { font-size: .8rem; font-weight: 700; letter-spacing: .12em;
                                     text-transform: uppercase; color: var(--c-teal-deep); margin: 0; }
 
-  /* Long-form article: ~68ch measure, 18px on phones, 19px on desktop. */
-  .post-prose { color: var(--c-ink-soft); font-size: 1.125rem; line-height: 1.75;
-                max-width: 68ch; overflow-wrap: break-word; }
+  /* Long-form article: text lines capped at 80ch, 18px on phones, 19px on
+     desktop; images, tables and callouts use the full column width. */
+  .post-prose { color: var(--c-ink-soft); font-size: 1.125rem; line-height: 1.75; overflow-wrap: break-word; }
+  .post-prose > p, .post-prose > ul, .post-prose > ol, .post-prose > h2, .post-prose > h3,
+  .post-prose > h4, .post-prose > blockquote, .post-prose > pre, .post-prose > hr { max-width: 80ch; }
   @media (min-width: 1024px) { .post-prose { font-size: 1.1875rem; } }
   .post-prose > * + * { margin-top: 1.15em; }
   .post-prose h1 { display: none; }
@@ -186,8 +222,8 @@
               color: var(--c-ink-soft); border-left: 3px solid transparent;
               border-radius: 0 6px 6px 0; transition: color .15s, border-color .15s, background .15s; }
   #toc-nav { border-left: 2px solid var(--c-line); }
-  .toc-side .toc-link { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
-                        overflow: hidden; margin-left: -2px; }
+  .toc-side .toc-link { margin-left: -2px; }
+  .toc-side .toc-link span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .toc-link:hover { color: var(--c-ink); background: rgba(8,66,76,.05); }
   .toc-link.toc-h3 { padding-left: 1.9rem; font-size: 14.5px; }
   .toc-link.active { color: var(--c-ink); font-weight: 700;
@@ -404,6 +440,26 @@
         </div>
       </div>
     </div>
+
+    <!-- Right rail (1440px+): takeaways, call card, related posts -->
+    <aside class="post-rail" aria-label="Article extras">
+      <section id="rail-summary" class="rail-card rail-summary" aria-label="Key takeaways" hidden>
+        <p class="rail-label">Key takeaways</p>
+        <div id="rail-summary-body" class="rail-summary-body"></div>
+      </section>
+      <div class="rail-sticky">
+        <div class="rail-card rail-cta">
+          <p class="rail-label">Quality care without the wait</p>
+          <p><strong>Ready to get started?</strong>Most families start in under 72 hours. We'll verify your insurance and help you skip the wait.</p>
+          <a href="tel:8889895011" class="btn btn-sun">Call (888) 989-5011</a>
+          <a href="/contact.html" class="btn btn-ghost text-white border-white/30 hover:bg-white/10">Get started today</a>
+        </div>
+        <nav id="rail-related" class="rail-card rail-related" aria-label="Keep reading" hidden>
+          <p class="rail-label">Keep reading</p>
+          <ul id="rail-related-list"></ul>
+        </nav>
+      </div>
+    </aside>
   </div>
 
   <!-- Related posts -->
@@ -727,6 +783,12 @@
       img.addEventListener('error', () => { img.parentElement.remove(); });
     });
     els.related.hidden = false;
+    const rail = $('rail-related');
+    if (rail) {
+      $('rail-related-list').innerHTML = picks.slice(0, 3).map(p =>
+        '<li><a href="/blog/posts/' + encodeURIComponent(p.slug) + '">' + escapeHtml(p.title) + '</a></li>').join('');
+      rail.hidden = false;
+    }
   }
 
   // Same category first, nearest in date; then the newest others.
@@ -787,6 +849,11 @@
 
       safe(() => watchImages(), 'images');
       safe(() => showToc(r.toc), 'toc');
+      safe(() => {
+        if (!r.summaryHtml) return;
+        $('rail-summary-body').innerHTML = r.summaryHtml;
+        $('rail-summary').hidden = false;
+      }, 'rail-summary');
       safe(() => activateToc(), 'toc-behaviour');
       safe(() => applySeo(meta), 'seo');
       safe(() => setShareLinks(meta), 'share');

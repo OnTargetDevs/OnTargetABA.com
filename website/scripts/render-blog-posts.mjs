@@ -35,6 +35,6 @@ const posts = JSON.parse(readFileSync(0, 'utf8'));
 const out = {};
 for (const p of posts) {
   const r = shape.shape(marked.parse(p.body || ''), p.meta || {}, 'ontargetaba.com');
-  out[p.slug] = { html: r.html, toc: r.toc, toc_html: shape.tocHtml(r.toc), excerpt: r.excerpt, summary: r.summary };
+  out[p.slug] = { html: r.html, toc: r.toc, toc_html: shape.tocHtml(r.toc), excerpt: r.excerpt, summary: r.summary, summary_html: r.summaryHtml };
 }
 process.stdout.write(JSON.stringify({ posts: out, raw_html_escaped: rawHtml }));

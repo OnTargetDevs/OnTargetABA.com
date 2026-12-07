@@ -220,7 +220,7 @@
 
   function tocHtml(toc) {
     return toc.map(it => '<a class="toc-link' + (it.tag === 'h3' ? ' toc-h3' : '') + '" href="#' + it.id + '">' +
-      escapeHtml(it.text) + '</a>').join('');
+      '<span>' + escapeHtml(it.text) + '</span></a>').join('');
   }
 
   // html: marked's output (sanitised). meta: frontmatter. host: the page's
@@ -238,7 +238,10 @@
     html = externalLinks(html, host || 'ontargetaba.com');
     const ids = headingIds(html);
     html = internalLinks(ids.html);
-    return { html, toc: ids.toc, summary: sum.text, excerpt: displayExcerpt(meta.excerpt, sum.text) };
+    // The callout's body again, for the wide-screen right rail.
+    const box = /<aside class="post-summary"[^>]*><p class="post-summary-label">Key takeaways<\/p>\n([\s\S]*?)\n<\/aside>/.exec(html);
+    return { html, toc: ids.toc, summary: sum.text, summaryHtml: box ? box[1] : '',
+             excerpt: displayExcerpt(meta.excerpt, sum.text) };
   }
 
   return { shape, tocHtml, displayExcerpt, escapeHtml, textOf };
