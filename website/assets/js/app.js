@@ -56,11 +56,16 @@
   // `.in` as they enter the viewport.
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fold = window.innerHeight + 80;
-  document.querySelectorAll('.reveal').forEach((el) => {
-    if (!reducedMotion && el.getBoundingClientRect().top > fold) {
-      el.classList.add('r-hide');
-    }
-  });
+  // Read every position first, then write: adding a class between two
+  // getBoundingClientRect() calls forced a fresh style + layout pass per
+  // element before the first paint.
+  if (!reducedMotion) {
+    const below = [];
+    document.querySelectorAll('.reveal').forEach((el) => {
+      if (el.getBoundingClientRect().top > fold) below.push(el);
+    });
+    below.forEach((el) => el.classList.add('r-hide'));
+  }
 
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {

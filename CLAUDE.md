@@ -185,7 +185,7 @@ the CF dashboard) to ping every URL after a large content change.
 | `indexnow-ping.py` | Submits recent (last 14d) URLs from `sitemap.xml` to api.indexnow.org. `--all` pings every URL. |
 | `embed-jotforms.py` | Swaps placeholder forms for real Jotform `jsform` embeds. Idempotent. |
 | `add-blog-nav.py` | Inserts a Blog link into the desktop nav on every page. Idempotent. |
-| `optimize-pages.py` | Self-hosts Tailwind (`assets/vendor/tailwind.js` — production warning stripped), injects `<meta name="view-transition">`, preloads `header.json`/`pages.json`, and prefetches top-nav destinations. Idempotent via `auto-perf-start`/`auto-perf-end` markers. It also inlines the admin-pasted `assets/data/head-scripts.json` snippet into every public page. That snippet carries the **tag-timing wrappers set by the ads lane on 2026-10-20**: the Google tag (gtag.js for G-PHLC29WGVN, G-D3RBZZ5WPL, AW-354317910) is fetched after the window `load` event, never on a tap/scroll (that loses the Google click cookie), immediately on `/thank-you` and `/thank-you-confirmation`, with a 5 s fallback for pages whose load is held by a Jotform iframe; Hotjar loads on the first interaction; WhatConverts is untouched. Keep the wrappers when the snippet changes (`/admin/head-scripts.html` says so too); verify with the Playwright check described in PR #26. |
+| `optimize-pages.py` | Self-hosts Tailwind (`assets/vendor/tailwind.js` — production warning stripped), injects `<meta name="view-transition">`, preloads `header.json`/`pages.json`, and adds speculation rules that prefetch the top-nav destinations when a visitor hovers or presses a link to one (eager `<link rel="prefetch">` until 2026-12-07; it fetched 8 documents, with redirects, before first paint). Idempotent via `auto-perf-start`/`auto-perf-end` markers. It also inlines the admin-pasted `assets/data/head-scripts.json` snippet into every public page. That snippet carries the **tag-timing wrappers set by the ads lane on 2026-10-20**: the Google tag (gtag.js for G-PHLC29WGVN, G-D3RBZZ5WPL, AW-354317910) is fetched after the window `load` event, never on a tap/scroll (that loses the Google click cookie), immediately on `/thank-you` and `/thank-you-confirmation`, with a 5 s fallback for pages whose load is held by a Jotform iframe; Hotjar loads on the first interaction; WhatConverts is untouched. Keep the wrappers when the snippet changes (`/admin/head-scripts.html` says so too); verify with the Playwright check described in PR #26. |
 
 **Order when running a refresh:** `download-assets` → `swap-logo` → `recolor` → `sync-tailwind-config` → `fix-encoding` → `inject-seo` → `build-blog-index` → `qa-check`.
 
@@ -232,7 +232,11 @@ variable fonts so the per-weight files are copies of one master).
 `<preconnect>` tags from every HTML page and injects a
 `<link rel="preload" as="font" ...plus-jakarta-sans-600.woff2 crossorigin>`
 above the `app.css` link. `@font-face` declarations live at the top of
-`assets/css/app.css`. **Skip-to-content link** — `scripts/add-skip-link.mjs`
+`assets/css/app.css`: since 2026-12-07 ONE rule per family
+(`font-weight: 400 800`) pointing at the `-600` file, because one rule per
+weight made browsers download the same variable file up to five times.
+Pages preload only `plus-jakarta-sans-600` and `fraunces-600`;
+`selfhost-fonts.mjs` repoints any other-weight preload and drops duplicates. **Skip-to-content link** — `scripts/add-skip-link.mjs`
 inserts `<a href="#main-content" class="skip-link">Skip to main content</a>`
 as the very first element inside `<body>` of every page, and adds
 `id="main-content"` to the first `<section>` after `</header>` (which is

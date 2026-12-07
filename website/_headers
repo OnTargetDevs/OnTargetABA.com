@@ -62,6 +62,12 @@
 /assets/images/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Self-hosted webfonts: served with max-age=0 before 2026-12-07, so every
+# page view revalidated both woff2 files. They only change when
+# scripts/setup-fonts.sh fetches a missing file; a new font gets a new name.
+/assets/fonts/*
+  Cache-Control: public, max-age=2592000
+
 # CSS / JS: short cache because we edit these frequently and the perf
 # block + dispatcher behavior is keyed on shipping the latest. 86400 (a
 # day) was painful in practice — a fix would land but users would still

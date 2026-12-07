@@ -41,7 +41,7 @@ const PRECONNECT_GSTATIC = /^\s*<link rel="preconnect" href="https:\/\/fonts\.gs
 const GFONTS_STYLESHEET = /^\s*<link href="https:\/\/fonts\.googleapis\.com\/css2\?[^"]*" rel="stylesheet">\s*\r?\n/gm;
 
 const PRELOAD_MARK = 'assets/fonts/plus-jakarta-sans-600.woff2';
-const PRELOAD_MARK_BODY = 'assets/fonts/plus-jakarta-sans-400.woff2';
+const FONT_PRELOAD_RE = /[ \t]*<link rel="preload" as="font" type="font\/woff2" crossorigin href="((?:\.\.\/|\/)?assets\/fonts\/[a-z0-9-]+\.woff2)">[ \t]*\r?\n?/g;
 
 const files = walk(SITE_ROOT);
 let touched = 0;
@@ -58,7 +58,6 @@ for (const path of files) {
   // link fonts by absolute path, which already contains the bare mark.
   const isInBlogDir = /[\\/]blog[\\/][^\\/]+\.html$/.test(path);
   const preloadHref = (isInBlogDir ? '/' : '') + PRELOAD_MARK;
-  const preloadHrefBody = (isInBlogDir ? '/' : '') + PRELOAD_MARK_BODY;
 
   // Strip Google Fonts requests.
   html = html.replace(PRECONNECT_GFONTS, '');
@@ -71,11 +70,22 @@ for (const path of files) {
   // renders at Fraunces 600 on 8 of 10 (/, /about, /insurance,
   // /autism-testing, /our-services, /careers, /columbus, /faqs; 400 only on
   // /contact and /blog), and the old 400 preload went unused on 5 of 10.
-  // Repoint any 700/400 preload to the 600 file. Idempotent.
+  // Since 2026-12-07 app.css has ONE @font-face per family (both are variable
+  // fonts) pointing at the -600 file, so every other weight's file is never
+  // requested. Repoint any other-weight preload to the -600 file, then drop
+  // duplicate preloads, so a page preloads each family at most once.
+  // Idempotent.
   html = html.replace(
-    /(<link rel="preload" as="font" type="font\/woff2" crossorigin href="(?:\.\.\/|\/)?assets\/fonts\/)fraunces-(?:700|400)(\.woff2">)/g,
-    '$1fraunces-600$2',
+    /(<link rel="preload" as="font" type="font\/woff2" crossorigin href="(?:\.\.\/|\/)?assets\/fonts\/)(fraunces|plus-jakarta-sans)-(?:400|500|700|800)(\.woff2">)/g,
+    '$1$2-600$3',
   );
+  const seenPreload = new Set();
+  html = html.replace(FONT_PRELOAD_RE, (tag, href) => {
+    const key = href.replace(/^(?:\.\.\/|\/)/, '');
+    if (seenPreload.has(key)) return '';
+    seenPreload.add(key);
+    return tag;
+  });
 
   // Idempotent preload injection. Insert immediately before the
   // <link rel="stylesheet" href="...app.css"> so the font fetch
@@ -91,20 +101,6 @@ for (const path of files) {
     } else {
       // Fall back: inject just before </head>.
       html = html.replace(/<\/head>/i, `${preloadTag}\n</head>`);
-    }
-  }
-
-  // Also preload the 400 (body) weight — fonts at 400 are used for body
-  // text on every page, so paying the byte cost up-front prevents the
-  // brief FOIT/swap at first paint. Anchored to the 600 preload so they
-  // stay adjacent in <head>.
-  if (!html.includes(preloadHrefBody)) {
-    const bodyPreloadTag = `<link rel="preload" as="font" type="font/woff2" crossorigin href="${preloadHrefBody}">`;
-    const sixHundredRe = new RegExp(`(<link rel="preload" as="font" type="font/woff2" crossorigin href="${preloadHref.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}">)`);
-    if (sixHundredRe.test(html)) {
-      html = html.replace(sixHundredRe, `$1\n${bodyPreloadTag}`);
-    } else {
-      html = html.replace(/<\/head>/i, `${bodyPreloadTag}\n</head>`);
     }
   }
 
