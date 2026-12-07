@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-07
 
+### Added
+
+- add Nate's "we navigate your insurance" paragraph
+
+
+## [Unreleased] &mdash; 2026-12-07
+
 ### Changed
 
 - no idle Jotform connections on non-form pages; drop LeadTrap prefetch
