@@ -84,3 +84,17 @@
 
 /* Closing line: no single word left on its own row */
 .rd-warmclose__body, .rd-warmclose .rd-small { text-wrap: balance; }
+
+/* ---- 12/07 search + parent upgrade ---- */
+/* Plain definitions under the two cards */
+.rd-avs-prose { display: grid; gap: 14px; margin-top: 20px; max-width: 760px; }
+.rd-avs-prose p { font-size: 1.0625rem; line-height: 1.65; color: var(--c-ink-soft); text-wrap: pretty; }
+.rd-avs-prose b { color: var(--c-ink); font-weight: 700; }
+
+/* Inline "read more" links under a section */
+.rd-avs-links { display: flex; flex-wrap: wrap; column-gap: 24px; row-gap: 0; margin-top: 12px; }
+
+/* Keep-reading cards: one column on phones, 2 then 4 across */
+@media (max-width: 767.98px) {
+  .rd-page .rd-rail.rd-avs-reads { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: minmax(0, 1fr); overflow: visible; margin-inline: 0; padding: 0; gap: 12px; }
+}
