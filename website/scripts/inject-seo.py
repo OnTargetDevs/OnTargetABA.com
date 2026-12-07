@@ -10,6 +10,7 @@ Run from the website/ directory:
     python inject-seo.py
 """
 from __future__ import annotations
+import html
 import json
 import os
 import re
@@ -92,8 +93,8 @@ ORG_LD = {
         {
             "@type": "MedicalClinic",
             "@id": f"{SITE}/#clinic-utah",
-            "name": "On Target ABA &mdash; Murray (Salt Lake Valley)",
-            "url": f"{SITE}/murray-utah/",
+            "name": "On Target ABA Murray (Salt Lake Valley)",
+            "url": f"{SITE}/murray-utah",
             "telephone": "+1-385-550-3500",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
@@ -116,8 +117,8 @@ ORG_LD = {
         {
             "@type": "MedicalClinic",
             "@id": f"{SITE}/#clinic-cleveland",
-            "name": "On Target ABA &mdash; Cleveland / Mayfield",
-            "url": f"{SITE}/locations/",
+            "name": "On Target ABA Mayfield Village (Cleveland)",
+            "url": f"{SITE}/mayfield-ohio",
             "telephone": "+1-216-343-1198",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
@@ -137,9 +138,9 @@ ORG_LD = {
         {
             "@type": "MedicalClinic",
             "@id": f"{SITE}/#clinic-airport-schoolage",
-            "name": "On Target ABA &mdash; Columbus / Airport School Age",
-            "url": f"{SITE}/locations/",
-            "telephone": "+1-614-681-1030",
+            "name": "On Target ABA Airport School Age (Columbus)",
+            "url": f"{SITE}/gahanna-ohio",
+            "telephone": "+1-380-333-3237",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
             "openingHours": "Mo-Fr 08:00-17:00",
@@ -158,8 +159,8 @@ ORG_LD = {
         {
             "@type": "MedicalClinic",
             "@id": f"{SITE}/#clinic-airport-earlylearners",
-            "name": "On Target ABA &mdash; Columbus / Airport Early Learners",
-            "url": f"{SITE}/locations/",
+            "name": "On Target ABA Airport Early Learners (Columbus)",
+            "url": f"{SITE}/gahanna-ohio",
             "telephone": "+1-614-681-1030",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
@@ -179,8 +180,8 @@ ORG_LD = {
         {
             "@type": "MedicalClinic",
             "@id": f"{SITE}/#clinic-reynoldsburg",
-            "name": "On Target ABA &mdash; Columbus / Reynoldsburg",
-            "url": f"{SITE}/reynoldsburg-ohio/",
+            "name": "On Target ABA Reynoldsburg (Columbus)",
+            "url": f"{SITE}/reynoldsburg-ohio",
             "telephone": "+1-614-681-1030",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
@@ -200,12 +201,12 @@ ORG_LD = {
         {
             "@type": "MedicalClinic",
             "@id": f"{SITE}/#clinic-nelapark",
-            "name": "On Target ABA &mdash; Cleveland / Nela Park",
-            "url": f"{SITE}/locations/",
+            "name": "On Target ABA Nela Park (Cleveland)",
+            "url": f"{SITE}/cleveland",
             "telephone": "+1-216-343-1198",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "priceRange": "$$",
-            "openingHours": "Mo-Fr 09:00-17:00",
+            "openingHours": "Mo-Fr 08:00-17:00",
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "1975 Noble Rd, Bldg 329",
@@ -245,105 +246,24 @@ ORG_LD = {
             "contactType": "Columbus Clinic",
             "areaServed": "OH",
         },
+        {
+            "@type": "ContactPoint",
+            "telephone": "+1-380-333-3237",
+            "contactType": "Columbus Airport School Age Clinic",
+            "areaServed": "OH",
+        },
     ],
     "makesOffer": [
-        {"@type": "Offer", "name": "Center-Based ABA Therapy", "url": f"{SITE}/center-based-aba-therapy/"},
-        {"@type": "Offer", "name": "In-Home ABA Therapy", "url": f"{SITE}/in-home-aba-therapy/"},
-        {"@type": "Offer", "name": "Early Intervention Autism Program", "url": f"{SITE}/early-intervention-autism-program/"},
-        {"@type": "Offer", "name": "Autism Testing &amp; Evaluations", "url": f"{SITE}/on-target-aba-autism-testing-autism-evaluations/"},
+        {"@type": "Offer", "name": "Center-Based ABA Therapy", "url": f"{SITE}/center-based-aba-therapy"},
+        {"@type": "Offer", "name": "In-Home ABA Therapy", "url": f"{SITE}/in-home-aba-therapy"},
+        {"@type": "Offer", "name": "Early Intervention Autism Program", "url": f"{SITE}/early-intervention-autism-program"},
+        {"@type": "Offer", "name": "Autism Testing and Evaluations", "url": f"{SITE}/autism-testing"},
     ],
     "sameAs": [
         "https://www.facebook.com/ontargetaba",
         "https://www.instagram.com/ontargetaba",
         "https://www.linkedin.com/company/ontargetaba/",
     ],
-}
-
-# --------------------------------------------------- reviews + ratings
-# Real Google / parent reviews shown on the index.html marquees. Used to
-# emit Review + AggregateRating JSON-LD on index.html and autism-testing.html.
-# Quotes are stripped of HTML entities and converted to plain ASCII.
-
-REVIEWS = [
-    {
-        "author": "S. R.",
-        "body": "My child runs off to his therapist every time. It's amazing.",
-    },
-    {
-        "author": "A. D.",
-        "body": "The therapists are so warm and really knowledgeable.",
-    },
-    {
-        "author": "C. S.",
-        "body": "My child loves his therapist. When I pick him up, he doesn't want to leave!",
-    },
-    {
-        "author": "Andreana Tadaj",
-        "body": (
-            "This is a phenomenal ABA center. Everyone at the center is really "
-            "kind and patient with my son. I have seen a huge improvement with "
-            "him. I'm truly grateful for everyone at On Target. Thank you."
-        ),
-    },
-    {
-        "author": "Carmen E.",
-        "body": (
-            "My son is a level 3 autistic. He has improved SO much here! He "
-            "even found 2 of the therapists he really loves making him want to "
-            "come to school."
-        ),
-    },
-    {
-        "author": "Zi Zi World Tarpeh",
-        "body": (
-            "My twins are currently attending one of the centers. We have had "
-            "an amazing experience with On Target, especially the airport "
-            "location. 5 stars all around - my family appreciates you guys so "
-            "much. Very quickly responds to any concerns we have, and always "
-            "meets with solutions!"
-        ),
-    },
-    {
-        "author": "D. M.",
-        "body": (
-            "Very professional staff who are very knowledgeable about Autism. "
-            "Highly recommend to any parent who wants excellent therapy for "
-            "their child."
-        ),
-    },
-    {
-        "author": "Jack M.",
-        "body": "Beautiful facility. Clean, updated, safe, spacious, with great equipment.",
-    },
-    {
-        "author": "Ruchie Kaplan",
-        "body": "Beautifully renovated. Fresh and clean. Attentive, experienced staff. Always a pleasure to go there!",
-    },
-]
-
-def review_nodes() -> list[dict]:
-    nodes = []
-    for r in REVIEWS:
-        nodes.append({
-            "@type": "Review",
-            "author": {"@type": "Person", "name": r["author"]},
-            "reviewRating": {
-                "@type": "Rating",
-                "ratingValue": 5,
-                "bestRating": 5,
-            },
-            "reviewBody": r["body"],
-            "itemReviewed": {"@id": f"{SITE}/#organization"},
-        })
-    return nodes
-
-AGGREGATE_RATING_LD = {
-    "@type": "AggregateRating",
-    "ratingValue": 5.0,
-    "reviewCount": len(REVIEWS),
-    "bestRating": 5,
-    "worstRating": 5,
-    "itemReviewed": {"@id": f"{SITE}/#organization"},
 }
 
 WEBSITE_LD = {
@@ -378,7 +298,7 @@ WEBSITE_LD = {
 SEO_PAGES = {
     "index.html": {
         "title": "ABA Therapy &amp; Autism Testing | On Target ABA",
-        "desc": "Quality care, short wait times. Compassionate, evidence-based ABA therapy and autism testing for children ages 2&ndash;7. Now serving the Salt Lake Valley.",
+        "desc": "ABA therapy and autism evaluations for children in Cleveland, Columbus and the Salt Lake Valley. Short wait times, most insurance accepted.",
         "keywords": "ABA therapy, autism testing, applied behavior analysis, autism evaluation Salt Lake City, ABA therapy Cleveland, ABA therapy Columbus, BCBA, early intervention, autism diagnosis Utah",
         "crumbs": [("Home", None)],
         "primary_type": "WebPage",
@@ -426,15 +346,15 @@ SEO_PAGES = {
         "primary_type": "Service",
     },
     "in-home-aba-therapy.html": {
-        "title": "In-Home &amp; School-Based ABA Therapy — Skills in Real Life",
-        "desc": "ABA therapy delivered in your home or your child's school, where life actually happens. Parent coaching built in.",
+        "title": "In-Home ABA Therapy | On Target ABA",
+        "desc": "In-home ABA therapy in Ohio, in your home where life happens. Real-life skills with parent coaching built in.",
         "keywords": "in-home ABA therapy, school-based ABA, in-home autism therapy, parent training ABA",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("In-Home ABA", None)],
         "primary_type": "Service",
     },
     "early-intervention-autism-program.html": {
         "title": "Early Intervention Autism Program — The Earlier, the Better",
-        "desc": "Our specialized early intervention day program. The earlier we see your child, the quicker and greater the success.",
+        "desc": "Our specialized early intervention day program for children ages 2 to 7. The earlier we see your child, the quicker and greater the success.",
         "keywords": "early intervention autism, autism day program, early ABA therapy, toddler autism therapy",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("Early Intervention", None)],
         "primary_type": "Service",
@@ -452,20 +372,23 @@ SEO_PAGES = {
         "keywords": "ABA therapy Murray UT, ABA therapy Salt Lake City, autism clinic Utah, autism services Murray",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Murray, Utah", None)],
         "primary_type": "LocalLocation",
+        "clinics": ["clinic-utah"],
     },
     "mayfield-ohio.html": {
-        "title": "ABA Therapy in Mayfield &amp; Cleveland, Ohio &mdash; On Target ABA",
+        "title": "ABA Therapy in Mayfield Village, Ohio | On Target ABA",
         "desc": "Center-based and in-home ABA therapy plus autism testing at our expanded Mayfield clinic. Serving Greater Cleveland and Akron.",
         "keywords": "ABA therapy Cleveland OH, ABA therapy Mayfield, autism clinic Cleveland, autism services Akron Ohio",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Mayfield, Ohio", None)],
         "primary_type": "LocalLocation",
+        "clinics": ["clinic-cleveland"],
     },
     "gahanna-ohio.html": {
         "title": "ABA Therapy in Gahanna, Ohio | On Target ABA",
-        "desc": "Center-based and in-home ABA therapy plus autism testing at our Gahanna / Columbus Airport center. Serving east Columbus and Franklin County.",
+        "desc": "On Target ABA's two Airport Drive centers offer center-based and in-home ABA therapy for Gahanna and east Columbus families. Most insurance and Medicaid accepted.",
         "keywords": "ABA therapy Gahanna OH, ABA therapy Columbus, autism clinic east Columbus, ABA New Albany Westerville",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Gahanna, Ohio", None)],
         "primary_type": "LocalLocation",
+        "clinics": ["clinic-airport-schoolage", "clinic-airport-earlylearners"],
     },
     "reynoldsburg-ohio.html": {
         "title": "ABA Therapy in Reynoldsburg &amp; East Columbus, Ohio &mdash; On Target ABA",
@@ -473,13 +396,15 @@ SEO_PAGES = {
         "keywords": "ABA therapy Reynoldsburg OH, ABA therapy east Columbus, autism clinic east Columbus, ABA Franklin County",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Reynoldsburg, Ohio", None)],
         "primary_type": "LocalLocation",
+        "clinics": ["clinic-reynoldsburg"],
     },
     "locations.html": {
         "title": "Our Locations — ABA Therapy Clinics in Utah &amp; Ohio",
-        "desc": "Four On Target ABA clinics serving Salt Lake City, Cleveland, and Columbus. Addresses, phone numbers, hours, and coverage areas.",
+        "desc": "Six On Target ABA centers in Cleveland and Columbus, Ohio, and Murray, Utah, near Salt Lake City. Addresses, phones and hours for center-based and in-home ABA.",
         "keywords": "ABA therapy locations, autism clinic Ohio Utah, ABA Cleveland Columbus Murray",
         "crumbs": [("Home", "index.html"), ("Locations", None)],
         "primary_type": "WebPage",
+        "clinics": ["clinic-utah", "clinic-cleveland", "clinic-nelapark", "clinic-airport-schoolage", "clinic-airport-earlylearners", "clinic-reynoldsburg"],
     },
     "insurance.html": {
         "title": "Insurance &amp; Coverage — On Target ABA Accepts Most Major Plans",
@@ -497,7 +422,7 @@ SEO_PAGES = {
     },
     "careers.html": {
         "title": "Careers at On Target ABA — Join Our Team",
-        "desc": "Join On Target ABA. Open BCBA, RBT, and operations roles. Family-focused culture, flexible scheduling, real impact.",
+        "desc": "Join On Target ABA. Open BCBA and RBT roles. Family-focused culture, flexible scheduling, real impact.",
         "keywords": "BCBA jobs, RBT jobs, ABA careers, autism therapist jobs Ohio Utah",
         "crumbs": [("Home", "index.html"), ("Careers", None)],
         "primary_type": "WebPage",
@@ -539,7 +464,7 @@ SEO_PAGES = {
     },
     "pre-intake-form.html": {
         "title": "Pre-Intake Form — Start Your ABA Therapy Journey",
-        "desc": "Get started with On Target ABA in under 30 seconds. Quick pre-intake form so we can verify benefits and schedule fast.",
+        "desc": "Start your child's care at On Target ABA. A short pre-intake form for ABA therapy and autism evaluations in Ohio and Utah. We check your benefits for you.",
         "keywords": "ABA intake form, autism therapy intake, get started ABA",
         "crumbs": [("Home", "index.html"), ("Contact", "contact.html"), ("Pre-Intake Form", None)],
         "primary_type": "WebPage",
@@ -560,7 +485,7 @@ SEO_PAGES = {
     },
     "job-application.html": {
         "title": "Job Application — On Target ABA Careers",
-        "desc": "Apply for a position at On Target ABA. BCBA, RBT, and operations openings.",
+        "desc": "Apply for a position at On Target ABA. BCBA and RBT openings.",
         "keywords": "ABA job application, BCBA application Ohio Utah",
         "crumbs": [("Home", "index.html"), ("Careers", "careers.html"), ("Job Application", None)],
         "primary_type": "WebPage",
@@ -650,6 +575,7 @@ SEO_PAGES = {
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Salt Lake City", None)],
         "primary_type": "WebPage",
+        "clinics": ["clinic-utah"],
     },
     "cleveland.html": {
         "title": 'ABA Therapy in Cleveland — On Target ABA',
@@ -657,13 +583,15 @@ SEO_PAGES = {
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Cleveland", None)],
         "primary_type": "WebPage",
+        "clinics": ["clinic-cleveland", "clinic-nelapark"],
     },
     "columbus.html": {
-        "title": 'ABA Therapy in Columbus, Ohio — On Target ABA',
+        "title": 'ABA Therapy in Columbus, Ohio | 3 Centers | On Target ABA',
         "desc": 'ABA therapy and autism testing in Columbus, with centers on Airport Dr and in Reynoldsburg serving Westerville, Bexley, Dublin, Upper Arlington, and beyond.',
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Columbus", None)],
         "primary_type": "WebPage",
+        "clinics": ["clinic-airport-schoolage", "clinic-airport-earlylearners", "clinic-reynoldsburg"],
     },
     "insurance-aetna.html": {
         "title": 'Aetna ABA Therapy in Ohio and Utah | On Target ABA',
@@ -702,7 +630,7 @@ SEO_PAGES = {
     },
     "autism-scholarship-program-ohio.html": {
         "title": 'Ohio Autism Scholarship Program: Funding ABA Therapy — On Target ABA',
-        "desc": 'The Ohio Autism Scholarship Program provides up to $34,000/year per child for autism services including ABA. Eligibility, applying, and using it at On Target.',
+        "desc": "Ohio's Autism Scholarship sends your child's school funding to the provider you choose. On Target ABA is an approved provider in Columbus and Mayfield (Cleveland). Eligibility, documents, how to start.",
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Insurance", "insurance.html"), ("Ohio Autism Scholarship", None)],
         "primary_type": "WebPage",
@@ -746,7 +674,7 @@ SEO_PAGES = {
         "title": 'How Much Does an Autism Evaluation Cost? — On Target ABA',
         "desc": 'Most families pay $0 through insurance. Without insurance, typical costs run $2,000-$4,000. Our process: free benefits check, short wait times.',
         "keywords": "",
-        "crumbs": [("Home", "index.html"), ("Resources", None), ("Cost of Autism Evaluation", None)],
+        "crumbs": [("Home", "index.html"), ("Autism Testing", "autism-testing.html"), ("Cost of Autism Evaluation", None)],
         "primary_type": "Article",
     },
     "how-long-does-aba-therapy-take.html": {
@@ -757,8 +685,8 @@ SEO_PAGES = {
         "primary_type": "Article",
     },
     "aba-for-toddlers.html": {
-        "title": 'ABA Therapy for Toddlers (Ages 0-3): Early Intervention — On Target ABA',
-        "desc": 'Why early intervention matters, what 0-3 ABA looks like (play-based), and what parents see in the first 3-6 months.',
+        "title": 'ABA Therapy for Toddlers (Ages 2 to 3) | On Target ABA',
+        "desc": 'Play-based, one-to-one ABA therapy for toddlers ages 2 to 3 in Ohio and Utah. Why starting early matters. Short wait times, and we check your insurance.',
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("ABA for Toddlers", None)],
         "primary_type": "Service",
@@ -778,8 +706,8 @@ SEO_PAGES = {
         "primary_type": "Service",
     },
     "aba-for-teenagers.html": {
-        "title": 'ABA Therapy for Teenagers and Adolescents — On Target ABA',
-        "desc": 'ABA is not just for little kids. Independence, executive functioning, social communication, and transition skills for teens with autism.',
+        "title": 'ABA Therapy for Older Kids and Preteens | On Target ABA',
+        "desc": 'ABA therapy for older kids and preteens in Ohio and Utah: independence, focus and friendship skills. We serve children up to age 12, case by case.',
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("ABA for Teenagers", None)],
         "primary_type": "Service",
@@ -795,7 +723,11 @@ SEO_PAGES = {
 
 # ---------------------------------------------------- per-page-type extras
 
-def service_node(name: str, url: str, desc: str) -> dict:
+OHIO_ONLY = ["Ohio"]
+
+
+def service_node(name: str, url: str, desc: str, area: list[str] | None = None,
+                 min_age: int = 2, max_age: int = 12) -> dict:
     return {
         "@type": "Service",
         "name": name,
@@ -803,8 +735,8 @@ def service_node(name: str, url: str, desc: str) -> dict:
         "description": desc,
         "provider": {"@id": f"{SITE}/#organization"},
         "serviceType": "Applied Behavior Analysis",
-        "areaServed": [{"@type": "State", "name": "Utah"}, {"@type": "State", "name": "Ohio"}],
-        "audience": {"@type": "PeopleAudience", "suggestedMinAge": 2, "suggestedMaxAge": 18},
+        "areaServed": [{"@type": "State", "name": a} for a in (area or ["Utah", "Ohio"])],
+        "audience": {"@type": "PeopleAudience", "suggestedMinAge": min_age, "suggestedMaxAge": max_age},
     }
 
 def medical_procedure_autism_testing(url: str) -> dict:
@@ -858,6 +790,45 @@ def faq_extras() -> list[dict]:
         ],
     }]
 
+# Article dates from git: datePublished = first commit that added the page,
+# dateModified = latest commit touching it. Update dateModified when a page
+# is substantially revised.
+ARTICLE_DATES = {
+    "aba-therapy-guide.html": {"datePublished": "2026-06-04", "dateModified": "2026-12-04"},
+    "signs-of-autism-in-toddlers.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-03"},
+    "signs-of-autism-in-girls.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-03"},
+    "late-autism-diagnosis.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-04"},
+    "aba-vs-speech-therapy.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-03"},
+    "aba-vs-occupational-therapy.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-04"},
+    "cost-of-autism-evaluation.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-04"},
+    "how-long-does-aba-therapy-take.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-03"},
+}
+
+H1_RE = re.compile(r"<h1\b[^>]*>([\s\S]*?)</h1>", re.I)
+
+
+def page_h1(text: str, limit: int = 110) -> str:
+    """First <h1> as plain text, cut at a word boundary to `limit` chars."""
+    m = H1_RE.search(text)
+    if not m:
+        return ""
+    h1 = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))).strip()
+    if len(h1) > limit:
+        h1 = h1[:limit].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return h1
+
+
+def unescape_ld(node):
+    """JSON-LD is not HTML-decoded, so turn every entity (&amp;, &mdash;) into its character."""
+    if isinstance(node, str):
+        return html.unescape(node)
+    if isinstance(node, list):
+        return [unescape_ld(v) for v in node]
+    if isinstance(node, dict):
+        return {k: unescape_ld(v) for k, v in node.items()}
+    return node
+
+
 def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
     t = page.get("primary_type")
     nodes: list[dict] = []
@@ -883,93 +854,34 @@ def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
     elif t == "MedicalProcedure":
         nodes.append(medical_procedure_autism_testing(page_url))
     elif t == "Service":
-        # Map filename -> service description
+        # filename -> (name, description, optional service_node kwargs)
         services = {
-            "center-based-aba-therapy.html": ("Center-Based ABA Therapy", "Structured 1-on-1 and group ABA sessions in a dedicated, kid-friendly clinic environment."),
-            "in-home-aba-therapy.html": ("In-Home &amp; School-Based ABA Therapy", "ABA therapy delivered in the home or school setting with built-in parent coaching."),
-            "early-intervention-autism-program.html": ("Early Intervention Autism Program", "Specialized day program for young children with autism focused on maximal early gains."),
-            "school-based-aba-therapy.html": ("School-Based ABA Therapy", "ABA therapy delivered at your child's school in Ohio, coordinated with teachers and the IEP team."),
-            "our-services.html": ("ABA Therapy Services", "Comprehensive ABA therapy programs including center-based, in-home, school-based, early intervention, and autism testing."),
+            "center-based-aba-therapy.html": ("Center-Based ABA Therapy", "Structured 1-on-1 and group ABA sessions in a dedicated, kid-friendly clinic environment.", {}),
+            "in-home-aba-therapy.html": ("In-Home ABA Therapy", "ABA therapy delivered in your home in Ohio, with built-in parent coaching.", {"area": OHIO_ONLY}),
+            "early-intervention-autism-program.html": ("Early Intervention Autism Program", "Specialized day program for young children with autism focused on maximal early gains.", {}),
+            "school-based-aba-therapy.html": ("School-Based ABA Therapy", "ABA therapy delivered at your child's school in Ohio, coordinated with teachers and the IEP team.", {"area": OHIO_ONLY}),
+            "our-services.html": ("ABA Therapy Services", "Comprehensive ABA therapy programs including center-based, in-home, school-based, early intervention, and autism testing.", {}),
+            "aba-for-toddlers.html": ("ABA Therapy for Toddlers", "Play-based, one-to-one ABA therapy for toddlers ages 2 to 3, with parent coaching.", {"max_age": 3}),
+            "aba-for-preschoolers.html": ("ABA Therapy for Preschoolers", "ABA therapy for preschoolers ages 3 to 5: kindergarten readiness, peer social skills, language growth and calmer transitions.", {"min_age": 3, "max_age": 5}),
+            "aba-for-school-age.html": ("ABA Therapy for School-Age Children", "After-school ABA therapy for school-age kids: homework routines, peer skills, IEP goals and behavior at school.", {"min_age": 6}),
+            "aba-for-teenagers.html": ("ABA Therapy for Older Kids and Preteens", "ABA therapy for older kids and preteens up to age 12, case by case: independence, focus and friendship skills.", {}),
+            "aba-for-nonverbal-children.html": ("ABA Therapy for Nonspeaking Children", "ABA therapy for nonspeaking children using AAC, PECS, sign and verbal behavior, following whatever communication path works for your child.", {}),
         }
         info = services.get(slug)
         if info:
-            nodes.append(service_node(info[0], page_url, info[1]))
-    elif t == "LocalLocation":
-        clinics = {
-            "murray-utah.html": {
-                "name": "On Target ABA &mdash; Murray (Salt Lake Valley)",
-                "telephone": "+1-385-550-3500",
-                "streetAddress": "5444 South Green Street",
-                "addressLocality": "Murray",
-                "addressRegion": "UT",
-                "postalCode": "84123",
-                "latitude": 40.6510,
-                "longitude": -111.8889,
-            },
-            "mayfield-ohio.html": {
-                "name": "On Target ABA &mdash; Cleveland / Mayfield",
-                "telephone": "+1-216-343-1198",
-                "streetAddress": "767 Beta Dr, Suite C",
-                "addressLocality": "Mayfield Village",
-                "addressRegion": "OH",
-                "postalCode": "44143",
-                "latitude": 41.5187,
-                "longitude": -81.4413,
-            },
-            "gahanna-ohio.html": {
-                "name": "On Target ABA &mdash; Columbus / Gahanna (Airport)",
-                "telephone": "+1-614-681-1030",
-                "streetAddress": "2760 Airport Dr, Suite 110",
-                "addressLocality": "Columbus",
-                "addressRegion": "OH",
-                "postalCode": "43219",
-                "latitude": 39.9939,
-                "longitude": -82.8859,
-            },
-            "reynoldsburg-ohio.html": {
-                "name": "On Target ABA &mdash; Columbus / Reynoldsburg",
-                "telephone": "+1-614-681-1030",
-                "streetAddress": "4707 Hilton Corporate Dr",
-                "addressLocality": "Columbus",
-                "addressRegion": "OH",
-                "postalCode": "43232",
-                "latitude": 39.9352,
-                "longitude": -82.8705,
-            },
-        }
-        c = clinics.get(slug, clinics["murray-utah.html"])
-        nodes.append({
-            "@type": "MedicalClinic",
-            "@id": f"{page_url}#localbusiness",
-            "name": c["name"],
-            "url": page_url,
-            "telephone": c["telephone"],
-            "image": f"{SITE}/assets/images/logo-2026.png",
-            "priceRange": "$$",
-            "openingHours": "Mo-Fr 09:00-17:00" if c["streetAddress"].startswith("5444") else "Mo-Fr 08:00-17:00",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": c["streetAddress"],
-                "addressLocality": c["addressLocality"],
-                "addressRegion": c["addressRegion"],
-                "postalCode": c["postalCode"],
-                "addressCountry": "US",
-            },
-            "geo": {"@type": "GeoCoordinates", "latitude": c["latitude"], "longitude": c["longitude"]},
-            "parentOrganization": {"@id": f"{SITE}/#organization"},
-        })
+            nodes.append(service_node(info[0], page_url, info[1], **info[2]))
     elif t == "Article":
+        dates = ARTICLE_DATES.get(slug, {})
         nodes.append({
             "@type": "Article",
             "@id": f"{page_url}#article",
-            "headline": page["title"],
+            "headline": page.get("h1") or page["title"],
             "description": page["desc"],
             "url": page_url,
             "author": {"@id": f"{SITE}/#organization"},
             "publisher": {"@id": f"{SITE}/#organization"},
-            "image": f"{SITE}/assets/images/logo-2026.png",
-            "datePublished": "2024-01-01",
-            "dateModified": "2026-06-04",
+            "image": resolve_og_image(slug),
+            **dates,
         })
     elif t == "Blog":
         nodes.append({
@@ -1036,18 +948,26 @@ def build_head_block(slug: str, page: dict) -> str:
     twitter_description = page.get("twitter_description") or desc
     twitter_image = page.get("twitter_image") or image
 
+    # Only the last crumb may stand for the current page; an unlinked middle
+    # crumb (e.g. "Legal") has no URL of its own, so it is left out of the LD.
     crumb_items = []
-    for i, (label, href) in enumerate(page["crumbs"], start=1):
-        if href is None:
-            item_url = page_url
-        else:
-            item_url = clean_url(href)
+    crumbs = page["crumbs"]
+    for idx, (label, href) in enumerate(crumbs):
+        if href is None and idx != len(crumbs) - 1:
+            continue
         crumb_items.append({
             "@type": "ListItem",
-            "position": i,
+            "position": len(crumb_items) + 1,
             "name": label,
-            "item": item_url,
+            "item": page_url if href is None else clean_url(href),
         })
+
+    clinic_ids = page.get("clinics") or []
+    if clinic_ids:
+        about = [{"@id": f"{SITE}/#{c}"} for c in clinic_ids]
+        about = about[0] if len(about) == 1 else about
+    else:
+        about = {"@id": f"{SITE}/#organization"}
 
     webpage_node = {
         "@type": "WebPage",
@@ -1056,7 +976,7 @@ def build_head_block(slug: str, page: dict) -> str:
         "name": title,
         "description": desc,
         "isPartOf": {"@id": f"{SITE}/#website"},
-        "about": {"@id": f"{SITE}/#organization"},
+        "about": about,
         "inLanguage": "en-US",
         "breadcrumb": {"@id": f"{page_url}#breadcrumb"},
         "primaryImageOfPage": {"@type": "ImageObject", "url": image},
@@ -1071,17 +991,12 @@ def build_head_block(slug: str, page: dict) -> str:
     graph_nodes = [ORG_LD, WEBSITE_LD, webpage_node, breadcrumb_node]
     graph_nodes.extend(per_page_extras(slug, page, page_url))
 
-    # Reviews + AggregateRating only on the highest-intent landing pages.
-    if slug in ("index.html", "autism-testing.html"):
-        graph_nodes.append(AGGREGATE_RATING_LD)
-        graph_nodes.extend(review_nodes())
-
     jsonld = {
         "@context": "https://schema.org",
         "@graph": graph_nodes,
     }
 
-    jsonld_str = json.dumps(jsonld, indent=2, ensure_ascii=False)
+    jsonld_str = json.dumps(unescape_ld(jsonld), indent=2, ensure_ascii=False).replace("</", "<\\/")
 
     robots_line = ""
     if noindex:
@@ -1172,6 +1087,8 @@ def inject(path: Path, slug: str, page: dict) -> bool:
     text = AUTO_CRUMB_RE.sub("", text)
 
     # 2) Build new blocks
+    if page.get("primary_type") == "Article":
+        page = dict(page, h1=page_h1(text))
     head_block = build_head_block(slug, page)
     crumb_block = build_breadcrumb_html(page)
 
