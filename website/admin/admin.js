@@ -7,6 +7,48 @@
   'use strict';
 
   // ---------------------------------------------------------
+  // Roles: "admin" sees everything; "blog" sees only the posts list and
+  // the post editor (the server enforces the same split in _middleware.js).
+  // ---------------------------------------------------------
+  let currentRole = null;
+  const BLOG_PAGES = ['/admin/posts', '/admin/post-editor'];
+
+  function isBlog() { return currentRole === 'blog'; }
+
+  // Pages serves /admin/posts.html as /admin/posts, so compare without .html.
+  function pagePath() { return location.pathname.replace(/\.html$/, '').replace(/\/$/, ''); }
+
+  function applyRole(role) {
+    currentRole = role === 'blog' ? 'blog' : 'admin';
+    document.documentElement.dataset.role = currentRole;
+    const navs = document.querySelectorAll('.admin-topbar__nav');
+    if (currentRole === 'blog') {
+      navs.forEach(function (nav) {
+        nav.querySelectorAll('a').forEach(function (a) {
+          if (a.getAttribute('href') !== '/admin/posts.html') a.remove();
+        });
+      });
+      document.querySelectorAll('.admin-topbar__brand').forEach(function (a) {
+        a.setAttribute('href', '/admin/posts.html');
+      });
+      if (BLOG_PAGES.indexOf(pagePath()) === -1) {
+        location.replace('/admin/posts.html');
+        return false;
+      }
+    } else {
+      navs.forEach(function (nav) {
+        if (nav.querySelector('a[href="/admin/team.html"]')) return;
+        const a = document.createElement('a');
+        a.href = '/admin/team.html';
+        a.textContent = 'Blog Writers';
+        if (pagePath() === '/admin/team') a.setAttribute('aria-current', 'page');
+        nav.appendChild(a);
+      });
+    }
+    return true;
+  }
+
+  // ---------------------------------------------------------
   // Auth gate
   // ---------------------------------------------------------
   async function requireAuth(opts) {
@@ -19,6 +61,8 @@
         document.documentElement.dataset.authed = '1';
         const slot = document.querySelector('[data-user-email]');
         if (slot && data && data.email) slot.textContent = data.email;
+        // Blog editor on an admin-only page: redirecting, so halt the page script.
+        if (!applyRole(data && data.role)) return new Promise(function () {});
         return data;
       }
       if (res.status === 401) {
@@ -171,6 +215,7 @@
     pr = pr || {};
     opts = opts || {};
     closeAnyModal();
+    if (isBlog()) return showSubmittedForReviewModal(opts);
 
     const backdrop = document.createElement('div');
     backdrop.className = 'modal-backdrop';
@@ -249,6 +294,35 @@
         if (backdrop.parentNode) backdrop.remove();
       }
     }
+    document.body.appendChild(backdrop);
+    return backdrop;
+  }
+
+  // Blog editors never see PR numbers, branches or GitHub links.
+  function showSubmittedForReviewModal(opts) {
+    const backdrop = document.createElement('div');
+    backdrop.className = 'modal-backdrop';
+    backdrop.dataset.adminModal = '1';
+    const modal = document.createElement('div');
+    modal.className = 'modal';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.innerHTML =
+      '<div class="modal__head">' +
+        '<div class="modal__icon" aria-hidden="true">' +
+          '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>' +
+        '</div>' +
+        '<h2>Saved</h2>' +
+        '<p>Your post has been sent for review and will appear on the site once approved.</p>' +
+      '</div>' +
+      '<div class="modal__foot">' +
+        '<button class="btn btn-primary btn-lg" type="button" data-modal-secondary>Back to posts</button>' +
+      '</div>';
+    modal.querySelector('[data-modal-secondary]').addEventListener('click', function () {
+      if (typeof opts.onSecondary === 'function') opts.onSecondary();
+      else location.href = '/admin/posts.html';
+    });
+    backdrop.appendChild(modal);
     document.body.appendChild(backdrop);
     return backdrop;
   }
@@ -485,6 +559,7 @@
   // ---------------------------------------------------------
   window.Admin = {
     requireAuth: requireAuth,
+    isBlog: isBlog,
     logout: logout,
     api: api,
     slugify: slugify,
