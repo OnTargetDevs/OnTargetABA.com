@@ -907,10 +907,30 @@ body {
 .rd-actions .btn { flex: 1 1 auto; justify-content: center; min-height: 52px; font-size: 1rem; padding-inline: .8rem; }
 .rd-band .btn-ghost { color: var(--c-cream); border-color: rgba(251,250,234,.4); }
 .rd-band .btn-ghost:hover { background: rgba(251,250,234,.1); }
-.rd-textlink { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; font-weight: 700; color: var(--c-coral); }
+.rd-textlink { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; font-weight: 700; color: var(--c-teal); text-underline-offset: 3px; }
+.rd-textlink:hover, a:hover .rd-textlink { text-decoration: underline; }
 .rd-band .rd-textlink { color: var(--c-sun); }
-.rd-textlink svg { transition: transform .3s cubic-bezier(.16,1,.3,1); }
-.rd-textlink:hover svg { transform: translateX(3px); }
+
+/* ---- Link icons (Nate 2026-12-07): an icon only where it says what happens (call, directions,
+   schedule, insurance), always beside the word. Thin outline, brand green; inherits the text
+   colour on dark surfaces and solid buttons. Only a section's one solid button keeps an arrow. ---- */
+.ota-ico { flex: none; width: 18px; height: 18px; color: #2f8a64; }
+.rd-band .ota-ico, .rd-svc--ink .ota-ico, .bg-ink .ota-ico, .btn .ota-ico { color: currentColor; }
+
+/* ---- Card links: the whole card is one link named by its title (aria-labelledby). ---- */
+.rd-cardlink { position: relative; cursor: pointer; outline: 2px solid transparent; outline-offset: -2px;
+  transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s cubic-bezier(.2,.7,.2,1); }
+.rd-cardlink:hover { transform: translateY(-4px); box-shadow: var(--shadow-pop); outline-color: var(--c-teal-bright); }
+.rd-cardlink:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 3px; box-shadow: 0 0 0 6px var(--c-sun); }
+@media (prefers-reduced-motion: reduce) { .rd-cardlink, .rd-cardlink:hover { transition: none; transform: none; } }
+
+/* ---- "Other locations" row: small pills under one label ---- */
+.rd-pillrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.rd-pillrow__label { flex-basis: 100%; margin-top: 12px; font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--c-mute); }
+.rd-pill { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  border: 1px solid transparent; background: var(--c-teal-soft); color: var(--c-teal-deep); font-weight: 600; font-size: .875rem;
+  text-decoration: none; transition: border-color .2s, background-color .2s; }
+.rd-pill:hover { border-color: var(--c-teal-bright); text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 768px) {
   .rd-actions { display: flex; flex-wrap: wrap; gap: 12px; }
   .rd-actions .btn { padding-inline: 1.6rem; }
@@ -1209,14 +1229,13 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 .rd-home-loc .rd-home-hrs { margin-bottom: 18px; }
 .rd-home-loc__call {
   position: relative; z-index: 1; margin-top: auto; padding-top: 14px; min-height: 48px;
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  display: flex; align-items: center; gap: 10px;
   border-top: 1px solid var(--c-line); font-weight: 600; color: var(--c-coral); text-decoration: none;
 }
-.rd-home-loc__call svg { color: var(--c-mute); transition: transform .3s cubic-bezier(.16,1,.3,1); }
-.rd-home-loc:hover .rd-home-loc__call svg { transform: translateX(3px); }
+.rd-home-loc__call:hover { text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 768px) { .rd-home-locs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1100px) { .rd-home-locs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (prefers-reduced-motion: reduce) { .rd-home-loc.reveal, .rd-home-loc__call svg { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .rd-home-loc.reveal { transition: none; } }
 
 /* Staff review card (live careers page style): cream card, centered, yellow foot bar, big quote mark */
 .rd-staff-review { position: relative; margin: 0; background: var(--c-cream, #FBFAEA); border-radius: 22px; padding: 44px 22px 56px; text-align: center; overflow: hidden; box-shadow: 0 0 0 1px var(--c-line); }

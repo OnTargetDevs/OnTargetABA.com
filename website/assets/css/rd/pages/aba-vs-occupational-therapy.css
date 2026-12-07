@@ -104,7 +104,7 @@
 .rd-ot-pick__card .rd-h3 { color: var(--c-sun); font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.45rem; }
 .rd-ot-pick__card ul { display: grid; gap: 10px; margin-top: 14px; }
 .rd-ot-pick__card li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; color: #D8E7E3; line-height: 1.5; }
-.rd-ot-pick__card li::before { content: "\2192"; color: var(--c-coral-bright); font-weight: 700; }
+.rd-ot-pick__card li::before { content: "\2022"; color: var(--c-teal-bright); font-weight: 700; }
 
 /* Closing line: no single word left on its own row */
 .rd-warmclose__body, .rd-warmclose .rd-small { text-wrap: balance; }
