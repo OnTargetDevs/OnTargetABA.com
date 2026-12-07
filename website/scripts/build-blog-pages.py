@@ -8,8 +8,10 @@ the fully built template (run it after bake-header.py and optimize-pages.py)
 to blog/posts/<slug>.html for every post in assets/blog/index.json, with the
 post's own title, description, canonical, og:* and twitter:* already in the
 head. The body and every script are byte-identical to blog/post.html, so the
-page renders exactly as before. Slugs with no file still fall through to the
-/blog/posts/* rewrite in _redirects and get the template's not-found page.
+page renders exactly as before. Slugs with no file get blog/posts/404.html,
+an unchanged copy of the template, which shows its "Post not found" page.
+_redirects must not rewrite /blog/posts/*: on CF Pages that rule beats a
+static file at the same path.
 
 Stdlib only. Idempotent: blog/posts/*.html is rebuilt from scratch each run.
 Build output; blog/posts/ is git-ignored.
@@ -115,6 +117,10 @@ def main() -> int:
         (OUT_DIR / f"{slug}.html").write_bytes(data)
         written += 1
         total_bytes += len(data)
+
+    # Unknown slugs: CF Pages serves the nearest 404.html, i.e. the unchanged
+    # template, whose JS shows "Post not found" and sets noindex.
+    (OUT_DIR / "404.html").write_bytes(template.encode("utf-8"))
 
     elapsed = time.perf_counter() - started
     print(f"  + blog/posts: {written} pages ({total_bytes / 1_048_576:.1f} MiB), "
