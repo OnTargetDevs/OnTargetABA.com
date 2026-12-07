@@ -12,6 +12,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-07
+
+### Fixed
+
+- audit findings that need no owner decision, and an Ohio/Utah form chooser on autism testing
+- Utah facts on About/Contact and blog post page issues from the Codex review
+
+
 ## [Unreleased] &mdash; 2026-12-04
 
 ### Fixed
