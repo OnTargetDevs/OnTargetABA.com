@@ -40,6 +40,9 @@ python3 scripts/inject-seo.py
 echo "==> Baking the site header into every page..."
 python3 scripts/bake-header.py
 
+echo "==> Baking parent reviews (assets/data/reviews.json) into every reviews section..."
+python3 scripts/bake-reviews.py
+
 echo "==> Ensuring self-hosted fonts..."
 bash scripts/setup-fonts.sh
 
