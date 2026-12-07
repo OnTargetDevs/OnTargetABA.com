@@ -216,10 +216,11 @@ def render_body(rest: str, post: dict, meta: dict, art: dict, related: list[dict
         rest = sub_once(rest, 'aria-labelledby="related-heading" hidden>', 'aria-labelledby="related-heading">', "#related-section")
         rest = sub_once(rest, '<div id="related-grid" class="related-grid"></div>',
                         f'<div id="related-grid" class="related-grid">{related_html(related)}</div>', "#related-grid")
-    for tag in ('<script src="/assets/vendor/marked-12.0.2.min.js" defer></script>\n',
-                '<script src="/assets/vendor/purify-3.0.8.min.js" defer></script>\n',
-                '<script src="/assets/js/post-shape.js" defer></script>\n'):
-        rest = sub_once(rest, tag, "", tag.strip())
+    for src in ("/assets/vendor/marked-", "/assets/vendor/purify-", "/assets/js/post-shape.js"):
+        # optimize-pages.py may have appended a ?v= cache-bust to the src.
+        rest, n = re.subn(r'<script src="' + re.escape(src) + r'[^"]*" defer></script>\n?', "", rest)
+        if n != 1:
+            raise SystemExit(f"build-blog-pages: expected 1 <script src={src}...> in blog/post.html, found {n}")
     if meta.get("author"):
         rest = sub_once(rest, '<span id="post-author" class="post-author">On Target ABA</span>',
                         f'<span id="post-author" class="post-author">{esc(meta["author"])}</span>', "#post-author")
