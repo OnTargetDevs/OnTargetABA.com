@@ -36,6 +36,9 @@ jobs:
       github.event_name == 'pull_request' &&
       !startsWith(github.head_ref, 'admin/')
     runs-on: ubuntu-latest
+    # A shared-asset PR used to audit all ~340 pages x 3 runs (about 4 h 20 min on
+    # #115, 12/04). The scoped list below runs in about 50 min; this caps a stall.
+    timeout-minutes: 90
 
     steps:
       - uses: actions/checkout@v4
@@ -111,8 +114,15 @@ jobs:
           echo "${BASE}/" > /tmp/urls.txt   # homepage always
 
           if [ "${ASSETS:-0}" -gt 0 ]; then
-            echo "Shared assets changed – auditing all pages"
-            python3 .github/scripts/list-pages.py --base-url "$BASE" >> /tmp/urls.txt
+            # Blog posts share one template: audit every non-blog page, the blog index,
+            # two sample posts and any post this PR changes, not all ~265 posts.
+            echo "Shared assets changed – auditing all non-blog pages plus sample posts"
+            python3 .github/scripts/list-pages.py --base-url "$BASE" > /tmp/all_pages.txt
+            grep -v "^${BASE}/blog/" /tmp/all_pages.txt >> /tmp/urls.txt || true
+            grep "^${BASE}/blog/" /tmp/all_pages.txt | head -2 >> /tmp/urls.txt || true
+            python3 .github/scripts/list-pages.py \
+              --base-url "$BASE" \
+              --changed-files /tmp/changed.txt >> /tmp/urls.txt || true
           else
             python3 .github/scripts/list-pages.py \
               --base-url "$BASE" \
@@ -153,6 +163,7 @@ jobs:
       # ── Run Lighthouse (3 runs per page, median used for score) ────────────
       - name: Run Lighthouse CI
         uses: treosh/lighthouse-ci-action@v12
+        timeout-minutes: 75
         with:
           configPath: ./.lighthouserc.json
           urls: ${{ steps.pages.outputs.urls }}
