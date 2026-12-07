@@ -95,7 +95,7 @@ a.rd-chip { text-decoration: none; }
 .rd-band .rd-loc-card p.rd-home-loc__addr { color: var(--c-ink-soft); }
 .rd-band .rd-loc-card p.rd-home-hrs { color: var(--c-teal-deep); }
 .rd-band .rd-loc-card p.rd-loc-card__sub { color: var(--c-coral); }
-.rd-band .rd-loc-card .rd-textlink { color: var(--c-coral); }
+.rd-band .rd-loc-card .rd-textlink { color: var(--c-teal); }
 
 /* Close band: two text links side by side, wrapping on phones */
 .rd-loc-links { display: flex; flex-wrap: wrap; column-gap: 24px; margin-top: 12px; }
