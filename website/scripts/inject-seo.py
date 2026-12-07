@@ -440,9 +440,9 @@ SEO_PAGES = {
         "primary_type": "Service",
     },
     "autism-testing.html": {
-        "title": "Autism Testing in Salt Lake City — Short Wait Times, $0 for Most Families",
-        "desc": "Fast autism evaluations in the Salt Lake Valley. Most families pay $0 through insurance. Usually scheduled soon.",
-        "keywords": "autism testing Salt Lake City, autism evaluation Utah, autism diagnosis Murray, fast autism testing, free autism testing",
+        "title": "Autism Testing in Ohio &amp; Utah — Short Wait Times, $0 for Most Families",
+        "desc": "Autism evaluations in Cleveland, Columbus and Salt Lake City. Most families pay $0 through insurance. Short wait times.",
+        "keywords": "autism testing Cleveland, autism testing Columbus, autism testing Salt Lake City, autism evaluation Ohio, autism evaluation Utah, autism diagnosis Murray, fast autism testing",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("Autism Testing", None)],
         "primary_type": "MedicalProcedure",
     },

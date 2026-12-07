@@ -534,7 +534,7 @@ details.faq-card>p{padding:0 24px 22px}
 (() => {
   // Keep Google Ads click ids and campaign fields with the visit (90-day first-party cookie + session), and put them back on the URL so the embedded inquiry form receives them on reloads and later visits. Nothing personal is stored.
   try {
-    const KEYS = ['gclid','gbraid','wbraid','campaignid','adgroupid','creative','keyword','matchtype','device','network','utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
+    const KEYS = ['gclid','gbraid','wbraid','fbclid','campaignid','adgroupid','creative','keyword','matchtype','device','network','utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
     const url = new URL(location.href);
     const present = KEYS.filter(k => url.searchParams.get(k));
     const store = (k, v) => { try { sessionStorage.setItem('ot_' + k, v); } catch (e) {} try { document.cookie = 'ot_' + k + '=' + encodeURIComponent(v) + ';max-age=7776000;path=/;SameSite=Lax;Secure'; } catch (e) {} };

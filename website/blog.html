@@ -20,7 +20,7 @@
               cursor: pointer; transition: all .2s; white-space: nowrap; }
   .cat-pill:hover { background: var(--c-cream); border-color: var(--c-coral); color: var(--c-coral); }
   .cat-pill.active { background: var(--c-ink); color: #fff; border-color: var(--c-ink); }
-  .cat-pill .count { font-size: .7rem; opacity: .7;
+  .cat-pill .count { font-size: .7rem;
                      padding: 0 .4rem; border-radius: 999px; }
   .cat-pill.active .count { background: rgba(255,255,255,.18); }
   .cat-pill:not(.active) .count { background: var(--c-cream); color: var(--c-mute); }
@@ -557,8 +557,8 @@
 <!-- CATEGORY FILTER -->
 <section class="py-5 bg-white border-y border-line">
   <div class="max-w-7xl mx-auto px-5">
-    <div id="category-bar" class="flex gap-2 overflow-x-auto pb-1 -mx-1 px-1" role="tablist" aria-label="Filter by category">
-      <button class="cat-pill active" data-cat="" type="button">All <span class="count" id="count-all">0</span></button>
+    <div id="category-bar" class="flex gap-2 overflow-x-auto pb-1 -mx-1 px-1" role="group" aria-label="Filter by category">
+      <button class="cat-pill active" data-cat="" type="button" aria-pressed="true">All <span class="count" id="count-all">0</span></button>
     </div>
   </div>
 </section>
@@ -695,6 +695,7 @@
       b.type = 'button';
       b.className = 'cat-pill';
       b.dataset.cat = cat.name;
+      b.setAttribute('aria-pressed', 'false');
       b.innerHTML = escapeHtml(cat.name) + ' <span class="count">' + cat.count + '</span>';
       b.addEventListener('click', () => selectCategory(cat.name));
       els.catBar.appendChild(b);
@@ -704,7 +705,11 @@
   function selectCategory(cat) {
     activeCategory = cat;
     pageShown = 1;
-    els.catBar.querySelectorAll('.cat-pill').forEach(p => p.classList.toggle('active', p.dataset.cat === cat));
+    els.catBar.querySelectorAll('.cat-pill').forEach(p => {
+      const on = p.dataset.cat === cat;
+      p.classList.toggle('active', on);
+      p.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
     render();
   }
   function cardHtml(p) {

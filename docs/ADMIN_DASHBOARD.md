@@ -26,6 +26,86 @@ sign-in page; just sign in again.
 
 ---
 
+## Blog writers (role "blog")
+
+Admins can let staff write and edit blog posts without giving them the rest
+of the dashboard. Open **Blog Writers** in the admin nav (`/admin/team.html`),
+add the person's `@ontargetaba.com` Google account, and about a minute later
+they can sign in at `/admin/`. No setup is needed; it uses the existing
+`JWT_SECRET`, `GITHUB_TOKEN` and `GITHUB_REPO` settings.
+
+What a blog writer can do:
+
+- See the posts list and open the post editor. Every other page redirects to
+  the posts list; the nav shows only **Posts**.
+- Create a post and edit any post (including Draft / Hide toggles). No delete.
+- After **Save** they see: "Saved. Your post has been sent for review and will
+  appear on the site once approved." They never see PR numbers, branch names
+  or GitHub links.
+
+What happens behind the scenes:
+
+- The save opens a pull request on a `blog/post-new-<slug>-<id>` or
+  `blog/post-update-<slug>-<id>` branch. The PR body names the writer's
+  email; the repo is public, so that email is visible on GitHub.
+- `auto-merge-admin.yml` only merges `admin/*` branches, so writer PRs **wait
+  for an admin to review and merge them** on GitHub. They show in the
+  dashboard's Recent pull requests card.
+- Hero images are bundled into the same PR. SVG hero images are refused for
+  writers. `POST /api/images/upload` (which commits straight to `main`) is
+  admin-only.
+
+Enforcement is server-side in `functions/_middleware.js`. A `blog` session may
+call only:
+
+| Method | Path |
+|---|---|
+| GET | `/api/posts`, `/api/posts/:slug`, `/api/images` |
+| POST | `/api/posts` |
+| PUT | `/api/posts/:slug` |
+
+Everything else under `/api/` returns 403. `/api/auth/*` stays open. On every
+request the middleware re-checks the writer list (cached up to 60 s per
+Cloudflare isolate), so **removing someone cuts them off within about a
+minute** of the change landing on `main` (their next request returns 401 and
+clears the cookie). If GitHub can't be reached, writer requests get 503 and
+keep their session; admins are unaffected.
+An email in both `ADMIN_EMAILS` and the writer list is treated as an admin.
+`GET /api/auth/me` returns `{ email, name, role }`.
+
+Team API (admins only): `GET /api/team/blog-editors` returns `{ editors }`
+(read fresh from `main`); `POST` and `DELETE` take `{ "email": "..." }`
+(DELETE also accepts `?email=`). Emails are trimmed and lowercased;
+duplicates, malformed addresses, non-`@ontargetaba.com` addresses and admin
+addresses are rejected with 400.
+
+### Where the list lives
+
+`config/blog-editors.json` at the **repo root** (not under `website/`, so the
+site never serves it). The repo is public, so the file is encrypted:
+
+```json
+{"v":1,"iv":"<base64url 12-byte nonce>","data":"<base64url AES-GCM ciphertext>"}
+```
+
+- Key: AES-256-GCM, derived with HKDF-SHA-256 from `JWT_SECRET`
+  (salt `ota-admin`, info `blog-editors-v1`). Plaintext is a sorted JSON array
+  of lowercase emails.
+- A missing file, or one that can't be decrypted, reads as an empty list.
+  **Rotating `JWT_SECRET` therefore empties the writer list**; re-add writers
+  afterwards.
+- Writes go through the normal admin auto-PR flow: an `admin/team-blog-writers-*`
+  PR that auto-merges after checks. The PR title and body name no writer.
+  A change applies once it lands on `main`, about a minute; the page says so.
+- Make one change at a time. Two changes opened before the first merges are
+  built from the same `main`; the second PR then conflicts and won't
+  auto-merge (it stays open on GitHub; close it and redo the change).
+
+Writers must be staff: the team API refuses other domains, and the OAuth
+callback refuses the blog role for any email not ending in `@ontargetaba.com`.
+
+---
+
 ## Dashboard layout
 
 The `/admin/` home screen has four tiles, each linking to a sub-tool:
@@ -204,6 +284,8 @@ latest UI.
 - Your session JWT expired or was rotated.
 - Sign in again. If sign-in itself fails:
   - Check that your email is still in `ADMIN_EMAILS` on CF Pages.
+  - Blog writers: check the email is on **Blog Writers**, is an
+    `@ontargetaba.com` account, and that the list change PR has merged.
   - Check that the Google OAuth client's authorized redirect URI matches
     `https://ontargetaba.com/api/auth/callback` exactly (including scheme).
 - Clearing site cookies and signing in fresh fixes most stuck states.

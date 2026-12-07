@@ -57,8 +57,8 @@ for (const path of files) {
   // Only direct children of blog/; deeper legacy pages (blog/wp_mapit_map/...)
   // link fonts by absolute path, which already contains the bare mark.
   const isInBlogDir = /[\\/]blog[\\/][^\\/]+\.html$/.test(path);
-  const preloadHref = (isInBlogDir ? '../' : '') + PRELOAD_MARK;
-  const preloadHrefBody = (isInBlogDir ? '../' : '') + PRELOAD_MARK_BODY;
+  const preloadHref = (isInBlogDir ? '/' : '') + PRELOAD_MARK;
+  const preloadHrefBody = (isInBlogDir ? '/' : '') + PRELOAD_MARK_BODY;
 
   // Strip Google Fonts requests.
   html = html.replace(PRECONNECT_GFONTS, '');

@@ -12,6 +12,67 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-07
+
+### Changed
+
+- no idle Jotform connections on non-form pages; drop LeadTrap prefetch
+- preload the Fraunces weight the hero h1 actually uses (600)
+
+### Fixed
+
+- blog search box has an accessible name
+- stop injecting favicon links a page already declares
+- web app manifest uses the 2026 colors
+- homepage location cards keep their own focus glow, no extra ring
+- keyboard focus ring is visible on light and dark sections
+- breadcrumb links get a 44 px tap area on every inner page
+- phone menu items and bottom Call/Get Started bar reach 44 px
+- Contact's inline phone numbers get a 44 px tap area
+- footer legal links meet the 24 px minimum tap target
+- blog posts no longer ship a /blog canonical in their raw HTML
+- the one bare "Learn more" link now says where it goes
+- share previews on the 3 pages that had no Open Graph or Twitter tags
+- Salt Lake City and Ohio-locations descriptions fit Google's snippet
+- canonical on the 3 pages that had none (school-based ABA + 2 notices)
+- search phrase first, brand last in 3 titles where Google cut the phrase
+- homepage and contact JSON-LD parse again; CI checks every page's JSON-LD
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Chore
+
+- scope shared-asset PR audits and cap the job at 90 minutes
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
+- every lead keeps its ad source: fbclid, and the chat's attribution rule on every page
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
+- keep the blog-writer list in the repo, encrypted, staff only
+- blog-writer role that can only write and edit posts
+
+### Fixed
+
+- map pages' /index.html no longer caught by the date-permalink redirect
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Fixed
+
+- audit findings that need no owner decision, and an Ohio/Utah form chooser on autism testing
+- Utah facts on About/Contact and blog post page issues from the Codex review
+
+
 ## [Unreleased] &mdash; 2026-12-04
 
 ### Fixed

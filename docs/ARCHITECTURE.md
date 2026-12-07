@@ -168,7 +168,13 @@ Three pieces, all in this same repo:
 - **Sign in:** Google OAuth (web client). The user clicks "Sign in" on
   `/admin`, gets redirected to Google, comes back to `/api/auth/callback`.
 - **Allow-list:** the callback Function checks the verified email against
-  `ADMIN_EMAILS` (a comma-separated env var). Anyone not on the list gets a 403.
+  `ADMIN_EMAILS` (a comma-separated env var, role `admin`) and the blog-writer
+  list (role `blog`, `@ontargetaba.com` only), an AES-GCM encrypted file at
+  `config/blog-editors.json` in the repo root, read from `main` through the
+  GitHub API and cached 60 s. Anyone on neither gets a 403. The role goes into
+  the JWT; `_middleware.js` limits `blog` to the post routes and re-checks
+  membership on every request. See
+  `docs/ADMIN_DASHBOARD.md`, "Blog writers".
 - **Session:** the Function signs a short JWT with `JWT_SECRET` and sets it as
   an `HttpOnly`, `Secure`, `SameSite=Lax` cookie. Every protected `/api/*`
   Function calls a shared `requireAdmin()` helper that verifies the cookie.
