@@ -1,0 +1,79 @@
+{
+  "_readme": "Parent reviews shown in every 'What do parents say' section. scripts/bake-reviews.py renders them into each page listed under 'pages' (between the ota-reviews-start/end markers) on every deploy. Privacy rule: never a name, initials or avatar; quotes are the parent's own words, with a child's name, diagnosis level, school or therapist name cut and marked with an ellipsis. 'credit' is shown under the quote. A page shows its own listed reviews first, then the rest in 'fill_order', up to 'max_per_page'.",
+  "max_per_page": 12,
+  "reviews": {
+    "phenomenal": {
+      "quote": "This is a phenomenal ABA center. Everyone at the center is really kind and patient with my son. I have seen a huge improvement with him. I'm truly grateful for everyone at On Target. Thank you.",
+      "credit": "Parent · Google review"
+    },
+    "improved": {
+      "quote": "…He has improved SO much here! He even found 2 of the therapists he really loves making him want to come to school.",
+      "credit": "Parent · Google review · Ohio"
+    },
+    "airport": {
+      "quote": "…We have had an amazing experience with On Target, especially the airport location. 5 stars all around — my family appreciates you guys so much. Very quickly responds to any concerns we have, and always meets with solutions!",
+      "credit": "Parent · Google review · Ohio"
+    },
+    "renovated": {
+      "quote": "Beautifully renovated. Fresh and clean. Attentive, experienced staff. Always a pleasure to go there!",
+      "credit": "Google review · Ohio"
+    },
+    "facility": {
+      "quote": "Beautiful facility. Clean, updated, safe, spacious, with great equipment.",
+      "credit": "Google review · Ohio"
+    },
+    "professional": {
+      "quote": "Very professional staff who are very knowledgeable about Autism. Highly recommend to any parent who wants excellent therapy for their child.",
+      "credit": "Parent review"
+    },
+    "warm": {
+      "quote": "The therapists are so warm and really knowledgeable.",
+      "credit": "Parent review"
+    },
+    "runs-off": {
+      "quote": "My child runs off to his therapist every time. It's amazing.",
+      "credit": "Parent review"
+    },
+    "doesnt-want-to-leave": {
+      "quote": "My child loves his therapist. When I pick him up, he doesn't want to leave!",
+      "credit": "Parent review"
+    },
+    "his-people": {
+      "quote": "…you guys let him pick his people and it makes everyday so much better he loves coming here … we absolutely love you guys and cant thank everyone enough for the help that my boy needed hes doing soooo much better",
+      "credit": "Parent · Google review"
+    },
+    "best-team": {
+      "quote": "My child has the BEST BCBA and RBT team they work with. [Our BCBA] is incredible and will fight with you to support your child. Even on my child's toughest days the team won't let my child give up. 10/10",
+      "credit": "Parent · via Facebook"
+    },
+    "utmost-respect": {
+      "quote": "They are amazing… she loves it, and I have definitely noticed a difference in her. The staff has been amazing and they [are] so friendly and understanding [and] treat everyone with the utmost respect.",
+      "credit": "Parent · via Facebook"
+    }
+  },
+  "fill_order": ["his-people", "best-team", "utmost-respect", "phenomenal", "improved", "airport", "professional", "runs-off", "doesnt-want-to-leave", "warm", "renovated", "facility"],
+  "pages": {
+    "aba-for-nonverbal-children.html": ["improved", "warm", "professional"],
+    "aba-for-preschoolers.html": ["runs-off", "doesnt-want-to-leave", "phenomenal"],
+    "aba-for-school-age.html": ["improved", "phenomenal"],
+    "aba-for-teenagers.html": ["phenomenal", "professional", "improved", "warm"],
+    "aba-for-toddlers.html": ["runs-off", "warm", "phenomenal"],
+    "aba-vs-occupational-therapy.html": ["warm", "professional"],
+    "autism-scholarship-program-ohio.html": ["airport", "professional", "renovated"],
+    "autism-testing.html": ["runs-off", "phenomenal", "renovated", "warm", "improved", "doesnt-want-to-leave", "airport", "professional", "facility"],
+    "cleveland.html": ["renovated", "phenomenal", "facility"],
+    "columbus.html": ["airport", "phenomenal", "improved", "facility"],
+    "early-intervention-autism-program.html": ["phenomenal", "improved", "airport"],
+    "gahanna-ohio.html": ["airport", "phenomenal", "professional"],
+    "index.html": ["runs-off", "phenomenal", "renovated", "warm", "improved", "doesnt-want-to-leave", "airport", "professional", "facility"],
+    "insurance-aetna.html": ["phenomenal", "improved", "renovated"],
+    "insurance-medicaid-ohio.html": ["renovated", "airport"],
+    "insurance-medicaid-utah.html": ["runs-off", "phenomenal"],
+    "mayfield-ohio.html": ["renovated", "phenomenal", "improved", "facility"],
+    "meet-the-team.html": ["phenomenal", "airport"],
+    "reynoldsburg-ohio.html": ["phenomenal", "airport", "doesnt-want-to-leave", "professional"],
+    "salt-lake-city.html": ["phenomenal", "improved", "runs-off", "professional"],
+    "signs-of-autism-in-girls.html": ["warm", "runs-off", "phenomenal"],
+    "signs-of-autism-in-toddlers.html": ["professional", "phenomenal", "airport"]
+  }
+}

@@ -1,0 +1,44 @@
+/* Parent reviews row (scripts/bake-reviews.py). One row of equal-height cards that
+   scrolls sideways: 1 card and a peek on phones, 2 from 640 px, 3 from 1024 px,
+   4 from 1280 px. Prev/next buttons appear only when there is more to see. */
+.ota-rv { margin-top: 2rem; }
+.ota-rv__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 85%;
+  gap: 16px;
+  align-items: stretch;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  padding: 4px 2px 14px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--c-teal-bright) transparent;
+}
+.ota-rv__track:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 2px; border-radius: 1.25rem; }
+.ota-rv__track::-webkit-scrollbar { height: 6px; }
+.ota-rv__track::-webkit-scrollbar-thumb { background: var(--c-teal-bright); border-radius: 99px; }
+.review-card.ota-rv__card { width: auto; min-width: 0; max-width: none; height: auto; margin: 0; scroll-snap-align: start; }
+.review-meta.ota-rv__by { display: block; margin: auto 0 0; }
+.ota-rv__nav { display: flex; justify-content: flex-end; gap: 12px; margin-top: 10px; }
+.ota-rv__nav[hidden] { display: none; }
+.ota-rv__btn {
+  width: 44px; height: 44px; border-radius: 999px; display: grid; place-items: center;
+  background: #fff; color: var(--c-ink); border: 1.5px solid var(--c-ink); cursor: pointer;
+  transition: background-color .15s, color .15s;
+}
+.ota-rv__btn:hover { background: var(--c-ink); color: #fff; }
+.ota-rv__btn:focus-visible { outline: 3px solid var(--c-ink); outline-offset: 3px; }
+.ota-rv__btn[aria-disabled="true"] { opacity: .35; cursor: default; background: #fff; color: var(--c-ink); }
+@media (min-width: 640px) {
+  .ota-rv__track { grid-auto-columns: calc((100% - 20px) / 2); gap: 20px; }
+}
+@media (min-width: 1024px) {
+  .ota-rv__track { grid-auto-columns: calc((100% - 40px) / 3); }
+}
+@media (min-width: 1280px) {
+  .ota-rv__track { grid-auto-columns: calc((100% - 60px) / 4); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ota-rv__btn { transition: none; }
+}
