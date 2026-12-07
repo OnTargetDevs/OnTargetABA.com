@@ -81,34 +81,33 @@ path.
 
 Concrete example: `https://ontargetaba.com/blog/posts/aba-therapy-explained`.
 
-1. **Edge resolution.** Same catch-all pass-through as above.
-2. **Rewrite.** `_redirects` matches `/blog/posts/*` and rewrites to
-   `/blog/post` with status 200. Note: **extensionless** destination, on
-   purpose. CF Pages auto-strips `.html` from served URLs, so
-   `/blog/post.html` as a destination would be turned into a 308 redirect
-   that drops the slug.
-3. **Resolution.** CF Pages internally resolves `/blog/post` to
-   `/blog/post.html` and serves it. The URL bar still shows
-   `/blog/posts/aba-therapy-explained`.
-4. **Base href set.** `post.html` has `<base href="/blog/">` so relative
-   asset paths still resolve from the actual document location.
-5. **Header / footer / overrides** apply the same way as a normal page.
-6. **Slug parsed.** `post.html`'s init script reads `location.pathname`,
-   strips `/blog/posts/`, and gets the slug `aba-therapy-explained`.
-7. **Markdown fetched.** `fetch('/assets/blog/aba-therapy-explained.md')`.
-8. **Rendered.** `marked.parse(body)` → `DOMPurify.sanitize(html)` →
-   `articleEl.innerHTML = clean`. Frontmatter (title, hero image, date,
-   author, read time, category) populates the title block, hero banner, and
-   meta strip.
-9. **OG / Twitter tags updated.** The script overwrites `og:image` to
-   `/assets/og/blog-{slug}.svg` (falling back to `og-default-2026.png`), updates
-   `og:title`, `og:description`, and the canonical link.
-10. **Related posts.** `index.json` is fetched. The post's category and tags
-    are used to pick three related posts; they render in the right rail.
+1. **Static file.** The build (`scripts/build-blog-pages.py`, after
+   `optimize-pages.py`) writes `blog/posts/<slug>.html` for every post in
+   `index.json`, copied from the finished `blog/post.html`. `_redirects` has
+   no `/blog/posts/*` rewrite: on CF Pages a rewrite beats the static file.
+   Unknown slugs get `blog/posts/404.html`, the plain template.
+2. **Pre-filled HTML.** Each per-post file already carries the post's title,
+   description, canonical, og/twitter tags, `BlogPosting` + `BreadcrumbList`
+   JSON-LD, the hero (h1, excerpt, author, date, read time, category, hero
+   image), the breadcrumb title, and `<html class="post-ready">`, which shows
+   the article and hides the loader with no JS. The post's frontmatter,
+   markdown body and three related posts are embedded as JSON in
+   `<script id="post-data" type="application/json">`.
+3. **Render.** `marked` and `DOMPurify` are self-hosted
+   (`/assets/vendor/marked-12.0.2.min.js`, `/assets/vendor/purify-3.0.8.min.js`,
+   byte-identical to the jsDelivr files the page used to load) and `defer`red.
+   On `DOMContentLoaded` the inline renderer parses the embedded markdown,
+   sanitises it, drops a leading `# Title` that repeats the h1, wraps tables
+   in a scrollable box, turns a markdown image title into a `<figcaption>`,
+   builds the table of contents (3+ h2s), and shows the related cards. Key
+   phrases are auto-linked to service pages in an idle callback.
+4. **Fallback.** Without `#post-data` (the template itself, the legacy
+   `/blog/post.html?slug=` form) the script fetches
+   `/assets/blog/<slug>.md`, fills the hero and head tags itself, and fetches
+   `index.json` for related posts only when the reader nears the end.
+   A missing post shows "Post not found" and sets `noindex`.
 
-The whole thing is two fetches (markdown + index) on top of the normal page
-lifecycle. No build step needed to add or edit a post &mdash; just write the
-`.md` file.
+Adding or editing a post is still just the `.md` file; the build does the rest.
 
 ---
 
