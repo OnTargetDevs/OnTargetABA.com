@@ -4,7 +4,7 @@ date: 2026-04-28
 category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/04/pexels-koolshooters-8531227-1024x683.jpg
-excerpt: For decades, autism diagnosis relied primarily on how it presents in boys and men, causing girls and women to be missed entirely. A growing body of research reveals that autism looks different in women, and the diagnostic system wasn't designed to recognize these differences.
+excerpt: For decades, autism diagnosis relied primarily on how it presents in boys and men, causing girls and women to be missed entirely.
 read_time: 11 min read
 source_url: "https://ontargetaba.com/2026/04/28/why-more-women-are-being-diagnosed-with-autism-later-in-life/"
 draft: false

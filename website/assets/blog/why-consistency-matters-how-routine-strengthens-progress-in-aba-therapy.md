@@ -4,7 +4,7 @@ date: 2025-10-20
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/10/pexels-kampus-7414394-1024x683.jpg
-excerpt: This blog explores why consistency and routines are essential for success in ABA therapy. Parents will learn how predictable structure reduces anxiety, improves communication, and helps children generalize skills from therapy to daily life.
+excerpt: This blog explores why consistency and routines are essential for success in ABA therapy.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2025/10/20/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy/"
 draft: false

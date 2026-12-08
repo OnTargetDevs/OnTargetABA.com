@@ -4,7 +4,7 @@ date: 2026-10-07
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/aac-awareness-month-blog-every-voice-deserves-to-be-heard/pexels-julia-m-cameron-4145154-scaled.jpg
-excerpt: October is AAC Awareness Month. Augmentative and Alternative Communication (AAC) is any tool or method that supports or replaces spoken language, from sign and picture cards to speech-generating devices. This blog explains what AAC is, who uses it, the myths that hold families back, and practical.
+excerpt: October is AAC Awareness Month.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/10/07/aac-awareness-month-blog-every-voice-deserves-to-be-heard/"
 draft: false

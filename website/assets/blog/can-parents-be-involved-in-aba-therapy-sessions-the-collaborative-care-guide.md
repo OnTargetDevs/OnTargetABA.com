@@ -4,7 +4,7 @@ date: 2026-07-21
 category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/can-parents-be-involved-in-aba-therapy-sessions-the-collaborative-care-guide/pexels-kseniachernaya-8535187-scaled.jpg
-excerpt: When a child begins Applied Behavior Analysis (ABA) therapy, parents frequently wonder whether they are allowed to observe or actively participate in clinical sessions. The short answer is yes. In fact, professional behavioral science indicates that parent involvement is one of the single most.
+excerpt: When a child begins Applied Behavior Analysis (ABA) therapy, parents frequently wonder whether they are allowed to observe or actively participate in...
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/07/21/can-parents-be-involved-in-aba-therapy-sessions-the-collaborative-care-guide/"
 draft: false

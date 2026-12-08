@@ -4,7 +4,7 @@ date: 2025-10-23
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/10/pexels-arina-krasnikova-5103408-1024x684.jpg
-excerpt: In-home ABA therapy blends applied behavior analysis with the comfort of a child's home environment, helping skills develop naturally while strengthening family involvement in the therapeutic process.
+excerpt: In-home ABA therapy blends applied behavior analysis with the comfort of a child's home environment, helping skills develop naturally while strengthening...
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2025/10/23/why-families-love-in-home-aba-therapy-for-personalized-autism-support/"
 draft: false

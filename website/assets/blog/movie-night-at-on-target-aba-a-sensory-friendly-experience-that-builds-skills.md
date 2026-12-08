@@ -4,7 +4,7 @@ date: 2025-12-30
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/movie-night-at-on-target-aba-a-sensory-friendly-experience-that-builds-skills/movie-2-e1767104927911.jpg
-excerpt: Movie Night at On Target ABA wasn’t just an exciting event — it offered valuable developmental opportunities for children with autism. In a calm, sensory-friendly environment, kids practiced social skills, group participation, communication, and flexibility while enjoying a cozy movie experience.
+excerpt: Movie Night at On Target ABA wasn’t just an exciting event — it offered valuable developmental opportunities for children with autism.
 read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/12/30/movie-night-at-on-target-aba-a-sensory-friendly-experience-that-builds-skills/"
 draft: false

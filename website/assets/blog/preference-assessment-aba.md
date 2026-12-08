@@ -4,7 +4,7 @@ date: 2026-10-18
 category: ABA Therapy Basics
 author: On Target ABA
 hero_image: /assets/blog/images/preference-assessment-aba/Picture3-2.webp
-excerpt: For children receiving ABA therapy, understanding what they respond well to can help therapists create a more personalized approach. A preference assessment in ABA
+excerpt: For children receiving ABA therapy, understanding what they respond well to can help therapists create a more personalized approach.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/blog/preference-assessment-aba/"
 draft: false

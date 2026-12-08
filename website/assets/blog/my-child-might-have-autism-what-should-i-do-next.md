@@ -4,7 +4,7 @@ date: 2025-11-06
 category: Early Intervention, Getting Started with ABA, Insurance & Funding, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-mikhail-nilov-8653455-1024x683.jpg
-excerpt: Parents beginning to notice potential autism signs in their child learn how to recognize early indicators, navigate the evaluation process, and understand how ABA therapy can support development even before formal diagnosis.
+excerpt: Parents beginning to notice potential autism signs in their child learn how to recognize early indicators, navigate the evaluation process, and understand...
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2025/11/06/my-child-might-have-autism-what-should-i-do-next/"
 draft: false

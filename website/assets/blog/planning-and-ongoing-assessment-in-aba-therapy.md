@@ -4,7 +4,7 @@ date: 2026-03-16
 category: ABA Therapy Basics, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/03/pexels-artempodrez-8088092-scaled-e1773811440444-1024x909.jpg
-excerpt: ABA therapy programs are designed by Board Certified Behavior Analysts who conduct detailed assessments and develop individualized treatment goals. Therapists teach these skills step-by-step while collecting data during each session to track progress.
+excerpt: ABA therapy programs are designed by Board Certified Behavior Analysts who conduct detailed assessments and develop individualized treatment goals.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/03/16/planning-and-ongoing-assessment-in-aba-therapy/"
 draft: false

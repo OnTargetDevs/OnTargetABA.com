@@ -4,7 +4,7 @@ date: 2026-02-28
 category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/02/Understanding-Autism-1024x640.webp
-excerpt: Parents seeking autism diagnosis answers can access evidence-based testing in Utah's Salt Lake City Valley without lengthy waitlists. The guide explains the evaluation process and how early diagnosis enables children to access timely intervention.
+excerpt: Parents seeking autism diagnosis answers can access evidence-based testing in Utah's Salt Lake City Valley without lengthy waitlists.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/02/28/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing-in-utah/"
 draft: false

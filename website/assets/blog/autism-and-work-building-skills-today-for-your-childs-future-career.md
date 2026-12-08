@@ -4,7 +4,7 @@ date: 2026-10-12
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-and-work-building-skills-today-for-your-childs-future-career/pexels-julia-m-cameron-4145036-scaled.jpg
-excerpt: Many autistic adults bring strengths like focus, honesty, attention to detail, and deep expertise to the workplace — yet they still face real barriers to employment. This guide explores autism and work, the challenges autistic adults commonly face, the strengths they bring, and how early.
+excerpt: Many autistic adults bring strengths like focus, honesty, attention to detail, and deep expertise to the workplace — yet they still face real barriers to...
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/10/12/autism-and-work-building-skills-today-for-your-childs-future-career/"
 draft: false

@@ -4,7 +4,7 @@ date: 2026-02-07
 category: Developmental Milestones, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/02/pexels-a-darmel-7710124-1024x683.jpg
-excerpt: This guide explains how ABA data collection works and why therapists track skills like communication and emotional regulation. Parents learn to interpret progress graphs, understand natural variability in learning, and recognize meaningful improvements beyond numerical metrics.
+excerpt: This guide explains how ABA data collection works and why therapists track skills like communication and emotional regulation.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/02/07/is-my-child-making-progress-a-parents-guide-to-understanding-aba-data/"
 draft: false

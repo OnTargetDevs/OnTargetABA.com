@@ -4,7 +4,7 @@ date: 2025-10-20
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /lp-assets/uploads__2026__10__lp-children-playing.webp
-excerpt: On Target ABA's Autism Scholarship Program uses hands-on activities like making energy balls to teach life skills while combining creativity, play, and evidence-based ABA practices. The activity allowed children to practice fine motor coordination, follow directions, and build confidence through sensory-rich learning experiences.
+excerpt: On Target ABA's Autism Scholarship Program uses hands-on activities like making energy balls to teach life skills while combining creativity, play, and...
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2025/10/20/hands-on-learning-in-aba-how-making-energy-balls-supports-kids-in-the-autism-scholarship-program/"
 draft: false

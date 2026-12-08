@@ -4,7 +4,7 @@ date: 2026-07-23
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/how-to-become-an-rbt-a-complete-guide-to-working-as-a-registered-behavior-technician/pexels-karola-g-7296589-scaled.jpg
-excerpt: Working as a Registered Behavior Technician (RBT) is one of the fastest-growing and most rewarding careers in behavioral healthcare. This comprehensive guide outlines the exact eligibility requirements, steps to pass the board exam, and the daily reality of delivering life-changing therapy to.
+excerpt: Working as a Registered Behavior Technician (RBT) is one of the fastest-growing and most rewarding careers in behavioral healthcare.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/07/23/how-to-become-an-rbt-a-complete-guide-to-working-as-a-registered-behavior-technician/"
 draft: false

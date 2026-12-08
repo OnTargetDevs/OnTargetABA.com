@@ -4,7 +4,7 @@ date: 2026-10-14
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/neurodivergence-and-coffee-what-caffeine-really-does-for-adhd-and-autistic-brains/pexels-pavel-danilyuk-6612781-scaled.jpg
-excerpt: "Many neurodivergent people, especially those with ADHD, report that coffee helps them focus or even feel calmer, which is often called the “paradoxical effect.” But the research is more cautious: a 2023 review of children’s trials found no clear benefit of caffeine over placebo, and caffeine can."
+excerpt: Many neurodivergent people, especially those with ADHD, report that coffee helps them focus or even feel calmer, which is often called the “paradoxical...
 read_time: 10 min read
 source_url: "https://ontargetaba.com/2026/10/14/neurodivergence-and-coffee-what-caffeine-really-does-for-adhd-and-autistic-brains/"
 draft: false

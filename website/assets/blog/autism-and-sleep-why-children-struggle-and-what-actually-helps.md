@@ -4,7 +4,7 @@ date: 2026-05-05
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-and-sleep-why-children-struggle-and-what-actually-helps/pexels-rdne-10566182-1024x683.jpg
-excerpt: Sleep problems affect over 80% of autistic children, making them one of the most common and undertreated challenges in autism care. This article explores the neurobiological causes of sleep difficulties and evidence-based interventions that can help families achieve better rest.
+excerpt: Sleep problems affect over 80% of autistic children, making them one of the most common and undertreated challenges in autism care.
 read_time: 14 min read
 source_url: "https://ontargetaba.com/2026/05/05/autism-and-sleep-why-children-struggle-and-what-actually-helps/"
 draft: false

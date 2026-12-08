@@ -4,7 +4,7 @@ date: 2026-02-02
 category: ABA Therapy Basics
 author: On Target ABA
 hero_image: /assets/blog/images/how-to-become-a-certified-rbt/RBT-Blog.png
-excerpt: If you’re thinking about a career in behavioral science and wondering how to become a Registered Behavior Technician (RBT), this guide walks you through every
+excerpt: If you’re thinking about a career in behavioral science and wondering how to become a Registered Behavior Technician (RBT), this guide walks you through...
 read_time: 7 min read
 source_url: "https://ontargetaba.com/blog/how-to-become-a-certified-rbt/"
 draft: false

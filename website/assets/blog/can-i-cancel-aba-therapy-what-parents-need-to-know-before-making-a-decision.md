@@ -4,7 +4,7 @@ date: 2026-03-18
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/03/pexels-yankrukov-6209897-1024x683.jpg
-excerpt: Parents have the right to cancel ABA therapy at any time, though it's important to consider the potential impact and explore alternatives before discontinuing. The post emphasizes consulting with a BCBA and reviewing progress data before making this decision.
+excerpt: Parents have the right to cancel ABA therapy at any time, though it's important to consider the potential impact and explore alternatives before...
 read_time: 4 min read
 source_url: "https://ontargetaba.com/2026/03/18/can-i-cancel-aba-therapy-what-parents-need-to-know-before-making-a-decision/"
 draft: false

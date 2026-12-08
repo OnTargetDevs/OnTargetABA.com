@@ -4,7 +4,7 @@ date: 2025-11-10
 category: Getting Started with ABA, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-shvetsa-11286163-1024x683.jpg
-excerpt: Parents often wonder what their child experiences during ABA therapy sessions. This guide reveals how structure, play, learning, and positive reinforcement combine throughout the day to support children's growth and development.
+excerpt: Parents often wonder what their child experiences during ABA therapy sessions.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2025/11/10/what-does-a-typical-day-in-aba-therapy-look-like/"
 draft: false

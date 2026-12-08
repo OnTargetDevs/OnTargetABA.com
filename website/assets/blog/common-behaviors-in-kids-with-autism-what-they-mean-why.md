@@ -4,7 +4,7 @@ date: 2026-09-21
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/common-behaviors-in-kids-with-autism-what-they-mean-why/pexels-kampus-8813511-scaled.jpg
-excerpt: Parents of children with autism often notice behaviors that seem hard to explain — hand-flapping, lining up toys, meltdowns during transitions, or repeating the same phrase over and over. This post walks through the most common behaviors seen in children with autism, what they typically mean from.
+excerpt: Parents of children with autism often notice behaviors that seem hard to explain — hand-flapping, lining up toys, meltdowns during transitions, or...
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/09/21/common-behaviors-in-kids-with-autism-what-they-mean-why/"
 draft: false

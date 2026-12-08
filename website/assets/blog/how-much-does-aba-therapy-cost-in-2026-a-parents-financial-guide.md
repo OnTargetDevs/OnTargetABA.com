@@ -4,7 +4,7 @@ date: 2026-07-09
 category: Insurance & Funding
 author: On Target ABA Team
 hero_image: /assets/blog/images/how-much-does-aba-therapy-cost-in-2026-a-parents-financial-guide/pexels-karola-g-7680742-scaled.jpg
-excerpt: Navigating the financial realities of Applied Behavior Analysis (ABA) can feel overwhelming for families. This 2026 price guide breaks down the true out-of-pocket sticker prices of ABA programs, analyzes the clinical factors that drive those numbers, and highlights the financial resources available.
+excerpt: Navigating the financial realities of Applied Behavior Analysis (ABA) can feel overwhelming for families.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/07/09/how-much-does-aba-therapy-cost-in-2026-a-parents-financial-guide/"
 draft: false

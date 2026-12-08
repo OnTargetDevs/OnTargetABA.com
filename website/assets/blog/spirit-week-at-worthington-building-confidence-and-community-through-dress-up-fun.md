@@ -4,7 +4,7 @@ date: 2025-10-29
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/spirit-week-at-worthington-building-confidence-and-community-through-dress-up-fun/1000026026-e1761753214334.jpeg
-excerpt: This blog highlights Spirit Week at On Target ABA’s Worthington center, where themed dress-up days — like Pumpkin Day and Wacky Wednesday — brought laughter, confidence, and connection. While it looked like simple fun, Spirit Week helped children with autism practice social skills, flexibility, and.
+excerpt: This blog highlights Spirit Week at On Target ABA’s Worthington center, where themed dress-up days — like Pumpkin Day and Wacky Wednesday — brought...
 read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/10/29/spirit-week-at-worthington-building-confidence-and-community-through-dress-up-fun/"
 draft: false

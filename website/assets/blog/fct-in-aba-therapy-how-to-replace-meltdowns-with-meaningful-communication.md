@@ -4,7 +4,7 @@ date: 2026-06-24
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/blog/images/fct-in-aba-therapy-how-to-replace-meltdowns-with-meaningful-communication/pexels-ketut-subiyanto-4473797-scaled.jpg
-excerpt: This comprehensive guide explores Functional Communication Training (FCT) within ABA therapy. It outlines how FCT identifies the root causes of challenging behaviors and replaces them with functional communication tools like speech, signs, or PECS. Caregivers will find actionable, step-by-step.
+excerpt: This comprehensive guide explores Functional Communication Training (FCT) within ABA therapy.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/06/24/fct-in-aba-therapy-how-to-replace-meltdowns-with-meaningful-communication/"
 draft: false

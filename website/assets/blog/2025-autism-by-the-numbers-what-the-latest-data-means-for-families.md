@@ -4,7 +4,7 @@ date: 2026-04-21
 category: Community & Events
 author: On Target ABA Team
 hero_image: /assets/blog/images/2025-autism-by-the-numbers-what-the-latest-data-means-for-families/pexels-yankrukov-8613146-1024x683.jpg
-excerpt: Autism Speaks' 2025 annual report reveals the prevalence rate has reached 1 in 31 children, with persistent gaps in early diagnosis, healthcare access, and adult employment. The report provides critical data families need to understand the current landscape and advocate for better support.
+excerpt: Autism Speaks' 2025 annual report reveals the prevalence rate has reached 1 in 31 children, with persistent gaps in early diagnosis, healthcare access...
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/04/21/2025-autism-by-the-numbers-what-the-latest-data-means-for-families/"
 draft: false

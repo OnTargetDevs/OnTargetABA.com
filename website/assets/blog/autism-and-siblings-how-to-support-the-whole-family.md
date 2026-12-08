@@ -4,7 +4,7 @@ date: 2026-05-08
 category: Community & Events
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-and-siblings-how-to-support-the-whole-family/pexels-shvetsa-3771660-1024x683.jpg
-excerpt: When a child receives an autism diagnosis, siblings navigate complex emotions and unique challenges that often go unaddressed. The blog explores research on sibling experiences and practical strategies families can use to support all children in the household.
+excerpt: When a child receives an autism diagnosis, siblings navigate complex emotions and unique challenges that often go unaddressed.
 read_time: 13 min read
 source_url: "https://ontargetaba.com/2026/05/08/autism-and-siblings-how-to-support-the-whole-family/"
 draft: false

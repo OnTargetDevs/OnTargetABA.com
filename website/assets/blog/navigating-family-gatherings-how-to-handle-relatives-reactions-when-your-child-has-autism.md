@@ -4,7 +4,7 @@ date: 2025-11-01
 category: ABA Therapy Basics, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-shvetsa-11368600-1024x683.jpg
-excerpt: This article guides parents through managing family gatherings when their child has autism, offering practical strategies for handling relatives' reactions and helping children feel comfortable in social settings.
+excerpt: This article guides parents through managing family gatherings when their child has autism, offering practical strategies for handling relatives'...
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2025/11/01/navigating-family-gatherings-how-to-handle-relatives-reactions-when-your-child-has-autism/"
 draft: false

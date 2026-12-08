@@ -4,7 +4,7 @@ date: 2025-12-27
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/early-diagnosis-autism/child-with-puzzle.jpg
-excerpt: Key Takeaways About Early Diagnosis of Autism Hesitating before pursuing an early autism diagnosis is normal, and concerns about labeling, accuracy, and timing all deserve honest answers. A reliable autism diagnosis is possible from around 18 months to two years of age, and early diagnoses.
+excerpt: Key Takeaways About Early Diagnosis of Autism Hesitating before pursuing an early autism diagnosis is normal, and concerns about labeling, accuracy, and...
 read_time: 10 min read
 source_url: "https://ontargetaba.com/2025/12/27/early-diagnosis-autism/"
 draft: false

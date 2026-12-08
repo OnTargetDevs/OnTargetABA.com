@@ -4,7 +4,7 @@ date: 2025-12-16
 category: Parent Resources, Specialized Programs
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-nutrition-support-when-to-seek-a-dietitian-how-to-help-your-child-thrive/pexels-kampus-7414380-1024x683.jpg
-excerpt: Many children with autism experience feeding challenges stemming from sensory sensitivities, limited food preferences, and GI issues. Understanding when to seek professional nutrition support and how ABA therapy can complement dietitian care helps families address these concerns effectively.
+excerpt: Many children with autism experience feeding challenges stemming from sensory sensitivities, limited food preferences, and GI issues.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2025/12/16/autism-nutrition-support-when-to-seek-a-dietitian-how-to-help-your-child-thrive/"
 draft: false

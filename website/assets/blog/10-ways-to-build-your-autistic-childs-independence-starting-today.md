@@ -4,7 +4,7 @@ date: 2026-05-18
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/blog/images/10-ways-to-build-your-autistic-childs-independence-starting-today/pexels-kseniachernaya-7301144-1024x684.jpg
-excerpt: Independence requires deliberate, intentional building for autistic children through evidence-based strategies. The article presents ten approaches spanning communication, routines, self-care, and vocational readiness across developmental stages.
+excerpt: Independence requires deliberate, intentional building for autistic children through evidence-based strategies.
 read_time: 16 min read
 source_url: "https://ontargetaba.com/2026/05/18/10-ways-to-build-your-autistic-childs-independence-starting-today/"
 draft: false

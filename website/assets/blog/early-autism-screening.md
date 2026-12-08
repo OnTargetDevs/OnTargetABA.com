@@ -4,7 +4,7 @@ date: 2026-03-10
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/early-autism-screening/child-playing-with-a-doctor.png
-excerpt: Early autism screening is a standard check given to children to determine if further evaluation for autism is necessary. You may have noticed the term on the recommended list of well checks your pediatrician provides, and you can request a screening for your child at any time. In this article, On.
+excerpt: Early autism screening is a standard check given to children to determine if further evaluation for autism is necessary.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/03/10/early-autism-screening/"
 draft: false

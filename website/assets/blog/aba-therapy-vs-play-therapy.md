@@ -4,7 +4,7 @@ date: 2026-10-29
 category: ABA Therapy Basics
 author: On Target ABA
 hero_image: /assets/blog/images/aba-therapy-vs-play-therapy/Picture5.webp
-excerpt: "If you’re looking into therapy for your child, there are two approaches you’ll likely encounter: ABA therapy and play therapy. Both approaches involve toys, games,"
+excerpt: "If you’re looking into therapy for your child, there are two approaches you’ll likely encounter: ABA therapy and play therapy."
 read_time: 9 min read
 source_url: "https://ontargetaba.com/blog/aba-therapy-vs-play-therapy/"
 draft: false

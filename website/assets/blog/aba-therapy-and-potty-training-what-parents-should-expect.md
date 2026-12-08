@@ -4,7 +4,7 @@ date: 2025-11-27
 category: Developmental Milestones, Early Intervention, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/aba-therapy-and-potty-training-what-parents-should-expect/pexels-fotios-photos-5247758-1024x683.jpg
-excerpt: Potty training represents a significant milestone for all children, but presents unique challenges for autistic children. ABA breaks the skill into small, achievable steps, gives children the structure they need, and supports families with practical tools.
+excerpt: Potty training represents a significant milestone for all children, but presents unique challenges for autistic children.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2025/11/27/aba-therapy-and-potty-training-what-parents-should-expect/"
 draft: false

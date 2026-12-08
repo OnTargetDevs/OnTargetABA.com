@@ -4,7 +4,7 @@ date: 2026-09-23
 category: Specialized Programs
 author: On Target ABA Team
 hero_image: /assets/blog/images/math-for-kids-with-autism-10-strategies-that-work-at-home-and-in-therapy/pexels-keira-burton-6624378-scaled.jpg
-excerpt: Children with autism learn math in many different ways. Some show real strengths in numbers and patterns, while others need extra support with abstract concepts, word problems, or attention. This guide explains why math can feel easier or harder for autistic learners and shares research-informed.
+excerpt: Children with autism learn math in many different ways.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/09/23/math-for-kids-with-autism-10-strategies-that-work-at-home-and-in-therapy/"
 draft: false

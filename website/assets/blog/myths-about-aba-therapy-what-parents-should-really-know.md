@@ -4,7 +4,7 @@ date: 2026-01-20
 category: Getting Started with ABA, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/01/pexels-diva-plavalaguna-6147365-1024x683.jpg
-excerpt: Many misconceptions about ABA therapy circulate online, leaving families confused. This article clarifies common myths and explains what modern, compassionate ABA truly involves.
+excerpt: Many misconceptions about ABA therapy circulate online, leaving families confused.
 read_time: 4 min read
 source_url: "https://ontargetaba.com/2026/01/20/myths-about-aba-therapy-what-parents-should-really-know/"
 draft: false

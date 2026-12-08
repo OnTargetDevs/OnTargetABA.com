@@ -4,7 +4,7 @@ date: 2025-11-06
 category: Early Intervention, Getting Started with ABA, Insurance & Funding, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-eren-li-7168983-1024x683.jpg
-excerpt: This guide helps parents uncertain about whether their child needs ABA therapy, explaining when it's appropriate, how it works alongside other therapies, and what to expect from an evaluation.
+excerpt: This guide helps parents uncertain about whether their child needs ABA therapy, explaining when it's appropriate, how it works alongside other therapies...
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2025/11/06/does-my-child-really-need-aba-therapy-or-something-else/"
 draft: false

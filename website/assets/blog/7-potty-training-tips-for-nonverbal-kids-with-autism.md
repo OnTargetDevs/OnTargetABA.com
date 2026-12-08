@@ -4,7 +4,7 @@ date: 2026-03-19
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/7-potty-training-tips-for-nonverbal-kids-with-autism/pexels-samir-383795290-14866682-scaled-e1773912795499-1024x768.jpg
-excerpt: Toilet training a nonverbal child with autism can feel overwhelming, but it's absolutely achievable with the right strategies. This expert-backed guide breaks down 7 proven toilet training tips to help parents and caregivers navigate this milestone with confidence and compassion.
+excerpt: Toilet training a nonverbal child with autism can feel overwhelming, but it's absolutely achievable with the right strategies.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/03/19/7-potty-training-tips-for-nonverbal-kids-with-autism/"
 draft: false

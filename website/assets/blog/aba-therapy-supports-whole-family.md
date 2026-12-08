@@ -4,7 +4,7 @@ date: 2025-08-11
 category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/aba-therapy-supports-whole-family/pexels-elena-todos-2147667769-29702168-1024x683.jpg
-excerpt: ABA therapy extends beyond helping children with autism develop skills—it supports parents, caregivers, and entire families through coaching and collaboration, empowering all household members.
+excerpt: ABA therapy extends beyond helping children with autism develop skills—it supports parents, caregivers, and entire families through coaching and...
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2025/08/11/aba-therapy-supports-whole-family/"
 draft: false

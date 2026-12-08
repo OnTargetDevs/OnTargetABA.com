@@ -4,7 +4,7 @@ date: 2026-08-07
 category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads/pexels-jonathanborba-19080454-scaled.jpg
-excerpt: Sitting in an Individualized Education Program (IEP) meeting can feel like listening to a foreign language full of confusing legal jargon. An IEP advocate is a professional who steps into your corner to balance the scale, translate special education laws, and ensure your child receives appropriate.
+excerpt: Sitting in an Individualized Education Program (IEP) meeting can feel like listening to a foreign language full of confusing legal jargon.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/08/07/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads/"
 draft: false

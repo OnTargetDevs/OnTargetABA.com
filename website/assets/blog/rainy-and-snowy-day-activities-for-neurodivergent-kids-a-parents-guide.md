@@ -4,7 +4,7 @@ date: 2026-09-28
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/rainy-and-snowy-day-activities-for-neurodivergent-kids-a-parents-guide/pexels-matej-bizjak-2148520448-30229141-scaled-e1790609317402.jpg
-excerpt: Rainy and snowy days can be hard for neurodivergent kids. Routines get canceled, clothing feels different, and energy has nowhere to go. This guide explains why weather changes can be difficult for autistic children and kids with ADHD or sensory processing differences. It covers how to prepare.
+excerpt: Rainy and snowy days can be hard for neurodivergent kids. Routines get canceled, clothing feels different, and energy has nowhere to go.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/09/28/rainy-and-snowy-day-activities-for-neurodivergent-kids-a-parents-guide/"
 draft: false

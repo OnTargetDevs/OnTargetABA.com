@@ -4,7 +4,7 @@ date: 2025-11-13
 category: Developmental Milestones, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-karola-g-6255737-1024x683.jpg
-excerpt: This blog explains how data collection in ABA therapy transforms everyday progress into meaningful results, helping parents understand how therapists track progress and personalize treatment for each child's unique developmental journey.
+excerpt: This blog explains how data collection in ABA therapy transforms everyday progress into meaningful results, helping parents understand how therapists...
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2025/11/13/why-data-matters-in-aba-therapy-turning-small-wins-into-big-results/"
 draft: false

@@ -4,7 +4,7 @@ date: 2026-10-29
 category: ABA Therapy Basics
 author: On Target ABA
 hero_image: /assets/blog/images/what-is-aba-therapy/1-1.webp
-excerpt: If your child has been diagnosed with autism, you’ve likely come across the term “ABA therapy”, whether from a pediatrician or diagnostic evaluation. ABA Therapy
+excerpt: If your child has been diagnosed with autism, you’ve likely come across the term “ABA therapy”, whether from a pediatrician or diagnostic evaluation.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/blog/what-is-aba-therapy/"
 draft: false
