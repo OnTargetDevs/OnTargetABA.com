@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Added
+
+- add Get directions link to hero chip
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Fixed
 
 - re-quote three trimmed excerpts that contain a colon
