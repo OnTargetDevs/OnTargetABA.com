@@ -4,10 +4,13 @@
    <div id="site-footer">, including the AddressItLED-style
    "Built by Shalom Karr" credit chip.
    Falls back silently (no markup, console.warn) on fetch failure.
+   The build (scripts/bake-footer.py) bakes this same markup into
+   every page that has the slot; keep render() in step with it.
    ============================================================ */
 (() => {
   'use strict';
 
+  // No slot: the footer is baked into the HTML (or the page has its own).
   const slot = document.getElementById('site-footer');
   if (!slot) return;
 
