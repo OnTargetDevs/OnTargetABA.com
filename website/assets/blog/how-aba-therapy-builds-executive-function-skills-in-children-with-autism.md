@@ -4,7 +4,7 @@ date: 2026-03-03
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/03/pexels-cottonbro-6651150-1024x683.jpg
-excerpt: Executive function skills in ABA therapy help children with autism improve organization, planning, flexibility, working memory, and task initiation. These capabilities are foundational for managing daily routines and building independence.
+excerpt: Executive function skills in ABA therapy help children with autism improve organization, planning, flexibility, working memory, and task initiation.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/03/03/how-aba-therapy-builds-executive-function-skills-in-children-with-autism/"
 draft: false

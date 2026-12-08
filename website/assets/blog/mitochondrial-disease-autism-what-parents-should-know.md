@@ -4,7 +4,7 @@ date: 2026-01-10
 category: ABA Therapy Basics, Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/01/pexels-shvetsa-3905794-scaled-e1768062574880-1024x770.jpg
-excerpt: The article explores whether mitochondrial disease and autism can occur together, explaining that while possible, this combination is rare and that each child's presentation is unique.
+excerpt: The article explores whether mitochondrial disease and autism can occur together, explaining that while possible, this combination is rare and that each...
 read_time: 3 min read
 source_url: "https://ontargetaba.com/2026/01/10/mitochondrial-disease-autism-what-parents-should-know/"
 draft: false

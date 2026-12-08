@@ -4,7 +4,7 @@ date: 2025-10-25
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/10/pexels-yankrukov-8612991-1024x683.jpg
-excerpt: Parents often wonder what happens during ABA therapy sessions. This guide explains each stage of therapy, from initial assessment through progress tracking, and describes how On Target ABA creates welcoming, child-centered experiences.
+excerpt: Parents often wonder what happens during ABA therapy sessions.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2025/10/25/inside-an-aba-session-what-parents-can-expect-from-day-one/"
 draft: false

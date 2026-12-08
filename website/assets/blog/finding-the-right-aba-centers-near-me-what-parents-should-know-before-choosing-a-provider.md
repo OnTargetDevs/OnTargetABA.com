@@ -4,7 +4,7 @@ date: 2025-11-04
 category: ABA Therapy Basics, Getting Started with ABA, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-anastasia-shuraeva-4079281-1024x683.jpg
-excerpt: This guide helps parents searching for local ABA centers understand what to evaluate when selecting therapy for their child. It explains how to assess staff qualifications, environment quality, communication practices, and progress tracking methods.
+excerpt: This guide helps parents searching for local ABA centers understand what to evaluate when selecting therapy for their child.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2025/11/04/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider/"
 draft: false

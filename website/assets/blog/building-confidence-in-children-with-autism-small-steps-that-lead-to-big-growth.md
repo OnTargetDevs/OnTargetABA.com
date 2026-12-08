@@ -4,7 +4,7 @@ date: 2026-02-10
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/building-confidence-in-children-with-autism-small-steps-that-lead-to-big-growth/pexels-cottonbro-3661453-1024x683.jpg
-excerpt: Confidence grows in children with autism through encouragement, practice, and meaningful successes. ABA therapy builds confidence by breaking learning into manageable steps and celebrating each achievement.
+excerpt: Confidence grows in children with autism through encouragement, practice, and meaningful successes.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/02/10/building-confidence-in-children-with-autism-small-steps-that-lead-to-big-growth/"
 draft: false

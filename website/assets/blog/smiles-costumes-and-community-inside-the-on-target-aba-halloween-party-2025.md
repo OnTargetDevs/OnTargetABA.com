@@ -4,7 +4,7 @@ date: 2025-11-05
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025/worthington-fun-e1762330441590.jpg
-excerpt: This blog takes readers inside the On Target ABA Halloween Party 2025, celebrated across all centers — Cleveland, Columbus, Worthington, and Utah. From creative costumes and themed activities to laughter-filled moments shared by staff, parents, and clients, the celebration embodied the spirit of.
+excerpt: This blog takes readers inside the On Target ABA Halloween Party 2025, celebrated across all centers — Cleveland, Columbus, Worthington, and Utah.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2025/11/05/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025/"
 draft: false

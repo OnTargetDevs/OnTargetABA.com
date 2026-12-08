@@ -4,7 +4,7 @@ date: 2026-06-05
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-and-nutrition-understanding-feeding-challenges-and-how-to-help-your-child-thrive/pexels-kampus-7414380-scaled.jpg
-excerpt: Many children with autism experience significant feeding challenges — from extreme food selectivity and sensory-based aversions to ritualistic mealtime behaviors and nutritional gaps. This guide explores why autism and nutrition are so closely connected, what the research says about feeding.
+excerpt: Many children with autism experience significant feeding challenges — from extreme food selectivity and sensory-based aversions to ritualistic mealtime...
 read_time: 12 min read
 source_url: "https://ontargetaba.com/2026/06/05/autism-and-nutrition-understanding-feeding-challenges-and-how-to-help-your-child-thrive/"
 draft: false

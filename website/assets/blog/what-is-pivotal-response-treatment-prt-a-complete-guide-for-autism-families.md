@@ -4,7 +4,7 @@ date: 2026-05-12
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-vlada-karpovich-7031293-1024x683.jpg
-excerpt: PRT is described as one of the most researched, most naturalistic, and most family-friendly approaches within ABA therapy that identifies and strengthens foundational developmental areas to unlock broad gains across communication, social skills, behavior, and learning.
+excerpt: PRT is described as one of the most researched, most naturalistic, and most family-friendly approaches within ABA therapy that identifies and strengthens...
 read_time: 14 min read
 source_url: "https://ontargetaba.com/2026/05/12/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families/"
 draft: false

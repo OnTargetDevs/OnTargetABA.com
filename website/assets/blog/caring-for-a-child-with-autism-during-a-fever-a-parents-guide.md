@@ -4,7 +4,7 @@ date: 2026-09-16
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/caring-for-a-child-with-autism-during-a-fever-a-parents-guide/pexels-gustavo-fring-3985212-scaled.jpg
-excerpt: This guide helps parents care for an autistic child during a fever by combining standard pediatric fever guidance with autism-specific sensory and communication strategies. It covers why fevers can be harder to spot in autistic kids, how to build a calm sick-day environment, hydration and comfort.
+excerpt: This guide helps parents care for an autistic child during a fever by combining standard pediatric fever guidance with autism-specific sensory and...
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/09/16/caring-for-a-child-with-autism-during-a-fever-a-parents-guide/"
 draft: false

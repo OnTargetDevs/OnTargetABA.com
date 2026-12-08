@@ -4,7 +4,7 @@ date: 2026-01-17
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/signs-of-autism-in-kids/kids-holding-up-their-hands-and-smiling.png
-excerpt: Because every child grows and develops at their own pace, differences in communication, social interaction, play, and behavior are often a normal part of childhood. This can make it difficult for parents to distinguish between typical developmental variations and potential warning signs of autism.
+excerpt: Because every child grows and develops at their own pace, differences in communication, social interaction, play, and behavior are often a normal part of...
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/01/17/signs-of-autism-in-kids/"
 draft: false

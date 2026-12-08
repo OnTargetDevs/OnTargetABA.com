@@ -4,7 +4,7 @@ date: 2025-10-22
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/10/pexels-mikhail-nilov-8121121-1024x683.jpg
-excerpt: Modern technology is revolutionizing ABA therapy for children with autism through digital tools, apps, and telehealth platforms that enhance engagement and data precision while maintaining compassionate, human-centered care.
+excerpt: Modern technology is revolutionizing ABA therapy for children with autism through digital tools, apps, and telehealth platforms that enhance engagement...
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2025/10/22/how-technology-is-transforming-aba-therapy-for-children-with-autism/"
 draft: false

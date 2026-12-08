@@ -4,7 +4,7 @@ date: 2026-10-29
 category: Getting Started with ABA
 author: On Target ABA
 hero_image: /assets/blog/images/occupational-therapy-vs-aba/ABA-vs-OT.webp
-excerpt: After your child receives an autism diagnosis, their treatment plan may include Applied Behavior Analysis (ABA) therapy, occupational therapy (OT), or both.…
+excerpt: After your child receives an autism diagnosis, their treatment plan may include Applied Behavior Analysis (ABA) therapy, occupational therapy (OT), or...
 read_time: 8 min read
 source_url: "https://ontargetaba.com/blog/occupational-therapy-vs-aba/"
 draft: false

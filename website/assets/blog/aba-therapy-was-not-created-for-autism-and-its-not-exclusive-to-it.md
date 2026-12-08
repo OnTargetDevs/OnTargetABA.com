@@ -4,7 +4,7 @@ date: 2026-06-16
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/blog/images/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it/pexels-markus-winkler-1430818-5192921-scaled.jpg
-excerpt: Most people associate ABA therapy almost entirely with autism. But the science behind it is far older, broader, and more versatile than many realize. This blog explores the true origins of Applied Behavior Analysis, how it came to be so closely linked to autism, and the wide range of conditions and.
+excerpt: Most people associate ABA therapy almost entirely with autism. But the science behind it is far older, broader, and more versatile than many realize.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/06/16/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it/"
 draft: false

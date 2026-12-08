@@ -4,7 +4,7 @@ date: 2025-11-26
 category: ABA Therapy Basics, Developmental Milestones, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-and-pets-how-animals-support-emotional-social-sensory-growth/pexels-qjpioneer-332974-1024x683.jpg
-excerpt: The article explores how pets help children with autism through emotional regulation, communication improvement, and sensory support, while providing ABA-aligned strategies and safety guidance for families considering adding a pet to their home.
+excerpt: The article explores how pets help children with autism through emotional regulation, communication improvement, and sensory support, while providing...
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2025/11/26/autism-and-pets-how-animals-support-emotional-social-sensory-growth/"
 draft: false

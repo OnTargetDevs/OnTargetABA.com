@@ -4,7 +4,7 @@ date: 2026-10-18
 category: ABA Therapy Basics
 author: On Target ABA
 hero_image: /assets/blog/images/functional-behavior-assessment/Functional-Behavior-Assessment.webp
-excerpt: When a child bites, throws objects, refuses instructions, or engages in other behaviors that interfere with daily activities, the first question is often how to
+excerpt: When a child bites, throws objects, refuses instructions, or engages in other behaviors that interfere with daily activities, the first question is often...
 read_time: 10 min read
 source_url: "https://ontargetaba.com/blog/functional-behavior-assessment/"
 draft: false

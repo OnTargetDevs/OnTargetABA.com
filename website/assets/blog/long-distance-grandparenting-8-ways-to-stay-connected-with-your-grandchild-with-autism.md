@@ -4,7 +4,7 @@ date: 2026-05-20
 category: Community & Events
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-marcell-palmai-136439112-10361021-1024x684.jpg
-excerpt: Distance doesn't necessitate disconnection for grandparents of autistic children. The article presents eight practical strategies for long-distance grandparents to build meaningful relationships with their grandchildren with autism.
+excerpt: Distance doesn't necessitate disconnection for grandparents of autistic children.
 read_time: 13 min read
 source_url: "https://ontargetaba.com/2026/05/20/long-distance-grandparenting-8-ways-to-stay-connected-with-your-grandchild-with-autism/"
 draft: false

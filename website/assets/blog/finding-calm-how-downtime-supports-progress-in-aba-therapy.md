@@ -4,7 +4,7 @@ date: 2025-11-19
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/finding-calm-how-downtime-supports-progress-in-aba-therapy/relax-e1763573410507.jpg
-excerpt: This blog explains why downtime—quiet moments, swings, resting, simple play, or relaxing transitions—is an essential part of ABA therapy. Parents will learn how downtime helps with emotional regulation, sensory needs, skill retention, stress reduction, and readiness for learning. The blog.
+excerpt: This blog explains why downtime—quiet moments, swings, resting, simple play, or relaxing transitions—is an essential part of ABA therapy.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2025/11/19/finding-calm-how-downtime-supports-progress-in-aba-therapy/"
 draft: false

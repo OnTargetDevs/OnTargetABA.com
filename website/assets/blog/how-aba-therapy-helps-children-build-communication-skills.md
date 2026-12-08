@@ -4,7 +4,7 @@ date: 2025-11-11
 category: ABA Therapy Basics, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-ron-lach-10601908-1024x683.jpg
-excerpt: This guide explains how ABA therapy empowers children with autism to express themselves through individualized strategies. Parents will learn how ABA teaches speech, gestures, and social language through play, reinforcement, and family collaboration.
+excerpt: This guide explains how ABA therapy empowers children with autism to express themselves through individualized strategies.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2025/11/11/how-aba-therapy-helps-children-build-communication-skills/"
 draft: false

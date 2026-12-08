@@ -4,7 +4,7 @@ date: 2026-07-01
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/unlocking-autism-and-critical-thinking-5-powerful-problem-solving-strategies-for-autistic-kids/pexels-ph-m-bui-748469960-38302589-scaled.jpg
-excerpt: Building critical thinking skills in autistic children requires shifting from abstract prompts to structured, visual, and action-based frameworks. By using predictable routines, visual mapping, and leveraging special interests, parents can help their neurodivergent kids navigate complex decisions.
+excerpt: Building critical thinking skills in autistic children requires shifting from abstract prompts to structured, visual, and action-based frameworks.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/07/01/unlocking-autism-and-critical-thinking-5-powerful-problem-solving-strategies-for-autistic-kids/"
 draft: false

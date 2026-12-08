@@ -4,7 +4,7 @@ date: 2026-06-25
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-hygiene-tips-sensory-hacks-and-daily-routines-most-families-have-never-tried/pexels-boom-12645015-scaled.jpg
-excerpt: This guide offers actionable, evidence-based autism hygiene tips to help parents establish successful self-care routines. It explores how to modify overwhelming bathroom environments, apply highly structured visual schedules, use behavior-analytic strategies like prompt fading, and tackle specific.
+excerpt: This guide offers actionable, evidence-based autism hygiene tips to help parents establish successful self-care routines.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/06/25/autism-hygiene-tips-sensory-hacks-and-daily-routines-most-families-have-never-tried/"
 draft: false

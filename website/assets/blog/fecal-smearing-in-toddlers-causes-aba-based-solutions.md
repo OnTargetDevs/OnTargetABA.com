@@ -4,7 +4,7 @@ date: 2026-09-03
 category: Specialized Programs
 author: On Target ABA Team
 hero_image: /assets/blog/images/fecal-smearing-in-toddlers-causes-aba-based-solutions/pexels-elly-fairytale-4008801-scaled.jpg
-excerpt: Fecal smearing in young children — sometimes mistaken for “bad behavior” — is often driven by sensory-seeking needs, communication gaps, or underlying GI discomfort. This post breaks down the most common causes, explains why nighttime and co-sleeping environments can make it more frequent, and.
+excerpt: Fecal smearing in young children — sometimes mistaken for “bad behavior” — is often driven by sensory-seeking needs, communication gaps, or underlying GI...
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/09/03/fecal-smearing-in-toddlers-causes-aba-based-solutions/"
 draft: false

@@ -4,7 +4,7 @@ date: 2026-06-12
 category: Community & Events
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-stigma-what-it-really-looks-like-and-how-families-can-respond/pexels-polina-kovaleva-8709429-scaled.jpg
-excerpt: Autism stigma rarely looks like overt cruelty — it’s often subtle comments, unsolicited advice, and quiet judgment that families face from strangers, friends, and even relatives. This blog explores what autism stigma really looks like, the impact it has on both parents and children, and how.
+excerpt: Autism stigma rarely looks like overt cruelty — it’s often subtle comments, unsolicited advice, and quiet judgment that families face from strangers...
 read_time: 11 min read
 source_url: "https://ontargetaba.com/2026/06/12/autism-stigma-what-it-really-looks-like-and-how-families-can-respond/"
 draft: false

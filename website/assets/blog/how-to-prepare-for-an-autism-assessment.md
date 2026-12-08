@@ -4,7 +4,7 @@ date: 2025-11-07
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/how-to-prepare-for-an-autism-assessment/woman-observing-a-child-while-drawing.png
-excerpt: Every parent notices things at their own pace. Maybe your child isn’t speaking as much as others their age, avoids eye contact, or becomes upset with certain sounds or changes in routine. These small moments can lead any parent to wonder if their child is on the autism spectrum. Understanding how.
+excerpt: Every parent notices things at their own pace.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2025/11/07/how-to-prepare-for-an-autism-assessment/"
 draft: false

@@ -4,7 +4,7 @@ date: 2026-06-11
 category: Community & Events
 author: On Target ABA Team
 hero_image: /assets/blog/images/a-look-back-at-autism-awareness-month-chuck-e-cheeses-sensory-sensitive-birthdays-and-what-inclusion-really-looks-like/pexels-cottonbro-6670583-scaled.jpg
-excerpt: This post looks back at one of the most meaningful moments from Autism Awareness Month this past April — Chuck E. Cheese’s launch of Sensory Sensitive Birthdays in partnership with Autism Speaks. We explore what this initiative means for autism families, why sensory-friendly spaces matter, and how.
+excerpt: This post looks back at one of the most meaningful moments from Autism Awareness Month this past April — Chuck E.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/06/11/a-look-back-at-autism-awareness-month-chuck-e-cheeses-sensory-sensitive-birthdays-and-what-inclusion-really-looks-like/"
 draft: false

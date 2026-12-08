@@ -4,7 +4,7 @@ date: 2026-11-09
 category: ABA Therapy Basics
 author: On Target ABA
 hero_image: /assets/blog/images/aba-therapy-for-anxiety/Argo-frame-2.webp
-excerpt: Anxiety is common among children and young adults with autism, and it often gets expressed in meltdowns, refusal, rigid routines, or trouble with transitions. ABA
+excerpt: Anxiety is common among children and young adults with autism, and it often gets expressed in meltdowns, refusal, rigid routines, or trouble with...
 read_time: 8 min read
 source_url: "https://ontargetaba.com/blog/aba-therapy-for-anxiety/"
 draft: false

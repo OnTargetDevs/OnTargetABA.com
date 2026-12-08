@@ -4,7 +4,7 @@ date: 2026-10-01
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/what-really-happens-in-aba-therapy-same-moment-different-lens/pexels-cottonbro-5789956-scaled.jpg
-excerpt: Applied Behavior Analysis (ABA) therapy often looks like ordinary play, snacks, or data collection from the outside. Behind each moment, trained RBTs and BCBAs are intentionally building communication, social, and daily living skills. This article walks through five everyday scenes and explains.
+excerpt: Applied Behavior Analysis (ABA) therapy often looks like ordinary play, snacks, or data collection from the outside.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/10/01/what-really-happens-in-aba-therapy-same-moment-different-lens/"
 draft: false

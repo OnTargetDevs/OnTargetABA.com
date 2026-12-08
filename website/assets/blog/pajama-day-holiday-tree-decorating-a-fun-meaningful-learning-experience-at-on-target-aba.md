@@ -4,7 +4,7 @@ date: 2025-12-30
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/pajama-day-holiday-tree-decorating-a-fun-meaningful-learning-experience-at-on-target-aba/pajama-tree-6-e1767020653975.jpg
-excerpt: Pajama Day at On Target ABA was more than a fun celebration—it offered meaningful learning moments for children with autism. Our kids enjoyed coming to therapy in cozy pajamas, decorating edible holiday trees, and practicing important skills like communication, sharing, and following routines. The.
+excerpt: Pajama Day at On Target ABA was more than a fun celebration—it offered meaningful learning moments for children with autism.
 read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/12/30/pajama-day-holiday-tree-decorating-a-fun-meaningful-learning-experience-at-on-target-aba/"
 draft: false

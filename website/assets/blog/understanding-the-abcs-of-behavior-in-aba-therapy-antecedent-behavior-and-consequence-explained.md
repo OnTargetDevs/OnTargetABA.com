@@ -4,7 +4,7 @@ date: 2026-03-14
 category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/03/pexels-pavel-danilyuk-8422205-1024x684.jpg
-excerpt: The ABCs of behavior in ABA therapy refer to three steps—Antecedent, Behavior, and Consequence—that help therapists understand why behaviors occur. By observing what happens before, during, and after a behavior, ABA professionals can identify patterns and create effective strategies that support a child's growth.
+excerpt: The ABCs of behavior in ABA therapy refer to three steps—Antecedent, Behavior, and Consequence—that help therapists understand why behaviors occur.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/03/14/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained/"
 draft: false

@@ -4,7 +4,7 @@ date: 2025-11-29
 category: Developmental Milestones, Early Intervention, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-jep-gambardella-6212570-1024x683.jpg
-excerpt: Parents can help autistic children develop independence skills through ABA strategies, visual supports, and structured routines. The process involves breaking tasks into manageable steps and celebrating small victories along the way.
+excerpt: Parents can help autistic children develop independence skills through ABA strategies, visual supports, and structured routines.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2025/11/29/how-to-help-your-child-with-autism-build-independence-at-home/"
 draft: false

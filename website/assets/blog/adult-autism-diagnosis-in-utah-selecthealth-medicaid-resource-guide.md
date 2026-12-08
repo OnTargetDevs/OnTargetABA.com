@@ -4,7 +4,7 @@ date: 2026-08-31
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/adult-autism-diagnosis-in-utah-selecthealth-medicaid-resource-guide/pexels-karola-g-7281580-scaled.jpg
-excerpt: When a teenager reaches 18 and experiences escalating, lengthy emotional meltdowns, families face an immediate diagnostic crisis. For parents who are already managing a high-needs, non-verbal child at home, adding adult diagnostic hurdles can cause severe caregiver burnout. This comprehensive guide.
+excerpt: When a teenager reaches 18 and experiences escalating, lengthy emotional meltdowns, families face an immediate diagnostic crisis.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/08/31/adult-autism-diagnosis-in-utah-selecthealth-medicaid-resource-guide/"
 draft: false

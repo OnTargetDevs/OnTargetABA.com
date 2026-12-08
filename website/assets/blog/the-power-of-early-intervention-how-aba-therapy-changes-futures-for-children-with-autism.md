@@ -4,7 +4,7 @@ date: 2025-10-25
 category: Early Intervention
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/10/pexels-keira-burton-6624269-1024x683.jpg
-excerpt: When it comes to supporting children with autism, time is one of the most powerful tools we have. The earlier a child receives intervention, the stronger the foundation for learning and growth becomes.
+excerpt: When it comes to supporting children with autism, time is one of the most powerful tools we have.
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2025/10/25/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism/"
 draft: false

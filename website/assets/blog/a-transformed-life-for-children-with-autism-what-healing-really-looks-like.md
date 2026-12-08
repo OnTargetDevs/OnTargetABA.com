@@ -4,7 +4,7 @@ date: 2026-01-15
 category: Developmental Milestones, Early Intervention, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/a-transformed-life-for-children-with-autism-what-healing-really-looks-like/pexels-ketut-subiyanto-4474010-1024x683.jpg
-excerpt: The article explores what 'healing' truly means for children with autism—not changing who they are, but helping them grow with confidence, joy, and meaningful support through understanding, skills-building, and family partnership.
+excerpt: The article explores what 'healing' truly means for children with autism—not changing who they are, but helping them grow with confidence, joy, and...
 read_time: 3 min read
 source_url: "https://ontargetaba.com/2026/01/15/a-transformed-life-for-children-with-autism-what-healing-really-looks-like/"
 draft: false

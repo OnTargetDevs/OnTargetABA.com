@@ -4,7 +4,7 @@ date: 2026-08-24
 category: Specialized Programs
 author: On Target ABA Team
 hero_image: /assets/blog/images/violent-autistic-behavior-in-teenagers-crisis-resources-and-parenting-strategies/pexels-mart-production-7699487-scaled.jpg
-excerpt: When a teenager with Level 1 Autism, ADHD, and Oppositional Defiant Disorder (ODD) exhibits escalating violence and property destruction, families face an acute safety crisis. Navigating this challenge under strict financial and insurance limitations requires a dual-track strategy. This guide.
+excerpt: When a teenager with Level 1 Autism, ADHD, and Oppositional Defiant Disorder (ODD) exhibits escalating violence and property destruction, families face an...
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/08/24/violent-autistic-behavior-in-teenagers-crisis-resources-and-parenting-strategies/"
 draft: false

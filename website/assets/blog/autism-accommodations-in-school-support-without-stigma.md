@@ -4,7 +4,7 @@ date: 2026-09-01
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-accommodations-in-school-support-without-stigma/pexels-boom-12585863-scaled.jpg
-excerpt: Many autistic students face pushback when seeking school accommodations, especially if they’re labeled “high-functioning” or told support would give them an “unfair advantage.” This post explains why that mindset harms kids, how masking behaviors like eye contact can mask real struggles, and what.
+excerpt: Many autistic students face pushback when seeking school accommodations, especially if they’re labeled “high-functioning” or told support would give them...
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/09/01/autism-accommodations-in-school-support-without-stigma/"
 draft: false

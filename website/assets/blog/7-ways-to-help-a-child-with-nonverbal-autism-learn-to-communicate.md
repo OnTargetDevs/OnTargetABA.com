@@ -4,7 +4,7 @@ date: 2026-01-29
 category: Developmental Milestones, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/7-ways-to-help-a-child-with-nonverbal-autism-learn-to-communicate/pexels-pavel-danilyuk-8422142-1024x684.jpg
-excerpt: The piece explains that communication for nonverbal autistic children extends beyond spoken words, offering seven evidence-based strategies parents can use to support their child's development with proper tools and professional support.
+excerpt: The piece explains that communication for nonverbal autistic children extends beyond spoken words, offering seven evidence-based strategies parents can...
 read_time: 3 min read
 source_url: "https://ontargetaba.com/2026/01/29/7-ways-to-help-a-child-with-nonverbal-autism-learn-to-communicate/"
 draft: false

@@ -4,7 +4,7 @@ date: 2026-08-14
 category: Community & Events
 author: On Target ABA Team
 hero_image: /assets/blog/images/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids/pexels-mikhail-nilov-8654460-scaled.jpg
-excerpt: Nurturing self esteem in children on the autism spectrum requires shifting away from traditional neurotypical benchmarks. Because these children frequently navigate chronic sensory overload, social rejection, and the exhaustion of masking, their confidence can take heavy hits early in life. This.
+excerpt: Nurturing self esteem in children on the autism spectrum requires shifting away from traditional neurotypical benchmarks.
 read_time: 6 min read
 source_url: "https://ontargetaba.com/2026/08/14/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids/"
 draft: false
