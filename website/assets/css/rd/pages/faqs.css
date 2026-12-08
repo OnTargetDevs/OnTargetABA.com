@@ -1,5 +1,41 @@
 /* faqs.html: page-only additions to the rd-* system in app.css */
 
+/* ---- Search box ---- */
+/* Place search in the hero grid between chips and cta */
+.rd-faqs-search { grid-area: search; }
+.rd-hero__grid.rd-faqs-hero {
+  grid-template-areas: "title" "lede" "chips" "search" "cta" "art";
+}
+@media (min-width: 768px) {
+  .rd-hero__grid.rd-faqs-hero {
+    grid-template-areas: "title art" "lede art" "chips art" "search art" "cta art";
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+}
+
+.rd-faqs-search__wrap {
+  display: flex; align-items: center; gap: 8px;
+  max-width: 480px; padding: 0 1rem;
+  background: #fff; border: 1.5px solid var(--c-line); border-radius: 50px;
+  box-shadow: 0 1px 4px rgba(8,66,76,.07);
+  transition: border-color .15s, box-shadow .15s;
+}
+.rd-faqs-search__wrap:focus-within {
+  border-color: var(--c-teal); box-shadow: 0 0 0 3px rgba(54,119,109,.14);
+}
+.rd-faqs-search__icon { flex-shrink: 0; color: var(--c-mute); }
+.rd-faqs-search__input {
+  flex: 1; height: 48px; border: 0; background: transparent;
+  font-size: 1rem; color: var(--c-ink); outline: none; min-width: 0;
+}
+.rd-faqs-search__input::placeholder { color: var(--c-mute); }
+.rd-faqs-search__count {
+  flex-shrink: 0; font-size: .85rem; color: var(--c-mute);
+  white-space: nowrap; min-width: 5ch; text-align: right;
+}
+/* Hide filtered questions without layout jump */
+details.faq-hidden { display: none; }
+
 /* Topic chips: one swipe row on phones, wrapping on desktop */
 .rd-faqs-topics {
   display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory;
