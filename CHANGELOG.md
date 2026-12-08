@@ -16,6 +16,15 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- ages match the intake facts
+- drop the CareSource marketplace 'accepted' clause
+- fix 6 dead or redirecting links and Nela Park hours; add why-choose and start-up steps
+
+
+## [Unreleased] &mdash; 2026-12-08
+
+### Added
+
 - add Get directions link to hero chip
 
 
