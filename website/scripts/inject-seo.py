@@ -850,6 +850,31 @@ def unescape_ld(node):
     return node
 
 
+_DAY_SHORT = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
+_DAY_LONG = {
+    "Mo": "Monday", "Tu": "Tuesday", "We": "Wednesday",
+    "Th": "Thursday", "Fr": "Friday", "Sa": "Saturday", "Su": "Sunday",
+}
+
+
+def _opening_hours_to_spec(hours_str: str) -> dict | None:
+    """Convert 'Mo-Fr 09:00-17:00' to an OpeningHoursSpecification node."""
+    m = re.match(r"(\w{2})-(\w{2})\s+(\d{2}:\d{2})-(\d{2}:\d{2})", hours_str)
+    if not m:
+        return None
+    d1, d2, opens, closes = m.groups()
+    if d1 not in _DAY_SHORT or d2 not in _DAY_SHORT:
+        return None
+    i1, i2 = _DAY_SHORT.index(d1), _DAY_SHORT.index(d2)
+    days = [_DAY_LONG[d] for d in _DAY_SHORT[i1 : i2 + 1]]
+    return {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": days,
+        "opens": opens,
+        "closes": closes,
+    }
+
+
 def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
     t = page.get("primary_type")
     nodes: list[dict] = []
@@ -913,6 +938,32 @@ def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
             "publisher": {"@id": f"{SITE}/#organization"},
             "description": page["desc"],
         })
+
+    # For every page that lists clinic ids (LocalLocation pages and city
+    # overview pages), emit a standalone MedicalClinic node so validators see
+    # a fully-described LocalBusiness node at the page level, not just a
+    # nested department inside the Organisation node.
+    clinic_ids = page.get("clinics") or []
+    if clinic_ids:
+        dept_by_frag = {
+            d["@id"].rsplit("#", 1)[-1]: d
+            for d in ORG_LD.get("department", [])
+        }
+        for cid in clinic_ids:
+            dept = dept_by_frag.get(cid)
+            if not dept:
+                continue
+            node = dict(dept)
+            # parentOrganization links back to the root Organisation node.
+            node["parentOrganization"] = {"@id": f"{SITE}/#organization"}
+            # openingHoursSpecification is the structured form of openingHours.
+            oh = node.get("openingHours")
+            if oh:
+                spec = _opening_hours_to_spec(oh)
+                if spec:
+                    node["openingHoursSpecification"] = [spec]
+            nodes.append(node)
+
     return nodes
 
 # ----------------------------------------------------------- HTML helpers
