@@ -47,6 +47,17 @@ a.rd-textlink[href="#verify"] { margin-top: 16px; }
 .rd-ins-tile:hover .rd-ins-plate { box-shadow: 0 0 0 3px var(--c-sun); }
 .rd-ins-tile:hover .rd-ins-name { color: var(--c-coral); }
 .rd-ins-tile:focus-visible { outline: 3px solid var(--c-sun); outline-offset: 3px; box-shadow: 0 0 0 3px var(--c-ink); border-radius: 14px; }
+/* One combined plan list (Ohio and Utah together); state shown under each plan name */
+.rd-ins-same { margin-top: 14px; padding: 14px 16px; border-radius: 16px; background: var(--c-teal-soft); border-left: 4px solid var(--c-teal); color: var(--c-ink); line-height: 1.55; }
+.rd-ins-same strong { display: block; margin-bottom: 2px; }
+@media (min-width: 768px) {
+  .rd-page .rd-ins-states--one { grid-template-columns: 1fr; }
+  .rd-ins-states--one .rd-ins-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 14px; }
+  .rd-ins-states--one .rd-ins-plans > li:last-child:nth-child(odd) { grid-column: auto; }
+}
+@media (min-width: 1024px) {
+  .rd-ins-states--one .rd-ins-plans { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 .rd-ins-ask ul:has(.rd-ins-asklink) { gap: 0; margin-block: 2px 8px; }
 .rd-ins-ask li:has(> strong > .rd-ins-asklink) { padding-block: 12px; }
 .rd-ins-ask a.rd-ins-asklink { padding-block: 12px; color: inherit; text-decoration: underline; text-underline-offset: 3px; border-radius: 6px; }
