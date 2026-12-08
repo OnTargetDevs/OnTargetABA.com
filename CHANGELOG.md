@@ -19,6 +19,7 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 - location pills read as links; drop the lone 'All services' card footer
 - card focus ring shows at once (no outline-color transition)
 - fewer arrows; clickable cards, icons that say what happens
+- arrow cleanup part 2: 39 go-arrows removed from aba-vs-speech-therapy, late-autism-diagnosis, signs-of-autism-in-toddlers, our-process (aba-glossary already clean)
 
 
 ## [Unreleased] &mdash; 2026-12-07
