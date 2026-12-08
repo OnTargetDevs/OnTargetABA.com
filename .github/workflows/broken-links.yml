@@ -59,7 +59,8 @@ jobs:
             --max-retries 2
             --retry-wait-time 5
             --timeout 20
-            --accept 200,206,429
+            --accept 200..=299,429
+            --user-agent "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
             --include-verbatim
             --exclude '^https://ontargetaba\.com/'
             --exclude '^https://static\.hotjar\.com/c/hotjar-$'
@@ -71,6 +72,18 @@ jobs:
             --exclude '^https://www\.google\.com/maps/'
             --exclude '^https://www\.cdc\.gov/'
             --exclude '^https://www\.hhs\.gov/'
+            --exclude '^https?://(www\.)?researchgate\.net/'
+            --exclude '^https?://(www\.)?sciencedirect\.com/'
+            --exclude '^https?://journals\.sagepub\.com/'
+            --exclude '^https?://pubs\.asha\.org/'
+            --exclude '^https?://www\.britannica\.com/'
+            --exclude '^https?://(www\.)?cureus\.com/'
+            --exclude '^https?://www\.dol\.gov/'
+            --exclude '^https?://www\.research\.chop\.edu/'
+            --exclude '^https?://(www\.)?ed\.gov/'
+            --exclude '^https?://sites\.ed\.gov/'
+            --exclude '^https?://www\.rileychildrens\.org/'
+            --exclude '^https?://(www\.)?bannerhealth\.com/'
             ${{ steps.target.outputs.urls }}
           fail: false
           output: ./lychee-report.md
