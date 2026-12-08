@@ -1095,10 +1095,6 @@
       root.classList.toggle('rd-home-bar-off', entries[entries.length - 1].isIntersecting);
     }).observe(heroActions);
   })();
-  document.addEventListener('click', function(e){
-    var a = e.target.closest && e.target.closest('a[href*="#"]');
-    if (a && a.hash && a.pathname === location.pathname) document.documentElement.classList.add('rd-cv-off');
-  }, true);
 </script>
 <script src="/assets/js/reviews-rail.js" defer></script>
 </body>

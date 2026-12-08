@@ -265,17 +265,6 @@ layout is `grid lg:grid-cols-3 gap-8 items-start` with Jotform
 right column already hosts location cards. Build order in `build.sh`:
 `setup-fonts.sh` → `selfhost-fonts.mjs` → `add-skip-link.mjs`.
 
-**Homepage layout skipping (2026-12-08).** `assets/css/rd/pages/home.css`
-gives every homepage section after the hero `content-visibility: auto`
-(`contain-intrinsic-size: auto 900px`), so the browser lays out only the
-hero on load; the full-page first layout was the biggest Total Blocking
-Time item we own. Two things keep it correct: `app.js` finds below-the-fold
-`.reveal` elements with an IntersectionObserver (a `getBoundingClientRect()`
-loop would force every skipped section to lay out), and an inline click
-listener in `index.html` adds `rd-cv-off` to `<html>` on any same-page `#`
-link, which turns the skipping off so the smooth scroll to `#reviews` /
-`#locations` lands on the real position. Keep both if you touch either.
-
 ## Things the user has corrected / preferred
 
 - **Real customer reviews only** — don't fabricate testimonials. Currently in the marquee (sources are real Google reviews provided by the user): S. R., A. D., C. S., D. M., Carmen E., Jack M., **Andreana Tadaj**, **Ruchie Kaplan** (Cleveland), **Zi Zi World Tarpeh** (Columbus airport).

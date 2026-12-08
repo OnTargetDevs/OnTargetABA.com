@@ -55,22 +55,16 @@
   // below the fold at first paint, and the observer removes it via
   // `.in` as they enter the viewport.
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // An observer finds the elements below the fold (viewport + 80 px)
-  // instead of getBoundingClientRect(), which forced a full-page layout
-  // inside this script and laid out content-visibility sections early.
-  // An element in a section that is not rendered yet has an empty rect:
-  // it is below the fold too.
+  const fold = window.innerHeight + 80;
+  // Read every position first, then write: adding a class between two
+  // getBoundingClientRect() calls forced a fresh style + layout pass per
+  // element before the first paint.
   if (!reducedMotion) {
-    const foldIo = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        foldIo.unobserve(e.target);
-        const r = e.boundingClientRect;
-        if (!e.isIntersecting && (r.bottom > 0 || (r.width === 0 && r.height === 0))) {
-          e.target.classList.add('r-hide');
-        }
-      });
-    }, { rootMargin: '0px 0px 80px 0px' });
-    document.querySelectorAll('.reveal').forEach((el) => foldIo.observe(el));
+    const below = [];
+    document.querySelectorAll('.reveal').forEach((el) => {
+      if (el.getBoundingClientRect().top > fold) below.push(el);
+    });
+    below.forEach((el) => el.classList.add('r-hide'));
   }
 
   const io = new IntersectionObserver((entries) => {
