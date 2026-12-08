@@ -12,6 +12,49 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-08
+
+### Added
+
+- grouped topics, search box, FAQ schema, and page links
+
+### Fixed
+
+- no space before punctuation in FAQ schema answers
+- generate FAQPage JSON-LD from page <details> elements at build time
+
+
+## [Unreleased] &mdash; 2026-12-08
+
+### Changed
+
+- serve each post's hero as a 960px WebP at high priority; a11y fixes
+
+
+## [Unreleased] &mdash; 2026-12-08
+
+### Fixed
+
+- current clinical directors, Ashlee Roundy for Utah, drop an inaccurate mentoring claim
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Changed
+
+- location pills read as links; drop the lone 'All services' card footer
+- card focus ring shows at once (no outline-color transition)
+- fewer arrows; clickable cards, icons that say what happens
+- arrow cleanup part 2: 39 go-arrows removed from aba-vs-speech-therapy, late-autism-diagnosis, signs-of-autism-in-toddlers, our-process (aba-glossary already clean)
+
+
+## [Unreleased] &mdash; 2026-12-07
+
+### Added
+
+- parent meetings with the BCBA, up to weekly, replace the parent portal card
+
+
 ## [Unreleased] &mdash; 2026-12-07
 
 ### Added

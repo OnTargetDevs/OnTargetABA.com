@@ -61,6 +61,9 @@ node scripts/build-tailwind.mjs
 echo "==> Optimizing pages (Tailwind stylesheet link + preload/prefetch)..."
 python3 scripts/optimize-pages.py
 
+echo "==> Blog hero WebPs for new posts (needs Pillow; committed ones are kept)..."
+python3 scripts/build-blog-hero-webp.py || echo "  ! build-blog-hero-webp failed; posts fall back to the original hero"
+
 echo "==> Writing a static page per blog post (link previews)..."
 python3 scripts/build-blog-pages.py
 
