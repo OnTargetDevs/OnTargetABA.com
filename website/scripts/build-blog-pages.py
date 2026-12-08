@@ -67,6 +67,15 @@ def set_meta_content(head: str, meta_id: str, value: str) -> str:
     return head.replace(old, new, 1)
 
 
+def display_image(hero: str) -> str:
+    """The 960 px WebP that build-blog-hero-webp.py wrote beside a hero, else the hero itself."""
+    if hero.startswith("/") and "." in hero.rsplit("/", 1)[-1]:
+        webp = hero.rsplit(".", 1)[0] + "-960.webp"
+        if (ROOT / webp.lstrip("/")).is_file():
+            return webp
+    return hero
+
+
 def sub_once(text: str, old: str, new: str, what: str) -> str:
     if text.count(old) != 1:
         raise SystemExit(f"build-blog-pages: expected 1 {what} in blog/post.html, found {text.count(old)}")
@@ -169,7 +178,7 @@ def related_html(picks: list[dict]) -> str:
     """Same cards as renderRelated() in blog/post.html."""
     cards = []
     for p in picks[:3]:
-        thumb = (f'<div class="thumb"><img src="{esc(p["hero_image"])}" alt="" loading="lazy" decoding="async" '
+        thumb = (f'<div class="thumb"><img src="{esc(display_image(p["hero_image"]))}" alt="" loading="lazy" decoding="async" '
                  f'width="400" height="225"></div>') if p.get("hero_image") else ""
         cat = f'<div class="cat">{esc(p["category"])}</div>' if p.get("category") else ""
         exc = f'<p>{esc(p["excerpt"])}</p>' if p.get("excerpt") else ""
@@ -248,8 +257,11 @@ def render_body(rest: str, post: dict, meta: dict, art: dict, related: list[dict
     if hero:
         rest = sub_once(rest, '<figure id="post-hero-wrap" class="post-hero-figure" hidden>',
                         '<figure id="post-hero-wrap" class="post-hero-figure">', "#post-hero-wrap")
-        rest = sub_once(rest, '<img id="post-hero-img" alt=""',
-                        f'<img id="post-hero-img" src="{esc(hero)}" alt="{esc(title)}"', "#post-hero-img")
+        # The hero is the LCP element on phones: fetch it first (not "low", which the
+        # empty template keeps). data-hero tells the page JS the WebP stands for hero_image.
+        rest = sub_once(rest, '<img id="post-hero-img" alt="" width="1024" height="576" fetchpriority="low" decoding="async">',
+                        f'<img id="post-hero-img" src="{esc(display_image(hero))}" data-hero="{esc(hero)}" alt="{esc(title)}" '
+                        'width="1024" height="576" fetchpriority="high">', "#post-hero-img")
     crumb = 'aria-current="page">Article</span>'
     if rest.count(crumb) == 1:
         rest = rest.replace(crumb, f'aria-current="page">{esc(title)}</span>', 1)
