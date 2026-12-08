@@ -51,25 +51,15 @@
 .rd-about-photo img { display: block; width: 100%; height: auto; }
 .rd-about-photo:not(.rd-about-photo--wide) img { aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 40%; }
 
-/* Founder: one wide card, photo or monogram beside the credentials */
-.rd-about-founder {
-  display: grid; gap: 18px; margin-top: 28px; padding: 22px;
+/* Clinical leadership: one wide statement card above the leaders */
+.rd-about-lead {
+  margin-top: 28px; padding: 22px;
   background: var(--c-cream); border: 1px solid var(--c-line); border-radius: 24px;
 }
-.rd-about-mono {
-  width: 88px; height: 88px; border-radius: 50%; display: grid; place-items: center;
-  background: var(--c-sage-soft); box-shadow: 0 0 0 5px var(--c-paper), 0 0 0 8px var(--c-coral-bright), 0 0 0 13px var(--c-paper), 0 0 0 16px var(--c-teal-bright);
-  margin: 16px;
-  font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 2rem; line-height: 1; letter-spacing: -0.03em; color: var(--c-teal-deep);
+.rd-about-lead__text {
+  margin-top: 6px; max-width: 62ch; text-wrap: pretty;
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.25rem; line-height: 1.4; letter-spacing: -0.01em; color: var(--c-ink);
 }
-@media (min-width: 768px) { .rd-about-mono { width: 160px; height: 160px; font-size: 3.4rem; } }
-.rd-about-name { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; letter-spacing: -0.02em; margin-top: 2px; }
-.rd-about-name em { font-style: italic; color: var(--c-coral); }
-.rd-about-founder__lede { color: var(--c-ink-soft); margin-top: 4px; }
-.rd-about-creds { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 0; border-top: 1px solid var(--c-line); }
-.rd-about-creds li { padding: 10px 0; border-bottom: 1px solid var(--c-line); }
-.rd-about-creds h4 { font-weight: 700; color: var(--c-ink); font-size: 1rem; line-height: 1.35; }
-.rd-about-creds p { color: var(--c-ink-soft); font-size: .95rem; line-height: 1.5; margin-top: 2px; }
 
 /* Leadership: compact photo-beside-text cards, same grid as the content above */
 .rd-about-team { display: grid; gap: 12px; margin-top: 12px; }
@@ -78,6 +68,11 @@
   background: var(--c-cream); border: 1px solid var(--c-line); border-radius: 20px; padding: 16px;
 }
 .rd-about-person img { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; }
+.rd-about-person__mono {
+  width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--c-teal-soft); color: var(--c-teal-deep); box-shadow: inset 0 0 0 3px var(--c-teal-bright);
+  font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.75rem; letter-spacing: -0.02em; line-height: 1;
+}
 .rd-about-person p:last-child { color: var(--c-ink-soft); line-height: 1.5; font-size: .95rem; margin-top: 2px; }
 
 /* Parent reviews: heading and the Google link share one line above the shared reviews row */
@@ -108,10 +103,11 @@
   .rd-about-quote { font-size: 2rem; margin-bottom: 0; }
   .rd-about-mission .rd-close__rings { width: 520px; height: 520px; right: -230px; top: -260px; }
   .rd-about-vgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
-  .rd-about-founder { grid-template-columns: auto minmax(0, 1fr); column-gap: 36px; align-items: center; padding: 32px; }
-  .rd-about-creds { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
-  .rd-about-name { font-size: 2.1rem; }
-  .rd-about-team { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-  .rd-about-person { grid-template-columns: 96px minmax(0, 1fr); }
-  .rd-about-person img { width: 96px; height: 96px; }
+  .rd-about-lead { padding: 32px; }
+  .rd-about-lead__text { font-size: 1.5rem; }
+  .rd-about-team { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+  .rd-about-person { grid-column: span 2; grid-template-columns: 96px minmax(0, 1fr); }
+  .rd-about-person:nth-child(3n + 1):nth-last-child(2) { grid-column: 2 / span 2; }
+  .rd-about-person img, .rd-about-person__mono { width: 96px; height: 96px; }
+  .rd-about-person__mono { font-size: 2rem; }
 }

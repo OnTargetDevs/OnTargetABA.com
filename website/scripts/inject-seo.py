@@ -48,18 +48,6 @@ ORG_LD = {
     ),
     "slogan": "Quality care, short wait times.",
     "foundingDate": "2022",
-    "founder": {
-        "@type": "Person",
-        "name": "Ilana Gross",
-        "jobTitle": "Clinical Director, BCBA",
-        "description": (
-            "Board Certified Behavior Analyst with over a decade of experience "
-            "in Special Education and ABA. Bachelor's in Speech and Language "
-            "Pathology from Touro College; dual Master's in Education and "
-            "Special Education from Mercy College; advanced certificate in ABA "
-            "from the Florida Institute of Technology."
-        ),
-    },
     "knowsAbout": [
         "Applied Behavior Analysis",
         "Autism Spectrum Disorder",
@@ -303,9 +291,9 @@ SEO_PAGES = {
         "primary_type": "WebPage",
     },
     "about.html": {
-        "title": "About Us — Mission &amp; Founder | On Target ABA",
-        "desc": "Learn about On Target ABA: our mission, family-focused approach to ABA therapy, and Clinical Director &amp; BCBA Ilana Gross.",
-        "keywords": "On Target ABA about, Ilana Gross BCBA, ABA clinic mission, family-focused autism therapy",
+        "title": "About Us — Our Mission &amp; Clinical Team | On Target ABA",
+        "desc": "Learn about On Target ABA: our mission, family-focused approach to ABA therapy, and the BCBA-led clinical team behind every child's program.",
+        "keywords": "On Target ABA about, BCBA-led ABA team, ABA clinic mission, family-focused autism therapy",
         "crumbs": [("Home", "index.html"), ("About", None)],
         "primary_type": "AboutPage",
     },
@@ -319,14 +307,14 @@ SEO_PAGES = {
     "clinical-philosophy.html": {
         "title": "Our Clinical Philosophy — What ABA Looks Like at On Target",
         "desc": "Play-based, family-centered ABA from a BCBA-led team. How we differ from compliance-training ABA and what that means for your child's care.",
-        "keywords": "On Target ABA philosophy, play-based ABA, naturalistic ABA, family-centered ABA, Ilana Gross BCBA approach",
+        "keywords": "On Target ABA philosophy, play-based ABA, naturalistic ABA, family-centered ABA, BCBA-led ABA approach",
         "crumbs": [("Home", "index.html"), ("About", "about.html"), ("Clinical Philosophy", None)],
         "primary_type": "AboutPage",
     },
     "meet-the-team.html": {
-        "title": "Meet the On Target ABA Team — Founders, Directors &amp; Clinical Leaders",
-        "desc": "The clinicians and directors behind On Target ABA: founder Ilana Gross, BCBA; regional clinical directors in Utah and Ohio; and the clinical and center directors at every clinic.",
-        "keywords": "On Target ABA team, Ilana Gross BCBA, ABA team Utah Ohio, autism therapy clinical directors, meet the team On Target ABA",
+        "title": "Meet the On Target ABA Team — Directors &amp; Clinical Leaders",
+        "desc": "The clinicians and directors behind On Target ABA: regional clinical directors in Utah and Ohio, and the clinical and center directors at every clinic.",
+        "keywords": "On Target ABA team, BCBA clinical leadership, ABA team Utah Ohio, autism therapy clinical directors, meet the team On Target ABA",
         "crumbs": [("Home", "index.html"), ("About", "about.html"), ("Meet the Team", None)],
         "primary_type": "AboutPage",
     },
@@ -872,7 +860,7 @@ def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
             "name": page["title"],
             "url": page_url,
             "about": {"@id": f"{SITE}/#organization"},
-            "mainEntity": ORG_LD["founder"],
+            "mainEntity": {"@id": f"{SITE}/#organization"},
         })
     elif t == "ContactPage":
         nodes.append({
