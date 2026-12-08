@@ -669,6 +669,13 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("Resources", None), ("ABA vs Speech Therapy", None)],
         "primary_type": "Article",
     },
+    "aba-glossary.html": {
+        "title": "ABA Glossary: Plain-English ABA and Autism Terms | On Target ABA",
+        "desc": "Plain-English meanings of the ABA therapy and autism terms parents hear most, from BCBA and RBT to DTT, FCT, IEP and stimming, with links to read more.",
+        "keywords": "",
+        "crumbs": [("Home", "index.html"), ("Resources", None), ("ABA Glossary", None)],
+        "primary_type": "WebPage",
+    },
     "aba-vs-occupational-therapy.html": {
         "title": 'ABA vs Occupational Therapy: How They Work Together — On Target ABA',
         "desc": 'ABA addresses behavior and communication; OT covers sensory, motor, and daily living. Most kids benefit from both. How we coordinate.',
