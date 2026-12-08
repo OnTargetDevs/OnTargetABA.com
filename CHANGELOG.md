@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Changed
+
+- serve each post's hero as a 960px WebP at high priority; a11y fixes
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Fixed
 
 - current clinical directors, Ashlee Roundy for Utah, drop an inaccurate mentoring claim
