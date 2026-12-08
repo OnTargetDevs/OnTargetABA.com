@@ -679,7 +679,7 @@
       els.category.hidden = false;
     }
     if (meta.hero_image) {
-      if (els.heroImg.getAttribute('src') !== meta.hero_image) els.heroImg.src = meta.hero_image;
+      if ((els.heroImg.dataset.hero || els.heroImg.getAttribute('src')) !== meta.hero_image) els.heroImg.src = meta.hero_image;
       els.heroImg.alt = meta.title || '';
       els.heroWrap.hidden = false;
     }

@@ -1256,6 +1256,7 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 .rd-warmclose__title { margin-top: 20px; font-size: 2.25rem; font-weight: 700; line-height: 1.12; letter-spacing: -0.02em; color: var(--c-ink); text-wrap: balance; }
 .rd-warmclose__title em { font-style: italic; color: var(--c-coral); }
 .rd-warmclose__body { margin: 20px auto 0; max-width: 42rem; font-size: 1.125rem; line-height: 1.6; color: var(--c-ink-soft); }
+.rd-warmclose .rd-small { color: var(--c-ink-soft); } /* mute is 4.41:1 over the sun glow */
 .rd-warmclose__actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 .rd-warmclose__actions .btn { min-height: 44px; justify-content: center; text-align: center; }
 @media (max-width: 639px) {

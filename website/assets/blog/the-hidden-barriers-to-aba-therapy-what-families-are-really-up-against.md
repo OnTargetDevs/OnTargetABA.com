@@ -120,7 +120,6 @@ The road to access is still too long for too many families. But awareness is the
 [*Understanding Stimming: What It Is and Why It Matters
 *](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)*[How ABA Therapy Builds Confidence, Not Just Compliance](https://ontargetaba.com/2026/02/17/building-confidence-in-children-with-autism-through-aba-therapy/)*
 
-[](https://ontargetaba.com/2026/01/24/why-representation-matters-what-the-new-autism-barbie-means-for-our-children/)
 
 
 

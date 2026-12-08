@@ -770,21 +770,38 @@ def medical_procedure_autism_testing(url: str) -> dict:
     }
 
 def faq_extras() -> list[dict]:
-    """Pull the canonical FAQs from the scraped file if available."""
-    md = ROOT / "scraped" / "faqs.md"
-    if not md.exists():
+    """Extract FAQPage from <details id="q-..."> elements in faqs.html.
+
+    Self-documenting: the JSON-LD always mirrors the visible questions on the
+    page. Any question added to the page (with an id="q-*" attribute on its
+    <details> and an .rd-faq__a answer div) is automatically included in the
+    next build.
+    """
+    faqs_path = ROOT / "faqs.html"
+    if not faqs_path.exists():
         return []
-    text = md.read_text(encoding="utf-8", errors="ignore")
+    text = faqs_path.read_text(encoding="utf-8-sig", errors="ignore")
     qa: list[tuple[str, str]] = []
-    sections = re.split(r"^###\s+", text, flags=re.M)
-    for s in sections[1:]:
-        first_nl = s.find("\n")
-        if first_nl < 0:
+    # Match each <details id="q-..."> followed by its <summary><h3> question
+    for m in re.finditer(
+        r'<details\s+id="q-[^"]+"[^>]*>\s*<summary>\s*<h3[^>]*>(.*?)</h3>',
+        text, re.S,
+    ):
+        q_raw = m.group(1)
+        q = html.unescape(re.sub(r"<[^>]+>", " ", q_raw))
+        q = re.sub(r"\s+", " ", q).strip()
+        # Answer is in the first .rd-faq__a div after the <details> opening
+        a_match = re.search(
+            r'<div class="rd-faq__a"[^>]*>(.*?)</div>',
+            text[m.start() : m.start() + 3000],
+            re.S,
+        )
+        if not a_match:
             continue
-        q = s[:first_nl].strip()
-        a = s[first_nl + 1 :].split("##")[0].strip()
-        a = re.sub(r"\n+", " ", a).strip()
-        if q and a and "?" in q:
+        a = html.unescape(re.sub(r"<[^>]+>", " ", a_match.group(1)))
+        a = re.sub(r"\s+", " ", a).strip()
+        a = re.sub(r"\s+([.,;:!?)])", r"\1", a)
+        if q and a:
             qa.append((q, a))
     if not qa:
         return []
