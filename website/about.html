@@ -443,6 +443,7 @@
 </script>
 <!-- auto-perf head-scripts end -->
 <!-- auto-perf-end -->
+<link rel="stylesheet" href="/assets/css/reviews.css">
 </head>
 <body class="bg-cream text-ink antialiased">
 <a href="#main-content" class="skip-link" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0">Skip to main content</a>
@@ -463,11 +464,11 @@
 <main class="rd-page" data-cta-label="Start intake" data-cta-href="pre-intake-form.html">
 
 <!-- ============ HERO ============ -->
-<section id="main-content" class="rd-hero">
+<section id="main-content" class="rd-hero rd-about-hero">
   <div class="rd-wrap rd-hero__grid">
-    <h1 data-editable="hero-headline" class="rd-h1 rd-hero__title">About On Target ABA: ABA therapy in Ohio and Utah</h1>
+    <h1 data-editable="hero-headline" class="rd-h1 rd-hero__title">ABA therapy in Ohio and Utah, built around your child</h1>
 
-    <p data-editable="hero-subhead" class="rd-lede rd-hero__lede">Built around your child. Backed by your whole family. Ages 2&ndash;7, short wait times.</p>
+    <p data-editable="hero-subhead" class="rd-lede rd-hero__lede">Backed by your whole family. Ages 2&ndash;7, short wait times.</p>
 
     <div class="rd-hero__cta">
       <div class="rd-actions reveal">
@@ -477,11 +478,18 @@
           <span class="only-phone">Call us</span><span class="only-desktop">(888) 989-5011</span>
         </a>
       </div>
-      <a href="meet-the-team.html" class="rd-hero__testing mt-2">Meet our team <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div>
 
-    <div class="rd-hero__art">
-      <img class="rd-hero__cutout rd-about-cutout" src="assets/images/redesign/pages/about/girl-pigtails-cutout-440.webp" srcset="assets/images/redesign/pages/about/girl-pigtails-cutout-440.webp 440w, assets/images/redesign/pages/about/girl-pigtails-cutout-810.webp 810w" sizes="(min-width: 768px) 460px, 70vw" width="810" height="810" fetchpriority="high" decoding="async" alt="Smiling young girl holding a toy car and a stuffed bunny">
+    <div class="rd-hero__art rd-about-heroart">
+      <div class="rd-ring rd-ring--draw">
+        <svg class="rd-ring__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+          <circle class="rd-ring__disk" cx="50" cy="50" r="36"/>
+          <circle class="rd-ring__r rd-ring__r--1" cx="50" cy="50" r="39.5"/>
+          <circle class="rd-ring__r rd-ring__r--2" cx="50" cy="50" r="43.5"/>
+          <circle class="rd-ring__r rd-ring__r--3" cx="50" cy="50" r="47.5"/>
+        </svg>
+        <img class="rd-ring__img" src="assets/images/redesign/home/on-target-team-outdoors-480.webp" width="480" height="480" fetchpriority="high" decoding="async" alt="A group of smiling On Target ABA team members in branded shirts, outdoors in the fall">
+      </div>
     </div>
   </div>
 </section>
@@ -491,21 +499,20 @@
   <div class="rd-wrap rd-split rd-split--flip">
     <div>
       <h2 class="rd-h2 reveal">Why did we start On Target ABA?</h2>
-      <p class="rd-lede reveal">Families waited months to start. BCBAs had too many cases.</p>
-      <h3 class="rd-h3 mt-7 reveal">At On Target ABA, we built a better way.</h3>
+      <p class="rd-lede reveal">Families waited months to start. BCBAs had too many cases. <strong class="rd-about-turn">So we built a better way.</strong></p>
       <div class="rd-skills">
         <div class="rd-skill reveal"><h3 class="rd-h3">Fast appointments</h3><p>We work to start therapy soon after evaluation.</p></div>
         <div class="rd-skill reveal reveal-delay-1"><h3 class="rd-h3">Smaller caseloads</h3><p>Your BCBA remembers yesterday&rsquo;s win.</p></div>
         <div class="rd-skill reveal reveal-delay-2"><h3 class="rd-h3">Targeted therapy</h3><p>Progress you can measure.</p></div>
       </div>
     </div>
-    <figure class="rd-split__media rd-about-kids reveal">
-      <img src="assets/images/redesign/pages/about/four-kids-cutout-640.webp" srcset="assets/images/redesign/pages/about/four-kids-cutout-640.webp 640w, assets/images/redesign/pages/about/four-kids-cutout-1200.webp 1200w" sizes="(min-width: 768px) 560px, 320px" width="1200" height="799" loading="lazy" decoding="async" alt="Four smiling young children standing together">
+    <figure class="rd-split__media rd-about-why reveal">
+      <img src="assets/images/redesign/home/therapist-bead-stringing-center-440.webp" srcset="assets/images/redesign/home/therapist-bead-stringing-center-440.webp 440w, assets/images/redesign/home/therapist-bead-stringing-center-880.webp 880w" sizes="(min-width: 768px) 400px, 260px" width="440" height="440" loading="lazy" decoding="async" alt="An On Target therapist helping a boy string beads at one of our centers">
     </figure>
   </div>
 </section>
 
-<!-- ============ MISSION + COMMITMENTS ============ -->
+<!-- ============ MISSION + VALUES ============ -->
 <section class="rd-sec rd-band rd-close rd-about-mission">
   <svg class="rd-close__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
     <circle cx="50" cy="50" r="12" fill="#F55050"/>
@@ -514,25 +521,29 @@
     <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(251,250,234,.18)" stroke-width="3"/>
   </svg>
   <div class="rd-wrap">
-    <h2 class="rd-h2 reveal">What is our mission?</h2>
-    <blockquote data-editable="intro-paragraph" class="rd-about-quote reveal">The highest quality ABA therapy, in a fun, collaborative place, with <span class="text-sun">individualized services</span> and support for the whole family.</blockquote>
-    <p class="rd-lede reveal">Three commitments shape everything we do.</p>
-    <div class="rd-rail rd-about-stack rd-about-rail--3 mt-6">
-      <div class="rd-svc rd-about-svc--dark reveal">
-        <span class="rd-about-dot" aria-hidden="true"></span>
-        <h3 class="rd-h3">Making space for your child.</h3>
-        <p>A plan built around who your child is.</p>
+    <div class="rd-about-mgrid">
+      <div>
+        <h2 class="rd-h2 reveal">What is our mission?</h2>
+        <blockquote data-editable="intro-paragraph" class="rd-about-quote reveal">The highest quality ABA therapy, in a fun, collaborative place, with <span class="text-sun">individualized services</span> and support for the whole family.</blockquote>
       </div>
-      <div class="rd-svc rd-about-svc--dark reveal reveal-delay-1">
-        <span class="rd-about-dot" aria-hidden="true"></span>
-        <h3 class="rd-h3">Giving space for meaningful care.</h3>
-        <p>Small caseloads and time to listen.</p>
+      <div>
+        <p class="rd-about-label reveal">Three commitments shape everything we do</p>
+        <ul class="rd-about-list" role="list">
+          <li class="reveal"><h3 class="rd-h3">Making space for your child</h3><p>A plan built around who your child is.</p></li>
+          <li class="reveal reveal-delay-1"><h3 class="rd-h3">Giving space for meaningful care</h3><p>Small caseloads and time to listen.</p></li>
+          <li class="reveal reveal-delay-2"><h3 class="rd-h3">Creating space for real progress</h3><p>Goals you can see, reviewed with you.</p></li>
+        </ul>
       </div>
-      <div class="rd-svc rd-about-svc--dark reveal reveal-delay-2">
-        <span class="rd-about-dot" aria-hidden="true"></span>
-        <h3 class="rd-h3">Creating space for real progress.</h3>
-        <p>Goals you can see, reviewed with you.</p>
-      </div>
+    </div>
+    <div class="rd-about-values">
+      <h3 class="rd-h3 rd-about-values__title reveal">What do we value?</h3>
+      <p class="rd-about-values__lede reveal">Our values aren&rsquo;t perks. They&rsquo;re how we show up for your child.</p>
+      <ul class="rd-about-vgrid" role="list">
+        <li class="reveal"><h4 class="rd-h3">Compassion</h4><p>Real empathy, from the first phone call on.</p></li>
+        <li class="reveal reveal-delay-1"><h4 class="rd-h3">Excellence</h4><p>Proven methods and ongoing training.</p></li>
+        <li class="reveal reveal-delay-2"><h4 class="rd-h3">Collaboration</h4><p>We team up with parents, siblings and teachers.</p></li>
+        <li class="reveal reveal-delay-3"><h4 class="rd-h3">Responsiveness</h4><p>Updates before you ask. Calls returned fast.</p></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -542,33 +553,28 @@
   <div class="rd-wrap">
     <div class="max-w-3xl">
       <h2 data-editable="section-1-headline" class="rd-h2 reveal">What is our goal for my child?</h2>
-      <p class="rd-lede reveal">Success at home, at school, and with friends: socially, emotionally, verbally and functionally.</p>
-      <p class="rd-body mt-3 reveal">Ages 2&ndash;7. Older children up to 12, case by case.</p>
+      <p class="rd-lede reveal">Success at home, at school, and with friends: socially, emotionally, verbally and functionally. <span class="rd-about-ages">Ages 2&ndash;7. Older children up to 12, case by case.</span></p>
     </div>
-    <div class="rd-rail rd-about-stack rd-rail--4 mt-8">
+    <div class="rd-rail rd-about-stack rd-rail--4 mt-7">
       <a href="center-based-aba-therapy.html" class="rd-svc reveal">
         <span class="rd-svc__tag">At our centers</span>
         <h3 class="rd-h3">Center-based ABA therapy</h3>
         <p>Play zones and small groups, built for focus.</p>
-        <span class="rd-textlink">Center-based ABA <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
       </a>
       <a href="in-home-aba-therapy.html" class="rd-svc reveal reveal-delay-1">
         <span class="rd-svc__tag">At home</span>
         <h3 class="rd-h3">Home-based ABA therapy</h3>
         <p>Therapy at home, with parent coaching.</p>
-        <span class="rd-textlink">In-home ABA <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
       </a>
       <a href="our-services.html#school" class="rd-svc reveal reveal-delay-2">
         <span class="rd-svc__tag">In Ohio</span>
         <h3 class="rd-h3">School and daycare-based ABA therapy</h3>
         <p>Support in class, alongside peers.</p>
-        <span class="rd-textlink">School and daycare <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
       </a>
       <a href="early-intervention-autism-program.html" class="rd-svc rd-svc--ink reveal reveal-delay-3">
         <span class="rd-svc__tag">For young children</span>
         <h3 class="rd-h3">Early Intervention Program</h3>
         <p>A day program for our youngest kids.</p>
-        <span class="rd-textlink">Early intervention <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
       </a>
     </div>
   </div>
@@ -576,7 +582,7 @@
 
 <!-- ============ CENTER LIFE ============ -->
 <section class="rd-sec rd-sec--sage">
-  <div class="rd-wrap rd-split rd-split--flip">
+  <div class="rd-wrap rd-split rd-split--flip rd-about-life">
     <div>
       <h2 class="rd-h2 reveal">What is a day at your center like?</h2>
       <p data-editable="section-2-headline" class="rd-lede reveal">Not just sitting at a table. <span class="text-coral">No way.</span></p>
@@ -586,135 +592,163 @@
         <div class="rd-skill reveal reveal-delay-2"><h3 class="rd-h3">Real-world experiences</h3><p>Skills that carry over to life beyond the clinic.</p></div>
       </div>
     </div>
-    <div class="rd-split__media reveal">
-      <div class="rd-ring reveal">
-        <svg class="rd-ring__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-          <circle class="rd-ring__disk" cx="50" cy="50" r="36"/>
-          <circle class="rd-ring__r rd-ring__r--1" cx="50" cy="50" r="39.5"/>
-          <circle class="rd-ring__r rd-ring__r--2" cx="50" cy="50" r="43.5"/>
-          <circle class="rd-ring__r rd-ring__r--3" cx="50" cy="50" r="47.5"/>
-        </svg>
-        <img class="rd-ring__img" src="assets/images/redesign/pages/about/kids-hands-up-440.webp" srcset="assets/images/redesign/pages/about/kids-hands-up-440.webp 440w, assets/images/redesign/pages/about/kids-hands-up-667.webp 667w" sizes="(min-width: 768px) 345px, 216px" width="440" height="440" loading="lazy" decoding="async" alt="Young children raising their hands and laughing together">
-      </div>
+    <div class="rd-split__media rd-about-photos reveal">
+      <figure class="rd-about-photo rd-about-photo--wide">
+        <picture>
+          <source srcset="assets/images/redesign/pages/about/center-group-coloring-558.webp 558w, assets/images/redesign/pages/about/center-group-coloring-1000.webp 1000w" sizes="(min-width: 768px) 558px, calc(100vw - 40px)" type="image/webp">
+          <img src="assets/images/redesign/pages/about/center-group-coloring-558.jpg" width="558" height="382" loading="lazy" decoding="async" alt="Children and therapists coloring together around a table at an On Target ABA center">
+        </picture>
+      </figure>
+      <figure class="rd-about-photo">
+        <picture>
+          <source srcset="assets/images/redesign/pages/about/center-gym.webp" type="image/webp">
+          <img src="assets/images/redesign/pages/about/center-gym.jpg" width="558" height="418" loading="lazy" decoding="async" alt="Indoor gym with a climbing structure, ladders and soft-play blocks">
+        </picture>
+      </figure>
+      <figure class="rd-about-photo">
+        <picture>
+          <source srcset="assets/images/redesign/pages/about/center-play-room.webp" type="image/webp">
+          <img src="assets/images/redesign/pages/about/center-play-room.jpg" width="418" height="558" loading="lazy" decoding="async" alt="Bright pretend-play room with a play kitchen, a wooden playhouse and child-size tables and chairs">
+        </picture>
+      </figure>
+      <figure class="rd-about-photo">
+        <picture>
+          <source srcset="assets/images/redesign/pages/about/center-lobby.webp" type="image/webp">
+          <img src="assets/images/redesign/pages/about/center-lobby.jpg" width="418" height="558" loading="lazy" decoding="async" alt="Family waiting area with child-size chairs, colorful cushion seats and a bookshelf">
+        </picture>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ============ VALUES ============ -->
-<section class="rd-sec">
-  <div class="rd-wrap">
-    <div class="max-w-3xl">
-      <h2 class="rd-h2 reveal">What do we value?</h2>
-      <p class="rd-lede reveal">Our values aren&rsquo;t perks. They&rsquo;re how we show up for your child.</p>
-    </div>
-    <div class="rd-rail rd-about-stack rd-rail--4 mt-8">
-      <div class="rd-svc rd-about-static reveal">
-        <span class="rd-about-dot" aria-hidden="true"></span>
-        <h3 class="rd-h3">Compassion</h3>
-        <p>Real empathy, from the first phone call on.</p>
-      </div>
-      <div class="rd-svc rd-about-static reveal reveal-delay-1">
-        <span class="rd-about-dot" aria-hidden="true"></span>
-        <h3 class="rd-h3">Excellence</h3>
-        <p>Proven methods and ongoing training.</p>
-      </div>
-      <div class="rd-svc rd-about-static reveal reveal-delay-2">
-        <span class="rd-about-dot" aria-hidden="true"></span>
-        <h3 class="rd-h3">Collaboration</h3>
-        <p>We team up with parents, siblings and teachers.</p>
-      </div>
-      <div class="rd-svc rd-about-static reveal reveal-delay-3">
-        <span class="rd-about-dot" aria-hidden="true"></span>
-        <h3 class="rd-h3">Responsiveness</h3>
-        <p>Updates before you ask. Calls returned fast.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FOUNDER ============ -->
-<section class="rd-sec rd-sec--paper rd-about-glow">
-  <div class="blob blob-teal rd-about-glow__a" aria-hidden="true"></div>
-  <div class="blob blob-coral rd-about-glow__b" aria-hidden="true"></div>
-  <div class="rd-wrap rd-split">
-    <div class="rd-split__media rd-about-founder reveal">
-      <div class="rd-ring reveal">
-        <svg class="rd-ring__rings" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
-          <circle class="rd-ring__disk" cx="50" cy="50" r="36"/>
-          <circle class="rd-ring__r rd-ring__r--1" cx="50" cy="50" r="39.5"/>
-          <circle class="rd-ring__r rd-ring__r--2" cx="50" cy="50" r="43.5"/>
-          <circle class="rd-ring__r rd-ring__r--3" cx="50" cy="50" r="47.5"/>
-        </svg>
-        <div class="rd-about-mono" aria-hidden="true">IG</div>
-      </div>
-    </div>
-    <div>
-      <h2 class="rd-h2 reveal">Who founded On Target ABA?</h2>
-      <h3 class="rd-h3 rd-about-name reveal">Ilana Gross, <em>BCBA</em></h3>
-      <p class="rd-small reveal">Founder and Clinical Director</p>
-      <p class="rd-lede mt-3 reveal">Over a decade in special education and ABA.</p>
-      <div class="rd-skills">
-        <div class="rd-skill reveal"><h4 class="rd-h3">Speech and Language Pathology</h4><p>Bachelor&rsquo;s, Touro College, Brooklyn, NY.</p></div>
-        <div class="rd-skill reveal reveal-delay-1"><h4 class="rd-h3">Education and Special Education</h4><p>Dual Master&rsquo;s, Mercy College, Yonkers, NY.</p></div>
-        <div class="rd-skill reveal reveal-delay-2"><h4 class="rd-h3">Applied Behavior Analysis</h4><p>Advanced certificate, Florida Institute of Technology.</p></div>
-        <div class="rd-skill reveal reveal-delay-3"><h4 class="rd-h3">Advanced training</h4><p>Early Intervention, Verbal Behavior, NET and FBA.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ LEADERSHIP TEAM ============ -->
-<section class="rd-sec">
+<!-- ============ PEOPLE: FOUNDER + LEADERSHIP ============ -->
+<section class="rd-sec rd-sec--paper">
   <div class="rd-wrap">
     <div class="max-w-3xl">
       <h2 class="rd-h2 reveal">Who will be rooting for my child?</h2>
       <p class="rd-lede reveal">Meet the leaders behind your child&rsquo;s care.</p>
     </div>
-    <div class="rd-rail rd-about-stack rd-about-team mt-8">
+    <article class="rd-about-founder reveal">
+      <div class="rd-about-mono" aria-hidden="true"><span>IG</span></div>
+      <div class="rd-about-founder__body">
+        <p class="rd-svc__tag">Founder and Clinical Director</p>
+        <h3 class="rd-h3 rd-about-name">Ilana Gross, <em>BCBA</em></h3>
+        <p class="rd-about-founder__lede">Over a decade in special education and ABA.</p>
+        <ul class="rd-about-creds" role="list">
+          <li><h4>Speech and Language Pathology</h4><p>Bachelor&rsquo;s, Touro College, Brooklyn, NY.</p></li>
+          <li><h4>Education and Special Education</h4><p>Dual Master&rsquo;s, Mercy College, Yonkers, NY.</p></li>
+          <li><h4>Applied Behavior Analysis</h4><p>Advanced certificate, Florida Institute of Technology.</p></li>
+          <li><h4>Advanced training</h4><p>Early Intervention, Verbal Behavior, NET and FBA.</p></li>
+        </ul>
+      </div>
+    </article>
+    <div class="rd-about-team">
       <article class="rd-about-person reveal">
-        <img src="assets/images/redesign/pages/meet-the-team/brittany-baird-320.webp" srcset="assets/images/redesign/pages/meet-the-team/brittany-baird-320.webp 320w, assets/images/redesign/pages/meet-the-team/brittany-baird-534.webp 534w" sizes="(min-width: 768px) 200px, 160px" width="320" height="320" loading="lazy" decoding="async" alt="Brittany Baird, Director of Operations at On Target ABA">
-        <h3 class="rd-h3">Brittany Baird</h3>
-        <p class="rd-svc__tag">Director of Operations</p>
-        <p>BCBA since 2016. Ohio State and Western Michigan.</p>
+        <img src="assets/images/redesign/pages/meet-the-team/brittany-baird-320.webp" srcset="assets/images/redesign/pages/meet-the-team/brittany-baird-320.webp 320w, assets/images/redesign/pages/meet-the-team/brittany-baird-534.webp 534w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Brittany Baird, Director of Operations at On Target ABA">
+        <div>
+          <h3 class="rd-h3">Brittany Baird</h3>
+          <p class="rd-svc__tag">Director of Operations</p>
+          <p>BCBA since 2016. Ohio State and Western Michigan.</p>
+        </div>
       </article>
       <article class="rd-about-person reveal reveal-delay-1">
-        <img src="assets/images/redesign/pages/meet-the-team/cerys-owen-320.webp" srcset="assets/images/redesign/pages/meet-the-team/cerys-owen-320.webp 320w, assets/images/redesign/pages/meet-the-team/cerys-owen-534.webp 534w" sizes="(min-width: 768px) 200px, 160px" width="320" height="320" loading="lazy" decoding="async" alt="Cerys Owen, Director of Clinical Integrity at On Target ABA">
-        <h3 class="rd-h3">Cerys Owen</h3>
-        <p class="rd-svc__tag">Director of Clinical Integrity</p>
-        <p>Started as an RBT. Ukeru-certified in trauma-informed care.</p>
+        <img src="assets/images/redesign/pages/meet-the-team/cerys-owen-320.webp" srcset="assets/images/redesign/pages/meet-the-team/cerys-owen-320.webp 320w, assets/images/redesign/pages/meet-the-team/cerys-owen-534.webp 534w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Cerys Owen, Director of Clinical Integrity at On Target ABA">
+        <div>
+          <h3 class="rd-h3">Cerys Owen</h3>
+          <p class="rd-svc__tag">Director of Clinical Integrity</p>
+          <p>Started as an RBT. Ukeru-certified in trauma-informed care.</p>
+        </div>
       </article>
       <article class="rd-about-person reveal reveal-delay-2">
-        <img src="assets/images/redesign/pages/meet-the-team/jordan-martin-320.webp" srcset="assets/images/redesign/pages/meet-the-team/jordan-martin-320.webp 320w, assets/images/redesign/pages/meet-the-team/jordan-martin-534.webp 534w" sizes="(min-width: 768px) 200px, 160px" width="320" height="320" loading="lazy" decoding="async" alt="Jordan Martin, Director of Scholarship and District Relations at On Target ABA">
-        <h3 class="rd-h3">Jordan Martin</h3>
-        <p class="rd-svc__tag">Director of Scholarship &amp; District Relations</p>
-        <p>BCBA since 2020. Licensed Ohio intervention specialist.</p>
+        <img src="assets/images/redesign/pages/meet-the-team/jordan-martin-320.webp" srcset="assets/images/redesign/pages/meet-the-team/jordan-martin-320.webp 320w, assets/images/redesign/pages/meet-the-team/jordan-martin-534.webp 534w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Jordan Martin, Director of Scholarship and District Relations at On Target ABA">
+        <div>
+          <h3 class="rd-h3">Jordan Martin</h3>
+          <p class="rd-svc__tag">Director of Scholarship &amp; District Relations</p>
+          <p>BCBA since 2020. Licensed Ohio intervention specialist.</p>
+        </div>
       </article>
     </div>
-    <a href="meet-the-team.html" class="rd-textlink mt-4">Meet the whole team <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    <a href="meet-the-team.html" class="rd-textlink mt-3">Meet the whole team <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
   </div>
 </section>
 
-<!-- ============ ONE REAL REVIEW ============ -->
+<!-- ============ PARENT REVIEWS ============ -->
 <section class="rd-sec rd-sec--sage">
   <div class="rd-wrap">
-    <h2 class="rd-h2 reveal rd-about-center">What do parents say about us?</h2>
-    <article class="review-card rd-about-review reveal">
-      <div class="review-stars" role="img" aria-label="5 out of 5 stars">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg>
-      </div>
-      <p class="review-quote">&ldquo;Everyone at the center is really kind and patient with my son. I have seen a huge improvement with him.&rdquo;</p>
-      <div class="review-meta">
-        <div class="review-avatar" style="background:var(--c-teal-soft);color:var(--c-teal-deep);">AT</div>
-        <div>
-          <div class="review-name">Andreana Tadaj</div>
-          <div class="review-source">Google review</div>
-        </div>
-      </div>
-    </article>
+    <div class="rd-about-rhead">
+      <h2 class="rd-h2 reveal">What do parents say about us?</h2>
+      <a href="https://www.google.com/maps/place/?q=place_id:ChIJx7Dbeaz9MIgRLRtZD8390MM" class="rd-textlink" target="_blank" rel="noopener">Read more reviews on Google <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>
+    </div>
+    <!-- ota-reviews-start -->
+<div class="ota-rv" data-ota-reviews>
+    <div class="ota-rv__track" role="region" aria-label="Parent reviews, scroll sideways for more" tabindex="0">
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;…you guys let him pick his people and it makes everyday so much better he loves coming here … we absolutely love you guys and cant thank everyone enough for the help that my boy needed hes doing soooo much better&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent &middot; Google review</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;My child has the BEST BCBA and RBT team they work with. [Our BCBA] is incredible and will fight with you to support your child. Even on my child's toughest days the team won't let my child give up. 10/10&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent &middot; via Facebook</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;They are amazing… she loves it, and I have definitely noticed a difference in her. The staff has been amazing and they [are] so friendly and understanding [and] treat everyone with the utmost respect.&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent &middot; via Facebook</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;This is a phenomenal ABA center. Everyone at the center is really kind and patient with my son. I have seen a huge improvement with him. I'm truly grateful for everyone at On Target. Thank you.&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent &middot; Google review</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;…He has improved SO much here! He even found 2 of the therapists he really loves making him want to come to school.&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent &middot; Google review &middot; Ohio</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;…We have had an amazing experience with On Target, especially the airport location. 5 stars all around — my family appreciates you guys so much. Very quickly responds to any concerns we have, and always meets with solutions!&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent &middot; Google review &middot; Ohio</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;Very professional staff who are very knowledgeable about Autism. Highly recommend to any parent who wants excellent therapy for their child.&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent review</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;My child runs off to his therapist every time. It's amazing.&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent review</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;My child loves his therapist. When I pick him up, he doesn't want to leave!&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent review</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;The therapists are so warm and really knowledgeable.&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Parent review</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;Beautifully renovated. Fresh and clean. Attentive, experienced staff. Always a pleasure to go there!&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Google review &middot; Ohio</p>
+      </article>
+      <article class="review-card ota-rv__card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 7 7.4.6-5.6 4.9 1.8 7.3L12 17.8 5.5 21.8l1.8-7.3L1.7 9.6 9.1 9z"/></svg></div>
+        <p class="review-quote">&ldquo;Beautiful facility. Clean, updated, safe, spacious, with great equipment.&rdquo;</p>
+        <p class="review-meta review-source ota-rv__by">Google review &middot; Ohio</p>
+      </article>
+    </div>
+    <div class="ota-rv__nav" hidden>
+      <button type="button" class="ota-rv__btn" data-ota-rv-prev aria-label="Previous reviews"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <button type="button" class="ota-rv__btn" data-ota-rv-next aria-label="Next reviews"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+    </div>
+  </div>
+<!-- ota-reviews-end -->
   </div>
 </section>
 
@@ -756,7 +790,7 @@
 </section>
 
 <!-- ============ CLOSING CALL BAND ============ -->
-<section class="rd-sec rd-warmclose">
+<section class="rd-sec rd-warmclose rd-about-close">
   <div class="blob blob-sun rd-warmclose__glow" aria-hidden="true"></div>
   <div class="rd-wrap rd-warmclose__inner">
     <div>
@@ -764,13 +798,13 @@
       <p class="rd-warmclose__body reveal">Friendly staff, ready for any question.</p>
       <div class="rd-warmclose__actions reveal">
         <a href="pre-intake-form.html" class="btn btn-coral">Start intake</a>
-        <a href="tel:8889895011" class="btn btn-ghost" aria-label="Call On Target ABA at (888) 989-5011">(888) 989-5011</a>
+        <a href="tel:8889895011" class="btn btn-ghost" aria-label="Call On Target ABA at (888) 989-5011"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>(888) 989-5011</a>
       </div>
-      <div class="rd-about-links mt-3 reveal">
+      <p class="rd-about-links mt-3 reveal">
         <a href="tel:2163431198" class="rd-textlink" aria-label="Call our Cleveland centers at (216) 343-1198">Cleveland: (216) 343-1198</a>
-        <a href="autism-testing.html" class="rd-textlink">Schedule an autism evaluation <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-        <a href="contact.html" class="rd-textlink">Contact us <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-      </div>
+        <a href="autism-testing.html" class="rd-textlink">Schedule an autism evaluation</a>
+        <a href="contact.html" class="rd-textlink">Contact us</a>
+      </p>
     </div>
   </div>
 </section>
@@ -784,5 +818,6 @@
 <script src="/assets/js/footer.js?v=01dd1709" defer></script>
 <script src="/assets/js/app.js?v=aa91bf35" defer></script>
 <script src="/assets/js/rd/pages/cta-after-hero.js" defer></script>
+<script src="/assets/js/reviews-rail.js" defer></script>
 </body>
 </html>
