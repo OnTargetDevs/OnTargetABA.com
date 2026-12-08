@@ -44,3 +44,49 @@ Converted with Pillow: EXIF orientation applied, optional crop, WebP quality 78,
 | `around/around-halloween-activity-tables` | 0847 | 2026-10-30 |  |
 | `around/around-leadership-numberblocks` | 0892 | 2026-10-30 |  |
 | `around/around-halloween-feelings-costumes` | 0225 | 2025-10-31 |  |
+
+## Released photos with children (added 2026-12-08)
+
+The space's rule, posted 2024-07-01: "anything that we share here, please make sure that they have a signed release before putting it here to be sent to the media company". Only photos posted after that rule were considered. Captions and alt text describe the activity only: no child is named or described individually.
+
+| File | Chat image # | Posted | Crop | Note |
+|---|---|---|---|---|
+| `beta-dr/beta-dr-summer-water-day` | 0033 | 2025-07-17 |  | release rule applies (posted after 2024-07-01) |
+| `beta-dr/beta-dr-halloween-dinosaur` | 0184 | 2025-10-31 |  | release rule applies (posted after 2024-07-01) |
+| `beta-dr/beta-dr-halloween-train-table` | 0193 | 2025-10-31 |  | release rule applies (posted after 2024-07-01) |
+| `beta-dr/beta-dr-graduation-with-therapist` | 0721 | 2026-08-24 |  | release rule applies (posted after 2024-07-01) |
+| `beta-dr/beta-dr-graduation-portrait` | 0726 | 2026-08-25 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-school-age-new-swing` | 0077 | 2025-07-31 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-painting-smile` | 0323 | 2026-01-12 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-el-magnet-tile-tower` | 0330 | 2026-01-23 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-el-trike` | 0332 | 2026-01-23 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-el-tandem-trike` | 0333 | 2026-01-23 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-el-beanbag-reading` | 0341 | 2026-01-23 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-el-bubble-day` | 0432 | 2026-04-21 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-el-bubbles` | 0434 | 2026-04-21 |  | release rule applies (posted after 2024-07-01) |
+| `gahanna/gahanna-el-graduation` | 0546 | 2026-06-15 |  | release rule applies (posted after 2024-07-01) |
+| `nela-park/nela-park-soft-block-pit` | 0531 | 2026-06-09 |  | release rule applies (posted after 2024-07-01) |
+| `nela-park/nela-park-sensory-bin` | 0532 | 2026-06-09 |  | release rule applies (posted after 2024-07-01) |
+| `nela-park/nela-park-graduation-hug` | 0717 | 2026-08-21 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-piggyback-ride` | 0001 | 2024-07-03 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-sensory-break-body-socks` | 0002 | 2024-07-08 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-geoboard` | 0006 | 2024-07-19 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-shaving-cream-table` | 0014 | 2024-08-27 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-painting-laughs` | 0020 | 2024-08-29 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-painting-focus` | 0021 | 2024-08-29 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-snack-making` | 0151 | 2025-09-18 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-halloween-costumes-therapist` | 0202 | 2025-10-31 | top 16% (craft papers with a name) | release rule applies (posted after 2024-07-01) |
+| `around/around-halloween-witch` | 0217 | 2025-10-31 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-coloring-ice` | 0231 | 2025-11-13 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-swing-smile` | 0237 | 2025-11-13 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-play-cave-friends` | 0241 | 2025-11-13 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-holiday-tree-snack` | 0298 | 2025-12-23 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-climbing-rock-therapist` | 0384 | 2026-02-27 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-tortoise-visit` | 0581 | 2026-06-25 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-meeting-the-tortoise` | 0589 | 2026-06-25 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-graduation-hug` | 0724 | 2026-08-24 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-shaving-cream-therapist` | 0757 | 2026-09-02 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-big-paper-painting` | 0791 | 2026-10-06 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-dress-up-doctor-slide` | 0834 | 2026-10-30 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-halloween-backdrop` | 0863 | 2026-10-30 |  | release rule applies (posted after 2024-07-01) |
+| `around/around-costume-seesaw` | 0887 | 2026-10-30 |  | release rule applies (posted after 2024-07-01) |
