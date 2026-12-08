@@ -14,6 +14,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Changed
+
+- back out content-visibility; keep the phone-sized hero
+- skip layout of below-fold sections and size the hero for phones
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Added
 
 - bake the footer into the page HTML at build time
