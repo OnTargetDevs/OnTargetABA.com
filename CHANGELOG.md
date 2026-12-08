@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Fixed
+
+- strip .html from internal links, expand ENTITIES, fix headings and title
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Added
 
 - Worthington center closed, take it off the gallery, schema and admin lists
