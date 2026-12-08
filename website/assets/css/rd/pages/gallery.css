@@ -55,3 +55,13 @@
 }
 body.gal-lb-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .gal__open img { transition: none; } }
+
+/* Jump links to each center section */
+.gal-jump { display: flex; flex-wrap: wrap; gap: 8px; }
+.gal-jump a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
+  background: var(--c-paper); box-shadow: 0 0 0 1px var(--c-line); color: var(--c-ink); font-weight: 600; text-decoration: none;
+}
+.gal-jump a:hover { box-shadow: 0 0 0 2px var(--c-teal-bright); }
+.gal-jump a:focus-visible { outline: 3px solid var(--c-teal-bright); outline-offset: 2px; }
+.gal-center { scroll-margin-top: 88px; }
