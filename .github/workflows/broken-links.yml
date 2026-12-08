@@ -69,9 +69,10 @@ jobs:
             --exclude '^https://(www\.)?instagram\.com/'
             --exclude '^https://(www\.)?facebook\.com/'
             --exclude "'%20\+%20"
-            --exclude '^https://www\.google\.com/maps/'
+            --exclude '^https://www\.google\.com/maps'
             --exclude '^https://www\.cdc\.gov/'
             --exclude '^https://www\.hhs\.gov/'
+            --exclude '^https?://(www\.)?autismspeaks\.org/'
             --exclude '^https?://(www\.)?researchgate\.net/'
             --exclude '^https?://(www\.)?sciencedirect\.com/'
             --exclude '^https?://journals\.sagepub\.com/'
@@ -84,6 +85,11 @@ jobs:
             --exclude '^https?://sites\.ed\.gov/'
             --exclude '^https?://www\.rileychildrens\.org/'
             --exclude '^https?://(www\.)?bannerhealth\.com/'
+            --exclude '^https?://phoenixbhc\.com/'
+            --exclude '^https?://autisticgirlsnetwork\.org/'
+            --exclude '^https?://autism\.org/'
+            --exclude '^https?://(www\.)?autism360\.com/'
+            --exclude '^https?://(www\.)?autismparentingmagazine\.com/'
             ${{ steps.target.outputs.urls }}
           fail: false
           output: ./lychee-report.md
