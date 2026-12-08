@@ -234,3 +234,5 @@
 # serves as the nearest 404 page; its JS shows "Post not found" and sets
 # noindex, now with a real 404 status.
 # =============================================================
+/insurance-united-healthcare   /insurance   301
+/insurance-united-healthcare/   /insurance   301
