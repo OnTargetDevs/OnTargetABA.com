@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Fixed
+
+- breadcrumbs and old blog links point straight at final URL
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Changed
 
 - back out content-visibility; keep the phone-sized hero
