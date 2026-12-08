@@ -13,11 +13,25 @@ On Target ABA is an ABA therapy provider. Board Certified Behavior Analysts (BCB
 
 ## Insurance
 
-We accept Ohio Medicaid plans (Buckeye, Molina Medicaid, Humana Medicaid), Utah Medicaid and every Utah Medicaid plan, Utah CHIP, Aetna, CHAMPVA and more. Plans differ, so call us and we'll check yours. Ohio families at our Columbus Airport, Reynoldsburg and Mayfield Village centers may also use the Ohio Autism Scholarship.
+We accept Ohio Medicaid plans (Buckeye, Molina Medicaid, Humana Medicaid), Utah Medicaid and every Utah Medicaid plan, Utah CHIP, Aetna, CHAMPVA and more. We're not accepting CareSource Medicaid right now; CareSource marketplace plans are accepted. Plans differ, so call us and we'll check yours. Ohio families at our Columbus Airport, Reynoldsburg and Mayfield Village centers may also use the Ohio Autism Scholarship.
+
+## Why families choose On Target ABA
+- Testing and therapy from one team: licensed psychologists do autism evaluations, and BCBAs design and supervise every therapy plan.
+- Therapy where it fits the family: at our centers, at home, or at school or daycare.
+- Medicaid accepted in both states: Ohio Medicaid through Buckeye, Molina and Humana, and every Utah Medicaid plan. Families with Medicaid pay nothing.
+- We check your benefits before you book, and handle prior authorization.
+- Centers in Greater Cleveland (Mayfield Village, East Cleveland), Columbus (Reynoldsburg and two Airport Drive centers, including Early Learners for ages 2.5 to 5) and the Salt Lake Valley (Murray).
+
+## Starting services
+1. Call us or send the intake form.
+2. We verify your coverage: we check benefits and handle prior authorization.
+3. Initial assessment and parent meeting: a BCBA gets to know your child, then assesses every skill area.
+4. Review the plan, then begin: meet your BCBA, agree on goals, schedule sessions.
+Openings and start dates vary by center and insurance. Our intake team confirms current openings, coverage and expected start dates for each family.
 
 ## Centers
 - Cleveland (Mayfield): 767 Beta Dr, Suite C, Mayfield, OH 44143. Mon–Fri 8:00 AM–5:00 PM.
-- East Cleveland (Nela Park): 1975 Noble Rd, East Cleveland, OH 44112. Mon–Fri 9:00 AM–5:00 PM.
+- East Cleveland (Nela Park): 1975 Noble Rd, East Cleveland, OH 44112. Mon–Fri 8:00 AM–5:00 PM.
 - Columbus (Reynoldsburg): 4707 Hilton Corporate Dr, Columbus, OH 43232. (614) 681-1030. Mon–Fri 8:00 AM–5:00 PM.
 - Columbus (Gahanna), Early Learners (ages 2.5–5): 2740 Airport Dr, Suite 240, Columbus, OH 43219. Mon–Fri 9:00 AM–5:00 PM.
 - Columbus (Gahanna), School Age: 2760 Airport Dr, Suite 110, Columbus, OH 43219. Mon–Fri 8:00 AM–5:00 PM.
@@ -31,10 +45,10 @@ We accept Ohio Medicaid plans (Buckeye, Molina Medicaid, Humana Medicaid), Utah 
 - [Early intervention](https://ontargetaba.com/early-intervention/)
 - [Autism diagnosis and evaluations](https://ontargetaba.com/autism-diagnosis/)
 - [ABA therapy insurance coverage](https://ontargetaba.com/aba-therapy-insurance-coverage/)
-- [What is ABA therapy?](https://ontargetaba.com/aba-therapy-insurance/what-is-aba-therapy/)
+- [What is ABA therapy?](https://ontargetaba.com/blog/what-is-aba-therapy/)
 - [Locations](https://ontargetaba.com/locations/)
-- [ABA therapy in Cleveland, Ohio](https://ontargetaba.com/locations/aba-therapy-cleveland-oh/)
-- [ABA therapy in Columbus, Ohio](https://ontargetaba.com/locations/aba-therapy-columbus-oh/)
+- [ABA therapy in Cleveland, Ohio](https://ontargetaba.com/locations/aba-therapy-in-ohio/cleveland/)
+- [ABA therapy in Columbus, Ohio](https://ontargetaba.com/locations/aba-therapy-in-ohio/columbus/)
 - [ABA therapy in Utah](https://ontargetaba.com/locations/aba-therapy-utah/)
 - [Frequently asked questions](https://ontargetaba.com/faqs/)
 - [About On Target ABA](https://ontargetaba.com/about/)
@@ -42,9 +56,9 @@ We accept Ohio Medicaid plans (Buckeye, Molina Medicaid, Humana Medicaid), Utah 
 - [Blog](https://ontargetaba.com/blogs/)
 
 ## Guides
-- [ABA therapy vs play therapy](https://ontargetaba.com/aba-therapy-insurance/aba-therapy-vs-play-therapy/)
-- [ABA vs occupational therapy](https://ontargetaba.com/autism-diagnosis/occupational-therapy-vs-aba/)
-- [ABA therapy vs CBT](https://ontargetaba.com/about/aba-therapy-vs-cbt-key-differences-explained/)
+- [ABA therapy vs play therapy](https://ontargetaba.com/blog/aba-therapy-vs-play-therapy/)
+- [ABA vs occupational therapy](https://ontargetaba.com/blog/occupational-therapy-vs-aba/)
+- [ABA therapy vs CBT](https://ontargetaba.com/blog/aba-therapy-vs-cbt/)
 
 ## Optional
 - [Sitemap](https://ontargetaba.com/sitemap_index.xml)
