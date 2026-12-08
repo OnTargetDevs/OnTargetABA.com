@@ -31,6 +31,9 @@ cd "$(dirname "$0")"
 echo "==> Building blog index..."
 python3 scripts/build-blog-index.py
 
+echo "==> Baking all post links into blog.html (crawler / no-JS index)..."
+python3 scripts/bake-blog-links.py
+
 echo "==> Generating per-page Open Graph SVGs..."
 node scripts/gen-og-images.mjs
 
