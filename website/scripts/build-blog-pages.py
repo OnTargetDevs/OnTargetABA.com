@@ -132,7 +132,7 @@ def next_step_html(category: str) -> str:
         return ""
     items = "".join(
         f'<a href="{esc(href)}" class="btn btn-ghost" style="font-size:.875rem">'
-        f'{esc(label)} →</a>'
+        f'{esc(label)}</a>'
         for href, label in links
     )
     return (
