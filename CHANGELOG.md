@@ -14,6 +14,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Chore
+
+- exclude autismspeaks + 5 more bot-blocking hosts; fix google.com/maps regex
+- accept all 2xx + 429, add Chrome UA, exclude bot-blocking hosts, fix dead link
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Added
 
 - every post crawlable, topic filters and search, Start Here row
