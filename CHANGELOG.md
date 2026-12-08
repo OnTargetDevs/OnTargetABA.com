@@ -12,6 +12,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-08
+
+### Fixed
+
+- current clinical directors, Ashlee Roundy for Utah, drop an inaccurate mentoring claim
+
+
 ## [Unreleased] &mdash; 2026-12-07
 
 ### Changed
