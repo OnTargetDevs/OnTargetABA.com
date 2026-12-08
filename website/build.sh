@@ -11,6 +11,7 @@
 #   2. Generate per-page Open Graph SVGs into assets/og/ (Node, no deps)
 #   3. Re-inject schema.org JSON-LD + OG/Twitter meta into every HTML page,
 #      then bake the header (header.json) into every page that uses header.js
+#      and the footer (footer.json) into every page with a #site-footer slot
 #   4. Fetch self-hosted webfonts (idempotent) and sweep HTML to remove
 #      Google Fonts requests + inject the preload tag.
 #   5. Sweep HTML for the skip-to-content accessibility link.
@@ -42,6 +43,9 @@ python3 scripts/inject-seo.py
 
 echo "==> Baking the site header into every page..."
 python3 scripts/bake-header.py
+
+echo "==> Baking the site footer into every page..."
+python3 scripts/bake-footer.py
 
 echo "==> Baking parent reviews (assets/data/reviews.json) into every reviews section..."
 python3 scripts/bake-reviews.py
