@@ -14,6 +14,17 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Added
+
+- inject topic-matched 'Learn more' links into every post
+
+### Fixed
+
+- remove arrow from next-step pill labels (one-arrow rule)
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Fixed
 
 - breadcrumbs and old blog links point straight at final URL
