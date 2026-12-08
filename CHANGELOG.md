@@ -14,6 +14,22 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Added
+
+- every post crawlable, topic filters and search, Start Here row
+
+### Changed
+
+- move browse-all section to after posts grid
+
+### Fixed
+
+- filter chip counts pass contrast (Lighthouse a11y 96 -> 100)
+- replace sr-only hidden nav with visible grouped details index
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Fixed
 
 - Airport Drive centers are in Columbus; alt text apostrophes
