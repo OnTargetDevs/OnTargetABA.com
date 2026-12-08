@@ -49,6 +49,101 @@ FRONTMATTER_RE = re.compile(r"^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$")
 FM_LINE_RE = re.compile(r"^([a-zA-Z_][a-zA-Z0-9_]*)\s*:\s*(.*)$")
 RELATED_KEYS = ("slug", "title", "excerpt", "category", "hero_image")
 
+# Maps blog category strings to 2-3 relevant service/resource page links.
+# Posts with compound categories (e.g. "Early Intervention, Parent Resources") union
+# all matching entries, capped at 3, deduped in order.
+_CATEGORY_LINKS: dict[str, list[tuple[str, str]]] = {
+    "ABA Therapy Basics": [
+        ("/aba-therapy-guide", "ABA Therapy Guide"),
+        ("/our-services", "Our Services"),
+        ("/our-process", "How It Works"),
+    ],
+    "Parent Resources": [
+        ("/aba-therapy-guide", "ABA Therapy Guide"),
+        ("/how-long-does-aba-therapy-take", "How Long Does ABA Take?"),
+        ("/faqs", "Common Questions"),
+    ],
+    "Getting Started with ABA": [
+        ("/our-process", "How It Works"),
+        ("/aba-therapy-guide", "ABA Therapy Guide"),
+        ("/contact", "Get Started"),
+    ],
+    "Early Intervention": [
+        ("/early-intervention-autism-program", "Early Intervention Program"),
+        ("/aba-for-toddlers", "ABA for Toddlers"),
+        ("/signs-of-autism-in-toddlers", "Signs of Autism in Toddlers"),
+    ],
+    "Developmental Milestones": [
+        ("/signs-of-autism-in-toddlers", "Signs of Autism in Toddlers"),
+        ("/autism-testing", "Autism Evaluation"),
+        ("/early-intervention-autism-program", "Early Intervention"),
+    ],
+    "Insurance & Funding": [
+        ("/insurance", "Insurance & Funding"),
+        ("/autism-scholarship-program-ohio", "Ohio Autism Scholarship"),
+        ("/cost-of-autism-evaluation", "Cost of Autism Evaluation"),
+    ],
+    "Specialized Programs": [
+        ("/autism-testing", "Autism Evaluation"),
+        ("/autism-scholarship-program-ohio", "Ohio Autism Scholarship"),
+        ("/early-intervention-autism-program", "Early Intervention"),
+    ],
+    "Community & Events": [
+        ("/about", "About On Target ABA"),
+        ("/locations", "Our Locations"),
+        ("/meet-the-team", "Meet the Team"),
+    ],
+    "Life at On Target ABA": [
+        ("/about", "About On Target ABA"),
+        ("/meet-the-team", "Meet the Team"),
+        ("/careers", "Join Our Team"),
+    ],
+}
+_DEFAULT_LINKS: list[tuple[str, str]] = [
+    ("/aba-therapy-guide", "ABA Therapy Guide"),
+    ("/our-process", "How It Works"),
+    ("/contact", "Get Started"),
+]
+
+
+def next_step_html(category: str) -> str:
+    """Return a 'Learn more' link strip for injection before the post CTA section."""
+    if not category:
+        return ""
+    cats = [c.strip() for c in category.split(",") if c.strip()]
+    per_cat = [_CATEGORY_LINKS[c] for c in cats if c in _CATEGORY_LINKS] or [_DEFAULT_LINKS]
+    # Round-robin: take one link from each matched category before repeating,
+    # so compound posts lead with the most specific link from every topic.
+    seen: set[str] = set()
+    links: list[tuple[str, str]] = []
+    for i in range(max(len(c) for c in per_cat)):
+        for cat_links in per_cat:
+            if i < len(cat_links):
+                href, label = cat_links[i]
+                if href not in seen:
+                    seen.add(href)
+                    links.append((href, label))
+            if len(links) >= 3:
+                break
+        if len(links) >= 3:
+            break
+    links = links[:3]
+    if not links:
+        return ""
+    items = "".join(
+        f'<a href="{esc(href)}" class="btn btn-ghost" style="font-size:.875rem">'
+        f'{esc(label)} →</a>'
+        for href, label in links
+    )
+    return (
+        '<section class="post-next-step" aria-label="Learn more"'
+        ' style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--c-line)">'
+        '<p style="font-size:.6875rem;text-transform:uppercase;letter-spacing:.1em;'
+        'font-weight:600;color:var(--c-mute);margin:0 0 .875rem">Learn more</p>'
+        f'<div style="display:flex;flex-wrap:wrap;gap:.5rem">{items}</div>'
+        '</section>\n      '
+    )
+
 
 def esc(value: str) -> str:
     return html.escape(value, quote=True)
@@ -265,6 +360,9 @@ def render_body(rest: str, post: dict, meta: dict, art: dict, related: list[dict
     crumb = 'aria-current="page">Article</span>'
     if rest.count(crumb) == 1:
         rest = rest.replace(crumb, f'aria-current="page">{esc(title)}</span>', 1)
+    nextstep = next_step_html(meta.get("category", ""))
+    if nextstep and rest.count("<!-- CTA -->") == 1:
+        rest = rest.replace("<!-- CTA -->", nextstep + "<!-- CTA -->", 1)
     data = {"slug": post["slug"], "meta": meta}
     return sub_once(rest, "<!-- post-data -->",
                     f'<script id="post-data" type="application/json">{json_for_script(data)}</script>',
