@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- Worthington center closed, take it off the gallery, schema and admin lists
+
+
+## [Unreleased] &mdash; 2026-12-08
+
+### Added
+
 - more parent reviews and real photos of our centers
 
 
