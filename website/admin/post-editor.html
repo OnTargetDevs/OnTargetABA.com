@@ -40,14 +40,14 @@ tailwind.config = {
 </head>
 <body class="admin font-sans">
   <header class="admin-topbar">
-    <a class="admin-topbar__brand" href="/admin/posts.html">
+    <a class="admin-topbar__brand" href="/admin/posts">
       <span class="dot" aria-hidden="true"></span>
       <span>On Target Admin</span>
     </a>
     <div class="admin-topbar__right" style="margin-left:auto;gap:0.5rem;">
       <span id="post-id" class="admin-muted" style="font-weight:600;color:var(--ink);">New post</span>
       <span data-saving class="admin-muted" style="font-size:0.8rem;"></span>
-      <a class="btn btn-ghost btn-sm" href="/admin/posts.html">Back</a>
+      <a class="btn btn-ghost btn-sm" href="/admin/posts">Back</a>
       <button class="btn btn-ghost btn-sm" type="button" data-action="logout">Log out</button>
     </div>
   </header>
@@ -131,7 +131,7 @@ tailwind.config = {
       <!-- Actions -->
       <div class="flex flex-wrap gap-2 justify-end items-center">
         <span data-saving class="admin-muted" style="margin-right:auto;font-size:0.85rem;"></span>
-        <a class="btn btn-ghost" href="/admin/posts.html">Cancel</a>
+        <a class="btn btn-ghost" href="/admin/posts">Cancel</a>
         <button class="btn btn-secondary" type="button" id="save-draft-btn">Save as draft</button>
         <button class="btn btn-primary" type="submit" id="publish-btn">Save &amp; open PR</button>
       </div>

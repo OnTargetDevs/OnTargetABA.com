@@ -14,7 +14,13 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
 
-  const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'" };
+  const ENTITIES = {
+    amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', '#39': "'",
+    mdash: '—', ndash: '–', rsquo: '’', lsquo: '‘',
+    rdquo: '”', ldquo: '“', hellip: '…', bull: '•',
+    rarr: '→', larr: '←', copy: '©', reg: '®', trade: '™',
+    laquo: '«', raquo: '»',
+  };
 
   function decode(s) {
     return String(s || '').replace(/&(#x[0-9a-f]+|#[0-9]+|[a-z]+[0-9]*);/gi, (m, e) => {
