@@ -47,7 +47,7 @@ A local ABA provider with its own centers in each city, BCBA-designed plans, in-
 
 - Real photographs from the WordPress site: D:/Claude/ontargetaba-wp-export/media (shortlist in the redesign scratchpad).
 - Real Google reviews already on the home page marquee (CLAUDE.md lists the reviewers).
-- Founder and clinical director: Ilana Gross, BCBA (credentials in CLAUDE.md).
+- Do not name the founder on the site (Nate 2026-12-08). Clinical credit goes to the clinical team; named leaders come from meet-the-team.
 - No outcome statistics, no case studies, no press: do not fabricate any.
 
 ## Product Principles

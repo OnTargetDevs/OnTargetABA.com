@@ -26,7 +26,7 @@ that were made, and integrations that are wired up to specific live IDs.
 
 Hours at all clinics: **Mon–Fri 8:00 AM – 5:00 PM**.
 
-Founder / Clinical Director: **Ilana Gross, BCBA**. Bachelor's in Speech & Language Pathology (Touro College), dual Master's in Education + Special Education (Mercy College), ABA certificate (Florida Institute of Technology).
+Do not name the founder anywhere on the site (Nate 2026-12-08: she does not want to be on it). Credit clinical work to "the On Target ABA clinical team"; name only the directors on meet-the-team.
 
 ## Brand palette (2026 designer palette, nudged in 2026-11)
 
