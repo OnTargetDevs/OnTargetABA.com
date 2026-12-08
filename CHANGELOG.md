@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Fixed
+
+- Airport Drive centers are in Columbus; alt text apostrophes
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Added
 
 - grouped topics, search box, FAQ schema, and page links
