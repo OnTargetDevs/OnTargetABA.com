@@ -1,44 +1,79 @@
 /* aba-therapy-guide.html: page-only additions to the rd-* system in app.css */
 
-.rd-page section[id] { scroll-margin-top: 96px; }
+/* Anchors land below the sticky header plus the "In this guide" bar (--gd-offset is measured by the page JS) */
+.rd-page section[id] { scroll-margin-top: calc(var(--gd-offset, 150px) - 40px); }
+@media (min-width: 768px) { .rd-page section[id] { scroll-margin-top: calc(var(--gd-offset, 150px) - 80px); } }
 
-/* Hero: eyebrow row above the title, ring photo instead of a cutout */
-.rd-gd-hero { grid-template-areas: "eyebrow" "title" "lede" "cta" "art"; padding-bottom: 24px; }
-.rd-gd-eyebrow {
-  grid-area: eyebrow; font-size: .82rem; font-weight: 700; letter-spacing: .12em;
-  text-transform: uppercase; color: var(--c-teal-deep);
-}
+/* Hero: title, lede, a reading-time line, one main action; ring photo instead of a cutout */
+.rd-gd-hero { grid-template-areas: "title" "lede" "meta" "cta" "art"; }
 .rd-gd-hero__art { width: min(64vw, 260px); }
+.rd-gd-meta { grid-area: meta; max-width: 34rem; }
+.rd-gd-meta__time { display: flex; align-items: center; gap: 8px; font-size: .9375rem; font-weight: 700; color: var(--c-teal-deep); }
+.rd-gd-meta__time svg { flex: none; color: var(--c-teal); }
+.rd-gd-meta__covers { margin-top: 6px; font-size: .9375rem; line-height: 1.6; color: var(--c-mute); text-wrap: pretty; }
 
 /* Photo rings: thinner lines and a bigger photo, so the faces come first */
 .rd-ring__r { stroke-width: 1.2; stroke-dasharray: none; }
 .rd-ring__img { left: 10%; top: 10%; width: 80%; height: 80%; }
 
-/* Contents: a tap-to-open list on phones, a labeled panel on desktop */
-.rd-gd-menu { background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 20px; padding: 0 18px; margin-bottom: 32px; }
-.rd-gd-menu summary {
-  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between;
-  min-height: 60px; font-weight: 700; font-size: 1.1rem; color: var(--c-ink);
+/* "In this guide": sticks under the header. Wide screens get a row of links with the
+   current section tinted; narrower screens (and any row that would overflow) get one
+   line with the current section that opens the full list. A thin line shows progress. */
+.rd-gd-bar {
+  position: sticky; top: var(--gd-hdr, 73px); z-index: 30;
+  background: var(--c-cream); border-block: 1px solid var(--c-line);
+  transition: background-color .2s ease, box-shadow .2s ease;
 }
-.rd-gd-menu summary::-webkit-details-marker { display: none; }
-.rd-gd-menu nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 18px; padding-bottom: 12px; }
-.rd-gd-menu nav a { display: flex; align-items: center; min-height: 46px; border-top: 1px solid var(--c-line); font-weight: 600; color: var(--c-ink); text-decoration: none; }
-.rd-gd-menu[open] nav { animation: rd-panel-in .35s cubic-bezier(.16,1,.3,1); }
-@media (prefers-reduced-motion: reduce) { .rd-gd-menu[open] nav { animation: none; } }
-.rd-gd-toc {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 64px; padding: 18px 24px;
-  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 24px; box-shadow: var(--shadow-soft);
+.rd-gd-bar.is-stuck { background: var(--c-paper); box-shadow: 0 10px 20px -16px rgba(8,66,76,.5); }
+.rd-gd-bar__row { position: relative; display: flex; align-items: center; min-height: 56px; }
+.rd-gd-bar__toggle { display: none; }
+.rd-gd-bar__label { flex: none; margin-right: 10px; font-size: .875rem; font-weight: 700; color: var(--c-ink); white-space: nowrap; }
+.rd-gd-bar.is-compact .rd-gd-bar__label { display: none; }
+.rd-gd-bar__list {
+  display: flex; gap: 2px; margin: 0; padding: 6px 0; list-style: none;
+  overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain;
 }
-.rd-gd-toc__label { margin-right: 8px; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.2rem; color: var(--c-ink); }
-.rd-gd-toc a {
-  display: inline-flex; align-items: center;
-  min-height: 44px; padding: 0 1.05rem; border-radius: 999px;
-  background: var(--c-cream); border: 1.5px solid var(--c-line); color: var(--c-ink);
-  font-weight: 700; font-size: .95rem; white-space: nowrap;
-  transition: border-color .2s, color .2s, background-color .2s;
+.rd-gd-bar__list::-webkit-scrollbar { display: none; }
+.rd-page .rd-gd-bar__list a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 11px; border-radius: 999px;
+  font-size: .875rem; font-weight: 600; color: var(--c-ink-soft); white-space: nowrap; text-decoration: none;
+  transition: background-color .2s ease, color .2s ease;
 }
-.rd-page .rd-gd-toc a { text-decoration: none; }
-.rd-gd-toc a:hover, .rd-gd-toc a:focus-visible { border-color: var(--c-coral-bright); color: var(--c-coral); }
+.rd-page .rd-gd-bar__list a:hover { color: var(--c-ink); background: rgba(8,66,76,.05); }
+.rd-page .rd-gd-bar__list a[aria-current] { color: var(--c-ink); background: var(--c-sage); }
+.rd-gd-bar__progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; overflow: hidden; pointer-events: none; }
+.rd-gd-bar__progress span { display: block; height: 100%; background: var(--c-coral-bright); transform: scaleX(0); transform-origin: 0 50%; }
+
+.rd-gd-bar.is-compact .rd-gd-bar__toggle {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 54px; padding: 0;
+  background: none; border: 0; font: inherit; color: var(--c-ink); text-align: left; cursor: pointer;
+}
+.rd-gd-bar__toggle > svg:first-child { flex: none; color: var(--c-teal); }
+.rd-gd-bar__title { flex: none; font-weight: 700; font-size: 1rem; }
+.rd-gd-bar__current { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .9375rem; color: var(--c-mute); }
+.rd-gd-bar__current:not(:empty)::before { content: "\00B7"; margin-right: 10px; }
+.rd-gd-bar__chev { flex: none; margin-left: auto; color: var(--c-teal); transition: transform .2s ease; }
+.rd-gd-bar.is-open .rd-gd-bar__chev { transform: rotate(180deg); }
+.rd-gd-bar.is-compact .rd-gd-bar__list {
+  display: none; position: absolute; top: calc(100% + 1px); left: 12px; right: 12px;
+  flex-direction: column; gap: 2px; padding: 8px; overflow-y: auto;
+  max-height: calc(100vh - var(--gd-offset, 150px) - 16px);
+  background: var(--c-paper); border: 1px solid var(--c-line); border-radius: 16px;
+  box-shadow: 0 22px 44px -20px rgba(8,66,76,.45);
+}
+.rd-gd-bar.is-compact.is-open .rd-gd-bar__list { display: grid; animation: rd-panel-in .3s cubic-bezier(.16,1,.3,1); }
+.rd-page .rd-gd-bar.is-compact .rd-gd-bar__list a { display: flex; font-size: 1rem; padding: 0 14px; border-radius: 10px; }
+@media (min-width: 768px) {
+  .rd-gd-bar.is-compact .rd-gd-bar__list { left: 40px; right: auto; width: min(560px, calc(100% - 80px)); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-gd-bar, .rd-gd-bar__chev, .rd-page .rd-gd-bar__list a { transition: none; }
+  .rd-gd-bar.is-compact.is-open .rd-gd-bar__list { animation: none; }
+}
+
+/* What happens next: three steps */
+@media (min-width: 768px) { .rd-gd-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.rd-gd-print-only { display: none; }
 
 /* Centered intro with a pull quote */
 .rd-gd-center { max-width: 680px; margin-inline: auto; text-align: center; }
@@ -121,9 +156,9 @@
 
 @media (min-width: 768px) {
   .rd-gd-hero {
-    grid-template-areas: "eyebrow art" "title art" "lede art" "cta art";
+    grid-template-areas: "title art" "lede art" "meta art" "cta art";
     grid-template-rows: auto auto auto 1fr;
-    padding-bottom: 48px;
+    padding-bottom: 80px;
   }
   .rd-gd-hero__art { width: 100%; max-width: 460px; }
   .rd-gd-res { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
@@ -146,3 +181,28 @@
 
 /* Closing line: no single word left on its own row */
 .rd-warmclose__body, .rd-warmclose .rd-small { text-wrap: balance; }
+
+/* Print: a clean paper copy for families who print or forward the guide.
+   Site chrome, photos, the logo ticker and the contents bar drop out; every FAQ
+   answer prints open; resource links print their address. */
+@media print {
+  @page { margin: 16mm 14mm; }
+  html, body { background: #fff !important; }
+  body > .bg-ink, header.nav-bar, nav[aria-label="Breadcrumb"], .skip-link, #site-footer,
+  [data-mobile-cta], iframe, .rd-gd-bar, .rd-hero__art, .rd-split__media, .rd-ticker,
+  .rd-hero__cta, .rd-warmclose__glow, .rd-faq .rd-plus, .rd-textlink svg { display: none !important; }
+  .rd-page, .rd-page * { color: #08424C !important; background: transparent !important; box-shadow: none !important; text-shadow: none !important; }
+  .rd-page .reveal, .rd-page .r-hide { opacity: 1 !important; transform: none !important; }
+  .rd-hero__grid > * { animation: none !important; }
+  .rd-wrap { max-width: none; padding-inline: 0 !important; }
+  .rd-sec, .rd-hero__grid { padding-block: 14pt !important; }
+  .rd-split, .rd-faqgrid, .rd-hero__grid { display: block !important; }
+  .rd-hero__grid > * + * { margin-top: 8pt; }
+  .rd-h1 { font-size: 26pt !important; }
+  .rd-h2 { font-size: 18pt !important; }
+  .rd-page h2, .rd-page h3 { break-after: avoid; }
+  .rd-svc, .rd-gd-stat, .rd-gd-qs li, .rd-step, .rd-faq details, .rd-gd-tech li, .rd-skill { break-inside: avoid; border-color: #C9D2CE !important; }
+  .rd-faq details::details-content { content-visibility: visible; display: block; }
+  #resources a[href^="http"]::after { content: " (" attr(href) ")"; font-weight: 400; font-size: .85em; word-break: break-all; }
+  .rd-page .rd-gd-print-only { display: block; margin-top: 12pt; font-weight: 700; }
+}
