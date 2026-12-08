@@ -111,7 +111,7 @@ Task analysis involves breaking down complex tasks into smaller, manageable step
 
 **Visual Supports**
 
-Visual supports like visual schedules, checklists, and timers are incorporated to boost organization and independence. [Visual supports](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/) externalize the demands that working memory and planning impose on the internal cognitive system. A visual schedule does not just tell a child what comes next — it reduces the cognitive load of holding that information in mind, freeing cognitive resources for learning, attending, and regulation.
+Visual supports like visual schedules, checklists, and timers are incorporated to boost organization and independence. [Visual supports](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive) externalize the demands that working memory and planning impose on the internal cognitive system. A visual schedule does not just tell a child what comes next — it reduces the cognitive load of holding that information in mind, freeing cognitive resources for learning, attending, and regulation.
 
 Timers support time awareness and task management for children who struggle to internally gauge how much time has passed or how long a task will take. Checklists support task completion for children who lose their place in multi-step sequences. These are not crutches — they are accommodations that support the development of independent functioning over time.
 
@@ -131,7 +131,7 @@ Teaching children to observe and evaluate their own performance — to notice wh
 
 **Emotional Regulation**
 
-ABA therapy enhances emotional regulation, improving children's skills to calm down and handle frustration. [Emotional regulation](https://ontargetaba.com/2026/02/16/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings/) and executive functioning are deeply linked — a child who is emotionally dysregulated has significantly reduced access to their executive functioning capacity. Building emotional regulation is not separate from building executive functioning. It is part of it.
+ABA therapy enhances emotional regulation, improving children's skills to calm down and handle frustration. [Emotional regulation](/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings) and executive functioning are deeply linked — a child who is emotionally dysregulated has significantly reduced access to their executive functioning capacity. Building emotional regulation is not separate from building executive functioning. It is part of it.
 
 **Flexibility Training**
 
@@ -190,7 +190,7 @@ Our BCBAs conduct comprehensive assessments that include evaluation of executive
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
 _[→ Contact us to learn about our comprehensive approach to ABA therapy](https://ontargetaba.com/contact/)_
-_[→ Read: Building independence in autistic children — 10 strategies that work](https://ontargetaba.com/2026/05/18/10-ways-to-build-your-autistic-childs-independence-starting-today/)_
-_[→ Read: Autism and mental health — understanding co-occurring conditions](https://ontargetaba.com/2026/04/30/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support/)_
-_[→ Read: What is ABA therapy? Your questions answered](https://ontargetaba.com/2026/05/18/10-ways-to-build-your-autistic-childs-independence-starting-today/)_
-_[→ Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/11/to-the-mothers-who-move-mountains-a-mothers-day-letter-from-on-target-aba/)_
+_[→ Read: Building independence in autistic children — 10 strategies that work](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)_
+_[→ Read: Autism and mental health — understanding co-occurring conditions](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support)_
+_[→ Read: What is ABA therapy? Your questions answered](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)_
+_[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/to-the-mothers-who-move-mountains-a-mothers-day-letter-from-on-target-aba)_

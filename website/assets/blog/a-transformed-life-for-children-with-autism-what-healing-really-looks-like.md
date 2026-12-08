@@ -96,13 +96,13 @@ Teaching emotional regulation changes lives:
 - Learning to request breaks
 - Identifying sensory triggers
 
-When a child begins to [understand their feelings—and knows what to do with them](https://ontargetaba.com/2025/12/15/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most/)—they gain control, peace, and confidence. Families feel relief too.
+When a child begins to [understand their feelings—and knows what to do with them](/blog/posts/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most)—they gain control, peace, and confidence. Families feel relief too.
 
 This emotional progress is one of the clearest signs of a child's transformation.
 
 ### Healing Through Family Empowerment
 
-Parents are the center of a child's world. When families feel educated, confident, and supported, the [child's progress accelerates](https://ontargetaba.com/2025/12/06/what-progress-actually-looks-like-in-aba-beyond-big-milestones/).
+Parents are the center of a child's world. When families feel educated, confident, and supported, the [child's progress accelerates](/blog/posts/what-progress-actually-looks-like-in-aba-beyond-big-milestones).
 
 We empower parents through:
 

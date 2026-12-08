@@ -227,7 +227,7 @@ Every center provides structure and warmth, ensuring each schedule supports lear
 
 ### Final Thoughts: ABA Should Never Feel Like "Too Much"
 
-[ABA therapy is most effective when your child feels safe](https://ontargetaba.com/2025/11/26/autism-doctor-visit-tips-how-to-help-your-child-feel-safe-prepared-supported/), supported, and emotionally regulated. A good ABA therapy schedule reflects:
+[ABA therapy is most effective when your child feels safe](/blog/posts/autism-doctor-visit-tips-how-to-help-your-child-feel-safe-prepared-supported), supported, and emotionally regulated. A good ABA therapy schedule reflects:
 
 * who your child is
 * what they need

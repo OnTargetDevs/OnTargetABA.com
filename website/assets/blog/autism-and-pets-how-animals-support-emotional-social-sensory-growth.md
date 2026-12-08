@@ -124,7 +124,7 @@ This helps children regulate their bodies.
 
 ### **2. Predictable Sensory Experiences**
 
-Unlike people, animals offer [consistent sensory behaviors:](https://ontargetaba.com/2025/10/20/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy/)
+Unlike people, animals offer [consistent sensory behaviors:](/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy)
 
 * A cat purrs
 * A dog wags its tail

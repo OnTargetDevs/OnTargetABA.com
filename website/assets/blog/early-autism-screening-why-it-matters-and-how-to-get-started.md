@@ -155,7 +155,7 @@ No. While the earliest years offer the greatest neurological plasticity, childre
 
 On Target ABA offers autism evaluations and ABA therapy for children ages 2 to 7 (older children up to 12 case by case) in Ohio and Utah. We accept most major insurance plans, including many Medicaid plans. → Contact us to schedule an evaluation or learn about ABA therapy
 
-[→ Read: What to do while you’re on an ABA therapy waitlist](https://ontargetaba.com/2026/03/21/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait/)  
-[→ Read: The Autism Response Team — a free resource for families](https://ontargetaba.com/2026/04/17/the-autism-response-team-a-free-resource-every-autism-family-should-know-about/)  
-[→ Read: Does insurance cover ABA therapy? A complete guide](https://ontargetaba.com/2026/04/06/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know/)  
-[→ Read: 2025 autism statistics — what the numbers mean for families](https://ontargetaba.com/2026/04/21/2025-autism-by-the-numbers-what-the-latest-data-means-for-families/)
+[→ Read: What to do while you’re on an ABA therapy waitlist](/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait)  
+[→ Read: The Autism Response Team — a free resource for families](/blog/posts/the-autism-response-team-a-free-resource-every-autism-family-should-know-about)  
+[→ Read: Does insurance cover ABA therapy? A complete guide](/blog/posts/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know)  
+[→ Read: 2025 autism statistics — what the numbers mean for families](/blog/posts/2025-autism-by-the-numbers-what-the-latest-data-means-for-families)

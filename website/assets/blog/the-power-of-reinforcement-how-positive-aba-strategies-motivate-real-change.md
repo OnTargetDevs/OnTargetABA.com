@@ -18,7 +18,7 @@ Every child learns best when they feel motivated and supported. For children wit
 
 At On Target ABA, we understand that positive reinforcement isn't just about rewards — it's about connection, encouragement, and trust. When children know that their efforts are noticed and celebrated, they're more eager to learn, try new things, and build independence.
 
-This is the heart of Applied Behavior Analysis (ABA) therapy — using positive reinforcement to [shape meaningful behaviors](https://ontargetaba.com/2025/10/21/communication-skills-in-aba-from-gestures-to-words-and-beyond/) and help each child reach their full potential.
+This is the heart of Applied Behavior Analysis (ABA) therapy — using positive reinforcement to [shape meaningful behaviors](/blog/posts/communication-skills-in-aba-from-gestures-to-words-and-beyond) and help each child reach their full potential.
 
 ### What Is Positive Reinforcement in ABA?
 
@@ -114,7 +114,7 @@ Positive reinforcement transforms therapy from correction to collaboration.
 
 ### The Parent's Role in Reinforcement
 
-The most powerful reinforcers often come from home. Parents can continue therapy gains by using the same [ABA principles in daily life](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/).
+The most powerful reinforcers often come from home. Parents can continue therapy gains by using the same [ABA principles in daily life](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life).
 
 **Try These at Home:**
 

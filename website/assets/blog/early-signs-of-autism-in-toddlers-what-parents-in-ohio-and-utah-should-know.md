@@ -26,7 +26,7 @@ Autism Spectrum Disorder (ASD) is a neurodevelopmental condition that affects so
 
 According to the CDC, approximately 1 in 36 children in the United States is diagnosed with ASD. It's more common in boys than girls, though girls are often diagnosed later because their presentations can look different.
 
-[Autism is not caused by parenting. It is not the result of vaccines.](https://ontargetaba.com/2026/03/25/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths/) It is a complex neurological difference that shapes how a person experiences and interacts with the world.
+[Autism is not caused by parenting. It is not the result of vaccines.](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths) It is a complex neurological difference that shapes how a person experiences and interacts with the world.
 
 ## The Developmental Timeline: What's Typical, What's Not
 
@@ -111,4 +111,4 @@ If you have a concern, trust it. Get the evaluation. Start the conversation. You
 
 → [Contact us to check availability in your area](https://ontargetaba.com/contact/)  
 → [Learn about our approach to ABA therapy](https://ontargetaba.com/our-process/)  
-→ [Read about what to expect in your child's first ABA session](https://ontargetaba.com/2025/08/06/what-to-expect-starting-aba-therapy/)
+→ [Read about what to expect in your child's first ABA session](/blog/posts/what-to-expect-starting-aba-therapy)

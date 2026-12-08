@@ -103,7 +103,7 @@ Recording how much help was needed (full prompt, partial prompt, independent).
 
 Tracking accuracy for skill-based programs.
 
-Each piece of data serves a purpose. Over time, these measurements allow [the BCBA to adjust goals](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/), increase independence, and fade supports appropriately.
+Each piece of data serves a purpose. Over time, these measurements allow [the BCBA to adjust goals](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team), increase independence, and fade supports appropriately.
 
 Without data, therapy would rely on guesswork. With data, decisions are precise and individualized.
 

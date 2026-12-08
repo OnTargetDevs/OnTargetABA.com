@@ -135,7 +135,7 @@ That shift is powerful.
 
 Autism is not something to "undo." It's something to understand and support.
 
-Early intervention services — including [ABA therapy](https://ontargetaba.com/2026/02/17/building-confidence-in-children-with-autism-through-aba-therapy/) — can help children build communication skills, daily living skills, emotional regulation, and confidence.
+Early intervention services — including [ABA therapy](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy) — can help children build communication skills, daily living skills, emotional regulation, and confidence.
 
 And that is where energy truly makes a difference.
 
@@ -199,7 +199,7 @@ It is not caused by something you did.
 
 As research continues, our understanding deepens. But what remains constant is this:
 
-Children with autism thrive when they receive understanding, structure, and [individualized support.](https://ontargetaba.com/2025/11/04/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider/)
+Children with autism thrive when they receive understanding, structure, and [individualized support.](/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider)
 
 And that is something families can focus on right now.
 

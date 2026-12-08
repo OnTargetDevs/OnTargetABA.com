@@ -26,7 +26,7 @@ Let's talk about why community matters and how you can begin building one that t
 
 ## Why Community Matters So Much
 
-[Parents of autistic children](https://ontargetaba.com/2025/11/24/caring-without-burning-out-a-parents-guide-to-supporting-a-child-with-autism-and-yourself/) often carry a lot — appointments, research, advocacy, emotions, concerns, and sometimes guilt or uncertainty. When you're surrounded by people who "get it," everything feels easier.
+[Parents of autistic children](/blog/posts/caring-without-burning-out-a-parents-guide-to-supporting-a-child-with-autism-and-yourself) often carry a lot — appointments, research, advocacy, emotions, concerns, and sometimes guilt or uncertainty. When you're surrounded by people who "get it," everything feels easier.
 
 A strong community offers:
 
@@ -66,7 +66,7 @@ Many friendships begin in waiting rooms, parent events, or therapy center celebr
 
 At On Target ABA, families often meet others who share similar experiences, routines, and hopes. These connections become natural, meaningful support lines.
 
-It's comforting to talk with someone who knows what [ABA terms mean](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) or who understands what a huge win a new skill can be.
+It's comforting to talk with someone who knows what [ABA terms mean](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) or who understands what a huge win a new skill can be.
 
 ### **2. Online Communities for Parents of Autistic Children**
 

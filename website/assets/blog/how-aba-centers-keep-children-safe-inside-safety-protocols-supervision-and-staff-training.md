@@ -42,7 +42,7 @@ A safe ABA center is one where children feel supported, regulated, understood, a
 
 ### Staff Training: The First Layer of Safety
 
-Strong safety begins with well-trained staff. At a [high-quality ABA center](https://ontargetaba.com/2025/11/04/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider/), every team member understands:
+Strong safety begins with well-trained staff. At a [high-quality ABA center](/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider), every team member understands:
 
 * how to prevent behaviors before they escalate
 * how to respond safely if a child becomes overwhelmed

@@ -12,13 +12,13 @@ hidden: false
 ---
 # Parent-Teacher Communication for Autism — How to Build a Supportive Team
 
-If your child is in school — or preparing to enter school — you already know how important teamwork is. When parents, [teachers, and ABA therapy providers](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) communicate clearly and consistently, your child receives support that feels predictable, safe, and aligned. And when expectations are clear on both sides? That's when progress really starts to take shape.
+If your child is in school — or preparing to enter school — you already know how important teamwork is. When parents, [teachers, and ABA therapy providers](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) communicate clearly and consistently, your child receives support that feels predictable, safe, and aligned. And when expectations are clear on both sides? That's when progress really starts to take shape.
 
 At [On Target ABA](https://ontargetaba.com/our-process/), we see every day how powerful it is when home, school, and therapy work together. This blog breaks down approachable, parent-friendly strategies to help you build strong communication routines with your child's teacher — without feeling overwhelmed.
 
 ### Why Parent-Teacher Communication Matters So Much (autism support teamwork)
 
-[Children with autism often rely on structure](https://ontargetaba.com/2025/10/20/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy/), predictability, and shared expectations to feel secure. When the adults in their world are communicating well, your child benefits emotionally and behaviorally.
+[Children with autism often rely on structure](/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy), predictability, and shared expectations to feel secure. When the adults in their world are communicating well, your child benefits emotionally and behaviorally.
 
 Open communication also helps:
 

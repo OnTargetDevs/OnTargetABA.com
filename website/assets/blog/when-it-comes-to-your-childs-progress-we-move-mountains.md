@@ -80,7 +80,7 @@ Emotional regulation is the skill set that allows a child to experience difficul
 
 This is not about suppression. We are not teaching children to hide their feelings, to mask their distress, to perform calm they do not feel. We are building real regulatory capacity — the genuine internal skills that allow a child to navigate the storms of daily life with more stability, more independence, and more confidence.
 
-[Emotional regulation](https://ontargetaba.com/2026/02/16/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings/) skill-building at On Target ABA includes:
+[Emotional regulation](/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings) skill-building at On Target ABA includes:
 
 * Building awareness of emotional states — helping children identify what they feel and where they feel it in their body
 * Building a vocabulary for emotions — giving children the language to name their experience
@@ -95,7 +95,7 @@ When a child can navigate a difficult transition without a meltdown — when the
 
 Every behavior serves a function. This is one of the most fundamental principles of applied behavior analysis — and one of the most important things a family can understand about their child.
 
-[Challenging behaviors](https://ontargetaba.com/2026/03/14/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained/) — aggression, self-injury, property destruction, elopement — are not random. They are not defiance for its own sake. They are a child's best available attempt to meet a need: to escape something overwhelming, to access something desired, to communicate something they cannot say in words. The behavior is the message. The goal of positive behavior support is not to silence the message, but to find a better way for it to be sent.
+[Challenging behaviors](/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained) — aggression, self-injury, property destruction, elopement — are not random. They are not defiance for its own sake. They are a child's best available attempt to meet a need: to escape something overwhelming, to access something desired, to communicate something they cannot say in words. The behavior is the message. The goal of positive behavior support is not to silence the message, but to find a better way for it to be sent.
 
 At On Target ABA, positive behavior support always begins with a thorough Functional Behavior Assessment (FBA) — a systematic process of understanding why a behavior is occurring before designing any intervention. We identify the antecedents that predict the behavior, the function the behavior serves, and the consequences that have been maintaining it. Only then do we design a behavior support plan.
 
@@ -143,7 +143,7 @@ On Target ABA offers on-site autism evaluations, and we accept most major insura
 Reach out. The first conversation is free. And the mountains — whatever they look like for your family — are not too big for a team that is genuinely invested in moving them.
 
 [→ Contact us to learn about ABA therapy and autism evaluations in Ohio and Utah](https://ontargetaba.com/contact/)  
-[→ Read: From first concern to action — what to do when you suspect autism](https://ontargetaba.com/2026/04/29/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism/)  
-[→ Read: Why the best ABA therapy feels like play](https://ontargetaba.com/2026/04/10/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point/)  
-[→ Read: Natural Environment Teaching — how ABA meets children where they are](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/)  
-[→ Read: What is Discrete Trial Training? A complete guide for families](https://ontargetaba.com/2026/04/16/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families/)
+[→ Read: From first concern to action — what to do when you suspect autism](/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism)  
+[→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)  
+[→ Read: Natural Environment Teaching — how ABA meets children where they are](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  
+[→ Read: What is Discrete Trial Training? A complete guide for families](/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families)

@@ -18,7 +18,7 @@ Here are simple, parent-friendly tips your family can start using right away.
 
 ### Start With a Predictable Routine
 
-[Children with autism often feel more comfortable when they know what's next.](https://ontargetaba.com/2026/01/03/helping-children-with-autism-get-ready-for-the-school-bus/) A routine doesn't have to be rigid — just clear. Try:
+[Children with autism often feel more comfortable when they know what's next.](/blog/posts/helping-children-with-autism-get-ready-for-the-school-bus) A routine doesn't have to be rigid — just clear. Try:
 
 * A short morning or bedtime schedule
 * Visual supports using pictures
@@ -38,7 +38,7 @@ One small parent habit — like pausing to give extra processing time — can re
 
 ### Create Easy Sensory Supports at Home
 
-Many [sensory tools](https://ontargetaba.com/2025/11/27/how-to-create-a-calm-home-environment-for-a-child-with-autism/) don't require special equipment. Some simple ideas:
+Many [sensory tools](/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism) don't require special equipment. Some simple ideas:
 
 * A quiet corner with pillows
 * A small movement break every hour
@@ -53,11 +53,11 @@ If brushing teeth or getting dressed feels overwhelming, break the activity down
 
 ### Use Positive Reinforcement
 
-Praise works. Encouragement works. A simple "I love how you tried that!" motivates children far more than we often realize. [Reinforcement is the heart of ABA therapy](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/), and it works at home too.
+Praise works. Encouragement works. A simple "I love how you tried that!" motivates children far more than we often realize. [Reinforcement is the heart of ABA therapy](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change), and it works at home too.
 
 ### Take Care of Yourself This Year
 
-[Your child benefits when you have support, rest,](https://ontargetaba.com/2026/01/08/a-fresh-start-new-year-inspiration-for-parents-of-children-with-autism/) and moments to recharge.
+[Your child benefits when you have support, rest,](/blog/posts/a-fresh-start-new-year-inspiration-for-parents-of-children-with-autism) and moments to recharge.
 
 Give yourself grace this year — you deserve it.
 

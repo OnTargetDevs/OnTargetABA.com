@@ -18,7 +18,7 @@ As parents, we want our children to grow up confident, kind, and compassionate. 
 
 Whether your child attends school, daycare, church, or playdates, they're likely to meet kids who communicate differently, move differently, learn differently, or behave in ways that feel unfamiliar. These moments can be confusing for children — and that's okay. They're opportunities for gentle teaching, patient modeling, and conversations that shape how your child sees the world.
 
-At On Target ABA, we work with families every day who want their [children to feel understood](https://ontargetaba.com/2025/12/18/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on/), welcomed, and included. So this blog offers a warm, practical guide for teaching children kindness about special needs, starting right at home.
+At On Target ABA, we work with families every day who want their [children to feel understood](/blog/posts/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on), welcomed, and included. So this blog offers a warm, practical guide for teaching children kindness about special needs, starting right at home.
 
 ### Why Children Need Guidance, Not Guilt
 
@@ -181,6 +181,6 @@ You don't need a long lecture or perfect phrasing.
 
 You just need moments of honesty, warmth, and openness.
 
-When we [guide children to lead with curiosity instead of fear](https://ontargetaba.com/2025/10/23/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive/), with kindness instead of confusion, the world becomes more welcoming — one playground, one classroom, one friendship at a time.
+When we [guide children to lead with curiosity instead of fear](/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive), with kindness instead of confusion, the world becomes more welcoming — one playground, one classroom, one friendship at a time.
 
 And every autistic child deserves that kind of world.

@@ -44,7 +44,7 @@ Although the activity looked like simple holiday fun, it supported multiple ABA 
 
 ### Building Sensory Tolerance
 
-Some [children love sensory activities](https://ontargetaba.com/2025/11/13/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress/), while others need gentle support. Frosting, candy, and gummies provide a range of textures—from smooth to sticky to soft—which helps build sensory tolerance over time.
+Some [children love sensory activities](/blog/posts/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress), while others need gentle support. Frosting, candy, and gummies provide a range of textures—from smooth to sticky to soft—which helps build sensory tolerance over time.
 
 ### Encouraging Communication Skills
 

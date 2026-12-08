@@ -160,8 +160,8 @@ _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with cente
 
 _[→ Contact us to learn how our school-based ABA services support your child's educational goals](https://ontargetaba.com/contact/)_
 
-_[→ Read: How to talk to your child's school about autism — IEP tips and scripts](https://ontargetaba.com/2026/05/04/how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know/)_
+_[→ Read: How to talk to your child's school about autism — IEP tips and scripts](/blog/posts/how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know)_
 
-_[→ Read: ABA in the classroom — school-based therapy explained](https://ontargetaba.com/2026/03/30/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/)_
+_[→ Read: ABA in the classroom — school-based therapy explained](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)_
 
-_[→ Read: Autism transition planning — what happens after high school](https://ontargetaba.com/2025/12/10/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success/)_
+_[→ Read: Autism transition planning — what happens after high school](/blog/posts/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success)_

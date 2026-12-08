@@ -28,7 +28,7 @@ The key idea behind neurodivergence isn’t that something is “broken” — i
 
 ## What Is Autism Spectrum Disorder (ASD)?
 
-[Autism spectrum disorder](https://ontargetaba.com/blog/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism/) is a developmental condition that affects how a person communicates, interacts socially, and processes sensory information. It’s called a “spectrum” because it looks different in every individual — no two autistic people present exactly the same way.
+[Autism spectrum disorder](/blog/posts/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism) is a developmental condition that affects how a person communicates, interacts socially, and processes sensory information. It’s called a “spectrum” because it looks different in every individual — no two autistic people present exactly the same way.
 
 ### Some common (but not universal) traits include:
 
@@ -122,4 +122,4 @@ Autism and neurodivergence aren’t things to fear or fix — they’re part of 
 
 ---
 
-*If you have questions about your child’s development or are considering an evaluation, reaching out to a qualified provider is always a great first step. [Early answers lead to early support](https://ontargetaba.com/blog/early-autism-screening/) — and early support can make all the difference.*
+*If you have questions about your child’s development or are considering an evaluation, reaching out to a qualified provider is always a great first step. [Early answers lead to early support](/blog/posts/early-autism-screening) — and early support can make all the difference.*

@@ -36,7 +36,7 @@ Navigating social interactions with peers can be incredibly exhausting. Pets act
 
 ## 3. Executive Functioning and Predictable Routines
 
-Many [autistic individuals find immense comfort in structured, predictable schedules](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/). Integrating a pet into the household creates built-in, meaningful daily routines. Tasks like filling a food bowl at 8:00 AM, grooming fur, or [walking a dog along a set route provide an excellent framework for practicing executive functioning and life skills](https://www.autismsociety-nc.org/autism-pet-challenges-solutions/) in a highly motivating way.
+Many [autistic individuals find immense comfort in structured, predictable schedules](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive). Integrating a pet into the household creates built-in, meaningful daily routines. Tasks like filling a food bowl at 8:00 AM, grooming fur, or [walking a dog along a set route provide an excellent framework for practicing executive functioning and life skills](https://www.autismsociety-nc.org/autism-pet-challenges-solutions/) in a highly motivating way.
 
 ## Matching Pet Types to Specific Sensory Profiles
 

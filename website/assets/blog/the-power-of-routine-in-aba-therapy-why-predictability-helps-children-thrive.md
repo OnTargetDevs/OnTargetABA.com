@@ -105,7 +105,7 @@ But while the structure stays the same, the content is always tailored to your c
 
 ### Bringing Routine Home — Practical Tips for Parents
 
-Creating a [predictable environment at home](https://ontargetaba.com/2025/11/27/how-to-create-a-calm-home-environment-for-a-child-with-autism/) doesn't mean turning your home into a therapy center. It simply means establishing small, meaningful patterns your child can count on.
+Creating a [predictable environment at home](/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism) doesn't mean turning your home into a therapy center. It simply means establishing small, meaningful patterns your child can count on.
 
 Here are easy ways to bring that sense of stability into home life:
 
@@ -150,6 +150,6 @@ Routine in ABA therapy is not about controlling a child's day. It's about giving
 
 When a child knows what to expect, they can finally relax into the rhythm of their day — and that's when the real growth begins.
 
-If you're building [routines at home](https://ontargetaba.com/2025/11/29/how-to-help-your-child-with-autism-build-independence-at-home/) or curious how ABA can support your child, our team is here to help you every step of the way.
+If you're building [routines at home](/blog/posts/how-to-help-your-child-with-autism-build-independence-at-home) or curious how ABA can support your child, our team is here to help you every step of the way.
 
 [Learn more or start intake at OnTargetABA.com.](https://ontargetaba.com/contact/)

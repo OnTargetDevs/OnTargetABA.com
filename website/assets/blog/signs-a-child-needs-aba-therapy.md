@@ -102,7 +102,7 @@ To get coverage, you’ll typically need to provide:
 
 At On Target ABA, our intake team handles all the paperwork – verifying benefits, submitting authorizations, and explaining coverage details. We can even provide an autism evaluation to determine if your child has autism.
 
-Learn more about[Medicaid ABA therapy](https://ontargetaba.com/2025/11/05/understanding-medicaid-aba-therapy-what-parents-need-to-know/) and how we support families through the process.
+Learn more about[Medicaid ABA therapy](/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know) and how we support families through the process.
 
 ## The Role of Parents in Early Support
 

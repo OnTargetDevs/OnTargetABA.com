@@ -50,7 +50,7 @@ Autism now affects roughly 1 in 31 children in the United States, according to t
 
 ## How Does ABA Therapy Work?
 
-**ABA therapy works by breaking complex skills into smaller, manageable components, teaching each piece systematically, and reinforcing progress so skills stick.** A behavior analyst begins with a thorough [assessment of a child’s abilities](https://ontargetaba.com/blog/planning-and-ongoing-assessment-in-aba-therapy/) and then builds a treatment plan around specific, measurable goals. 
+**ABA therapy works by breaking complex skills into smaller, manageable components, teaching each piece systematically, and reinforcing progress so skills stick.** A behavior analyst begins with a thorough [assessment of a child’s abilities](/blog/posts/planning-and-ongoing-assessment-in-aba-therapy) and then builds a treatment plan around specific, measurable goals. 
 
 ### ABA Therapy is Evidence-Based
 
@@ -58,7 +58,7 @@ ABA is [evidence-based](https://www.ncbi.nlm.nih.gov/books/NBK619281/), grounded
 
 ### ABA Therapy Creates Personalized Treatment Plans
 
-No two children with autism have identical needs, so ABA is never a one-size-fits-all program. A [Board Certified Behavior Analyst](https://ontargetaba.com/blog/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy/) (BCBA) conducts an initial assessment covering communication, social skills, motor skills, and behavior, then designs a plan tailored to that child. Goals reflect the child’s developmental level and the family’s priorities, whether that’s preparing for kindergarten, reducing mealtime struggles, or building safety skills like staying close to a caregiver in public. As the child progresses, the plan is regularly updated. 
+No two children with autism have identical needs, so ABA is never a one-size-fits-all program. A [Board Certified Behavior Analyst](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) (BCBA) conducts an initial assessment covering communication, social skills, motor skills, and behavior, then designs a plan tailored to that child. Goals reflect the child’s developmental level and the family’s priorities, whether that’s preparing for kindergarten, reducing mealtime struggles, or building safety skills like staying close to a caregiver in public. As the child progresses, the plan is regularly updated. 
 
 ### ABA Therapy Improves Communication and Language Skills
 

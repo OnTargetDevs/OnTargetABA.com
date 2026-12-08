@@ -65,7 +65,7 @@ While the specifics vary by plan and state, most insurance coverage for ABA ther
 - Autism evaluations and diagnostic assessments
 - ABA therapy sessions delivered by a qualified RBT under BCBA supervision
 - BCBA supervision and program development
-- [Parent training as a component of the ABA program](https://ontargetaba.com/2026/03/02/why-parent-training-in-aba-therapy-makes-all-the-difference/)
+- [Parent training as a component of the ABA program](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference)
 - Related services such as speech therapy and occupational therapy (depending on the plan)
 
 Most plans require that:
@@ -180,8 +180,8 @@ Because every week matters. And we're here to help you get started.
 
 [→ Contact us to verify your insurance benefits — free, fast, and no obligation](https://ontargetaba.com/contact/)
 
-[→ Read: What to do while you're on an ABA waitlist](https://ontargetaba.com/2026/03/21/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait/)
+[→ Read: What to do while you're on an ABA waitlist](/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait)
 
-[→ Read: Ohio Autism Scholarship Program — what it covers and how to use it](https://ontargetaba.com/2026/03/04/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child/)
+[→ Read: Ohio Autism Scholarship Program — what it covers and how to use it](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child)
 
-[→ Read: ABA therapy at home vs. center vs. school — which setting is right for your child?](https://ontargetaba.com/2026/03/30/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/)
+[→ Read: ABA therapy at home vs. center vs. school — which setting is right for your child?](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)

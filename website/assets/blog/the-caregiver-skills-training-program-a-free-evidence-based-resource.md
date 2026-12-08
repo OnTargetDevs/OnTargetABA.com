@@ -167,8 +167,8 @@ If you'd like to learn more about our approach to parent training, or if you're 
 
 [→ Access the CST program free at autismspeaks.org/caregiver-skills-training-program](https://www.autismspeaks.org/caregiver-skills-training-program)
 
-[→ Read: What is Natural Environment Teaching (NET)?](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/)
+[→ Read: What is Natural Environment Teaching (NET)?](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)
 
-[→ Read: 8 practical daily life tips for autism caregivers](https://ontargetaba.com/2026/04/07/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism/)
+[→ Read: 8 practical daily life tips for autism caregivers](/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism)
 
-[→ Read: The Autism Response Team — a free resource every autism family should know](https://ontargetaba.com/2026/04/17/the-autism-response-team-a-free-resource-every-autism-family-should-know-about/)
+[→ Read: The Autism Response Team — a free resource every autism family should know](/blog/posts/the-autism-response-team-a-free-resource-every-autism-family-should-know-about)

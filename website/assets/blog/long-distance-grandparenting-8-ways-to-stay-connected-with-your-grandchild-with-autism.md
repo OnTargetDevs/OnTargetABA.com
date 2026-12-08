@@ -180,8 +180,8 @@ At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center
 
 [→ Contact us to learn about our family-centered approach to ABA therapy](https://ontargetaba.com/contact/)
 
-[→ Read: Autism and siblings — supporting the whole family](https://ontargetaba.com/2026/04/17/the-autism-response-team-a-free-resource-every-autism-family-should-know-about/)
+[→ Read: Autism and siblings — supporting the whole family](/blog/posts/the-autism-response-team-a-free-resource-every-autism-family-should-know-about)
 
-[→ Read: Practical daily life tips for autism caregivers](https://ontargetaba.com/2026/04/07/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism/)
+[→ Read: Practical daily life tips for autism caregivers](/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism)
 
-[→ Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/)
+[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)

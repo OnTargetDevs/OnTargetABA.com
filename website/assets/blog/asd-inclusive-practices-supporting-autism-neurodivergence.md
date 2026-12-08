@@ -16,7 +16,7 @@ This guide explains what it means to create ASD inclusive, neurodivergent-friend
 
 ## What Does ASD Inclusive Really Mean? A Guide to Supporting Neurodivergence
 
-[Autism Spectrum Disorder (ASD)](https://ontargetaba.com/blog/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism/) is one form of neurodivergence, a term that also includes ADHD, dyslexia, sensory processing differences, and other variations in how brains work. When we talk about being “ASD inclusive,” we’re talking about more than just welcoming autistic individuals into a space — we’re talking about actively designing environments, routines, and relationships that let every neurodivergent person participate, communicate, and succeed on their own terms.
+[Autism Spectrum Disorder (ASD)](/blog/posts/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism) is one form of neurodivergence, a term that also includes ADHD, dyslexia, sensory processing differences, and other variations in how brains work. When we talk about being “ASD inclusive,” we’re talking about more than just welcoming autistic individuals into a space — we’re talking about actively designing environments, routines, and relationships that let every neurodivergent person participate, communicate, and succeed on their own terms.
 
 For parents and caregivers of autistic children, inclusion isn’t an abstract idea. It shows up in daily moments: whether a classroom lets a child use noise-canceling headphones, whether a birthday party has a quiet space to decompress, or whether a teacher understands that stimming is a form of self-regulation rather than a behavior to eliminate. Building genuinely inclusive environments takes intention, and it starts with understanding what neurodivergent children actually need.
 
@@ -98,7 +98,7 @@ Modern, ethical ABA therapy is not about forcing conformity — it’s about bui
 
 - Coach parents and teachers on strategies that reinforce progress across every setting
 
-This kind of individualized, whole-child approach is central to building environments where autistic and[neurodivergent children](https://ontargetaba.com/blog/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids/) aren’t just present, but genuinely included.
+This kind of individualized, whole-child approach is central to building environments where autistic and[neurodivergent children](/blog/posts/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids) aren’t just present, but genuinely included.
 
 ## Signs an Environment Is Truly Inclusive
 

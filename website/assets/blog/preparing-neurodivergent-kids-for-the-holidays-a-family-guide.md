@@ -16,13 +16,13 @@ The holiday season brings disrupted routines, sensory overload, and unfamiliar s
 
 ## Preparing Neurodivergent Kids for the Holiday Season
 
-For many families, the holidays mean twinkling lights, favorite foods, and time with loved ones. But for neurodivergent kids — including [children with autism](https://ontargetaba.com/blog/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence/), ADHD, sensory processing differences, or other developmental differences — the season can also mean disrupted routines, overwhelming environments, and a lot of unspoken social rules to navigate all at once. The good news: with some thoughtful preparation, the holidays can feel a lot more manageable, and even genuinely fun, for the whole family.
+For many families, the holidays mean twinkling lights, favorite foods, and time with loved ones. But for neurodivergent kids — including [children with autism](/blog/posts/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence), ADHD, sensory processing differences, or other developmental differences — the season can also mean disrupted routines, overwhelming environments, and a lot of unspoken social rules to navigate all at once. The good news: with some thoughtful preparation, the holidays can feel a lot more manageable, and even genuinely fun, for the whole family.
 
 Below, we break down why the holidays can be tricky for neurodivergent children and share practical strategies you can start using today.
 
 ## Why the Holidays Can Be Overwhelming
 
-The [holiday season](https://ontargetaba.com/blog/how-can-i-help-my-child-with-autism-enjoy-thanksgiving-a-parents-guide-to-stress-free-family-gatherings/) stacks several challenges on top of each other at once, which is part of why it can feel especially hard for kids who thrive on predictability and sensory regulation.
+The [holiday season](/blog/posts/how-can-i-help-my-child-with-autism-enjoy-thanksgiving-a-parents-guide-to-stress-free-family-gatherings) stacks several challenges on top of each other at once, which is part of why it can feel especially hard for kids who thrive on predictability and sensory regulation.
 
 - Routine disruption. School breaks, altered bedtimes, and changing daily structures remove the predictability many neurodivergent kids rely on to feel secure.
 
@@ -38,7 +38,7 @@ None of this means the holidays have to be avoided or dreaded — it just means 
 
 ## 1. Build Predictability With Visual Schedules
 
-Uncertainty is often the biggest source of holiday stress for [neurodivergent kids](https://ontargetaba.com/blog/asd-inclusive-practices-supporting-autism-neurodivergence/). A visual schedule — whether it’s a simple picture chart, a written checklist, or a calendar app — helps a child see what’s coming next and mentally prepare.
+Uncertainty is often the biggest source of holiday stress for [neurodivergent kids](/blog/posts/asd-inclusive-practices-supporting-autism-neurodivergence). A visual schedule — whether it’s a simple picture chart, a written checklist, or a calendar app — helps a child see what’s coming next and mentally prepare.
 
 - Post a simple day-by-day outline of holiday events on the fridge or in a shared family calendar.
 
@@ -142,4 +142,4 @@ Wishing your family a holiday season full of comfort, connection, and moments th
 
 ---
 
-*If you have questions about your child’s development or are considering an evaluation, reaching out to a qualified provider is always a great first step. [Early answers lead to early support](https://ontargetaba.com/blog/early-autism-screening/) — and early support can make all the difference.*
+*If you have questions about your child’s development or are considering an evaluation, reaching out to a qualified provider is always a great first step. [Early answers lead to early support](/blog/posts/early-autism-screening) — and early support can make all the difference.*

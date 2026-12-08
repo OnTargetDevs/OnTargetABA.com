@@ -140,7 +140,7 @@ This shift alone can dramatically change family dynamics.
 
 ## Addressing Challenging Behaviors Together
 
-When [challenging behaviors occur at home](https://ontargetaba.com/2025/10/18/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day/), parents sometimes feel discouraged.
+When [challenging behaviors occur at home](/blog/posts/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day), parents sometimes feel discouraged.
 
 You might think:
 
@@ -154,7 +154,7 @@ The BCBA analyzes:
 
 * The function of the behavior
 * Environmental triggers
-* [Reinforcement patterns](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/)
+* [Reinforcement patterns](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change)
 
 Then, together, you build a plan.
 
@@ -164,7 +164,7 @@ Because behavior is communication. And understanding the "why" leads to effectiv
 
 Many parents naturally want to help quickly when their child struggles.
 
-However, sometimes [stepping back slightly builds independence](https://ontargetaba.com/2026/01/14/how-to-encourage-independence-in-a-child-with-autism-a-parent-friendly-guide/).
+However, sometimes [stepping back slightly builds independence](/blog/posts/how-to-encourage-independence-in-a-child-with-autism-a-parent-friendly-guide).
 
 During parent training, you may practice:
 

@@ -110,7 +110,7 @@ Therapists should record how often your child practices a skill and how consiste
 >
 > "Can I see my child's progress data?"
 
-[Data transparency helps families feel confident that therapy is working](https://ontargetaba.com/2025/10/22/how-technology-is-transforming-aba-therapy-for-children-with-autism/) — and keeps goals on target.
+[Data transparency helps families feel confident that therapy is working](/blog/posts/how-technology-is-transforming-aba-therapy-for-children-with-autism) — and keeps goals on target.
 
 ## What Makes On Target ABA Different
 

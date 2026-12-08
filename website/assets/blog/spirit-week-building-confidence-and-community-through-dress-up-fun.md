@@ -63,7 +63,7 @@ While Spirit Week may look like fun and fashion, it’s also a powerful teaching
 - Strengthen peer interaction skills through shared excitement.
 - Experience inclusion and belonging in a supportive community.
 
-### At On Target ABA Reynoldsburg, we value opportunities like these because they [let children practice real-world skills](https://ontargetaba.com/2025/10/23/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive/) in meaningful, low-pressure ways.
+### At On Target ABA Reynoldsburg, we value opportunities like these because they [let children practice real-world skills](/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive) in meaningful, low-pressure ways.
 
 ### Family and Team Connection
 

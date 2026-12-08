@@ -71,7 +71,7 @@ Every family is different, but several themes come up again and again in intervi
 
 - Executive function demands. Juggling meals, appointments, school forms, and daily routines can be exhausting when planning and task-switching take extra energy.
 
-- When your needs and your child’s clash. You might need quiet while your child is a sensory seeker, or you might [crave routine while your child needs flexibility](https://ontargetaba.com/blog/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/).
+- When your needs and your child’s clash. You might need quiet while your child is a sensory seeker, or you might [crave routine while your child needs flexibility](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive).
 
 - Naming emotions. Some autistic parents experience alexithymia, which is difficulty identifying and describing feelings. That can make it harder to help a child put words to big emotions.
 

@@ -118,7 +118,7 @@ Every small success — a smile, a word, a high-five — is a step toward a brig
 
 ### Conclusion: The Future Starts Now
 
-Early intervention isn't just about [starting therapy early](https://ontargetaba.com/2025/10/23/why-families-love-in-home-aba-therapy-for-personalized-autism-support/) — it's about giving children the chance to thrive when their potential is greatest.
+Early intervention isn't just about [starting therapy early](/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support) — it's about giving children the chance to thrive when their potential is greatest.
 
 When children receive early intervention ABA therapy, they don't just learn skills; they learn confidence, independence, and self-expression that carry through life.
 

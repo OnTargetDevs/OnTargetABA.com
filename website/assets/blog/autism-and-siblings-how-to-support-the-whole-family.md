@@ -190,10 +190,10 @@ At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center
 
 [→ Contact us to learn about our family-centered approach to ABA therapy](https://ontargetaba.com/contact/)
 
-[→ Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/)
+[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)
 
-[→ Read: Autism and mental health — understanding co-occurring conditions](https://ontargetaba.com/2026/04/30/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support/)
+[→ Read: Autism and mental health — understanding co-occurring conditions](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support)
 
-[→ Read: Practical daily life tips for autism caregivers](https://ontargetaba.com/2026/04/07/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism/)
+[→ Read: Practical daily life tips for autism caregivers](/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism)
 
-[→ Read: The caregiver skills training program — a free resource every family should know](https://ontargetaba.com/2026/04/20/the-caregiver-skills-training-program-a-free-evidence-based-resource/)
+[→ Read: The caregiver skills training program — a free resource every family should know](/blog/posts/the-caregiver-skills-training-program-a-free-evidence-based-resource)

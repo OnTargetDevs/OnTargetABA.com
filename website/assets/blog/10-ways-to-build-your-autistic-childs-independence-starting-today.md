@@ -96,7 +96,7 @@ For autistic children who have difficulty understanding how to complete a whole 
 
 Start with simple, concrete tasks — setting the table, sorting laundry by color, putting away toys — and gradually increase complexity as skills develop. The goal is not perfect execution. It is participation, effort, and the growing understanding that they are a capable, contributing member of the household.
 
-**At home:** Assign a consistent, age-appropriate chore as a regular part of the daily routine. Use a [visual task analysis](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/) if helpful. Celebrate completion genuinely — not with empty praise, but with specific acknowledgment: "You set the whole table today. That was a real contribution." Over time, expand the repertoire.
+**At home:** Assign a consistent, age-appropriate chore as a regular part of the daily routine. Use a [visual task analysis](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive) if helpful. Celebrate completion genuinely — not with empty praise, but with specific acknowledgment: "You set the whole table today. That was a real contribution." Over time, expand the repertoire.
 
 ## 6. Offer Choices Every Day
 
@@ -112,7 +112,7 @@ Over time, the complexity of choices can increase — from choosing between two 
 
 ## 7. Teach Community Safety Skills
 
-As autistic children [grow more independent,](https://ontargetaba.com/2025/10/27/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves/) community safety becomes an increasingly important area of focus. Safety is a big concern for many families, especially as children become more independent.
+As autistic children [grow more independent,](/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves) community safety becomes an increasingly important area of focus. Safety is a big concern for many families, especially as children become more independent.
 
 Community safety encompasses a range of skills: pedestrian safety, recognizing safety signs and important landmarks, understanding when and how to ask for help, familiarity with public transportation, and — for children who may wander or become separated — carrying an identification card that includes their name, a brief explanation of their diagnosis, and an emergency contact.
 
@@ -202,10 +202,10 @@ _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with cente
 
 [→ Contact us to learn about our approach to independence-focused ABA therapy](https://ontargetaba.com/contact/)
 
-[→ Read: Autism transition planning — what happens after high school](https://ontargetaba.com/2025/12/10/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success/)
+[→ Read: Autism transition planning — what happens after high school](/blog/posts/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success)
 
-[→ Read: How to get started with ABA therapy at On Target ABA](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/)
+[→ Read: How to get started with ABA therapy at On Target ABA](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
 
-[→ Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/)
+[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)
 
-[→ Read: Practical daily life tips for autism caregivers](https://ontargetaba.com/2026/04/07/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism/)
+[→ Read: Practical daily life tips for autism caregivers](/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism)

@@ -157,7 +157,7 @@ Empowerment reduces resistance.
 
 ### Build a Calming, Predictable Mealtime Routine
 
-[Routine creates comfort](https://ontargetaba.com/2025/12/09/parent-led-strategies-to-support-communication-in-children-with-autism/), and comfort increases willingness to try new foods.
+[Routine creates comfort](/blog/posts/parent-led-strategies-to-support-communication-in-children-with-autism), and comfort increases willingness to try new foods.
 
 #### Create a predictable routine:
 
@@ -171,7 +171,7 @@ The goal is to make meals safe, not stressful.
 
 ### Use the "Two-Plate Method" to Reduce Pressure
 
-This is one of the easiest and most effective [home strategies](https://ontargetaba.com/2025/10/18/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day/).
+This is one of the easiest and most effective [home strategies](/blog/posts/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day).
 
 #### Plate 1: Safe foods
 

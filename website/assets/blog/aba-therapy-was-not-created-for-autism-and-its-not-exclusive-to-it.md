@@ -116,10 +116,10 @@ That’s not an autism story. That’s a human one.
 
 ---***At On Target ABA, we serve children ages 2–12 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how ABA therapy supports your child’s growth, confidence, and quality of life, reach out to our team today. Because every child deserves to be fully seen — in therapy, in culture, and in the toy aisle.****Related Reading *
 
-[*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](https://ontargetaba.com/2026/01/24/why-representation-matters-what-the-new-autism-barbie-means-for-our-children/)
-[*Autism Stigma: What It Really Looks Like and How Families Can Respond *](https://ontargetaba.com/2026/06/12/autism-stigma-what-it-really-looks-like-and-how-families-can-respond/)
+[*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children)
+[*Autism Stigma: What It Really Looks Like and How Families Can Respond *](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond)
 [*Understanding Stimming: What It Is and Why It Matters
-*](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)*[How ABA Therapy Builds Confidence, Not Just Compliance](https://ontargetaba.com/2026/02/17/building-confidence-in-children-with-autism-through-aba-therapy/)*
+*](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)*[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)*
 
 
 

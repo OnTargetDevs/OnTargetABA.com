@@ -52,7 +52,7 @@ Across all our centers, themed costumes filled the day with excitement and imagi
 
 - And in Utah, our newest center brought the community together for its very first Halloween celebration — complete with games, crafts, and joyful smiles from every child. 🎨
 
-[Every center had its own unique touch](https://ontargetaba.com/2025/10/28/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child/), but the feeling was the same everywhere: connection, laughter, and belonging.
+[Every center had its own unique touch](/blog/posts/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child), but the feeling was the same everywhere: connection, laughter, and belonging.
 
 ### Building Social and Emotional Skills Through Play
 
@@ -109,7 +109,7 @@ The On Target ABA Halloween party may only last a day, but its impact continues 
 
 Every giggle, every “trick or treat,” every moment of connection builds emotional resilience and social understanding. It’s a reminder that therapy is not just about skills — it’s about belonging.
 
-By blending fun and functional learning, On Target ABA continues to show that [progress happens everywhere](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/) — not just in therapy rooms, but in moments of joy, community, and play.
+By blending fun and functional learning, On Target ABA continues to show that [progress happens everywhere](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life) — not just in therapy rooms, but in moments of joy, community, and play.
 
 ### A Heartfelt Thank You
 

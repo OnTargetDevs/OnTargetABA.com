@@ -32,7 +32,7 @@ Instead of forcing a standard grip, lean into your child’s natural sensory pre
 
 - The Hack: Collect items with unique physical profiles, such as silicone makeup sponges, bubble wrap, textured kitchen sponges, or plastic forks.
 
-- Why It Works: Turning these items into painting tools transforms the activity into a form of productive “[stimming](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)” (self-stimulatory behavior). The distinct physical feedback satisfies tactile seeking behaviors, keeping your child regulated and engaged for longer periods.
+- Why It Works: Turning these items into painting tools transforms the activity into a form of productive “[stimming](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)” (self-stimulatory behavior). The distinct physical feedback satisfies tactile seeking behaviors, keeping your child regulated and engaged for longer periods.
 
 ## 2. Introduce “Zero-Pressure” Mess-Free Painting
 
@@ -53,7 +53,7 @@ Identifying and labeling complex internal emotions (alexithymia) is a common cha
 ## 4. Use Sculpting Clay for Proprioceptive Grounding
 
 
-When an autistic child is on the verge of [sensory overload](https://ontargetaba.com/2026/03/11/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help/), their nervous system often craves heavy work—activities that provide intense input to the muscles and joints (the proprioceptive system).
+When an autistic child is on the verge of [sensory overload](/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help), their nervous system often craves heavy work—activities that provide intense input to the muscles and joints (the proprioceptive system).
 
 - The Hack: Keep a supply of high-resistance modeling clay or therapy putty at the art table. Instead of focusing on making a specific figure, encourage heavy actions like pounding, pulling, twisting, and flattening the clay with rolling pins.
 
@@ -81,7 +81,7 @@ To make these art hacks as effective as possible, the physical setup matters jus
 
 ## The Power of Creative Expression
 
-At its core, pairing autism and art is about celebrating how [neurodivergent minds](https://ontargetaba.com/2026/07/01/unlocking-autism-and-critical-thinking-5-powerful-problem-solving-strategies-for-autistic-kids/) naturally perceive the world. By shifting the focus away from a finished, perfect product and placing it entirely on the sensory process of creation, you unlock a powerful therapeutic outlet. Art allows your child to speak volumes without needing to utter a single syllable.
+At its core, pairing autism and art is about celebrating how [neurodivergent minds](/blog/posts/unlocking-autism-and-critical-thinking-5-powerful-problem-solving-strategies-for-autistic-kids) naturally perceive the world. By shifting the focus away from a finished, perfect product and placing it entirely on the sensory process of creation, you unlock a powerful therapeutic outlet. Art allows your child to speak volumes without needing to utter a single syllable.
 
 ---
 

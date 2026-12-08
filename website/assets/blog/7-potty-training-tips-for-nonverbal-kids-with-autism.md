@@ -58,7 +58,7 @@ Post these visuals at eye level near the toilet so they're always visible and ac
 
 ### 2. Build a Consistent Bathroom Schedule
 
-[Children with autism thrive on predictability](https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/). A structured bathroom schedule removes the mystery and anxiety from the experience by making toilet trips expected and routine.
+[Children with autism thrive on predictability](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive). A structured bathroom schedule removes the mystery and anxiety from the experience by making toilet trips expected and routine.
 
 Start by creating a schedule that takes your child to the bathroom at regular, predictable intervals — such as:
 
@@ -97,9 +97,9 @@ For 3–5 days, keep a simple log that records:
 - Whether they were dry (D), wet (W), or had a bowel movement (BM)
 - What they ate or drank and when
 
-Over time, patterns will emerge. You'll begin to see when your child is most likely to need to go, which allows you to schedule proactive bathroom trips and stack the odds of success in your favor. More opportunities for success = more opportunities for [reinforcement and learning](https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/).
+Over time, patterns will emerge. You'll begin to see when your child is most likely to need to go, which allows you to schedule proactive bathroom trips and stack the odds of success in your favor. More opportunities for success = more opportunities for [reinforcement and learning](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive).
 
-This approach is also central to ABA (Applied Behavior Analysis) therapy and is used by [behavioral specialists](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) across autism treatment settings.
+This approach is also central to ABA (Applied Behavior Analysis) therapy and is used by [behavioral specialists](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) across autism treatment settings.
 
 ### 5. Use Rewards Strategically and Immediately
 
@@ -125,7 +125,7 @@ Once your child is consistently using the toilet when you take them, the next go
 
 This is a crucial step toward independence and dignity. Consider teaching one of the following communication methods, whichever best matches your child's current abilities:
 
-- [**Picture card:**](https://ontargetaba.com/2025/12/22/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/) Clip a small picture of a toilet to your child's clothing or keep one accessible. Teach them to hand it to you when they need to go.
+- [**Picture card:**](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system) Clip a small picture of a toilet to your child's clothing or keep one accessible. Teach them to hand it to you when they need to go.
 - **Sign language:** Teach the sign for "toilet" or "bathroom."
 - **AAC device:** Program a dedicated bathroom button that your child can press.
 - **Pointing or leading**: Some children will look intently at a parent or walk toward the bathroom. Watch for these "tells" and respond immediately and enthusiastically.

@@ -32,7 +32,7 @@ These signs don't define a person — but they may help adults understand whethe
 
 ### What Happens During an Adult Autism Assessment?
 
-The good news is that the [evaluation process is more structured](https://ontargetaba.com/2025/11/07/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare/) — and more validating — than many adults expect. A typical assessment includes interviews, developmental history, questionnaires, and observation. Adults do not "pass" or "fail" anything; the goal is simply to understand their strengths, needs, and experiences clearly.
+The good news is that the [evaluation process is more structured](/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare) — and more validating — than many adults expect. A typical assessment includes interviews, developmental history, questionnaires, and observation. Adults do not "pass" or "fail" anything; the goal is simply to understand their strengths, needs, and experiences clearly.
 
 The clinician will look at social communication skills, sensory processing, emotional regulation, and the way a person navigates daily life. This approach helps create a full picture of how autism may present in adulthood, which can be very different from childhood symptoms.
 

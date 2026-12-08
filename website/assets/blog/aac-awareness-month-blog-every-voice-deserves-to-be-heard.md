@@ -38,7 +38,7 @@ Unaided AAC uses only the body:
 
 Aided AAC uses a tool or device, ranging from low-tech to high-tech:
 
-- Low-tech: picture cards, Picture Exchange Communication System [(PECS)](https://ontargetaba.com/blog/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/) books, visual schedules, first/then boards, alphabet and letter boards
+- Low-tech: picture cards, Picture Exchange Communication System [(PECS)](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system) books, visual schedules, first/then boards, alphabet and letter boards
 
 - Mid-tech: simple recorded-message buttons and switches that say one word or phrase, like “more” or “help”
 

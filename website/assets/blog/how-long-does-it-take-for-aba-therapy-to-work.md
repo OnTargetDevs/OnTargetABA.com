@@ -127,7 +127,7 @@ Children with emerging communication skills may take longer to develop complex l
 
 Even small disruptions (illness, vacations, or cancellations) can slow momentum. Keeping a regular schedule helps maintain progress.
 
-Our blog [Parent Training in ABA Therapy: Building Success Beyond the Session](https://ontargetaba.com/2025/11/07/parent-training-in-aba-therapy-building-success-beyond-the-session/) explores how family participation boosts long-term success.
+Our blog [Parent Training in ABA Therapy: Building Success Beyond the Session](/blog/posts/parent-training-in-aba-therapy-building-success-beyond-the-session) explores how family participation boosts long-term success.
 
 ## How Progress Is Measured
 

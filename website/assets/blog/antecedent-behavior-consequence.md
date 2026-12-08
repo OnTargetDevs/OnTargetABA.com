@@ -97,7 +97,7 @@ Examples of behaviors include:
 - Walking away from a task
 - Asking for help
 
-[ABA professionals](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) focus on observable behaviors; actions that can be clearly seen or measured. For instance, instead of describing a child as “being upset,” therapists might record behaviors such as throwing objects or raising their voice. This objective approach allows therapists to collect accurate data and track progress over time.
+[ABA professionals](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) focus on observable behaviors; actions that can be clearly seen or measured. For instance, instead of describing a child as “being upset,” therapists might record behaviors such as throwing objects or raising their voice. This objective approach allows therapists to collect accurate data and track progress over time.
 
 It is also important to note that all behavior serves a purpose. A child may engage in a certain behavior to:
 
@@ -120,7 +120,7 @@ There are several possible types of consequences.
 
 ### **Positive Reinforcement**
 
-[Positive reinforcement](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/) involves adding something desirable after a behavior to increase the likelihood that it will occur again. This can include praise, access to a favorite toy, or earning extra playtime.
+[Positive reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) involves adding something desirable after a behavior to increase the likelihood that it will occur again. This can include praise, access to a favorite toy, or earning extra playtime.
 
 Positive reinforcement is one of the most powerful tools for helping children build new skills in a supportive and encouraging way.
 

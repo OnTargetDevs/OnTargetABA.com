@@ -84,7 +84,7 @@ Think of sensory play as the bridge that helps a child's brain feel safe and rea
 
 ### How to Know Your Child Is Making Progress
 
-Progress in [sensory-based ABA therapy](https://ontargetaba.com/2025/12/30/movie-night-at-on-target-aba-a-sensory-friendly-experience-that-builds-skills/) doesn't always show up as big leaps. Often, it begins with tiny changes that reveal huge improvements in comfort, confidence, and regulation.
+Progress in [sensory-based ABA therapy](/blog/posts/movie-night-at-on-target-aba-a-sensory-friendly-experience-that-builds-skills) doesn't always show up as big leaps. Often, it begins with tiny changes that reveal huge improvements in comfort, confidence, and regulation.
 
 Here are signs of real progress:
 
@@ -189,7 +189,7 @@ Sensory play helps a child:
 * learn
 * grow
 
-It is one of the most foundational tools in [ABA therapy](https://ontargetaba.com/2026/01/20/myths-about-aba-therapy-what-parents-should-really-know/) because it supports the whole child—not just their behavior or skill goals.
+It is one of the most foundational tools in [ABA therapy](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know) because it supports the whole child—not just their behavior or skill goals.
 
 And the progress you see—even the small steps—is worth celebrating.
 

@@ -104,7 +104,7 @@ Child-centered ABA therapy focuses on meaningful, functional skills that carry i
 
 - Task completion and attention. Gradually increasing time on task builds stamina and focus.
 
-Good [ABA isn’t about turning children into someone they’re not.](https://ontargetaba.com/blog/beyond-the-myths-an-educational-guide-to-understanding-the-autism-spectrum/) It’s about giving them tools for independence, choice, and confidence — so their future is shaped by their strengths, not limited by gaps in support.
+Good [ABA isn’t about turning children into someone they’re not.](/blog/posts/beyond-the-myths-an-educational-guide-to-understanding-the-autism-spectrum) It’s about giving them tools for independence, choice, and confidence — so their future is shaped by their strengths, not limited by gaps in support.
 
 ## 7 Things Parents Can Do Now to Prepare for the Future
 
@@ -156,7 +156,7 @@ When should I start thinking about my child’s future career? You can start bui
 
 At On Target ABA, we see the incredible potential in every child we serve. Our center-based, home-based, and school-based programs across Ohio and Utah help children ages 2–12 build the communication, independence, and life skills that open doors — today and for years to come.
 
-Our [BCBAs and RBTs](https://ontargetaba.com/blog/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) create individualized, play-based plans that honor your child’s strengths and support their growth, step by step.
+Our [BCBAs and RBTs](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) create individualized, play-based plans that honor your child’s strengths and support their growth, step by step.
 
 ---
 

@@ -171,7 +171,7 @@ Getting started is easier than you think! Here's how:
 
 **3️⃣ Schedule your assessment** — Meet your BCBA and discuss your child's goals.
 
-**4️⃣ Begin therapy** — Once approved, your child starts their [personalized ABA journey](https://ontargetaba.com/2025/10/23/why-families-love-in-home-aba-therapy-for-personalized-autism-support/).
+**4️⃣ Begin therapy** — Once approved, your child starts their [personalized ABA journey](/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support).
 
 From paperwork to first sessions, our team walks beside you every step of the way. 💙
 

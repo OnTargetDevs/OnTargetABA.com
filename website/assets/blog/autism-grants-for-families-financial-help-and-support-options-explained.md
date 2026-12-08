@@ -18,7 +18,7 @@ Therapy. Evaluations. School planning. Services.
 
 However, alongside all of that comes another reality: cost.
 
-[ABA therapy, speech therapy,](https://ontargetaba.com/2025/10/28/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together/) occupational therapy, sensory equipment, safety tools — it can add up quickly.
+[ABA therapy, speech therapy,](/blog/posts/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together) occupational therapy, sensory equipment, safety tools — it can add up quickly.
 
 That's why many parents begin searching for autism grants for families.
 
@@ -183,7 +183,7 @@ Parents may feel:
 * Frustration
 * Fear about the future
 
-[Autism grants for families](https://ontargetaba.com/2026/03/04/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child/) do more than provide financial relief.
+[Autism grants for families](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child) do more than provide financial relief.
 
 They provide breathing room.
 

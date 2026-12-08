@@ -25,7 +25,7 @@ At [On Target ABA](https://ontargetaba.com/), our BCBAs work closely with famili
 
 ## What Is a BCBA?
 
-A BCBA is a Board Certified Behavior Analyst. BCBA’s assess a child and oversee their behavioral treatment by leading their [ABA therapy team](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/). Becoming [BCBA certified](https://www.bacb.com/bcba/) requires graduate-level education, supervised fieldwork that meets Behavior Analyst Certification Board (BACB) requirements, and passing the BCBA certification examination. 
+A BCBA is a Board Certified Behavior Analyst. BCBA’s assess a child and oversee their behavioral treatment by leading their [ABA therapy team](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team). Becoming [BCBA certified](https://www.bacb.com/bcba/) requires graduate-level education, supervised fieldwork that meets Behavior Analyst Certification Board (BACB) requirements, and passing the BCBA certification examination. 
 
 BCBAs are the clinical leaders of ABA therapy. They are the professionals who:
 
@@ -64,7 +64,7 @@ One of the most important BCBA job responsibilities is to regularly supervise th
 
 When parents, therapists, and other professionals work together, children often make greater progress. This team approach helps create consistency across settings to reinforce the skills your child is learning and keeps the entire [ABA process](https://ontargetaba.com/our-process/) running smoothly. 
 
-Your child’s BCBA doesn’t only work with your child – they also support you. They can help you understand your child’s behavior, learn ways to encourage skill development, and feel more confident [supporting your child’s progress](https://ontargetaba.com/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference). 
+Your child’s BCBA doesn’t only work with your child – they also support you. They can help you understand your child’s behavior, learn ways to encourage skill development, and feel more confident [supporting your child’s progress](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference). 
 
 ## How Often Does a BCBA See My Child?
 

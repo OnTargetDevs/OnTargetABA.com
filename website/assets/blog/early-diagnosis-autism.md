@@ -32,7 +32,7 @@ This post is for parents on the fence. [On Target ABA](https://ontargetaba.com/)
 
 ## Concerns Parents Have About Early Diagnosis of Autism
 
-If you’re seeing [early signs of autism](https://ontargetaba.com/2026/03/26/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know/) in your kiddo and are torn about getting an evaluation, you may find that one or more of these concerns resonate.
+If you’re seeing [early signs of autism](/blog/posts/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know) in your kiddo and are torn about getting an evaluation, you may find that one or more of these concerns resonate.
 
 ### Can a Diagnosis Even Be Accurate at This Age?
 
@@ -54,7 +54,7 @@ The facts: It can feel reasonable to take a wait-and-see approach, but the reali
 
 ## 6 Reasons Why Early Diagnosis of Autism is Important
 
-Does an early autism diagnosis help? The reality from the field is unequivocal: for parents [seeing possible signs](https://ontargetaba.com/2025/11/06/my-child-might-have-autism-what-should-i-do-next/) in their child, the benefits of an early autism diagnosis show up in nearly every area of development. Here are six of the most important.
+Does an early autism diagnosis help? The reality from the field is unequivocal: for parents [seeing possible signs](/blog/posts/my-child-might-have-autism-what-should-i-do-next) in their child, the benefits of an early autism diagnosis show up in nearly every area of development. Here are six of the most important.
 
 ### 1. Early Diagnosis Gives Your Kiddo a Head Start
 
@@ -84,7 +84,7 @@ Without a diagnosis, many families cannot access:
 
 - Funding programs like the Autism Scholarship in Ohio
 
-Early answers lead to early intervention, and[early intervention](https://ontargetaba.com/2025/10/25/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism/) changes everything.
+Early answers lead to early intervention, and[early intervention](/blog/posts/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism) changes everything.
 
 ### 4. It Helps Parents Advocate With Confidence
 

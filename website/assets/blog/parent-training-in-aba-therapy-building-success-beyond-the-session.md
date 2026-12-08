@@ -78,7 +78,7 @@ For many parents, ABA therapy starts as a new and unfamiliar world. It can feel 
 
 Our therapists always start with empathy and encouragement. You'll never be judged for what you don't know — instead, we meet you where you are and grow together. 🌱
 
-That's what [parent involvement in autism therapy](https://ontargetaba.com/2025/11/07/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare/) is all about: confidence, connection, and collaboration.
+That's what [parent involvement in autism therapy](/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare) is all about: confidence, connection, and collaboration.
 
 ## How Families Support Generalization Skills at Home
 

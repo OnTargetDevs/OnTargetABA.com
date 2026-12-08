@@ -20,7 +20,7 @@ Receiving an autism spectrum disorder (ASD) diagnosis for your child is a profou
 
 However, because comprehensive ABA programs are intensive—often requiring anywhere from 10 to 40 hours of targeted, direct therapy per week—understanding how to fund these programs is one of the most critical logistical challenges a family will face.
 
-Fortunately, funding landscapes have evolved substantially. As of 2026, federal regulations and state insurance mandates guarantee that major health funding pathways—both public and private—provide robust avenues for coverage. The key to accessing these benefits without lengthy administrative delays lies in understanding exactly how your specific health policy handles [behavioral health data.](https://ontargetaba.com/2026/02/14/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy/)
+Fortunately, funding landscapes have evolved substantially. As of 2026, federal regulations and state insurance mandates guarantee that major health funding pathways—both public and private—provide robust avenues for coverage. The key to accessing these benefits without lengthy administrative delays lies in understanding exactly how your specific health policy handles [behavioral health data.](/blog/posts/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy)
 
 ## 1. Medicaid Coverage for ABA Therapy
 

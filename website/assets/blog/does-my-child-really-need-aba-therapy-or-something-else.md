@@ -47,7 +47,7 @@ While every child grows differently, certain signs may suggest the need for beha
 
 Here are a few questions to consider:
 
-*   Does your child have trouble [expressing their needs](https://ontargetaba.com/2025/10/27/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves/) with words or gestures?
+*   Does your child have trouble [expressing their needs](/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves) with words or gestures?
 *   Do they get **frustrated easily** when routines change?
 *   Are there **repetitive behaviors** like hand-flapping or lining up toys?
 *   Do they **avoid eye contact** or prefer to play alone?
@@ -134,7 +134,7 @@ Coverage typically includes:
 
 At On Target ABA, we handle all the insurance verification for you. Whether you have private insurance or Medicaid ABA therapy, our team ensures you understand every step before starting.
 
-> **Read more:** Understanding [Medicaid ABA Therapy](https://ontargetaba.com/2025/11/05/understanding-medicaid-aba-therapy-what-parents-need-to-know/)
+> **Read more:** Understanding [Medicaid ABA Therapy](/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know)
 
 ## Parent Perspective: You Know Your Child Best
 

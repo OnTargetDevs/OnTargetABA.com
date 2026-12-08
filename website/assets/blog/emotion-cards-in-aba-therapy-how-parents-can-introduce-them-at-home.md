@@ -26,11 +26,11 @@ Emotion cards in ABA therapy are visual supports that show different facial expr
 
 In ABA therapy, visuals are often used because many children with autism process information more easily when they can see it. Emotion cards break down abstract concepts like "frustration" or "disappointment" into something concrete and understandable.
 
-Although therapists may use emotion cards during structured sessions, parents can absolutely use them at home too. In fact, [everyday life provides some of the best teaching moments](https://ontargetaba.com/2026/02/05/how-play-based-aba-supports-real-world-learning/).
+Although therapists may use emotion cards during structured sessions, parents can absolutely use them at home too. In fact, [everyday life provides some of the best teaching moments](/blog/posts/how-play-based-aba-supports-real-world-learning).
 
 ## Why Emotion Cards Matter for Children with Autism
 
-Emotional understanding is the [foundation of social skills](https://ontargetaba.com/2025/10/23/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive/). When a child can recognize emotions, they are better able to:
+Emotional understanding is the [foundation of social skills](/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive). When a child can recognize emotions, they are better able to:
 
 * Communicate their needs
 * Manage frustration
@@ -72,7 +72,7 @@ Then show a pretend mad face.
 
 Even exaggerating the expression slightly can help your child see the difference between emotions.
 
-When using emotion cards in [ABA therapy](https://ontargetaba.com/2026/02/09/how-aba-helps-children-with-autism-manage-big-feelings/), modeling is essential. It gives the child a real-life example to match the visual.
+When using emotion cards in [ABA therapy](/blog/posts/how-aba-helps-children-with-autism-manage-big-feelings), modeling is essential. It gives the child a real-life example to match the visual.
 
 ### 3. Use Real-Life Moments
 
@@ -108,7 +108,7 @@ If your child selects correctly, provide praise:
 
 "Yes! That's happy!"
 
-[Positive reinforcement builds confidence.](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/)
+[Positive reinforcement builds confidence.](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change)
 
 ### Step 3: Identifying in Others
 

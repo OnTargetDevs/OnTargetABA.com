@@ -90,7 +90,7 @@ Practical Strategies to Support Your Child at Mealtimes
 
 While professional support is often necessary for significant feeding challenges, there is a great deal families can do at home to create a more positive mealtime environment and gently support dietary expansion. The following strategies are grounded in research and widely recommended by feeding specialists and ABA therapists.
 
-Create structure and predictability around mealtimes. [Serve meals at consistent times](https://ontargetaba.com/2025/10/20/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy/), in a consistent location, with consistent routines leading up to the meal. Predictability reduces anxiety and helps autistic children feel safe enough to engage with food rather than bracing against it.
+Create structure and predictability around mealtimes. [Serve meals at consistent times](/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy), in a consistent location, with consistent routines leading up to the meal. Predictability reduces anxiety and helps autistic children feel safe enough to engage with food rather than bracing against it.
 
 Use a rotation of accepted foods with slow, gradual expansion. Rather than introducing entirely new foods all at once, use a systematic food chaining approach — starting with accepted foods and gradually introducing variations that share one attribute (same texture, different flavor; same flavor, different brand; same food, slightly different preparation). Swapping foods with healthier alternatives, like whole grain instead of white pasta or bread, is another successful approach that expands nutrition without requiring entirely new foods.
 
@@ -105,7 +105,7 @@ Address sensory factors proactively. If texture is the primary barrier, experime
 Pay attention to the eating environment. For children with broader sensory sensitivities, the environment in which food is served matters. Bright overhead lights, loud background noise, strong smells from cooking, or crowded seating can all increase sensory load and reduce a child’s capacity to engage with food. Simple environmental adjustments can make a meaningful difference.
 
 ## When to Seek Professional Help
-If home strategies are not producing progress — or if the feeding challenges are severe from the outset — professional support is not just helpful, it is necessary. Feeding therapy is a specialized area that should involve clinicians with specific training in autism and pediatric feeding. A [multidisciplinary team](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) approach typically produces the best outcomes. Depending on your child’s needs, this team may include:
+If home strategies are not producing progress — or if the feeding challenges are severe from the outset — professional support is not just helpful, it is necessary. Feeding therapy is a specialized area that should involve clinicians with specific training in autism and pediatric feeding. A [multidisciplinary team](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) approach typically produces the best outcomes. Depending on your child’s needs, this team may include:
 
 
 - A feeding therapist (often a speech-language pathologist or occupational therapist with feeding specialization) who can assess oral motor function, sensory processing, and food acceptance 

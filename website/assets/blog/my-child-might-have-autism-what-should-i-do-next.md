@@ -65,7 +65,7 @@ The autism diagnosis process may sound complicated, but it's actually very struc
 * Cognitive and language assessments
 * Parent questionnaires and interviews
 
-The goal isn't to label your child — it's to [understand how they learn best](https://ontargetaba.com/2025/10/23/why-families-love-in-home-aba-therapy-for-personalized-autism-support/) and what supports will help them thrive.
+The goal isn't to label your child — it's to [understand how they learn best](/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support) and what supports will help them thrive.
 
 Once your child receives a diagnosis, you'll get a written evaluation report, which you can use to begin services like ABA therapy, speech therapy, or occupational therapy.
 
@@ -117,7 +117,7 @@ You'll typically need to provide:
 
 Our On Target ABA intake team handles all the paperwork — verifying benefits, submitting authorizations, and explaining coverage details.
 
-> Learn more about [Medicaid ABA therapy](https://ontargetaba.com/2025/11/05/understanding-medicaid-aba-therapy-what-parents-need-to-know/) and how we support families through the process.
+> Learn more about [Medicaid ABA therapy](/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know) and how we support families through the process.
 
 ## When You're Unsure: Trust Your Instincts
 

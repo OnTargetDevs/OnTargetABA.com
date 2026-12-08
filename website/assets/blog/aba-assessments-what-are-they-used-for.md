@@ -41,7 +41,7 @@ A BCBA conducts the assessment using direct observation and caregiver interviews
 
 **The ABA therapy assessment gives the BCBA the information needed to decide which skills your child will work on first.** Without an assessment, treatment goals may not match your child’s current abilities or the order in which new skills should be introduced. Many ABA assessments use criterion-referenced tools, which compare your child’s skills with a developmental sequence rather than with other children.
 
-Assessment results also play a role in insurance coverage [for therapy](https://ontargetaba.com/blog/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage/). Insurance providers often require documented assessment results before authorizing ABA services, and many require periodic reassessments to confirm therapy is still medically necessary. 
+Assessment results also play a role in insurance coverage [for therapy](/blog/posts/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage). Insurance providers often require documented assessment results before authorizing ABA services, and many require periodic reassessments to confirm therapy is still medically necessary. 
 
 ## When Are ABA Assessments Conducted?
 

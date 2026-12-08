@@ -201,7 +201,7 @@ Here is how to facilitate that coordination:
 
 **Ask your BCBA to participate in IEP meetings.** Your BCBA has data on your child's current skills, detailed knowledge of their learning profile, and clinical expertise in designing effective behavioral supports. Their presence at an IEP meeting adds enormous value—and schools benefit from that expertise too.
 
-**Share [ABA data](https://ontargetaba.com/2026/02/14/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy/) with the school.** Skill acquisition data, behavior data, and program summaries from your child's ABA program are valuable inputs for the school's understanding of your child. Share them proactively.
+**Share [ABA data](/blog/posts/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy) with the school.** Skill acquisition data, behavior data, and program summaries from your child's ABA program are valuable inputs for the school's understanding of your child. Share them proactively.
 
 **Request that IEP goals and ABA goals be aligned.** When school goals and ABA goals target the same skills using consistent language and strategies, progress accelerates. Ask the IEP team and your BCBA to review each other's goals and coordinate.
 

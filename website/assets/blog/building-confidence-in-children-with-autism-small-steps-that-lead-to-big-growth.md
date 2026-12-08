@@ -110,7 +110,7 @@ Many autistic children want to connect with peers but feel unsure how. ABA thera
 * group sensory activities
 * shared movement or music tasks
 
-[Social confidence grows slowly](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/) but beautifully when children feel safe and respected in the process.
+[Social confidence grows slowly](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life) but beautifully when children feel safe and respected in the process.
 
 ### 5. Supporting Emotional Regulation
 

@@ -18,7 +18,7 @@ Communication is the bridge between a child's world and the people who love them
 
 At On Target ABA, we believe that every child has a voice. Through structured teaching, play-based learning, and compassionate support, our therapists help children communicate in ways that fit their unique abilities — whether that's through gestures, signs, pictures, or spoken words.
 
-This blog explores how [ABA therapy builds communication skills](https://ontargetaba.com/2025/10/18/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy/) step by step, helping children connect, share, and thrive.
+This blog explores how [ABA therapy builds communication skills](/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy) step by step, helping children connect, share, and thrive.
 
 ### Understanding Communication in ABA Therapy
 
@@ -96,7 +96,7 @@ Play turns therapy into connection — and connection builds language faster tha
 
 ### How Parents Can Support Communication at Home
 
-Communication grows strongest when therapy and home life align. Parents play a vital role in [reinforcing ABA strategies](https://ontargetaba.com/2025/10/20/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy/).
+Communication grows strongest when therapy and home life align. Parents play a vital role in [reinforcing ABA strategies](/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy).
 
 **Tips for Home Practice:**
 

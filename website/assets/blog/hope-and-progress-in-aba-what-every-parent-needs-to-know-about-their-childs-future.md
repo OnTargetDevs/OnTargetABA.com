@@ -24,7 +24,7 @@ The truth is, "okay" doesn't mean the same thing for every child — but with ti
 
 ### Understanding Progress in ABA Therapy
 
-[Progress in ABA therapy looks different for every child.](https://ontargetaba.com/2025/10/23/why-families-love-in-home-aba-therapy-for-personalized-autism-support/) For one, it might mean learning to use words or gestures to ask for help. For another, it could be staying calm in a new setting or joining peers during playtime.
+[Progress in ABA therapy looks different for every child.](/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support) For one, it might mean learning to use words or gestures to ask for help. For another, it could be staying calm in a new setting or joining peers during playtime.
 
 The most inspiring part? Each of these victories is a real milestone, no matter how small.
 

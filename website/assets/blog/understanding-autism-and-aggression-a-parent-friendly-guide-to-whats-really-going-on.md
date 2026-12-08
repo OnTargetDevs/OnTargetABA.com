@@ -174,7 +174,7 @@ A child's behavior might be saying:
 - "I'm confused."
 - "I don't have the words yet."
 
-When we respond with empathy and teach new skills, [children learn to communicate safely](https://ontargetaba.com/2025/12/09/parent-led-strategies-to-support-communication-in-children-with-autism/)—and families feel more confident supporting them.
+When we respond with empathy and teach new skills, [children learn to communicate safely](/blog/posts/parent-led-strategies-to-support-communication-in-children-with-autism)—and families feel more confident supporting them.
 
 ### When Should Parents Seek Extra Support?
 

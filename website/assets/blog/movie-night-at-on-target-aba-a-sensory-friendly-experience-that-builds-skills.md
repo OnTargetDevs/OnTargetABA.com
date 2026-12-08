@@ -22,7 +22,7 @@ With dimmed lights, comfy seating, and familiar faces, our center transformed in
 
 ## Creating a True Sensory-Friendly Movie Environment
 
-Many families hesitate to take their child to a public movie theater. The crowds, volume, and [unpredictable environment can be overwhelming](https://ontargetaba.com/2025/12/13/a-parents-guide-to-visiting-disneyland-with-a-child-with-autism/). That’s why we design Movie Night to be supportive and calm.
+Many families hesitate to take their child to a public movie theater. The crowds, volume, and [unpredictable environment can be overwhelming](/blog/posts/a-parents-guide-to-visiting-disneyland-with-a-child-with-autism). That’s why we design Movie Night to be supportive and calm.
 
 ### A Safe and Comfortable Setup
 
@@ -88,7 +88,7 @@ These experiences build resilience and confidence, helping children manage new e
 
 ## Flexible Thinking and Routine Expansion
 
-Trying something new — even something fun — can be a big step for many children with autism. Movie Night [gently introduced a new routine](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/) within a familiar setting, making it easier to explore a new experience while staying grounded.
+Trying something new — even something fun — can be a big step for many children with autism. Movie Night [gently introduced a new routine](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life) within a familiar setting, making it easier to explore a new experience while staying grounded.
 
 Over time, this flexibility carries into other areas of life such as school events, playdates, or family outings.
 

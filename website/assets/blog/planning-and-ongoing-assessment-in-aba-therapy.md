@@ -14,7 +14,7 @@ hidden: false
 
 Applied Behavior Analysis (ABA) therapy is widely recognized as one of the most effective approaches for helping individuals with autism spectrum disorder (ASD) build meaningful life skills. One of the key reasons ABA therapy is so effective is its structured planning process and continuous assessment.
 
-Each therapy program is carefully designed and supervised by a [Board Certified Behavior Analyst (BCBA)](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) who evaluates the learner's unique abilities, needs, and preferences. Rather than using a one-size-fits-all approach, ABA therapy programs are customized for each individual and adjusted regularly based on measurable progress.
+Each therapy program is carefully designed and supervised by a [Board Certified Behavior Analyst (BCBA)](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) who evaluates the learner's unique abilities, needs, and preferences. Rather than using a one-size-fits-all approach, ABA therapy programs are customized for each individual and adjusted regularly based on measurable progress.
 
 In this article, we will explore how ABA therapy programs are planned, how goals are created, and how ongoing assessment helps ensure meaningful and lasting progress.
 
@@ -181,7 +181,7 @@ This structured approach builds confidence and allows skills to develop graduall
 
 ## Ongoing Data Collection During Therapy
 
-[ABA therapy is a data-driven approach](https://ontargetaba.com/2026/02/14/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy/), meaning that therapists collect information during every session.
+[ABA therapy is a data-driven approach](/blog/posts/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy), meaning that therapists collect information during every session.
 
 Data may include:
 

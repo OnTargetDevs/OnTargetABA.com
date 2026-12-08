@@ -71,10 +71,10 @@ In reality, every session is guided by:
 * A detailed treatment plan
 * Individualized goals
 * Data collection
-* [Supervision by a BCBA](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/)
+* [Supervision by a BCBA](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team)
 * Ongoing progress monitoring
 
-Your child's RBT isn't "just playing." They're tracking communication attempts. They're measuring independence. They're observing social interactions. They're [reinforcing appropriate behavior.](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/)
+Your child's RBT isn't "just playing." They're tracking communication attempts. They're measuring independence. They're observing social interactions. They're [reinforcing appropriate behavior.](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change)
 
 It may feel relaxed. It may feel joyful. However, underneath that warmth is a clear clinical structure.
 
@@ -179,7 +179,7 @@ It's about helping your child thrive in everyday life.
 
 If you've ever walked into a session and thought, "This just looks like play," we want you to know: that's often the point.
 
-When [ABA therapy](https://ontargetaba.com/2025/12/03/is-aba-therapy-too-much-for-my-child-understanding-aba-therapy-schedules-preventing-burnout/) doesn't look like therapy, it often means your child is learning in a way that feels natural, motivating, and meaningful.
+When [ABA therapy](/blog/posts/is-aba-therapy-too-much-for-my-child-understanding-aba-therapy-schedules-preventing-burnout) doesn't look like therapy, it often means your child is learning in a way that feels natural, motivating, and meaningful.
 
 And when learning feels good, children grow.
 

@@ -32,7 +32,7 @@ For autistic teenagers specifically, several factors compound these differences:
 
 * **Adolescent brain development** is already disrupting emotional regulation, impulse control, and risk assessment for all teens. For autistic teens, this combines with existing sensory sensitivities and communication differences in ways that can feel overwhelming.
 * **Masking** — the practice of suppressing or camouflaging autistic traits to fit in with neurotypical peers — becomes more common and more exhausting during the teen years. A teen who appears "fine" at school may come home completely depleted and have very little capacity left for conversation.
-* [Anxiety and co-occurring conditions](https://ontargetaba.com/2026/04/30/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support/) are significantly more prevalent in autistic adolescents. Research consistently shows that autistic teens are at higher risk for anxiety and depression, and both conditions directly affect communication and social engagement.
+* [Anxiety and co-occurring conditions](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support) are significantly more prevalent in autistic adolescents. Research consistently shows that autistic teens are at higher risk for anxiety and depression, and both conditions directly affect communication and social engagement.
 * **Identity formation** is a central task of adolescence. Autistic teens are navigating not just who they are, but what it means to be autistic — and that process deserves to be honored, not rushed.
 
 Understanding these realities doesn't make communication easier overnight, but it does shift the lens from "why won't they talk to me?" to "what does my teen need from me right now?" That shift makes all the difference.
@@ -95,7 +95,7 @@ Forcing eye contact, asking them to "sit still," or interpreting self-regulatory
 
 ### **10. Seek Professional Support When You Need It**
 
-Knowing how to talk to an autistic teenager is a skill that develops over time — and it's perfectly okay to ask for help building it. [Speech-language pathologists](https://ontargetaba.com/2025/10/28/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together/), ABA therapists, and family therapists who specialize in autism can offer individualized guidance that no general article can fully replace.
+Knowing how to talk to an autistic teenager is a skill that develops over time — and it's perfectly okay to ask for help building it. [Speech-language pathologists](/blog/posts/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together), ABA therapists, and family therapists who specialize in autism can offer individualized guidance that no general article can fully replace.
 
 ABA therapy, in particular, can support autistic teens in building the communication and social skills they want to develop — not through forced compliance, but through meaningful, evidence-based strategies tailored to each individual's strengths and goals. Research from Stanford University published in 2024 confirmed that social communication skills can be meaningfully improved through short-term, structured intervention programs that involve both parents and school teams working in coordination.
 

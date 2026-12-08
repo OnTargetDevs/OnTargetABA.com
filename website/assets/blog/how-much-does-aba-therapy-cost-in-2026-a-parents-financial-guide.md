@@ -20,13 +20,13 @@ When building a comprehensive care plan for your child, understanding the financ
 
 However, because programs are highly individualized and intensive, it also tends to be a significant line item on a family’s radar.
 
-The primary resource guide featured on [ABA Navigator](https://abanavigator.com/resources/articles/how-much-does-aba-therapy-cost-2026) breaks down what [ABA therapy](https://ontargetaba.com/2026/06/16/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it/) actually costs in 2026, what drives those price variations, and—most importantly—how private insurance and public funding step in so that families rarely have to pay the full retail sticker price.
+The primary resource guide featured on [ABA Navigator](https://abanavigator.com/resources/articles/how-much-does-aba-therapy-cost-2026) breaks down what [ABA therapy](/blog/posts/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it) actually costs in 2026, what drives those price variations, and—most importantly—how private insurance and public funding step in so that families rarely have to pay the full retail sticker price.
 
 ## 1. The Baseline: Hourly Rates Without Insurance
 
 If a family chooses to pay entirely out of pocket without utilizing health insurance, the financial baseline is determined by an hourly rate structure. In the United States, the private-pay rate for ABA therapy typically ranges from $120 to $250 per hour of direct clinical service.
 
-This hourly rate is split across two distinct professional roles within your child’s [clinical team](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/), each billing at different price tiers reflecting their credentials:
+This hourly rate is split across two distinct professional roles within your child’s [clinical team](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team), each billing at different price tiers reflecting their credentials:
 
 - Board Certified Behavior Analysts (BCBAs): As master’s-level or doctoral-level professionals, BCBAs design, analyze, and oversee the entire therapy program. Their hourly billing rates sit higher on the spectrum, typically between $150 and $300 per hour for specialized assessments, direct program modifications, and mandatory parent coaching sessions.
 
@@ -72,7 +72,7 @@ Thanks to state [insurance](https://ontargetaba.com/insurance/) mandates across 
 
 ### Medicaid & State-Funded Support
 
-[Medicaid](https://ontargetaba.com/2026/07/08/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage/) is legally mandated to cover all medically necessary ABA therapy components for eligible children under federal Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) benefits. This pathway generally provides comprehensive care with zero out-of-pocket costs to the family.
+[Medicaid](/blog/posts/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage) is legally mandated to cover all medically necessary ABA therapy components for eligible children under federal Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) benefits. This pathway generally provides comprehensive care with zero out-of-pocket costs to the family.
 
 Supplemental Financial Resources
 

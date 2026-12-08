@@ -72,7 +72,7 @@ For children who aren’t yet reading, ABA therapy often starts with foundationa
 
 - Joint attention with books — Building the ability to sit, attend to, and engage with a book alongside an adult, which is foundational for shared reading experiences.
 
-These skills are taught using discrete trial training ([DTT](https://ontargetaba.com/blog/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families/)), natural environment teaching (NET), or a blend of both, depending on what works best for the individual child.
+These skills are taught using discrete trial training ([DTT](/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families)), natural environment teaching (NET), or a blend of both, depending on what works best for the individual child.
 
 ### 3. Teaching Phonics and Decoding
 
@@ -82,7 +82,7 @@ Once foundational skills are in place, therapists move into phonics-based instru
 
 - Prompting and fading strategies, gradually reducing support as the child becomes more independent
 
-- [Reinforcement systems](https://ontargetaba.com/blog/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/) tailored to what motivates the individual child, whether that’s praise, tokens, or preferred activities
+- [Reinforcement systems](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) tailored to what motivates the individual child, whether that’s praise, tokens, or preferred activities
 
 ### 4. Building Sight Word Vocabulary
 

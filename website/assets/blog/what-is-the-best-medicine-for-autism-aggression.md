@@ -12,7 +12,7 @@ hidden: false
 ---
 # What Is the Best Medicine for Autism Aggression? A Parent's Guide
 
-Aggression can be one of the most challenging behaviors for families of children with [autism spectrum disorder (ASD)](https://ontargetaba.com/2026/03/12/are-more-children-being-diagnosed-with-autism-understanding-asd-prevalence/). It can show up as hitting, kicking, biting, or intense emotional outbursts, often leaving parents feeling overwhelmed and unsure of the best way to help.
+Aggression can be one of the most challenging behaviors for families of children with [autism spectrum disorder (ASD)](/blog/posts/are-more-children-being-diagnosed-with-autism-understanding-asd-prevalence). It can show up as hitting, kicking, biting, or intense emotional outbursts, often leaving parents feeling overwhelmed and unsure of the best way to help.
 
 A common question many families ask is:
 
@@ -20,7 +20,7 @@ A common question many families ask is:
 
 The answer is not always straightforward. While there are medications that may help in certain situations, there is no single "best" medicine for autism aggression. Treatment depends on the individual child, the cause of the behavior, and a careful evaluation by a qualified medical professional.
 
-In many cases, behavioral therapy—especially [Applied Behavior Analysis (ABA)](https://ontargetaba.com/2026/02/09/how-aba-helps-children-with-autism-manage-big-feelings/)—is the first and most effective approach, with medication used only when necessary.
+In many cases, behavioral therapy—especially [Applied Behavior Analysis (ABA)](/blog/posts/how-aba-helps-children-with-autism-manage-big-feelings)—is the first and most effective approach, with medication used only when necessary.
 
 Let's explore what parents need to know.
 
@@ -102,11 +102,11 @@ Therapists analyze what happens before and after aggressive behavior to determin
 
 ### Teach Communication Skills
 
-Children learn how to express needs using words, gestures, or [communication devices](https://ontargetaba.com/2025/12/22/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/).
+Children learn how to express needs using words, gestures, or [communication devices](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system).
 
 ### Reinforce Positive Behavior
 
-Desired behaviors are encouraged through [rewards and positive reinforcement.](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/)
+Desired behaviors are encouraged through [rewards and positive reinforcement.](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change)
 
 ### Reduce Problem Behaviors
 

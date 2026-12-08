@@ -242,7 +242,7 @@ And that long-term independence is always the goal.
 
 ## Final Thoughts
 
-Executive function challenges can look like [behavior problems](https://ontargetaba.com/2025/10/18/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy/). However, more often than not, they reflect skill deficits — not character flaws.
+Executive function challenges can look like [behavior problems](/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy). However, more often than not, they reflect skill deficits — not character flaws.
 
 When children receive structured support, patience, and consistent reinforcement, those skills improve.
 

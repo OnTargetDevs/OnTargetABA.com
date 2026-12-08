@@ -16,7 +16,7 @@ hidden: false
 
 For children with autism, the world can sometimes feel unpredictable and overwhelming. That's why consistency is one of the most powerful tools in ABA therapy. Predictable structure helps children understand expectations, feel safe, and learn new skills faster.
 
-At On Target ABA, we've seen firsthand how [consistent routines create confidence](https://ontargetaba.com/2025/10/18/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy/) — both in therapy and at home. When the same strategies, rewards, and expectations are used across settings, learning doesn't just happen in sessions — it becomes part of everyday life.
+At On Target ABA, we've seen firsthand how [consistent routines create confidence](/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy) — both in therapy and at home. When the same strategies, rewards, and expectations are used across settings, learning doesn't just happen in sessions — it becomes part of everyday life.
 
 ### Why Consistency Matters in ABA
 

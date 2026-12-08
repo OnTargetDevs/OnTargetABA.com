@@ -122,7 +122,7 @@ Simply providing access to digital tools is not the same as using them therapeut
 
 **Follow the child's interests.** Choose games and activities that align with what the child already loves. A child who is passionate about trains will engage far more deeply with a train simulator or a virtual railroad museum than with a generic educational game. Interest-based engagement is the foundation of effective learning.
 
-**[Use visual supports.](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/)** Clear icons, step-by-step visual guides, and visual cues enhance understanding and reduce the cognitive load of navigating new tools. Many autistic children benefit from a visual schedule that shows when virtual activities occur and what comes before and after them.
+**[Use visual supports.](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive)** Clear icons, step-by-step visual guides, and visual cues enhance understanding and reduce the cognitive load of navigating new tools. Many autistic children benefit from a visual schedule that shows when virtual activities occur and what comes before and after them.
 
 **Introduce structured routines.** Incorporate virtual activities into daily routines for consistency and predictability. A child who knows that virtual museum time happens every Tuesday after lunch is a child who can prepare for and look forward to that activity — rather than experiencing it as an unexpected disruption.
 
@@ -192,10 +192,10 @@ _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with cente
 
 _[→ Contact us to learn about our family-centered approach to ABA therapy](https://ontargetaba.com/contact/)_
 
-_[→ Read: Natural Environment Teaching — ABA that meets children where they are](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/)_
+_[→ Read: Natural Environment Teaching — ABA that meets children where they are](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)_
 
-_[→ Read: Building independence in autistic children — 10 strategies](https://ontargetaba.com/2026/05/18/10-ways-to-build-your-autistic-childs-independence-starting-today/)_
+_[→ Read: Building independence in autistic children — 10 strategies](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)_
 
-_[→ Read: Practical daily life tips for autism caregivers](https://ontargetaba.com/2026/04/07/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism/)_
+_[→ Read: Practical daily life tips for autism caregivers](/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism)_
 
-_[→ Read: How to get started with ABA therapy at On Target ABA](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/)_
+_[→ Read: How to get started with ABA therapy at On Target ABA](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)_

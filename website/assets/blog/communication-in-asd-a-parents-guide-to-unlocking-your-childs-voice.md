@@ -67,7 +67,7 @@ If a child taps a picture card, hands you a toy, or uses a simple sign-language 
 
 There is a common, persistent myth that introducing alternative communication tools will prevent a child from ever speaking vocally. Speech-language pathology and behavioral data prove the exact opposite: AAC tools lower communication anxiety, which frequently acts as a catalyst for vocal speech.
 
-- [PEC (Picture Exchange Communication System)](https://ontargetaba.com/blog/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/): Teaching your child to physically hand you a picture icon to trade for a desired object.
+- [PEC (Picture Exchange Communication System)](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system): Teaching your child to physically hand you a picture icon to trade for a desired object.
 
 - [Speech-Generating Devices (AAC Apps)](https://aac.psu.edu/): Utilizing specialized tablet apps (like Proloquo2Go or TD Snap) where a child taps buttons to form sentences that the tablet reads aloud. This gives non-verbal individuals a robust, highly autonomous voice in public spaces.
 

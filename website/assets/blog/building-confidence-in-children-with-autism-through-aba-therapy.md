@@ -93,11 +93,11 @@ When children can:
 * Request help
 * Ask for a break
 * Express preferences
-* [Advocate for themselves](https://ontargetaba.com/2025/10/27/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves/)
+* [Advocate for themselves](/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves)
 
 They feel empowered.
 
-And [empowerment fuels confidence](https://ontargetaba.com/2026/02/10/building-confidence-in-children-with-autism-small-steps-that-lead-to-big-growth/).
+And [empowerment fuels confidence](/blog/posts/building-confidence-in-children-with-autism-small-steps-that-lead-to-big-growth).
 
 ### 4. Independence Creates Pride
 
@@ -197,7 +197,7 @@ It prepares them for:
 
 Confidence gives children the courage to advocate for themselves and pursue opportunities.
 
-And while [ABA therapy](https://ontargetaba.com/2026/02/05/how-play-based-aba-supports-real-world-learning/) may start with small daily goals, the long-term impact reaches far into adulthood.
+And while [ABA therapy](/blog/posts/how-play-based-aba-supports-real-world-learning) may start with small daily goals, the long-term impact reaches far into adulthood.
 
 Emotional regulation in ABA therapy often becomes the foundation for broader development.
 

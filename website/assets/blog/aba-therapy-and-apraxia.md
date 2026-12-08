@@ -42,7 +42,7 @@ Discrete trial training (DTT) breaks skills into small steps and practices them 
 
 ### Prompting and Reinforcement
 
-Prompts, such as a spoken or visual cue, help your child produce a target. You then gradually fade them as your child becomes more independent. [Positive reinforcement](https://ontargetaba.com/blog/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/) rewards effort and attempts, keeping excitement in practice even when speaking feels hard. 
+Prompts, such as a spoken or visual cue, help your child produce a target. You then gradually fade them as your child becomes more independent. [Positive reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) rewards effort and attempts, keeping excitement in practice even when speaking feels hard. 
 
 ### Natural Environment Teaching
 
@@ -56,11 +56,11 @@ Natural environment teaching (NET) builds practice into play and daily routines,
 
 When both apraxia and autism are present, it can be hard to tell which is behind a child’s speech challenges. Both can cause limited speech and make it hard to imitate sounds during testing. Because autism-related goals often target social and functional communication, and apraxia needs focused motor speech practice, many children benefit from both ABA and speech therapy. 
 
-A thorough evaluation by an SLP experienced in both autism and apraxia helps you and your child’s care team choose the right mix of speech therapy and ABA therapy for apraxia. Alternatively, if a child undergoes an [ABA assessment](https://ontargetaba.com/blog/planning-and-ongoing-assessment-in-aba-therapy/), apraxia can usually be detected in that evaluation as well. 
+A thorough evaluation by an SLP experienced in both autism and apraxia helps you and your child’s care team choose the right mix of speech therapy and ABA therapy for apraxia. Alternatively, if a child undergoes an [ABA assessment](/blog/posts/planning-and-ongoing-assessment-in-aba-therapy), apraxia can usually be detected in that evaluation as well. 
 
 ### The Treatment Route for Apraxia and Autism
 
-After a diagnosis of apraxia, speech therapy is the core treatment. If your child also has an [autism diagnosis](https://ontargetaba.com/blog/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing/), ABA therapy is recommended. The SLP or ABA team can introduce augmentative and alternative communication (AAC) at any stage to give your child a reliable way to communicate right now. When the SLP and ABA teams share goals and synchronize efforts, your child gets consistent support across settings. 
+After a diagnosis of apraxia, speech therapy is the core treatment. If your child also has an [autism diagnosis](/blog/posts/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing), ABA therapy is recommended. The SLP or ABA team can introduce augmentative and alternative communication (AAC) at any stage to give your child a reliable way to communicate right now. When the SLP and ABA teams share goals and synchronize efforts, your child gets consistent support across settings. 
 
 ![A therapist and child using an AAC device, sometimes used with speech therapy and ABA for apraxia. ](/assets/blog/images/aba-therapy-and-apraxia/Argo-frame-2-7.webp)
 
@@ -68,7 +68,7 @@ After a diagnosis of apraxia, speech therapy is the core treatment. If your chil
 
 Speech therapy and ABA therapy play different but complementary roles for children with apraxia. The SLP targets the motor planning behind speech while the ABA team focuses on motivation, practice, and using communication skills in daily life.
 
-When the two teams collaborate, your child can practice speech goals more often than weekly speech sessions allow, thus accelerating progress. The table below compares the various aspects of [speech therapy vs. ABA therapy](https://ontargetaba.com/blog/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together/) for children with apraxia.  
+When the two teams collaborate, your child can practice speech goals more often than weekly speech sessions allow, thus accelerating progress. The table below compares the various aspects of [speech therapy vs. ABA therapy](/blog/posts/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together) for children with apraxia.  
 
 |  | Speech Therapy | ABA Therapy |
 | --- | --- | --- |

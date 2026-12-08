@@ -58,7 +58,7 @@ So when your child makes any communication attempt — even a small one — cele
 
 ### When to Bring in Professional Support
 
-Parent-led strategies are incredibly powerful, but many families also benefit from professional guidance. In ABA therapy, communication goals are individualized, which means your child's program is tailored to how they learn best. [Therapists can help identify](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) why communication might be challenging and provide structured steps to support language, gestures, imitation, and social skills.
+Parent-led strategies are incredibly powerful, but many families also benefit from professional guidance. In ABA therapy, communication goals are individualized, which means your child's program is tailored to how they learn best. [Therapists can help identify](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) why communication might be challenging and provide structured steps to support language, gestures, imitation, and social skills.
 
 At On Target ABA, we work hand-in-hand with parents to ensure that communication support isn't something that happens only in a therapy room — it becomes part of your family's everyday rhythm.
 

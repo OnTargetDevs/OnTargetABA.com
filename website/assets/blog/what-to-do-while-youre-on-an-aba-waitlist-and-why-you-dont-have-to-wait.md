@@ -38,13 +38,13 @@ Your child's pediatrician may be able to refer you to speech-language therapy, o
 
 ### 3. Learn the Basics of ABA Yourself
 
-You don't need to be a [BCBA](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) to apply basic behavioral principles at home. There are reputable books and online resources that explain ABA fundamentals in parent-friendly language. Understanding concepts like positive reinforcement, functional communication, and [antecedent-behavior-consequence (ABC)](https://ontargetaba.com/2026/03/14/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained/) chains can help you be a more effective partner when therapy does begin.
+You don't need to be a [BCBA](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) to apply basic behavioral principles at home. There are reputable books and online resources that explain ABA fundamentals in parent-friendly language. Understanding concepts like positive reinforcement, functional communication, and [antecedent-behavior-consequence (ABC)](/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained) chains can help you be a more effective partner when therapy does begin.
 
 Some titles worth exploring: "Autism Breakthrough" by Raun K. Kaufman, and "The Verbal Behavior Approach" by Mary Barbera are parent favorites. Always cross-reference advice with your eventual BCBA.
 
 ### 4. Build Routine and Predictability at Home
 
-Children with autism often thrive in structured, predictable environments. While waiting for therapy, focus on establishing [consistent daily routines](https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/) — regular mealtimes, bedtimes, and transition cues. Use visual schedules (simple pictures showing the sequence of the day) to help your child know what to expect. This kind of environmental scaffolding supports the work ABA therapy will build on.
+Children with autism often thrive in structured, predictable environments. While waiting for therapy, focus on establishing [consistent daily routines](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive) — regular mealtimes, bedtimes, and transition cues. Use visual schedules (simple pictures showing the sequence of the day) to help your child know what to expect. This kind of environmental scaffolding supports the work ABA therapy will build on.
 
 ### 5. Document Your Child's Behaviors
 
@@ -52,7 +52,7 @@ Start keeping a log. Note the behaviors that concern you most — what triggers 
 
 ### 6. Connect With Other Parents
 
-The [autism parenting community](https://ontargetaba.com/2026/01/27/finding-your-community-a-guide-for-families-of-children-with-autism/) is one of the most generous, battle-tested communities you'll ever find. Local Facebook groups, the Autism Society of America, and state-specific support networks connect you with parents who have navigated exactly what you're going through. They know which providers have shorter waits, which ones have stellar reputations, and which strategies have helped their children.
+The [autism parenting community](/blog/posts/finding-your-community-a-guide-for-families-of-children-with-autism) is one of the most generous, battle-tested communities you'll ever find. Local Facebook groups, the Autism Society of America, and state-specific support networks connect you with parents who have navigated exactly what you're going through. They know which providers have shorter waits, which ones have stellar reputations, and which strategies have helped their children.
 
 ### 7. Explore Your Insurance Coverage Now
 
@@ -77,7 +77,7 @@ At On Target ABA, we exist specifically to close the gap between diagnosis and t
 We also offer on-site autism evaluations at our centers, so you don't have to wait for a separate facility to assess your child before starting therapy. It's one less obstacle between where you are and where your child needs to be.
 
 → [Learn how our intake process works](https://ontargetaba.com/pre-intake-form/)
-→ [Read about how long ABA therapy takes to work](https://ontargetaba.com/2025/11/11/how-long-does-it-take-for-aba-therapy-to-work/)
+→ [Read about how long ABA therapy takes to work](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
 → [Contact us to see if we have availability in your area](https://ontargetaba.com/contact/)
 
 > Waiting is hard. But you don't have to wait alone — and you may not have to wait as long as you think.

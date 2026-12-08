@@ -20,7 +20,7 @@ Your child doesn't need a "perfect year" to make meaningful progress. What matte
 
 ### Celebrate What You've Already Accomplished
 
-Before jumping into new goals, take a moment to look back. Maybe your [child learned a new routine](https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/), tried a new food, made a new sound, or tolerated a new environment. Those moments count — and they matter.
+Before jumping into new goals, take a moment to look back. Maybe your [child learned a new routine](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive), tried a new food, made a new sound, or tolerated a new environment. Those moments count — and they matter.
 
 Parents often underestimate how much growth happens quietly, in daily life. But progress doesn't disappear just because it wasn't dramatic.
 
@@ -36,7 +36,7 @@ Small goals lead to sustainable progress — and help keep the whole family enco
 
 ### Give Yourself Permission to Rest
 
-Being a parent is not a sprint. It's okay to take breaks, say no to extra commitments, or slow down when life feels heavy. [Rest doesn't delay progress](https://ontargetaba.com/2026/01/08/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges/) — it makes progress possible.
+Being a parent is not a sprint. It's okay to take breaks, say no to extra commitments, or slow down when life feels heavy. [Rest doesn't delay progress](/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges) — it makes progress possible.
 
 ### You're Not Alone This Year
 

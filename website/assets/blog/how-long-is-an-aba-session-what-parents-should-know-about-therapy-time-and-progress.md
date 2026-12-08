@@ -141,7 +141,7 @@ Ask questions like:
 
 💙 "What are today's goals?"
 
-💙 "[How can we reinforce this skill at home?](https://ontargetaba.com/2025/10/18/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day/)"
+💙 "[How can we reinforce this skill at home?](/blog/posts/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day)"
 
 💙 "Is my child ready for longer or shorter sessions?"
 

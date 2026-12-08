@@ -154,11 +154,11 @@ Even with preparation, some rainy and snowy days will be tough. That’s normal.
 
 5. Return to the visual schedule once your child is regulated.
 
-Remember to take care of yourself too. Long indoor days are [tiring for parents and caregivers](https://ontargetaba.com/blog/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers/).
+Remember to take care of yourself too. Long indoor days are [tiring for parents and caregivers](/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers).
 
 ## How ABA Therapy Helps Kids Handle Change
 
-Flexibility is a skill, and like any skill, it can be taught. [ABA therapy helps children learn to cope with changes in routine](https://ontargetaba.com/blog/your-questions-about-aba-therapy-answered/), tolerate new sensory experiences, communicate their needs, and use calming strategies when they feel overwhelmed. Therapists can also help families create visual schedules, social stories, and step-by-step plans for challenges like getting dressed for winter.
+Flexibility is a skill, and like any skill, it can be taught. [ABA therapy helps children learn to cope with changes in routine](/blog/posts/your-questions-about-aba-therapy-answered), tolerate new sensory experiences, communicate their needs, and use calming strategies when they feel overwhelmed. Therapists can also help families create visual schedules, social stories, and step-by-step plans for challenges like getting dressed for winter.
 
 At [On Target ABA](https://ontargetaba.com/everything-you-need-to-know-aba-therapy/), we support children ages 2–12 through center-based, home-based, and school-based programs in Ohio and Utah. Our team works with families to build real-life skills for every season, including the rainy and snowy ones.
 

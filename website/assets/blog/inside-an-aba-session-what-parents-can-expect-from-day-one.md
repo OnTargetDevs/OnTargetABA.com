@@ -131,6 +131,6 @@ Whether at home or in our centers across Ohio and Utah, we make ABA therapy a po
 
 ### Conclusion: Your First Day Is the Start of Something Amazing
 
-[Starting ABA therapy is a big decision](https://ontargetaba.com/2025/08/06/what-to-expect-starting-aba-therapy/) — and a hopeful one. Every session brings your child closer to communication, confidence, and independence.
+[Starting ABA therapy is a big decision](/blog/posts/what-to-expect-starting-aba-therapy) — and a hopeful one. Every session brings your child closer to communication, confidence, and independence.
 
 At On Target ABA, we're honored to walk this journey with you — from day one to every milestone that follows.

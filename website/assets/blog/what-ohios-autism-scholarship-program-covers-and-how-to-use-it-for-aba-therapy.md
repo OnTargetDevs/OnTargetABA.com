@@ -70,7 +70,7 @@ Once approved, you'll be notified of your scholarship amount. Your provider work
 
 Ohio also offers the DODD (Department of Developmental Disabilities) Medicaid Waiver, which covers ABA therapy among other services for eligible individuals. The key differences:
 
-- The [ASP is an educational scholarship tied to IEP services](https://ontargetaba.com/2026/03/04/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child/). It covers therapy delivered in an educational context.
+- The [ASP is an educational scholarship tied to IEP services](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child). It covers therapy delivered in an educational context.
 - The DODD Waiver is a Medicaid-based program covering a broader range of community and residential supports.
 - Some families use both — ASP for school-age educational therapy, and other funding streams for additional support.
 
@@ -93,6 +93,6 @@ It's everything they need — in one place that's built for them.
 [→ Learn about our Ohio center locations](https://ontargetaba.com/locations/)  
 [→ Read about our center-based ABA therapy](https://ontargetaba.com/center-based-aba-therapy/)  
 [→ Contact us to ask about ASP enrollment](https://ontargetaba.com/contact/)  
-[→ Read: ABA at home vs. center vs. school — which is right for your child?](https://ontargetaba.com/2026/03/30/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/)
+[→ Read: ABA at home vs. center vs. school — which is right for your child?](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 
 > The Autism Scholarship Program can fund both your child's therapy and education — at On Target ABA, those two things happen in one place.

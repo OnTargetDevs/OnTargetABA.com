@@ -58,7 +58,7 @@ During busy holidays, it's easy to focus on what's challenging — but praise wo
 
 *"I love how you shared your toy with your cousin!"*
 
-[Positive reinforcement helps](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/) children understand what behaviors are expected while building confidence and joy.
+[Positive reinforcement helps](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) children understand what behaviors are expected while building confidence and joy.
 
 If needed, bring small reinforcers — like favorite snacks or toys — for calm moments between activities.
 

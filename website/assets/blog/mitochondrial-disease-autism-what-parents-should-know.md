@@ -42,7 +42,7 @@ Some children meet full criteria for autism spectrum disorder (ASD).
 
 #### 2. A child with mitochondrial disease may show some autism-like signs.
 
-This may include things like differences in communication, challenges with social skills, or repetitive behaviors — but not enough for a full [ASD diagnosis](https://ontargetaba.com/2025/12/27/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child/).
+This may include things like differences in communication, challenges with social skills, or repetitive behaviors — but not enough for a full [ASD diagnosis](/blog/posts/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child).
 
 #### 3. A child may have mitochondrial disease with no autism-related symptoms at all.
 

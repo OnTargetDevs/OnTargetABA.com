@@ -119,7 +119,7 @@ It may look like:
 
 These changes may feel small, but they are meaningful.
 
-Emotional regulation in [ABA therapy measures these improvements](https://ontargetaba.com/2026/02/14/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy/) carefully, so progress isn't overlooked.
+Emotional regulation in [ABA therapy measures these improvements](/blog/posts/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy) carefully, so progress isn't overlooked.
 
 ## Why Setbacks Don't Mean Failure
 
@@ -127,7 +127,7 @@ It's important to remember that emotional growth isn't linear.
 
 Even adults have difficult days.
 
-Sleep issues, illness, [schedule changes](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/), or sensory overload can temporarily affect a child's regulation. However, what matters most is the overall trend.
+Sleep issues, illness, [schedule changes](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive), or sensory overload can temporarily affect a child's regulation. However, what matters most is the overall trend.
 
 If recovery time shortens, coping strategies increase, and intensity decreases over weeks and months, that is strong progress.
 
@@ -147,7 +147,7 @@ Simple strategies include:
 
 For example, instead of waiting for a meltdown, practice deep breathing during playtime. When calm strategies are rehearsed often, they become easier to access during difficult moments.
 
-Consistency between therapy and home creates [powerful reinforcement](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/).
+Consistency between therapy and home creates [powerful reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change).
 
 ## Emotional Regulation Builds Confidence
 

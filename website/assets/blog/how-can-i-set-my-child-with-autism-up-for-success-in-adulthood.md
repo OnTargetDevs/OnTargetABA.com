@@ -61,7 +61,7 @@ These experiences help your child learn cooperation, turn-taking, flexible think
 
 ### 4. Strengthen Emotional Regulation
 
-Adulthood brings stress—and [emotional regulation is essential for independence](https://ontargetaba.com/2025/12/15/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most/).
+Adulthood brings stress—and [emotional regulation is essential for independence](/blog/posts/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most).
 
 Teach your child:
 
@@ -117,7 +117,7 @@ Self-advocacy empowers your child to navigate the world confidently.
 
 ### 8. Partner With Your ABA Team Long-Term
 
-Families succeed when home routines, school supports, and ABA strategies work together. Your [On Target ABA team](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) can help you:
+Families succeed when home routines, school supports, and ABA strategies work together. Your [On Target ABA team](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) can help you:
 
 * Build independence step-by-step
 * Encourage communication growth

@@ -70,7 +70,7 @@ That distinction can affect coverage limits — which is why verifying benefits 
 
 ## Estimated Expenses for ABA Therapy in Ohio With Private Insurance
 
-If you have private insurance, your [out-of-pocket costs](https://ontargetaba.com/2025/08/06/what-to-expect-starting-aba-therapy/) usually depend on:
+If you have private insurance, your [out-of-pocket costs](/blog/posts/what-to-expect-starting-aba-therapy) usually depend on:
 
 ### Step 1: Deductible
 
@@ -182,7 +182,7 @@ Some families use secondary insurance or Medicaid waivers to reduce costs furthe
 
 ## Why Early Intervention Can Be Cost-Effective Long-Term
 
-It may sound counterintuitive, but intensive [therapy early in life](https://ontargetaba.com/2025/10/25/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism/) can sometimes reduce long-term support needs.
+It may sound counterintuitive, but intensive [therapy early in life](/blog/posts/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism) can sometimes reduce long-term support needs.
 
 Research consistently shows that early behavioral intervention can improve:
 
@@ -201,7 +201,7 @@ Only you can answer that for your family.
 
 Because ABA therapy focuses on meaningful, functional skills — like communication, self-care, emotional regulation, and safety — families often notice real-life improvements.
 
-And when therapy is covered through [Ohio insurance or Medicaid](https://ontargetaba.com/2025/11/05/understanding-medicaid-aba-therapy-what-parents-need-to-know/), financial barriers become more manageable.
+And when therapy is covered through [Ohio insurance or Medicaid](/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know), financial barriers become more manageable.
 
 ## Questions to Ask Your ABA Provider About Cost
 

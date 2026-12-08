@@ -64,7 +64,7 @@ Therapists may work on:
 * Handling "no" when something isn't purchased
 * Practicing money exchange skills
 
-These small moments [build regulation and communication](https://ontargetaba.com/2026/02/16/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings/).
+These small moments [build regulation and communication](/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings).
 
 ### Restaurant Skills
 
@@ -235,7 +235,7 @@ When children practice these skills early, they build lifelong habits.
 
 If public outings currently feel stressful, you are not alone.
 
-Many [families limit outings](https://ontargetaba.com/2025/11/17/traveling-with-a-child-who-has-autism-how-aba-therapy-helps-families-prepare-adapt-enjoy-the-journey/) because they feel unpredictable or overwhelming.
+Many [families limit outings](/blog/posts/traveling-with-a-child-who-has-autism-how-aba-therapy-helps-families-prepare-adapt-enjoy-the-journey) because they feel unpredictable or overwhelming.
 
 However, with structured support, gradual exposure, and consistent reinforcement, those same outings can become manageable — and even enjoyable.
 

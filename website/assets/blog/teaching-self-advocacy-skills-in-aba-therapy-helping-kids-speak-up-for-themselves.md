@@ -40,7 +40,7 @@ When a child learns to say, "I'm done," or "I'd like blue," they move toward sel
 
 **2. Improves Communication**
 
-Self-advocacy encourages meaningful expression, not simply following prompts. [Kids communicate](https://ontargetaba.com/2025/10/21/communication-skills-in-aba-from-gestures-to-words-and-beyond/) why they feel something, not just that they feel something.
+Self-advocacy encourages meaningful expression, not simply following prompts. [Kids communicate](/blog/posts/communication-skills-in-aba-from-gestures-to-words-and-beyond) why they feel something, not just that they feel something.
 
 **3. Supports Emotional Regulation**
 

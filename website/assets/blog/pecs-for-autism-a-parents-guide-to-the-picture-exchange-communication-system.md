@@ -124,7 +124,7 @@ Here are ways to help at home—without turning everything into a lesson:
 
 - Keep a few PECS pictures accessible during meals, play, or routines.
 - Pause before giving your child something—you might be surprised what they hand you.
-- [Celebrate every communication moment, big or small.](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/)
+- [Celebrate every communication moment, big or small.](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change)
 - Let your child pick pictures for their favorite foods, shows, toys, or places.
 - Partner with your child's BCBA or RBT to stay consistent with the phase they're working on.
 
@@ -134,7 +134,7 @@ The more natural communication feels, the faster children build skills.
 
 Communication isn't just about words.
 
-It's about connection, confidence, and [the ability to express wants](https://ontargetaba.com/2025/12/09/parent-led-strategies-to-support-communication-in-children-with-autism/), needs, and feelings in a way that feels right for each child.
+It's about connection, confidence, and [the ability to express wants](/blog/posts/parent-led-strategies-to-support-communication-in-children-with-autism), needs, and feelings in a way that feels right for each child.
 
 Whether a child speaks verbally, uses pictures, or communicates in a mix of different ways, what matters most is this:
 

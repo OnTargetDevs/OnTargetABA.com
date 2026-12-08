@@ -27,7 +27,7 @@ At [On Target ABA](https://ontargetaba.com/), Functional Behavior Assessments pr
 
 ## What Is a Functional Behavior Assessment?
 
-**A Functional Behavior Assessment (FBA) identifies the conditions surrounding a behavior and the purpose it serves for the child.** Instead of focusing only on the behavior itself, a [Board Certified Behavior Analyst](https://ontargetaba.com/blog/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy/) (BCBA) uses an FBA to examine the events leading up to the behavior, alongside the behavior itself, and the response immediately afterward. Clinicians refer to these as the antecedent, behavior, and consequence.
+**A Functional Behavior Assessment (FBA) identifies the conditions surrounding a behavior and the purpose it serves for the child.** Instead of focusing only on the behavior itself, a [Board Certified Behavior Analyst](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) (BCBA) uses an FBA to examine the events leading up to the behavior, alongside the behavior itself, and the response immediately afterward. Clinicians refer to these as the antecedent, behavior, and consequence.
 
 Information gathered during an FBA serves as the basis for a behavior support plan. The ABA functional assessment identifies patterns across settings, people, activities, and times of day, allowing clinicians and educators to teach replacement skills and reduce behaviors that interfere with learning, communication, or daily routines.
 
@@ -121,7 +121,7 @@ An effective Behavior Intervention Plan does not focus only on reducing a behavi
 
 After the plan begins, teachers, therapists, and caregivers continue collecting data. They record whether the behavior is becoming less frequent and whether the child is using the replacement skill. The team reviews this information regularly and updates the plan when needed. 
 
-For children who receive special education services, the Behavior Intervention Plan becomes part of the [Individualized Education Program](https://ontargetaba.com/blog/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads/) (IEP). The IEP team reviews the plan during regular IEP meetings and revises it as the child’s needs change. 
+For children who receive special education services, the Behavior Intervention Plan becomes part of the [Individualized Education Program](/blog/posts/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads) (IEP). The IEP team reviews the plan during regular IEP meetings and revises it as the child’s needs change. 
 
 ### Functional Behavior Assessments at On Target ABA
 

@@ -56,7 +56,7 @@ Because the appropriate response to each is completely different — and confusi
 
 Responding to a meltdown as if it were a tantrum ("You're doing this for attention, just ignore it") fails the child in crisis and can escalate the situation. Responding to a tantrum as if it were a meltdown ("I'll wait until they calm down and then give them what they want") can inadvertently reinforce the tantrum.
 
-Your [BCBA's job is to help you clearly understand](https://ontargetaba.com/2026/03/23/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/) which is which for your specific child — because every child's patterns are unique — and to design strategies for both.
+Your [BCBA's job is to help you clearly understand](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter) which is which for your specific child — because every child's patterns are unique — and to design strategies for both.
 
 ## How ABA Therapy Addresses Meltdowns
 
@@ -98,8 +98,8 @@ Importantly, ABA therapy also works on building tolerance — helping children g
 
 [→ Learn about how On Target ABA builds individualized behavior support plans](https://ontargetaba.com/our-process/)
 
-[→ Read: What happens in a first ABA session?](https://ontargetaba.com/2025/11/10/the-first-week-of-aba-therapy-what-parents-can-expect/)
+[→ Read: What happens in a first ABA session?](/blog/posts/the-first-week-of-aba-therapy-what-parents-can-expect)
 
-[→ Read: How long does ABA therapy take to work?](https://ontargetaba.com/2025/11/11/how-long-does-it-take-for-aba-therapy-to-work/)
+[→ Read: How long does ABA therapy take to work?](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
 
 [→ Contact us to get support for your child's behavioral challenges](https://ontargetaba.com/contact/)

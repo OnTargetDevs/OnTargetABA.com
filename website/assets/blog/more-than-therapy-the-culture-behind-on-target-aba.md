@@ -68,7 +68,7 @@ Every company has values written somewhere. At On Target ABA, we try to live our
 
 We see the overwhelmed parent, the lost child, the struggling family. Every interaction — from the intake call to the last session of the week — is guided by genuine empathy. Not the performed version of empathy that shows up in mission statements. The actual thing: the recognition that the people who come to us are navigating something genuinely hard, and that how we make them feel matters as much as what we do for them.
 
-Compassion at On Target ABA looks like a front desk team that knows your family's situation. A BCBA who follows up after a hard week without being asked. An RBT who notices that a child is having an off day [before the session starts](https://ontargetaba.com/2025/10/25/inside-an-aba-session-what-parents-can-expect-from-day-one/) and adjusts accordingly. Small moments, every day, that add up to a family that feels genuinely supported.
+Compassion at On Target ABA looks like a front desk team that knows your family's situation. A BCBA who follows up after a hard week without being asked. An RBT who notices that a child is having an off day [before the session starts](/blog/posts/inside-an-aba-session-what-parents-can-expect-from-day-one) and adjusts accordingly. Small moments, every day, that add up to a family that feels genuinely supported.
 
 #### **Excellence**
 
@@ -153,7 +153,7 @@ Reach out — by phone, by the contact form on our website, or by email. The fir
 At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
 [→ Contact us to take the first step](https://ontargetaba.com/contact/)
-[→ Read: How to get started with ABA therapy — a step-by-step guide](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/)
-[→ Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/)
-[→ Read: What is ABA therapy? A complete guide for families](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/)
-[→ Read: Real progress — what milestones look like in ABA therapy](https://ontargetaba.com/2025/12/06/what-progress-actually-looks-like-in-aba-beyond-big-milestones/)
+[→ Read: How to get started with ABA therapy — a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
+[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)
+[→ Read: What is ABA therapy? A complete guide for families](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
+[→ Read: Real progress — what milestones look like in ABA therapy](/blog/posts/what-progress-actually-looks-like-in-aba-beyond-big-milestones)

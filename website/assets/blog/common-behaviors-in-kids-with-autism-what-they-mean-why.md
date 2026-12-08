@@ -72,7 +72,7 @@ Many children with autism strongly prefer routines, specific orders of operation
 
 ### 4. Meltdowns and Shutdowns
 
-A [meltdown](https://ontargetaba.com/blog/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/)is an intense response to overwhelm — crying, yelling, dropping to the floor, or aggression — that is different from a typical tantrum because it isn’t goal-directed; the child isn’t trying to get something, they’re overloaded. A shutdown is the quieter version: withdrawal, going nonverbal, or appearing to “check out.”
+A [meltdown](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)is an intense response to overwhelm — crying, yelling, dropping to the floor, or aggression — that is different from a typical tantrum because it isn’t goal-directed; the child isn’t trying to get something, they’re overloaded. A shutdown is the quieter version: withdrawal, going nonverbal, or appearing to “check out.”
 
 - Often triggered by sensory overload, unexpected change, or accumulated stress (“the straw that broke the camel’s back”)
 
@@ -82,7 +82,7 @@ A [meltdown](https://ontargetaba.com/blog/meltdowns-vs-tantrums-whats-the-differ
 
 ### 5. Difficulty With Eye Contact and Social Reciprocity
 
-Many children with autism find [direct eye contact uncomfortable](https://ontargetaba.com/blog/autism-and-eye-contact-what-every-family-needs-to-know/) or even physically distracting, and may have difficulty with typical back-and-forth social exchanges like turn-taking in conversation or shared attention (pointing something out to share interest).
+Many children with autism find [direct eye contact uncomfortable](/blog/posts/autism-and-eye-contact-what-every-family-needs-to-know) or even physically distracting, and may have difficulty with typical back-and-forth social exchanges like turn-taking in conversation or shared attention (pointing something out to share interest).
 
 - Avoiding eye contact does not mean a child isn’t listening or engaged
 
@@ -92,7 +92,7 @@ Many children with autism find [direct eye contact uncomfortable](https://ontarg
 
 6. Restricted or Intense Interests
 
-A strong, [focused interest in a specific topic](https://ontargetaba.com/blog/autism-and-trains-why-so-many-autistic-children-love-them-and-how-to-use-that-love/) — trains, dinosaurs, numbers, a particular show — is extremely common. These interests can be a source of joy, expertise, and motivation, and skilled ABA teams often use them as reinforcement to teach other skills.
+A strong, [focused interest in a specific topic](/blog/posts/autism-and-trains-why-so-many-autistic-children-love-them-and-how-to-use-that-love) — trains, dinosaurs, numbers, a particular show — is extremely common. These interests can be a source of joy, expertise, and motivation, and skilled ABA teams often use them as reinforcement to teach other skills.
 
 - Can look “obsessive” to outsiders but is often a genuine source of comfort and confidence
 

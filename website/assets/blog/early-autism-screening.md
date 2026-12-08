@@ -92,7 +92,7 @@ If your child ‘fails’ an autism screening, it simply means the results sugge
 
 It does not mean that your child definitely has autism, or that there is no hope.
 
-Some children who screen positive for autism may later receive different developmental diagnoses. Others may qualify for[support services](https://ontargetaba.com/2026/03/04/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child/) even without a formal ASD diagnosis.
+Some children who screen positive for autism may later receive different developmental diagnoses. Others may qualify for[support services](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child) even without a formal ASD diagnosis.
 
 ### If Autism Screening Confirms the Need for Evaluation
 

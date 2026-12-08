@@ -122,7 +122,7 @@ How On Target ABA Approaches Stimming
 
 At On Target ABA, stimming is never viewed as a problem to eliminate. It is viewed as information — data about a child’s sensory experience, emotional state, and regulatory needs.
 
-When our [BCBAs assess a child’s stimming behaviors](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/), the first questions are always: what is this stim doing for this child? What need does it serve? What is the child communicating through it? And how can we ensure that need is being met as effectively and safely as possible?
+When our [BCBAs assess a child’s stimming behaviors](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team), the first questions are always: what is this stim doing for this child? What need does it serve? What is the child communicating through it? And how can we ensure that need is being met as effectively and safely as possible?
 
 Our approach to stimming is grounded in acceptance, curiosity, and respect. We train our RBTs to observe stimming without redirecting it reflexively — to see it as a window into the child’s experience, not a behavior to manage away. We involve parents in understanding what their child’s stims mean and how to respond to them in ways that support regulation rather than inadvertently increasing distress.
 
@@ -150,7 +150,7 @@ Absolutely. Happy stimming — hand flapping at an exciting moment, spinning wit
 At On Target ABA, we serve children ages 2 to 7 (older children up to 12 case by case) across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans, including many Medicaid plans.
 
 [→ Contact us to learn more about our approach to ABA therapy](https://ontargetaba.com/contact/)  
-[→ Read: Meltdowns vs. tantrums — understanding the difference](https://ontargetaba.com/2026/04/06/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/)  
-[→ Read: What is Natural Environment Teaching (NET)?](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/)  
-[→ Read: ABA therapy ethics — what every family should know](https://ontargetaba.com/2026/04/08/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider/)  
-[→ Read: Communication breakthroughs in ABA therapy](https://ontargetaba.com/2026/04/06/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy/)
+[→ Read: Meltdowns vs. tantrums — understanding the difference](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)  
+[→ Read: What is Natural Environment Teaching (NET)?](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  
+[→ Read: ABA therapy ethics — what every family should know](/blog/posts/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider)  
+[→ Read: Communication breakthroughs in ABA therapy](/blog/posts/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy)

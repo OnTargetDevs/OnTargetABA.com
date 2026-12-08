@@ -84,7 +84,7 @@ That last point is a big one. ABA aims to build skills that work in everyday lif
 ## How BCBAs and RBTs use fidgets with intention
 
 
-In [ABA therapy](https://ontargetaba.com/blog/your-questions-about-aba-therapy-answered/), a fidget is part of the child’s plan, not an extra handed out at random. The BCBA designs the approach, and the RBT carries it out during sessions. The process usually looks like this:
+In [ABA therapy](/blog/posts/your-questions-about-aba-therapy-answered), a fidget is part of the child’s plan, not an extra handed out at random. The BCBA designs the approach, and the RBT carries it out during sessions. The process usually looks like this:
 
 1. Observe and assess. The team watches when and where the child seeks movement or touch, and what happens before and after.
 

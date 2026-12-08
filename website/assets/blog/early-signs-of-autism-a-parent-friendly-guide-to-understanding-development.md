@@ -62,7 +62,7 @@ But with support, children can learn to connect, engage, and communicate in ways
 
 ### 3. Early Signs in Play and Learning
 
-[Play is how young children learn](https://ontargetaba.com/2025/11/13/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress/) — and differences in play may be early indicators.
+[Play is how young children learn](/blog/posts/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress) — and differences in play may be early indicators.
 
 You may notice:
 
@@ -91,7 +91,7 @@ These behaviors are meaningful—they communicate a need.
 
 Not necessarily.
 
-Many children with language delays, hearing differences, anxiety, or sensory processing differences may show similar behaviors. But when multiple early signs appear together, it's best to seek evaluation so you can [understand your child's developmental profile](https://ontargetaba.com/2025/11/07/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare/).
+Many children with language delays, hearing differences, anxiety, or sensory processing differences may show similar behaviors. But when multiple early signs appear together, it's best to seek evaluation so you can [understand your child's developmental profile](/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare).
 
 Most importantly:
 
@@ -139,7 +139,7 @@ At [On Target ABA](https://ontargetaba.com/our-process/), we create individualiz
 
 ### Final Thoughts: You're Not Alone on This Journey
 
-[Noticing the early signs of autism isn't a moment of fear](https://ontargetaba.com/2025/12/27/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child/) — it's a moment of awareness. A moment of strength. A moment that begins your child's journey toward support, understanding, and growth.
+[Noticing the early signs of autism isn't a moment of fear](/blog/posts/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child) — it's a moment of awareness. A moment of strength. A moment that begins your child's journey toward support, understanding, and growth.
 
 Your child doesn't need to become someone else.
 

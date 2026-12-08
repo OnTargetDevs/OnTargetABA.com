@@ -40,7 +40,7 @@ Some follow directions sooner.
 
 Some reduce behaviors sooner.
 
-But before any of those big milestones appear, [ABA therapists](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) almost always notice the same early, foundational changes — and they're often the first signal that a child feels safer, more regulated, and more connected.
+But before any of those big milestones appear, [ABA therapists](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) almost always notice the same early, foundational changes — and they're often the first signal that a child feels safer, more regulated, and more connected.
 
 These signs may seem small, but they matter deeply.
 
@@ -85,7 +85,7 @@ The meltdown may still happen — but it may:
 * resolve faster
 * occur with less intensity
 * occur less frequently
-* end with [your child using a coping skill](https://ontargetaba.com/2025/10/18/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy/)
+* end with [your child using a coping skill](/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy)
 
 These improvements point to increased regulation and emotional awareness.
 

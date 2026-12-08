@@ -94,9 +94,9 @@ Even well-meaning providers can inadvertently create cultural distance when thei
 
 The barriers are significant, but the field is not standing still. Several developments are actively working to expand access to ABA therapy:
 
-Telehealth ABA: The COVID-19 pandemic accelerated the adoption of telehealth models for ABA supervision and parent training. While direct therapy still requires in-person contact, [telehealth ABA](https://ontargetaba.com/2026/05/29/virtual-activities-for-kids-with-autism-the-complete-guide-for-families/) has meaningfully expanded the reach of BCBAs into therapy deserts, allowing families in rural areas to receive supervision and coaching without a long commute.
+Telehealth ABA: The COVID-19 pandemic accelerated the adoption of telehealth models for ABA supervision and parent training. While direct therapy still requires in-person contact, [telehealth ABA](/blog/posts/virtual-activities-for-kids-with-autism-the-complete-guide-for-families) has meaningfully expanded the reach of BCBAs into therapy deserts, allowing families in rural areas to receive supervision and coaching without a long commute.
 
-Early Intervention Programs: Federally funded early intervention programs [(Part C of IDEA)](https://ontargetaba.com/2026/06/09/idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights/) provide services to children under 3 at little or no cost, regardless of family income. While not always ABA-specific, these programs can serve as an on-ramp to behavioral services for families who could not otherwise afford to start.
+Early Intervention Programs: Federally funded early intervention programs [(Part C of IDEA)](/blog/posts/idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights) provide services to children under 3 at little or no cost, regardless of family income. While not always ABA-specific, these programs can serve as an on-ramp to behavioral services for families who could not otherwise afford to start.
 
 BCBA Workforce Development: Universities and training programs are expanding access to BCBA certification pathways, including online coursework that allows practitioners in rural areas to complete supervision requirements without relocating.
 
@@ -115,10 +115,10 @@ The road to access is still too long for too many families. But awareness is the
 
 ---***On Target ABA provides center-based, home-based, and school-based ABA therapy for children ages 2–12 in Ohio and Utah. To learn more about services or to begin the intake process, contact us today.****Related Reading *
 
-[*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](https://ontargetaba.com/2026/01/24/why-representation-matters-what-the-new-autism-barbie-means-for-our-children/)
-[*Autism Stigma: What It Really Looks Like and How Families Can Respond *](https://ontargetaba.com/2026/06/12/autism-stigma-what-it-really-looks-like-and-how-families-can-respond/)
+[*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children)
+[*Autism Stigma: What It Really Looks Like and How Families Can Respond *](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond)
 [*Understanding Stimming: What It Is and Why It Matters
-*](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)*[How ABA Therapy Builds Confidence, Not Just Compliance](https://ontargetaba.com/2026/02/17/building-confidence-in-children-with-autism-through-aba-therapy/)*
+*](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)*[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)*
 
 
 

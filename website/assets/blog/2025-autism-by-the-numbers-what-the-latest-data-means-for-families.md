@@ -127,8 +127,8 @@ The 2025 Autism by the Numbers report is not just a summary of where things stan
 
 [→ Contact On Target ABA to learn about evaluations and therapy in Ohio and Utah](https://ontargetaba.com/contact/)
 
-[→ Read: What to do while you're on an ABA therapy waitlist](https://ontargetaba.com/2026/03/21/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait/)
+[→ Read: What to do while you're on an ABA therapy waitlist](/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait)
 
-[→ Read: Does insurance cover ABA therapy? A complete guide for Ohio and Utah families](https://ontargetaba.com/2026/04/06/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know/)
+[→ Read: Does insurance cover ABA therapy? A complete guide for Ohio and Utah families](/blog/posts/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know)
 
-[→ Read: Early signs of autism in toddlers — what to watch for](https://ontargetaba.com/2026/03/26/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know/)
+[→ Read: Early signs of autism in toddlers — what to watch for](/blog/posts/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know)

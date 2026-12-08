@@ -213,8 +213,8 @@ At On Target ABA, Natural Environment Teaching is at the heart of how we work �
 
 [→ Contact us to learn more about our approach to ABA therapy](https://ontargetaba.com/contact/)
 
-[→ Read: Why the best ABA therapy feels like play](https://ontargetaba.com/2026/04/10/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point/)
+[→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)
 
-[→ Read: Turn-taking and pretend play in ABA therapy sessions](https://ontargetaba.com/2026/03/24/why-a-simple-game-of-bowling-is-actually-serious-therapy-turn-taking-and-pretend-play-in-aba/)
+[→ Read: Turn-taking and pretend play in ABA therapy sessions](/blog/posts/why-a-simple-game-of-bowling-is-actually-serious-therapy-turn-taking-and-pretend-play-in-aba)
 
-[→ Read: From nonverbal to 100 words — communication breakthroughs in ABA therapy](https://ontargetaba.com/2026/04/06/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy/)
+[→ Read: From nonverbal to 100 words — communication breakthroughs in ABA therapy](/blog/posts/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy)

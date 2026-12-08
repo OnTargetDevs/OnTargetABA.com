@@ -46,7 +46,7 @@ Gone In-home therapy invites parents, siblings, and caregivers into the learning
 
 **3. Flexible Scheduling and Convenience**
 
-[Therapy adapts to family life](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/)—not the other way around. No commute, no waiting rooms—just meaningful time together.
+[Therapy adapts to family life](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life)—not the other way around. No commute, no waiting rooms—just meaningful time together.
 
 **4. Natural Environment Learning**
 
@@ -70,7 +70,7 @@ Parent collaboration is central to On Target ABA's home-based programs. Our ther
 
 **Parent training sessions may include:**
 
-* [Reinforcement strategies at home](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/)
+* [Reinforcement strategies at home](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change)
 * Handling transitions and routines
 * Managing challenging behaviors with consistency
 * Encouraging communication and self-advocacy

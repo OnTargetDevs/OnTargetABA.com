@@ -27,7 +27,7 @@ Elopement is one of the most common safety concerns for families that include ch
 
 **Children with autism may elope for many reasons, including seeking something they want, escaping an uncomfortable situation, or communicating a need.** Elopement means leaving a supervised, safe space, and it lasts longer than the brief running off that is normal in toddlers. 
 
-In ABA, we look at four main functions behind [challenging behavior](https://ontargetaba.com/blog/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy/), including elopement:
+In ABA, we look at four main functions behind [challenging behavior](/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy), including elopement:
 
 - **Escape:** The child may be trying to avoid a demand or leave a noisy room. They may also be seeking relief from a stressful situation.
 - **Access:** The child is heading toward something they want, like a favorite toy or a trip to the playground.
@@ -42,7 +42,7 @@ Understanding the reasons for wandering in autism is also important when decidin
 
 ABA elopement strategies follow a set process. For families looking into how to stop elopement in autism, the process starts with an assessment. It moves to a written plan and continues with regular check-ins on progress.
 
-1. **Assessment:** A [Board Certified Behavior Analyst](https://ontargetaba.com/blog/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy/) (BCBA) runs a functional behavior assessment (FBA) to find out why your child elopes.
+1. **Assessment:** A [Board Certified Behavior Analyst](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) (BCBA) runs a functional behavior assessment (FBA) to find out why your child elopes.
 2. **Plan:** The team writes a behavior intervention plan (BIP) that matches the function.
 3. **Implementation:** Therapists and caregivers use the plan everywhere your child spends time, from home to school to communal spaces like the park down the block.
 4. **Review:** The BCBA tracks data and adjusts the plan as your child’s behavior changes.
@@ -70,7 +70,7 @@ Antecedents are the triggers that come right before the behavior. Changing them 
 
 This is the heart of most plans. A replacement behavior for elopement does the same job as running, but safely. If your child runs to escape a task, we teach them to ask for a break with a card, a sign, or even a word. If they run to reach a favorite item, we teach them to request it.
 
-This approach, known as [functional communication training](https://ontargetaba.com/blog/fct-in-aba-therapy-how-to-replace-meltdowns-with-meaningful-communication/), replaces the urge to run with a faster, more effective way to get the same need met. The new skill has to work as fast as running did, or the child won’t use it.
+This approach, known as [functional communication training](/blog/posts/fct-in-aba-therapy-how-to-replace-meltdowns-with-meaningful-communication), replaces the urge to run with a faster, more effective way to get the same need met. The new skill has to work as fast as running did, or the child won’t use it.
 
 ### Reinforcement-Based Strategies for Staying Safe
 

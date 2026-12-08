@@ -47,7 +47,7 @@ For general medical care, look for a pediatrician or family physician who practi
 
 For developmental or behavioral concerns, ask your pediatrician for a referral to a developmental pediatrician, child psychiatrist, or pediatric neurologist. These specialists are trained specifically in the kind of evaluation and behavioral support that general practice doesn’t always cover in depth.
 
-A useful way to think about [choosing a provider](https://ontargetaba.com/2026/04/08/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider/): treat the first visit like an interview. Does the office have experience with autistic patients? Are they open to accommodations? A visit’s success can often come down to whether the doctor and office are willing to make the adjustments your child needs — so it’s worth finding that out early, before you’re mid-appointment and discovering the answer is no.
+A useful way to think about [choosing a provider](/blog/posts/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider): treat the first visit like an interview. Does the office have experience with autistic patients? Are they open to accommodations? A visit’s success can often come down to whether the doctor and office are willing to make the adjustments your child needs — so it’s worth finding that out early, before you’re mid-appointment and discovering the answer is no.
 
 ## Call Ahead: Accommodations Are Allowed, and Encouraged
 
@@ -71,7 +71,7 @@ Organizations like the Organization for Autism Research have built free tools to
 
 A lot of the anxiety around medical visits comes from simply not knowing what’s about to happen. The fix isn’t complicated, but it does take a little prep time.
 
-Visual schedules. Break the visit into [simple, sequential steps](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/) your child can see and reference: drive in the car, sit in the waiting room, sit in the chair, doctor checks ears, sticker. Seeing the sequence in advance — and knowing it has an end point — can lower anxiety significantly.
+Visual schedules. Break the visit into [simple, sequential steps](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive) your child can see and reference: drive in the car, sit in the waiting room, sit in the chair, doctor checks ears, sticker. Seeing the sequence in advance — and knowing it has an end point — can lower anxiety significantly.
 
 Medical play at home. A toy doctor’s kit goes a long way. Letting your child practice using a play stethoscope or looking in a stuffed animal’s ears, in the safety of home, demystifies the tools before they show up for real.
 
