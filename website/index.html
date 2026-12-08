@@ -619,7 +619,7 @@
     </div>
 
     <div class="rd-hero__art">
-      <img class="rd-hero__cutout" src="assets/images/redesign/home/boy-toy-car-480.webp" srcset="assets/images/redesign/home/boy-toy-car-480.webp 480w, assets/images/redesign/home/boy-toy-car-924.webp 924w" sizes="(min-width: 768px) 460px, 70vw" width="924" height="998" fetchpriority="high" decoding="async" alt="A smiling young boy holding up a red toy car">
+      <img class="rd-hero__cutout" src="assets/images/redesign/home/boy-toy-car-480.webp" srcset="assets/images/redesign/home/boy-toy-car-480.webp 480w, assets/images/redesign/home/boy-toy-car-640.webp 640w, assets/images/redesign/home/boy-toy-car-924.webp 924w" sizes="(min-width: 768px) 460px, min(70vw, 280px)" width="924" height="998" fetchpriority="high" decoding="async" alt="A smiling young boy holding up a red toy car">
     </div>
   </div>
 </section>
@@ -1095,6 +1095,10 @@
       root.classList.toggle('rd-home-bar-off', entries[entries.length - 1].isIntersecting);
     }).observe(heroActions);
   })();
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="#"]');
+    if (a && a.hash && a.pathname === location.pathname) document.documentElement.classList.add('rd-cv-off');
+  }, true);
 </script>
 <script src="/assets/js/reviews-rail.js" defer></script>
 </body>

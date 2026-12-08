@@ -276,3 +276,11 @@
 @media (min-width: 640px) { .rd-sets { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; } }
 @media (min-width: 1200px) { .rd-sets { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .rd-set { transition: none; } .rd-set:hover { transform: none; } }
+
+/* ---- Load speed: skip layout and paint of sections below the fold until they
+   near the viewport (the first layout took ~75 ms of main thread on phones).
+   "auto" remembers each section's real height once it has rendered. ---- */
+.rd-page > section + section { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+/* A tap on an in-page link (#reviews, #locations) lays every section out
+   first, so the smooth scroll lands on the real position. */
+.rd-cv-off .rd-page > section + section { content-visibility: visible; }
