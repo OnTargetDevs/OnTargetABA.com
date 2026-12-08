@@ -16,6 +16,17 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- drop the first-person founder quote; tell future agents not to name the founder
+
+### Chore
+
+- restore LF line endings on why-work-at-on-target-aba.html
+
+
+## [Unreleased] &mdash; 2026-12-08
+
+### Added
+
 - ages match the intake facts
 - drop the CareSource marketplace 'accepted' clause
 - fix 6 dead or redirecting links and Nela Park hours; add why-choose and start-up steps
