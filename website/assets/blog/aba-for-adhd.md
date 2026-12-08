@@ -60,7 +60,7 @@ Most ABA therapy plans pull from a core set of tools and strategies that include
 - **Antecedent changes:** Therapists adjust the environment before problems start. That might mean seating a child away from distractions or giving directions one at a time.
 - **Self-monitoring:** Older children learn to track their own focus or behavior. This builds independence.
 
-Some therapists also use movement breaks or sensory tools, including [fidget toys, in ABA therapy](https://ontargetaba.com/blog/fidgets-in-aba-therapy-how-sensory-tools-help-kids-focus-and-learn/).
+Some therapists also use movement breaks or sensory tools, including [fidget toys, in ABA therapy](/blog/posts/fidgets-in-aba-therapy-how-sensory-tools-help-kids-focus-and-learn).
 
 ## ABA for ADHD in the Classroom
 
