@@ -16,7 +16,7 @@ Securing insurance funding for Applied Behavior Analysis (ABA) therapy can feel 
 
 ## Navigating Medicaid and Commercial Insurance for ABA Therapy Coverage
 
-Receiving an autism spectrum disorder (ASD) diagnosis for your child is a profound moment that immediately shifts a family’s focus toward building a [long-term care plan](https://therapyworks.com/blog/autism/insurance-coverage-aba-therapy/). Because Applied Behavior Analysis (ABA) therapy is widely recognized as a gold-standard, evidence-based behavioral intervention, it is frequently the first recommendation made by developmental pediatricians.
+Receiving an autism spectrum disorder (ASD) diagnosis for your child is a profound moment that immediately shifts a family’s focus toward building a long-term care plan. Because Applied Behavior Analysis (ABA) therapy is widely recognized as a gold-standard, evidence-based behavioral intervention, it is frequently the first recommendation made by developmental pediatricians.
 
 However, because comprehensive ABA programs are intensive—often requiring anywhere from 10 to 40 hours of targeted, direct therapy per week—understanding how to fund these programs is one of the most critical logistical challenges a family will face.
 
