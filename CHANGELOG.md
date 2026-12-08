@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Added
+
+- more parent reviews and real photos of our centers
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Chore
 
 - exclude autismspeaks + 5 more bot-blocking hosts; fix google.com/maps regex
