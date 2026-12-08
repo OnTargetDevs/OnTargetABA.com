@@ -37,9 +37,9 @@ Converted with Pillow: EXIF orientation applied, optional crop, WebP quality 78,
 | `nela-park/nela-park-gym-slide-climber` | 0534 | 2026-06-09 |  |
 | `nela-park/nela-park-swing-frame-play-kitchen` | 0533 | 2026-06-09 |  |
 | `nela-park/nela-park-turtle-tank` | 0773 | 2026-09-09 |  |
-| `worthington/worthington-motor-room-swing-slide` | 0128 | 2025-08-14 |  |
-| `worthington/worthington-motor-room-balance-beam` | 0130 | 2025-08-14 |  |
-| `worthington/worthington-team` | 0501 | 2026-06-01 |  |
+| `around/around-motor-room-swing-slide` | 0128 | 2025-08-14 | (Worthington center, closed; shown under Around our centers) |
+| `around/around-motor-room-balance-beam` | 0130 | 2025-08-14 | (Worthington center, closed; shown under Around our centers) |
+| `around/around-team` | 0501 | 2026-06-01 | (Worthington center, closed; shown under Around our centers) |
 | `around/around-reading-corner` | 0766 | 2026-09-04 |  |
 | `around/around-halloween-activity-tables` | 0847 | 2026-10-30 |  |
 | `around/around-leadership-numberblocks` | 0892 | 2026-10-30 |  |

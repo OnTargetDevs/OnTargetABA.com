@@ -85,7 +85,6 @@ ORG_LD = {
         {"@type": "City", "name": "Mayfield Village"},
         {"@type": "City", "name": "Columbus"},
         {"@type": "City", "name": "Gahanna"},
-        {"@type": "City", "name": "Worthington"},
         {"@type": "City", "name": "Reynoldsburg"},
         {"@type": "City", "name": "East Cleveland"},
     ],
