@@ -124,12 +124,12 @@
     </div>
 
     <div class="mt-9 flex flex-wrap gap-3 justify-center">
-      <a href="/" class="btn btn-coral">
+      <a href="/contact" class="btn btn-coral">
+        Get started
+      </a>
+      <a href="/" class="btn btn-ghost">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
         Back to home
-      </a>
-      <a href="/contact" class="btn btn-ghost">
-        Contact us
       </a>
     </div>
   </div>
@@ -277,10 +277,30 @@
 <script>
 (function(){
   var p = window.location.pathname;
+  // Synchronous: show generic blog hint for paths that look like blog URLs
   if (/\/blog\//.test(p) || /\/\d{4}\/\d{2}\//.test(p)) {
     var el = document.getElementById('blog-hint');
     if (el) { el.classList.remove('hidden'); el.classList.add('inline-flex'); }
   }
+  // Async: try to match the last path segment to a known post slug
+  var seg = p.replace(/\/$/, '').split('/').pop();
+  if (!seg || seg.length < 4) return;
+  fetch('/assets/blog/index.json')
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(d){
+      if (!d || !Array.isArray(d.posts)) return;
+      var match = null;
+      for (var i = 0; i < d.posts.length; i++) {
+        if (d.posts[i].slug === seg) { match = d.posts[i]; break; }
+      }
+      if (!match) return;
+      var el = document.getElementById('blog-hint');
+      if (!el) return;
+      function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+      el.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>Did you mean: <a href="/blog/posts/' + encodeURIComponent(match.slug) + '" class="underline font-semibold hover:text-teal ml-1">' + esc(match.title) + '</a>';
+      el.classList.remove('hidden');
+      el.classList.add('inline-flex');
+    }).catch(function(){});
 })();
 </script>
 </body>
