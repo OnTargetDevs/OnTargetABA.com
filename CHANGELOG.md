@@ -14,6 +14,18 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Added
+
+- grouped topics, search box, FAQ schema, and page links
+
+### Fixed
+
+- no space before punctuation in FAQ schema answers
+- generate FAQPage JSON-LD from page <details> elements at build time
+
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Changed
 
 - serve each post's hero as a 960px WebP at high priority; a11y fixes
