@@ -1085,8 +1085,9 @@ def build_breadcrumb_html(page: dict) -> str:
                 f'<span class="text-ink font-semibold" aria-current="page">{label}</span>'
             )
         else:
+            clean_href = "/" if href == "index.html" else f"/{href.replace('.html', '')}"
             parts.append(
-                f'<a href="{href}" class="inline-block py-3 -my-3 hover:text-coral transition">{label}</a>'
+                f'<a href="{clean_href}" class="inline-block py-3 -my-3 hover:text-coral transition">{label}</a>'
             )
     sep = '<svg class="w-3 h-3 text-mute shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
     inner = f' {sep} '.join(parts)
