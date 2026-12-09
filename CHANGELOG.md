@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- Ashlee Roundy's photo on her card; Brittany Baird back to her own photo
+
+
+## [Unreleased] &mdash; 2026-12-09
+
+### Fixed
+
 - Brittany's photo under a new filename so cached browsers fetch it
 
 
