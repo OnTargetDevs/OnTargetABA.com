@@ -182,7 +182,7 @@ each of those scripts.
 | `/sitemap.xml`                        | `public, max-age=3600`                   | Updated on every deploy. 1h is fine.         |
 | `/robots.txt`                         | `public, max-age=86400`                  | Changes rarely.                              |
 | `/{indexnow-key}.txt`                 | `public, max-age=300`                    | Search engines must see updates quickly.     |
-| `/assets/images/*`                    | `public, max-age=31536000, immutable`    | Filenames are effectively content-hashed.    |
+| `/assets/images/*`                    | `public, max-age=31536000, immutable`    | Never overwrite a file in place: give a changed image a new name. |
 | `/assets/css/*`                       | `public, max-age=86400`                  | We edit these; a day is enough.              |
 | `/assets/js/*`                        | `public, max-age=86400`                  | Same.                                        |
 | `/assets/blog/*`                      | `public, max-age=600`                    | Editors expect blog changes to show fast.    |
