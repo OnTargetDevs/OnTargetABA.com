@@ -31,6 +31,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import struct
 import subprocess
 import sys
 import time
@@ -233,7 +234,79 @@ def format_date(iso: str) -> str:
         return iso
 
 
-def jsonld_for(meta: dict, url: str, image: str) -> str:
+def read_image_dims(path: Path) -> tuple[int, int] | None:
+    """Return (width, height) from a local image file; None on failure. No external deps."""
+    try:
+        with open(path, "rb") as f:
+            hdr = f.read(32)
+        if hdr[:8] == b"\x89PNG\r\n\x1a\n":
+            return struct.unpack(">II", hdr[16:24])
+        if hdr[:4] == b"RIFF" and hdr[8:12] == b"WEBP":
+            chunk_id = hdr[12:16]
+            with open(path, "rb") as f:
+                f.seek(20)
+                data = f.read(16)
+            if chunk_id == b"VP8 " and data[3:6] == b"\x9d\x01\x2a":
+                return struct.unpack("<H", data[6:8])[0] & 0x3FFF, struct.unpack("<H", data[8:10])[0] & 0x3FFF
+            if chunk_id == b"VP8L" and data[0] == 0x2F:
+                val = struct.unpack("<I", data[1:5])[0]
+                return (val & 0x3FFF) + 1, ((val >> 14) & 0x3FFF) + 1
+            if chunk_id == b"VP8X":
+                w = struct.unpack("<I", data[4:7] + b"\x00")[0] + 1
+                h = struct.unpack("<I", data[7:10] + b"\x00")[0] + 1
+                return w, h
+        if hdr[:2] == b"\xff\xd8":
+            with open(path, "rb") as f:
+                raw = f.read(65536)
+            pos = 2
+            while pos < len(raw) - 3:
+                if raw[pos] != 0xFF:
+                    break
+                m = raw[pos + 1]
+                if m in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB):
+                    return (raw[pos + 7] << 8) | raw[pos + 8], (raw[pos + 5] << 8) | raw[pos + 6]
+                if m == 0xD9:
+                    break
+                if 0xD0 <= m <= 0xD8:
+                    pos += 2
+                    continue
+                if pos + 3 >= len(raw):
+                    break
+                pos += 2 + ((raw[pos + 2] << 8) | raw[pos + 3])
+        return None
+    except Exception:
+        return None
+
+
+def count_words(body: str) -> int:
+    """Approximate word count from raw markdown body."""
+    text = re.sub(r"```[\s\S]*?```|`[^`]*`", " ", body)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
+    text = re.sub(r"\[[^\]]*\]\([^)]*\)", " ", text)
+    text = re.sub(r"[*_#~>|]", " ", text)
+    return len(text.split())
+
+
+_OG_DEFAULT_DIMS = (1200, 630)
+
+
+def _image_objects(image: str, hero_dims: tuple[int, int] | None) -> list[dict]:
+    """Return a list of schema.org ImageObjects for a BlogPosting."""
+    def _obj(url: str, dims: tuple[int, int] | None) -> dict:
+        d: dict = {"@type": "ImageObject", "url": url}
+        if dims:
+            d["width"], d["height"] = dims
+        return d
+
+    if image == DEFAULT_OG_IMAGE:
+        return [_obj(image, _OG_DEFAULT_DIMS)]
+    return [_obj(image, hero_dims), _obj(DEFAULT_OG_IMAGE, _OG_DEFAULT_DIMS)]
+
+
+def jsonld_for(meta: dict, url: str, image: str,
+               image_dims: tuple[int, int] | None = None,
+               word_count: int | None = None) -> str:
     title = meta.get("title", "").strip()
     published = meta.get("date", "")
     modified = meta.get("modified") or meta.get("updated") or published
@@ -252,11 +325,13 @@ def jsonld_for(meta: dict, url: str, image: str) -> str:
         },
         "mainEntityOfPage": {"@type": "WebPage", "@id": url},
         "url": url,
-        "image": [image] if image == DEFAULT_OG_IMAGE else [image, DEFAULT_OG_IMAGE],
+        "image": _image_objects(image, image_dims),
         "inLanguage": "en-US",
     }
     if meta.get("category"):
         posting["articleSection"] = meta["category"]
+    if word_count:
+        posting["wordCount"] = word_count
     crumbs = {
         "@type": "BreadcrumbList",
         "@id": url + "#breadcrumb",
@@ -378,7 +453,8 @@ def og_image_for(post: dict) -> str:
     return DEFAULT_OG_IMAGE
 
 
-def render(head: str, post: dict, meta: dict) -> str:
+def render(head: str, post: dict, meta: dict,
+           word_count: int | None = None, image_dims: tuple[int, int] | None = None) -> str:
     slug = post["slug"]
     title = f"{post['title'].strip()} — On Target ABA"
     url = f"{ORIGIN}/blog/posts/{slug}"
@@ -412,7 +488,8 @@ def render(head: str, post: dict, meta: dict) -> str:
         head = set_meta_content(head, "seo-og-article-mod", modified)
 
     head, n = re.subn(r'(<script id="seo-jsonld" type="application/ld\+json">)[^<]*(</script>)',
-                      lambda m: m.group(1) + jsonld_for({**meta, "title": meta.get("title") or post["title"]}, url, image) + m.group(2),
+                      lambda m: m.group(1) + jsonld_for({**meta, "title": meta.get("title") or post["title"]}, url, image,
+                                                        image_dims=image_dims, word_count=word_count) + m.group(2),
                       head, count=1)
     if n != 1:
         raise SystemExit("build-blog-pages: template has no #seo-jsonld script")
@@ -480,13 +557,20 @@ def main() -> int:
     skipped = len(posts) - len(usable)
     for post in usable:
         slug = post["slug"].strip()
+        hero = (post.get("hero_image") or "").strip()
+        image_dims: tuple[int, int] | None = None
+        if hero.startswith("/"):
+            hero_path = ROOT / hero.lstrip("/")
+            if hero_path.is_file():
+                image_dims = read_image_dims(hero_path)
         art = rendered.get(slug)
         if art is not None:
             meta = sources[slug][0]
-            page = render(head, post, meta) + render_body(rest, post, meta, art, pick_related(posts, post))
+            word_count = count_words(sources[slug][1]) or None
+            page = render(head, post, meta, word_count=word_count, image_dims=image_dims) + render_body(rest, post, meta, art, pick_related(posts, post))
         else:
             # No article HTML: the template's JS fetches and renders the post.
-            page = render(head, post, {}) + rest
+            page = render(head, post, {}, image_dims=image_dims) + rest
         data = page.encode("utf-8")
         (OUT_DIR / f"{slug}.html").write_bytes(data)
         written += 1
