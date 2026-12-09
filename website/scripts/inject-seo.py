@@ -40,7 +40,6 @@ ORG_LD = {
     },
     "image": f"{SITE}/assets/images/logo-2026.png",
     "telephone": "+1-888-989-5011",
-    "priceRange": "$$",
     "description": (
         "Compassionate, evidence-based ABA therapy and autism testing for "
         "children. Quality care, short wait times. Serving Cleveland, Columbus, "
@@ -84,7 +83,6 @@ ORG_LD = {
             "url": f"{SITE}/murray-utah",
             "telephone": "+1-385-550-3500",
             "image": f"{SITE}/assets/images/logo-2026.png",
-            "priceRange": "$$",
             "openingHours": "Mo-Fr 09:00-17:00",
             "address": {
                 "@type": "PostalAddress",
@@ -108,7 +106,6 @@ ORG_LD = {
             "url": f"{SITE}/mayfield-ohio",
             "telephone": "+1-216-343-1198",
             "image": f"{SITE}/assets/images/logo-2026.png",
-            "priceRange": "$$",
             "openingHours": "Mo-Fr 08:00-17:00",
             "address": {
                 "@type": "PostalAddress",
@@ -129,7 +126,6 @@ ORG_LD = {
             "url": f"{SITE}/gahanna-ohio",
             "telephone": "+1-380-333-3237",
             "image": f"{SITE}/assets/images/logo-2026.png",
-            "priceRange": "$$",
             "openingHours": "Mo-Fr 08:00-17:00",
             "address": {
                 "@type": "PostalAddress",
@@ -150,7 +146,6 @@ ORG_LD = {
             "url": f"{SITE}/gahanna-ohio",
             "telephone": "+1-614-681-1030",
             "image": f"{SITE}/assets/images/logo-2026.png",
-            "priceRange": "$$",
             "openingHours": "Mo-Fr 09:00-17:00",
             "address": {
                 "@type": "PostalAddress",
@@ -171,7 +166,6 @@ ORG_LD = {
             "url": f"{SITE}/reynoldsburg-ohio",
             "telephone": "+1-614-681-1030",
             "image": f"{SITE}/assets/images/logo-2026.png",
-            "priceRange": "$$",
             "openingHours": "Mo-Fr 08:00-17:00",
             "address": {
                 "@type": "PostalAddress",
@@ -192,7 +186,6 @@ ORG_LD = {
             "url": f"{SITE}/cleveland",
             "telephone": "+1-216-343-1198",
             "image": f"{SITE}/assets/images/logo-2026.png",
-            "priceRange": "$$",
             "openingHours": "Mo-Fr 08:00-17:00",
             "address": {
                 "@type": "PostalAddress",
