@@ -21,6 +21,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-08
 
+### Changed
+
+- 404 page: promote "Get started" to primary (coral) CTA in the hero; demote "Back to home" to ghost
+- 404 page: blog-hint now attempts a slug match against /assets/blog/index.json and offers a "Did you mean" link to the specific post, falling back to the generic blog link
+
+## [Unreleased] &mdash; 2026-12-08
+
 ### Added
 
 - drop the first-person founder quote; tell future agents not to name the founder
