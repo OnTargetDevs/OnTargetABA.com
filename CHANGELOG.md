@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-09
 
+### Fixed
+
+- promote Get started CTA to primary; add slug-matching blog hint
+
+
+## [Unreleased] &mdash; 2026-12-09
+
 ### Added
 
 - upgrade BlogPosting JSON-LD image to ImageObject with dims, add wordCount
