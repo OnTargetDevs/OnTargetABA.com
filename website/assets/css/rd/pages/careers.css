@@ -114,3 +114,6 @@
   .rd-careers-burnout .rd-split { gap: 20px; }
   .rd-careers-burnout .rd-split__media { width: 168px; justify-self: start; }
 }
+
+/* Six cards since the pay and weekend cards moved up into the benefits grid: 3 x 2 on wide screens */
+@media (min-width: 1100px) { .rd-careers-stack.rd-rail--4 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
