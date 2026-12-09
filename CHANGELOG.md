@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-09
 
+### Added
+
+- Brittany Baird's own headshot, cropped to the team ring
+
+
+## [Unreleased] &mdash; 2026-12-09
+
 ### Fixed
 
 - no phone on the Airport Early Learners card until the owner confirms it
