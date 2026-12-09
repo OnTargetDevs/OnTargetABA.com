@@ -14,6 +14,30 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-09
 
+### Fixed
+
+- no phone on the Airport Early Learners card until the owner confirms it
+- list the clean stimming post, not the deleted duplicate
+- say "Go to the form" on pages whose sticky bar jumps to the form
+- group the Locations menu by metro, city page first, add Nela Park
+- keep the Airport review off other centers' pages; ellipsis, not "[Our BCBA]"
+- drop priceRange "$$" from the Organization and clinic JSON-LD
+- jump pills use a down arrow, not the expand chevron
+- one "prefer to talk" block, not two
+- staff-review stars read as one rating, not five "black star"s
+- fewer identical evaluation buttons, no Alta or Snowbird
+- one destination per CTA label, plan names styled one way
+- show RBT starting pay up front, drop duplicate cards and a superlative
+- drop the card-in-card around the contact form
+- phones on every Columbus card, audible asterisk, no Akron center
+- point 336 body links at current pages, fix a typo and "ambetter"
+- real counts without JS, one stimming post with a clean title
+- name the plans in text under the logo ticker
+- align center names, addresses and hours with the JSON-LD
+
+
+## [Unreleased] &mdash; 2026-12-09
+
 ### Changed
 
 - convert 6 PNG insurance logos to WebP on 4 main pages
