@@ -13,14 +13,6 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon-2026.svg">
 <link rel="icon" type="image/png" href="/assets/images/favicon-2026-32x32.png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
-<style>
-  /* Ultra-narrow screens (e.g. iPhone SE / landscape small phones):
-     tighten the Jotform wrapper inner padding so the embedded form
-     keeps more usable horizontal room. */
-  @media (max-width: 360px) {
-    [data-jotform-wrap] { padding: 1rem 0.75rem !important; }
-  }
-</style>
 <!-- auto-perf-start -->
 <meta name="view-transition" content="same-origin">
 <link rel="manifest" href="/manifest.json">
@@ -594,7 +586,7 @@
               (frame-src https://*.jotform.com), which keeps any same-origin
               access to the parent off the table.
             -->
-            <section id="contact-form" aria-labelledby="contact-form-heading" aria-describedby="contact-form-intro contact-form-instructions" class="relative bg-white ring-1 ring-line rounded-[32px] p-4 sm:p-6 lg:p-8 shadow-soft overflow-hidden" data-jotform-wrap>
+            <section id="contact-form" aria-labelledby="contact-form-heading" aria-describedby="contact-form-intro contact-form-instructions" class="relative bg-white overflow-hidden" data-jotform-wrap>
         <h3 class="sr-only" id="contact-form-sr-heading">Contact form</h3>
         <div data-jotform-id="210615141890045" data-jotform-min-height="700" style="min-height:700px;" role="region" aria-label="Contact form &mdash; loaded from Jotform" aria-describedby="contact-form-instructions">
           <div class="text-center text-mute py-12" data-jotform-placeholder role="status" aria-live="polite">Loading the form&hellip;</div>
