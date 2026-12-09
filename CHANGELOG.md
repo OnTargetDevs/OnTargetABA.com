@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-09
 
+### Added
+
+- add standalone MedicalClinic nodes to all center pages
+
+
+## [Unreleased] &mdash; 2026-12-09
+
 ### Fixed
 
 - promote Get started CTA to primary; add slug-matching blog hint
