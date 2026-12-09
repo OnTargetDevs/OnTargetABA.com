@@ -20,9 +20,9 @@ The answer is yes. And we want to give you a real, actionable plan — not just 
 
 ## Why ABA Waitlists Exist — and Why They're Not Inevitable
 
-The demand for [qualified ABA providers](https://ontargetaba.com/about/) has grown dramatically as autism diagnosis rates have risen and awareness has spread. Many therapy centers expanded their client rosters faster than they could hire and train qualified BCBAs and RBTs — creating backlogs that stretch six months to a year or more.
+The demand for [qualified ABA providers](/about) has grown dramatically as autism diagnosis rates have risen and awareness has spread. Many therapy centers expanded their client rosters faster than they could hire and train qualified BCBAs and RBTs — creating backlogs that stretch six months to a year or more.
 
-But not every provider operates this way. At [On Target ABA](https://ontargetaba.com/our-process/), we've built our practice around fast access as a core value. We believe that every week a child spends waiting for evidence-based intervention is a week of developmental potential that can't be returned. That's why most of our families **start therapy in weeks, not months.**
+But not every provider operates this way. At [On Target ABA](/our-process), we've built our practice around fast access as a core value. We believe that every week a child spends waiting for evidence-based intervention is a week of developmental potential that can't be returned. That's why most of our families **start therapy in weeks, not months.**
 
 So before you settle into waitlist mode, keep reading — because there may be a better path available right now.
 
@@ -76,8 +76,8 @@ At On Target ABA, we exist specifically to close the gap between diagnosis and t
 
 We also offer on-site autism evaluations at our centers, so you don't have to wait for a separate facility to assess your child before starting therapy. It's one less obstacle between where you are and where your child needs to be.
 
-→ [Learn how our intake process works](https://ontargetaba.com/pre-intake-form/)
+→ [Learn how our intake process works](/pre-intake-form)
 → [Read about how long ABA therapy takes to work](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
-→ [Contact us to see if we have availability in your area](https://ontargetaba.com/contact/)
+→ [Contact us to see if we have availability in your area](/contact)
 
 > Waiting is hard. But you don't have to wait alone — and you may not have to wait as long as you think.

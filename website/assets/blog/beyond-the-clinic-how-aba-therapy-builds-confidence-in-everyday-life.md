@@ -127,4 +127,4 @@ Progress isn't just what happens inside therapy—it's how children carry those 
 
 When children experience success in ABA therapy, that confidence follows them everywhere—into classrooms, family gatherings, and future challenges.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we don't just teach skills; we build foundations for a lifetime of growth, pride, and independence.
+At [On Target ABA](/our-process), we don't just teach skills; we build foundations for a lifetime of growth, pride, and independence.

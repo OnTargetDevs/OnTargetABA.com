@@ -22,7 +22,7 @@ Understanding behavior through the lens of Applied Behavior Analysis (ABA) trans
 
 ### What ABA Therapy Teaches About Behavior
 
-[ABA therapy](https://ontargetaba.com/our-services/) is grounded in one powerful idea: all behavior serves a purpose.
+[ABA therapy](/our-services) is grounded in one powerful idea: all behavior serves a purpose.
 
 When a child screams, avoids a task, or seeks sensory input, there's always a reason — a need they're trying to meet. ABA helps identify why the behavior happens so we can teach healthier ways to meet that same need.
 
@@ -155,7 +155,7 @@ Those small wins add up to something powerful: independence, self-control, and c
 
 At On Target ABA, we see each child's behavior as communication, not defiance. Our therapists use compassion, creativity, and evidence-based strategies to unlock progress.
 
-From center-based therapy to our [Autism Scholarship Program](https://ontargetaba.com/center-based-aba-therapy/) (ASP) classrooms, we help children learn to:
+From center-based therapy to our [Autism Scholarship Program](/center-based-aba-therapy) (ASP) classrooms, we help children learn to:
 
 * Express themselves safely
 * Regulate emotions
@@ -168,4 +168,4 @@ With locations in Ohio and Utah, we're proud to serve families with the understa
 
 When we understand the why behind behavior, we unlock the path to change. ABA therapy doesn't just manage meltdowns — it teaches children the skills to replace frustration with confidence, and chaos with calm.
 
-At [On Target ABA](https://ontargetaba.com/contact/), we celebrate every step, every smile, and every moment of growth. Because behind every milestone is a story of patience, progress, and love.
+At [On Target ABA](/contact), we celebrate every step, every smile, and every moment of growth. Because behind every milestone is a story of patience, progress, and love.

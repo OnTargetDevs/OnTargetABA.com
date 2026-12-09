@@ -175,7 +175,7 @@ The Autism Response Team is one of the most underutilized resources in the autis
 
 You don't have to figure this out alone. There are people who have dedicated their careers to helping you navigate exactly what you're navigating. The ART is one of them. We are another.
 
-[→ Contact On Target ABA to learn about ABA therapy services in Ohio and Utah](https://ontargetaba.com/contact/)
+[→ Contact On Target ABA to learn about ABA therapy services in Ohio and Utah](/contact)
 
 [→ Read: What to do while you're on an ABA therapy waitlist](/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait)
 

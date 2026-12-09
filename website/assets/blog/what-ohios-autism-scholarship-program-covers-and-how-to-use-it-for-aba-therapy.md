@@ -84,15 +84,15 @@ Talk with your BCBA and your school district's IEP team about whether your child
 
 ## Why On Target ABA for the ASP?
 
-As an approved [ASP provider in Ohio](https://ontargetaba.com/our-process/), we bring something that most providers don't: the ability to deliver both ABA therapy and educational instruction in the same setting, by professionals who work as a coordinated team.
+As an approved [ASP provider in Ohio](/our-process), we bring something that most providers don't: the ability to deliver both ABA therapy and educational instruction in the same setting, by professionals who work as a coordinated team.
 
 Your child doesn't have to travel to a separate school and a separate therapy center. They come to On Target ABA, where their educational and behavioral goals are designed together, monitored together, and celebrated together.
 
 It's everything they need — in one place that's built for them.
 
-[→ Learn about our Ohio center locations](https://ontargetaba.com/locations/)  
-[→ Read about our center-based ABA therapy](https://ontargetaba.com/center-based-aba-therapy/)  
-[→ Contact us to ask about ASP enrollment](https://ontargetaba.com/contact/)  
+[→ Learn about our Ohio center locations](/locations)  
+[→ Read about our center-based ABA therapy](/center-based-aba-therapy)  
+[→ Contact us to ask about ASP enrollment](/contact)  
 [→ Read: ABA at home vs. center vs. school — which is right for your child?](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 
 > The Autism Scholarship Program can fund both your child's therapy and education — at On Target ABA, those two things happen in one place.

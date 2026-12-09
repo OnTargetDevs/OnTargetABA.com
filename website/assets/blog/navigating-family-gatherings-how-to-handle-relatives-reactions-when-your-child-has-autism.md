@@ -167,4 +167,4 @@ Family gatherings and autism interactions don't have to be stressful — they ca
 
 Every event is a chance to show your family that autism is just one part of your child's story — not the whole story. And with patience, preparation, and empathy, you can help others see your child for who they truly are: kind, capable, and full of potential. 💙
 
-At [On Target ABA](https://ontargetaba.com/our-services/), we're here to help families navigate every environment — from therapy rooms to living rooms filled with relatives. Because progress doesn't stop at the clinic doors — it continues wherever love and understanding grow. 🌈
+At [On Target ABA](/our-services), we're here to help families navigate every environment — from therapy rooms to living rooms filled with relatives. Because progress doesn't stop at the clinic doors — it continues wherever love and understanding grow. 🌈

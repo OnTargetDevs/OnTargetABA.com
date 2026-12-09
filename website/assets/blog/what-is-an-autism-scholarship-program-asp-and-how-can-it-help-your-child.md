@@ -93,7 +93,7 @@ Clarity protects both families and providers.
 
 Raising a child with autism often means navigating complex systems.
 
-School meetings. Therapy appointments. [Insurance questions](https://ontargetaba.com/insurance/). Evaluations.
+School meetings. Therapy appointments. [Insurance questions](/insurance). Evaluations.
 
 The Autism Scholarship Program Ohio helps simplify one major concern: educational placement.
 
@@ -167,7 +167,7 @@ It gives parents of children with autism the opportunity to choose an approved A
 
 For eligible families, it can open doors to ABA therapy, specialized instruction, and targeted behavioral support — all funded through state scholarship dollars.
 
-Navigating [autism services](https://ontargetaba.com/our-services/) can feel complicated.
+Navigating [autism services](/our-services) can feel complicated.
 
 However, understanding programs like the Autism Scholarship Program Ohio makes the path clearer.
 

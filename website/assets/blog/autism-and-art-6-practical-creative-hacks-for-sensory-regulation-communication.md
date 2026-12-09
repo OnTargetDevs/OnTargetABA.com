@@ -32,7 +32,7 @@ Instead of forcing a standard grip, lean into your child’s natural sensory pre
 
 - The Hack: Collect items with unique physical profiles, such as silicone makeup sponges, bubble wrap, textured kitchen sponges, or plastic forks.
 
-- Why It Works: Turning these items into painting tools transforms the activity into a form of productive “[stimming](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)” (self-stimulatory behavior). The distinct physical feedback satisfies tactile seeking behaviors, keeping your child regulated and engaged for longer periods.
+- Why It Works: Turning these items into painting tools transforms the activity into a form of productive “[stimming](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed)” (self-stimulatory behavior). The distinct physical feedback satisfies tactile seeking behaviors, keeping your child regulated and engaged for longer periods.
 
 ## 2. Introduce “Zero-Pressure” Mess-Free Painting
 
@@ -87,6 +87,6 @@ At its core, pairing autism and art is about celebrating how [neurodivergent min
 
 What are your family’s favorite strategies for keeping summer holidays calm and sensory-friendly? Share your tips in the comments below to support our wonderful community of parents!
 
-If you are looking for dedicated, family-focused support to help your child thrive across every season of life, [connect with On Target ABA today to explore our clinical programs.](https://ontargetaba.com/)
+If you are looking for dedicated, family-focused support to help your child thrive across every season of life, [connect with On Target ABA today to explore our clinical programs.](/)
 
 *Disclaimer: The informational strategies provided in this article are intended for general educational purposes only and should not replace personalized medical advice, behavioral diagnosis, or professional clinical intervention from a qualified healthcare provider or Board Certified Behavior Analyst (BCBA).*

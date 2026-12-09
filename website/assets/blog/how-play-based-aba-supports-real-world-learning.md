@@ -241,6 +241,6 @@ Your presence is the most powerful reinforcement.
 
 When learning feels joyful, progress grows naturally.
 
-At [On Target ABA](https://ontargetaba.com/about/), play isn't a break from therapy.
+At [On Target ABA](/about), play isn't a break from therapy.
 
 **Play is the heart of therapy.**

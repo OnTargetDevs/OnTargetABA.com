@@ -114,7 +114,7 @@ At On Target ABA, we design therapy that naturally blends structure with joy. Ea
 * Visual and sensory supports to make transitions smoother.
 * Data tracking to measure consistency and progress.
 
-Whether in our [Autism Scholarship Program (ASP),](https://ontargetaba.com/center-based-aba-therapy/) in-home therapy, or center-based sessions, our mission is to create a world where every child feels safe, understood, and confident.
+Whether in our [Autism Scholarship Program (ASP),](/center-based-aba-therapy) in-home therapy, or center-based sessions, our mission is to create a world where every child feels safe, understood, and confident.
 
 ### Conclusion: Progress Built on Patterns
 
@@ -122,4 +122,4 @@ Routines aren't about rigidity — they're about reliability. When children know
 
 Through consistency, ABA therapy turns everyday life into a predictable path toward growth.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we help families make that path clear, supportive, and filled with milestones worth celebrating.
+At [On Target ABA](/our-process), we help families make that path clear, supportive, and filled with milestones worth celebrating.

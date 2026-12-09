@@ -1,5 +1,5 @@
 ---
-title: "Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressedby the Numbers: What the Latest Data Means for Families"
+title: "Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressed"
 date: 2026-04-22
 category: ABA Therapy Basics
 author: On Target ABA
@@ -149,7 +149,7 @@ Absolutely. Happy stimming — hand flapping at an exciting moment, spinning wit
 
 At On Target ABA, we serve children ages 2 to 7 (older children up to 12 case by case) across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans, including many Medicaid plans.
 
-[→ Contact us to learn more about our approach to ABA therapy](https://ontargetaba.com/contact/)  
+[→ Contact us to learn more about our approach to ABA therapy](/contact)  
 [→ Read: Meltdowns vs. tantrums — understanding the difference](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)  
 [→ Read: What is Natural Environment Teaching (NET)?](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  
 [→ Read: ABA therapy ethics — what every family should know](/blog/posts/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider)  

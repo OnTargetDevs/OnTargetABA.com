@@ -81,7 +81,7 @@ It reminded us that our kids are heroes every day — learning new skills, facin
 
 ### How ABA Events Support Real-World Growth
 
-At [On Target ABA,](https://ontargetaba.com/about/) we know therapy doesn’t stop at the table — it extends into every experience.
+At [On Target ABA,](/about) we know therapy doesn’t stop at the table — it extends into every experience.
 
 Community events like our Halloween celebration help children with autism:
 

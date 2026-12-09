@@ -1,5 +1,5 @@
 {
-  "_readme": "Parent reviews shown in every 'What do parents say' section. scripts/bake-reviews.py renders them into each page listed under 'pages' (between the ota-reviews-start/end markers) on every deploy. Privacy rule: never a name, initials or avatar; quotes are the parent's own words, with a child's name, diagnosis level, school or therapist name cut and marked with an ellipsis. 'credit' is shown under the quote. Every page shows every review: its own listed reviews first, then 'fill_order', then any review not yet placed, in file order.",
+  "_readme": "Parent reviews shown in every 'What do parents say' section. scripts/bake-reviews.py renders them into each page listed under 'pages' (between the ota-reviews-start/end markers) on every deploy. Privacy rule: never a name, initials or avatar; quotes are the parent's own words, with a child's name, diagnosis level, school or therapist name cut and marked with an ellipsis. 'credit' is shown under the quote. Every page shows every review: its own listed reviews first, then 'fill_order', then any review not yet placed, in file order, except the ids 'exclude' lists for that page (a review that names one center stays off other centers' pages).",
   "reviews": {
     "phenomenal": {
       "quote": "This is a phenomenal ABA center. Everyone at the center is really kind and patient with my son. I have seen a huge improvement with him. I'm truly grateful for everyone at On Target. Thank you.",
@@ -42,7 +42,7 @@
       "credit": "Parent · Google review"
     },
     "best-team": {
-      "quote": "My child has the BEST BCBA and RBT team they work with. [Our BCBA] is incredible and will fight with you to support your child. Even on my child's toughest days the team won't let my child give up. 10/10",
+      "quote": "My child has the BEST BCBA and RBT team they work with. … is incredible and will fight with you to support your child. Even on my child's toughest days the team won't let my child give up. 10/10",
       "credit": "Parent · via Facebook"
     },
     "utmost-respect": {
@@ -81,5 +81,11 @@
     "salt-lake-city.html": ["phenomenal", "improved", "runs-off", "professional"],
     "signs-of-autism-in-girls.html": ["warm", "runs-off", "phenomenal"],
     "signs-of-autism-in-toddlers.html": ["professional", "phenomenal", "airport"]
+  },
+  "exclude": {
+    "cleveland.html": ["airport"],
+    "insurance-medicaid-utah.html": ["airport"],
+    "mayfield-ohio.html": ["airport"],
+    "salt-lake-city.html": ["airport"]
   }
 }

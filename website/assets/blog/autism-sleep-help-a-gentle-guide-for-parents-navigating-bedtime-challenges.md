@@ -173,4 +173,4 @@ Autism sleep help isn't about perfection. It's about building small, steady habi
 
 Whether you're in Cleveland, Columbus, Worthington, or Utah, our team at On Target ABA is here to walk with you through each part of this journey. With patience, routine, and the right strategies, better sleep truly is possible — for your child and for your whole family.
 
-If you're ready for support, [you can begin intake anytime at OnTargetABA.com.](https://ontargetaba.com/pre-intake-form/)
+If you're ready for support, [you can begin intake anytime at OnTargetABA.com.](/pre-intake-form)

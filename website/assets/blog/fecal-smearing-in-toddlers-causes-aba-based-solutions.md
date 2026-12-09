@@ -138,8 +138,8 @@ Consider connecting with your pediatrician and/or a BCBA if:
 
 Changing her promptly, offering Play-Doh as a sensory alternative, staying calm through a hard morning — these instincts are exactly the direction ABA and pediatric guidance point toward. Fecal smearing can feel isolating because it’s rarely talked about, but it’s a documented, well-understood behavior with real, practical solutions. With a little detective work into the “why” and consistent, compassionate strategies, most children move past this stage.
 
-If you’d like personalized support building a behavior plan for your daughter, our team at [On Target ABA is here to hel](https://ontargetaba.com/our-process/)p — reach out to learn more about how a BCBA can support your family through this.
+If you’d like personalized support building a behavior plan for your daughter, our team at [On Target ABA is here to hel](/our-process)p — reach out to learn more about how a BCBA can support your family through this.
 
 ---
 
-*[On Target ABA](https://ontargetaba.com/about/) works with families across Ohio and Utah to build individualized support plans that reflect each child’s real needs — not assumptions based on how “autistic” they appear. If you’re navigating a new diagnosis or facing pushback on accommodations, our team is here to help.*
+*[On Target ABA](/about) works with families across Ohio and Utah to build individualized support plans that reflect each child’s real needs — not assumptions based on how “autistic” they appear. If you’re navigating a new diagnosis or facing pushback on accommodations, our team is here to help.*

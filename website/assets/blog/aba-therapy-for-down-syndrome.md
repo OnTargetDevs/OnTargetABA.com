@@ -14,7 +14,7 @@ hidden: false
 
 If your child has Down syndrome, you probably know about speech and occupational therapy. ABA comes up less often. When it does, the questions start. Does it work, and is it only for autism? What would a session actually look like?
 
-At [On Target ABA](https://ontargetaba.com/), our Board Certified Behavior Analysts (BCBAs) and behavior therapists support children in Ohio and Utah, and we also offer autism evaluations. In this article, we explore how ABA therapy for Down syndrome works and who it helps most. We also take a look at concerns families may encounter when choosing a therapy program that works for them. 
+At [On Target ABA](/), our Board Certified Behavior Analysts (BCBAs) and behavior therapists support children in Ohio and Utah, and we also offer autism evaluations. In this article, we explore how ABA therapy for Down syndrome works and who it helps most. We also take a look at concerns families may encounter when choosing a therapy program that works for them. 
 
 ## Key Takeaways on ABA Therapy for Down Syndrome
 
@@ -209,7 +209,7 @@ On Target ABA provides ABA therapy to children in Utah and Ohio. We also offer a
 
 We build each program around your child’s strengths and your family’s priorities, alongside the other therapies already in place. Parents are part of the plan from the first meeting.
 
-If you are wondering whether ABA is a good fit, a consultation is a low-pressure place to start. [Contact](https://ontargetaba.com/contact/) On Target ABA to talk through your child’s needs and next steps.
+If you are wondering whether ABA is a good fit, a consultation is a low-pressure place to start. [Contact](/contact) On Target ABA to talk through your child’s needs and next steps.
 
 ## FAQs on ABA Therapy for Down Syndrome
 

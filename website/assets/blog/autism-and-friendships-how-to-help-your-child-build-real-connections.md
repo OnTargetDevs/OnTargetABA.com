@@ -157,10 +157,10 @@ How does ABA therapy teach social skills? ABA breaks social skills into small, t
 
 ## Helping Your Child Connect With On Target ABA
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe every child deserves the chance to connect, play, and belong. Our center-based, home-based, and school-based programs across Ohio and Utah use play-based, child-centered ABA therapy to help children ages 2–12 build social skills, communication, and confidence — all while respecting who they are.
+At [On Target ABA](/our-process), we believe every child deserves the chance to connect, play, and belong. Our center-based, home-based, and school-based programs across Ohio and Utah use play-based, child-centered ABA therapy to help children ages 2–12 build social skills, communication, and confidence — all while respecting who they are.
 
 Whether your child is just beginning to notice other kids or is ready to practice joining group play, our BCBAs and RBTs create individualized plans that meet your child where they are.
 
 ---
 
-*[Contact On Target ABA](https://ontargetaba.com/contact/) today to learn how our programs can help your child build meaningful friendships.*
+*[Contact On Target ABA](/contact) today to learn how our programs can help your child build meaningful friendships.*

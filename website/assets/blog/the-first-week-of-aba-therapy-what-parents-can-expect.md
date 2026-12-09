@@ -22,7 +22,7 @@ At On Target ABA, we understand those feelings. The first week is about helping 
 
 ## What Happens Before the First Day
 
-Before your child walks into their first session, a lot of behind-the-scenes work has already been done. You've likely [completed an intake process](https://ontargetaba.com/our-process/), provided an autism diagnosis report, and participated in an initial behavior assessment led by a Board Certified Behavior Analyst (BCBA).
+Before your child walks into their first session, a lot of behind-the-scenes work has already been done. You've likely [completed an intake process](/our-process), provided an autism diagnosis report, and participated in an initial behavior assessment led by a Board Certified Behavior Analyst (BCBA).
 
 During this stage, your BCBA reviews your child's:
 

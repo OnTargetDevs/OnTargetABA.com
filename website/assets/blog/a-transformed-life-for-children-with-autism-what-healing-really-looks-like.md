@@ -139,7 +139,7 @@ Autism may shape how a child experiences the world—but it never limits their a
 
 The journey is not linear. Some days are easy; others feel overwhelming. But every small step—every new word, every calm moment, every smile—builds toward something bigger.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we walk with families through the hard days, the breakthroughs, and the long-term transformation.
+At [On Target ABA](/our-process), we walk with families through the hard days, the breakthroughs, and the long-term transformation.
 
 Because your child's future is bright.
 

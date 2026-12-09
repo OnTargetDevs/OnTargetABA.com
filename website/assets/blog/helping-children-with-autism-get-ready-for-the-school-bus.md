@@ -176,4 +176,4 @@ Getting ready for the school bus doesn't have to feel overwhelming. With prepara
 
 Every family's routine looks different — but with patience and consistency, progress happens.
 
-If you'd like help building morning routines or supporting transportation readiness, our team at [On Target ABA](https://ontargetaba.com/our-process/) is here for you. Families can reach out to our centers in Cleveland, Columbus, Worthington, or Utah to learn more about our individualized therapy programs.
+If you'd like help building morning routines or supporting transportation readiness, our team at [On Target ABA](/our-process) is here for you. Families can reach out to our centers in Cleveland, Columbus, Worthington, or Utah to learn more about our individualized therapy programs.

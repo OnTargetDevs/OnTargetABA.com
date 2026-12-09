@@ -97,7 +97,7 @@ A developmental pediatrician, child psychologist, or pediatric neurologist can c
 
 In many areas, the wait for a formal evaluation can be months long. Many states allow children to access early intervention services (for children under three) or ABA therapy with a suspected diagnosis while awaiting formal evaluation. Ask your pediatrician what's available in your area.
 
-At [On Target ABA, we offer on-site autism evaluations](https://ontargetaba.com/our-process/) at our Ohio and Utah centers — eliminating the need to wait for a separate facility and shortening the path from concern to care.
+At [On Target ABA, we offer on-site autism evaluations](/our-process) at our Ohio and Utah centers — eliminating the need to wait for a separate facility and shortening the path from concern to care.
 
 ## Early Intervention Makes a Real Difference
 
@@ -109,6 +109,6 @@ Children who receive intensive, evidence-based ABA therapy early — especially 
 
 If you have a concern, trust it. Get the evaluation. Start the conversation. Your child's development can't wait — and neither should you.
 
-→ [Contact us to check availability in your area](https://ontargetaba.com/contact/)  
-→ [Learn about our approach to ABA therapy](https://ontargetaba.com/our-process/)  
+→ [Contact us to check availability in your area](/contact)  
+→ [Learn about our approach to ABA therapy](/our-process)  
 → [Read about what to expect in your child's first ABA session](/blog/posts/what-to-expect-starting-aba-therapy)

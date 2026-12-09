@@ -134,7 +134,7 @@ If we focus on underlying needs, adjust the environment, and offer better tools 
 
 At On Target ABA, our team of BCBAs and RBTs is experienced in assessing and addressing challenging behaviors such as throwing. We work with families to understand the why behind every behavior and build a plan that works for your child and your family.
 
-If you are ready to get support, [reach out](https://ontargetaba.com/contact/) to On Target ABA today. You do not have to figure this out alone.
+If you are ready to get support, [reach out](/contact) to On Target ABA today. You do not have to figure this out alone.
 
 ## **FAQs on Children With Autism Throwing Things**
 

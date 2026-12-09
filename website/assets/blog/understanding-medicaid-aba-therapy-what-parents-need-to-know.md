@@ -165,7 +165,7 @@ If your family is ready to start, our intake coordinators can verify your Medica
 
 Getting started is easier than you think! Here's how:
 
-**1️⃣ Contact On Target ABA** — Call or visit [OnTargetABA.com](https://ontargetaba.com/) to connect with our intake team.
+**1️⃣ Contact On Target ABA** — Call or visit [OnTargetABA.com](/) to connect with our intake team.
 
 **2️⃣ Submit your insurance info** — We'll verify Medicaid eligibility and benefits.
 

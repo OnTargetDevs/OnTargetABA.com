@@ -14,7 +14,7 @@ hidden: false
 
 If your child has been diagnosed with autism, you’ve likely come across the term “ABA therapy”, whether from a pediatrician or diagnostic evaluation. ABA Therapy is one of the most widely recommended interventions for children with autism spectrum disorder (ASD), grounded in the science of learning and behavior. 
 
-ABA therapy is often one of the first recommendations families hear, but that doesn’t make it less confusing, especially with so many therapy types and provider options to navigate. In this guide, [On Target ABA](https://ontargetaba.com/) breaks down what ABA therapy is and how it works in practice to help children with autism, so you can move forward with clarity. 
+ABA therapy is often one of the first recommendations families hear, but that doesn’t make it less confusing, especially with so many therapy types and provider options to navigate. In this guide, [On Target ABA](/) breaks down what ABA therapy is and how it works in practice to help children with autism, so you can move forward with clarity. 
 
 ## Key Takeaways: What is ABA Therapy?
 
@@ -82,7 +82,7 @@ Now that we’ve defined what ABA therapy is, let’s look at how sessions are s
 
 ABA sessions can look different depending on a child’s age and goals, but most share a similar structure. A session typically opens with a warm-up activity to build rapport, before moving into a mix of structured teaching. This is where a skill is taught in a focused, one-on-one format, through natural teaching. In this structure, the same skill is practiced during play and everyday routines. Throughout, the therapist records data on the child’s responses and uses positive reinforcement, such as praise or a preferred activity, to encourage effort and progress.
 
-Sessions typically close with a wind-down activity and a brief update for caregivers, so families stay informed about what was worked on and how their child responded. Depending on the treatment plan, therapy can take place in various [locations](https://ontargetaba.com/locations/), including an ABA clinic, home, or school, with session length and frequency tailored to the child’s needs.
+Sessions typically close with a wind-down activity and a brief update for caregivers, so families stay informed about what was worked on and how their child responded. Depending on the treatment plan, therapy can take place in various [locations](/locations), including an ABA clinic, home, or school, with session length and frequency tailored to the child’s needs.
 
 ## Who Benefits From ABA Therapy?
 
@@ -94,7 +94,7 @@ Because plans are individualized, ABA can be adjusted across a wide range of age
 
 Deciding on a therapy approach for your child is a big step, and it’s natural to have questions about what ABA therapy is and whether it’s the right fit. At On Target ABA, our team works closely with you to provide individualized ABA therapy alongside comprehensive autism diagnostic evaluations, so families can move from questions to a clear plan. 
 
-If you’re exploring ABA therapy for your child, our team is here to walk you through what to expect and answer any questions to help you determine the right next steps. [Reach out to On Target ABA](https://ontargetaba.com/contact/) today to learn more about our services and schedule a consultation. 
+If you’re exploring ABA therapy for your child, our team is here to walk you through what to expect and answer any questions to help you determine the right next steps. [Reach out to On Target ABA](/contact) today to learn more about our services and schedule a consultation. 
 
 ## FAQs: What is ABA?
 

@@ -30,7 +30,7 @@ Early doesn't mean rushed — it means responsive. The goal is to meet the child
 
 **1. The Brain Is Most Adaptable in Early Childhood**
 
-Neuroscience shows that during the first five years of life, the brain forms new connections faster than at any other time. [ABA therapy](https://ontargetaba.com/about/) harnesses that potential through repeated, meaningful practice — helping children learn language, attention, and behavior patterns that last a lifetime.
+Neuroscience shows that during the first five years of life, the brain forms new connections faster than at any other time. [ABA therapy](/about) harnesses that potential through repeated, meaningful practice — helping children learn language, attention, and behavior patterns that last a lifetime.
 
 **2. Learning Becomes Natural Through Play**
 
@@ -122,4 +122,4 @@ Early intervention isn't just about [starting therapy early](/blog/posts/why-fam
 
 When children receive early intervention ABA therapy, they don't just learn skills; they learn confidence, independence, and self-expression that carry through life.
 
-At [On Target ABA](https://ontargetaba.com/our-services/), we're honored to walk with families at the very beginning of their journey — turning early steps into lifelong success.
+At [On Target ABA](/our-services), we're honored to walk with families at the very beginning of their journey — turning early steps into lifelong success.

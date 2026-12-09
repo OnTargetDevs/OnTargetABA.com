@@ -129,7 +129,7 @@ Ready to learn more? Contact On Target ABA today to speak with a member of our t
 [*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children)
 [*Autism Stigma: What It Really Looks Like and How Families Can Respond *](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond)
 [*Understanding Stimming: What It Is and Why It Matters
-*](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)*[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)*
+*](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed)*[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)*
 
 
 

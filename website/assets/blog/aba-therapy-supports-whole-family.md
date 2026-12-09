@@ -14,7 +14,7 @@ hidden: false
 
 When your child begins ABA therapy, the focus is often on their behavior, communication, and daily living skills. But behind every child's progress is a family that's learning, growing, and adapting too.
 
-At [On Target ABA](https://ontargetaba.com/), we believe that successful therapy doesn't stop at the child—it extends to parents, siblings, and caregivers. That's why our approach is rooted in family-centered care.
+At [On Target ABA](/), we believe that successful therapy doesn't stop at the child—it extends to parents, siblings, and caregivers. That's why our approach is rooted in family-centered care.
 
 Because when families feel confident, supported, and included, children thrive even more.
 
@@ -34,7 +34,7 @@ At On Target ABA, parent training includes:
 
 You don't have to be a behavior expert—just open to learning. And we'll walk beside you the whole way.
 
-Learn more about how to start ABA therapy with parent support built-in: [Contact us](https://ontargetaba.com/contact/)
+Learn more about how to start ABA therapy with parent support built-in: [Contact us](/contact)
 
 ### 2. Better Routines = Less Stress for Everyone
 
@@ -142,5 +142,5 @@ Whether you're brand new to ABA or switching providers, you don't have to wait. 
 Contact us today and discover ABA therapy that supports your whole family.
 
 [888-989-5011](tel:8889895011)
-[https://ontargetaba.com](https://ontargetaba.com/)
+[https://ontargetaba.com](/)
 Serving Cleveland/Akron and Columbus

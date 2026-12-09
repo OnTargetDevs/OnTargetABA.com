@@ -99,7 +99,7 @@ Games like "Simon Says" or "Follow the Leader" promote listening, imitation, and
 **5️⃣ Stay Patient**
 Progress may come slowly — but every moment you model calm consistency builds trust and confidence.
 
-At [**On Target ABA**](https://ontargetaba.com/about/), we teach parents how to do all of these in ways that fit their family's personality and routine.
+At [**On Target ABA**](/about), we teach parents how to do all of these in ways that fit their family's personality and routine.
 
 ## How Often Is Parent Training Provided?
 

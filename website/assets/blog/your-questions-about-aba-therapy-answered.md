@@ -109,7 +109,7 @@ What remains constant is the goal: building skills and independence to the point
 
 Most children will start with ABA therapy for autism between the ages of 2 and 6 when their brains are most adaptable to change, or upon initial diagnosis. The young brain is remarkably flexible, constantly creating new pathways and connections.
 
-[Early intervention](https://ontargetaba.com/early-intervention-autism-program/) — beginning ABA therapy as early as possible — consistently produces the strongest long-term outcomes. This is not because ABA therapy stops working after age six. It is because the neuroplasticity of the young brain makes the formative years an especially powerful window for skill acquisition and lasting change.
+[Early intervention](/early-intervention-autism-program) — beginning ABA therapy as early as possible — consistently produces the strongest long-term outcomes. This is not because ABA therapy stops working after age six. It is because the neuroplasticity of the young brain makes the formative years an especially powerful window for skill acquisition and lasting change.
 
 That said: it is never too late to begin. ABA therapy is most effective when started before the age of six when the brain is still developing, but it can still be beneficial for older children and autistic adults. Children who begin ABA therapy in middle childhood or adolescence still make meaningful gains. The question is never whether to begin — it is whether to begin now.
 
@@ -129,7 +129,7 @@ At On Target ABA, we also recognize that family life is complex, and we work wit
 
 In most cases, yes.
 
-Many private [insurance companies](https://ontargetaba.com/insurance/) are required by law to cover ABA therapy for children with autism. All Medicaid plans are required to cover ABA therapy if it is deemed medically necessary for a child under the age of 21 with autism.
+Many private [insurance companies](/insurance) are required by law to cover ABA therapy for children with autism. All Medicaid plans are required to cover ABA therapy if it is deemed medically necessary for a child under the age of 21 with autism.
 
 Both Ohio and Utah have autism insurance mandates — state laws that require insurance companies to cover autism therapy, including ABA. Most major commercial insurance plans, as well as Medicaid, cover ABA therapy for children with an autism diagnosis.
 
@@ -171,7 +171,7 @@ At On Target ABA, we believe that every family deserves clear answers before the
 
 We built our model around smaller caseloads, no excessive waitlist, and genuine investment in every child and family we serve. Our BCBAs know your child. Our RBTs show up every session prepared, motivated, and genuinely connected to the children they work with. And our families never wonder whether we care — because we show them, consistently and specifically, that we do. If you still have questions — call us. The first conversation is always free. And no question is too small.
 
-If you still have questions — [call us](https://ontargetaba.com/contact/). The first conversation is always free. And no question is too small.
+If you still have questions — [call us](/contact). The first conversation is always free. And no question is too small.
 
 ## Quick-Reference FAQ
 
@@ -197,7 +197,7 @@ Call us, fill out our contact form at ontargetaba.com, or send us an email. No r
 
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
-[→ Contact us to take the first step — no referral needed](https://ontargetaba.com/contact/)
+[→ Contact us to take the first step — no referral needed](/contact)
 [→ Read: How to get started with ABA therapy at On Target ABA — a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
 [→ Read: ABA therapy myths vs. facts — what every family should know](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know)
 [→ Read: What is Pivotal Response Treatment (PRT)?](/blog/posts/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families)

@@ -158,7 +158,7 @@ Document non-implementation with specific examples and dates. Submit a written c
 
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
-_[→ Contact us to learn how our school-based ABA services support your child's educational goals](https://ontargetaba.com/contact/)_
+_[→ Contact us to learn how our school-based ABA services support your child's educational goals](/contact)_
 
 _[→ Read: How to talk to your child's school about autism — IEP tips and scripts](/blog/posts/how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know)_
 

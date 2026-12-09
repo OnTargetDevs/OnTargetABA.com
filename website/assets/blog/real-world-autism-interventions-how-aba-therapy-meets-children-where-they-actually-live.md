@@ -154,7 +154,7 @@ At On Target ABA, our clinical model is built on the understanding that the goal
 
 This means:
 
-**[Center-based therapy](https://ontargetaba.com/center-based-aba-therapy/)** that is naturalistic in structure — play-based, child-led, embedded with communication and social learning opportunities that mirror the real contexts where skills will matter.
+**[Center-based therapy](/center-based-aba-therapy)** that is naturalistic in structure — play-based, child-led, embedded with communication and social learning opportunities that mirror the real contexts where skills will matter.
 
 **Home-based therapy** that brings our clinical team into the actual environment of the child's daily life — the kitchen, the living room, the backyard — where skills are practiced in context and where parents are active partners in the learning.
 
@@ -190,7 +190,7 @@ This is a generalization challenge — one of the most common and most solvable 
 
 At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
-[→ Contact us to learn about our real-world approach to ABA therapy](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our real-world approach to ABA therapy](/contact)
 [→ Read: What is Natural Environment Teaching — ABA meets real life](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)
 [→ Read: How to get started with ABA therapy at On Target ABA](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
 [→ Read: ABA in the classroom — school-based therapy explained](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)

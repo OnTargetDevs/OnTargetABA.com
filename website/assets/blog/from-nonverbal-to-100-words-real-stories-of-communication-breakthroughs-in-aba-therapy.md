@@ -100,6 +100,6 @@ And we believe, with everything we have, that your child has something to say. O
 
 [→ Read: How long does ABA therapy take to work?](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
 
-[→ Contact us to start your child's ABA journey](https://ontargetaba.com/contact/)
+[→ Contact us to start your child's ABA journey](/contact)
 
 > Every child has something to say. ABA therapy helps them find the way to say it.

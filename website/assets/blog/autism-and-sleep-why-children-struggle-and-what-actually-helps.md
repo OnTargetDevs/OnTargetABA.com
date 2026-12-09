@@ -211,7 +211,7 @@ Yes. Sleep problems in autism are not permanent or inevitable. With a systematic
 
 *At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.*
 
-*[→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)*  
+*[→ Contact us to learn about our approach to ABA therapy](/contact)*  
 *[→ Read: Autism and mental health — understanding co-occurring conditions](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support)*  
 *[→ Read: Autism and food — picky eating, sensory challenges, and how ABA helps](/blog/posts/what-to-do-when-your-child-resists-new-foods-aba-tips-for-picky-eating)*  
 *[→ Read: Meltdowns vs. tantrums — understanding the difference](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)*  

@@ -96,4 +96,4 @@ The families pushing back on this — asking hard questions, requesting formal e
 
 ---
 
-*[On Target ABA](https://ontargetaba.com/about/) works with families across Ohio and Utah to build individualized support plans that reflect each child’s real needs — not assumptions based on how “autistic” they appear. If you’re navigating a new diagnosis or facing pushback on accommodations, our team is here to help.*
+*[On Target ABA](/about) works with families across Ohio and Utah to build individualized support plans that reflect each child’s real needs — not assumptions based on how “autistic” they appear. If you’re navigating a new diagnosis or facing pushback on accommodations, our team is here to help.*

@@ -105,7 +105,7 @@ Every child is different, but these are common signs that a show may be too much
 
 ## Why Pacing Matters Even More for Children with Autism and Sensory Differences
 
-At [On Target ABA](https://ontargetaba.com/in-home-aba-therapy/), we work with many children who experience the world more intensely. Children with autism or sensory processing differences may already find transitions challenging and may have a harder time filtering sound, light, and movement.
+At [On Target ABA](/in-home-aba-therapy), we work with many children who experience the world more intensely. Children with autism or sensory processing differences may already find transitions challenging and may have a harder time filtering sound, light, and movement.
 
 For these children, highly stimulating content can make it even tougher to shift from screen time to dinner, a therapy session, or bedtime. Choosing calmer programming is one small, practical change that can make daily routines and transitions smoother for the whole family.
 

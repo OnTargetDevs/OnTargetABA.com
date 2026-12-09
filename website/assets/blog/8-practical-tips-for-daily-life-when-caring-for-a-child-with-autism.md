@@ -182,7 +182,7 @@ Your BCBA and RBTs will:
 - Train you as a parent to embed ABA strategies into natural daily moments
 - Gradually build your child's capacity for community settings and real-world independence
 
-At [On Target ABA](https://ontargetaba.com/about/), parent training isn't an add-on — it's a core part of how we work. Because we know that the most powerful learning doesn't happen in the therapy room. It happens at breakfast. On the way to school. During bath time. In the ten thousand daily moments that are yours.
+At [On Target ABA](/about), parent training isn't an add-on — it's a core part of how we work. Because we know that the most powerful learning doesn't happen in the therapy room. It happens at breakfast. On the way to school. During bath time. In the ten thousand daily moments that are yours.
 
 ## A Final Word: You Don't Have to Have It All Figured Out
 
@@ -220,7 +220,7 @@ That's already enough. And it's more than most people will ever know.
 
 At On Target ABA, we support children and families across Ohio and Utah with center-based, home-based, and school-based ABA therapy. Our BCBAs work closely with parents to build strategies that carry from the therapy room into daily life.
 
-[→ Contact us to learn about our parent training approach](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our parent training approach](/contact)
 [→ Read: Meltdowns vs. tantrums — what's the difference?](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)
 [→ Read: How to talk to your child's teacher about ABA therapy](/blog/posts/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team)
 [→ Read: Easter self-care for autism caregivers](/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers)

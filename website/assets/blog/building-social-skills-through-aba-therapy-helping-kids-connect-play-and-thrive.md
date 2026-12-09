@@ -84,7 +84,7 @@ At On Target ABA, we create supportive spaces where social learning feels fun, n
 * **Individualized goals:** Every program aligns with each child's developmental stage.
 * **Collaboration with families:** Parents and therapists share strategies to reinforce success at home and school.
 
-Whether through our [Autism Scholarship Program (ASP)](https://ontargetaba.com/our-services/), in-center therapy, or in-home sessions, our goal is simple — help every child connect confidently with the world around them.
+Whether through our [Autism Scholarship Program (ASP)](/our-services), in-center therapy, or in-home sessions, our goal is simple — help every child connect confidently with the world around them.
 
 ### Conclusion: Every Connection Counts
 

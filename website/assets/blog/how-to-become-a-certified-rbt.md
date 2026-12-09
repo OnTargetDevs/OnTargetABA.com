@@ -12,7 +12,7 @@ hidden: false
 ---
 # How to Become a Certified RBT
 
-If you’re thinking about a career in behavioral science and wondering how to become a Registered Behavior Technician (RBT), this guide walks you through every step – from training to certification. Learn what the role entails, how long the training takes, and why the RBT credential opens the door to meaningful work with children with autism, with [On Target ABA](https://ontargetaba.com/), experienced providers of ABA therapy.
+If you’re thinking about a career in behavioral science and wondering how to become a Registered Behavior Technician (RBT), this guide walks you through every step – from training to certification. Learn what the role entails, how long the training takes, and why the RBT credential opens the door to meaningful work with children with autism, with [On Target ABA](/), experienced providers of ABA therapy.
 
 ## **Key Takeaways on Becoming a Certified RBT**
 
@@ -54,7 +54,7 @@ If you meet these criteria, you can begin the RBT training course. 
 
 Every future RBT must complete an approved 40-hour training program.
 
-This training covers the foundational tools used in [Applied Behavior Analysis](https://ontargetaba.com/center-based-aba-therapy/) (ABA), including:
+This training covers the foundational tools used in [Applied Behavior Analysis](/center-based-aba-therapy) (ABA), including:
 
 - Skill acquisition
 - Behavior reduction
@@ -89,7 +89,7 @@ Most people describe the exam as manageable, especially with good preparation. I
 
 Once you have completed all BACB certification requirements and your RBT certification is active, you can begin working as an RBT under appropriate supervision.
 
-From there, you can begin [working directly with children](https://ontargetaba.com/careers/) and families, guided by your supervising BCBA. You’ll also complete ongoing supervision and continue learning as you grow in the field.
+From there, you can begin [working directly with children](/careers) and families, guided by your supervising BCBA. You’ll also complete ongoing supervision and continue learning as you grow in the field.
 
 ![Hand holding a pen, as you might when taking the RBT exam for RBT certification.](/assets/blog/images/how-to-become-a-certified-rbt/Picture2.webp)
 
@@ -129,7 +129,7 @@ You bring the passion; we’ll teach you the rest.
 
 If you’ve been searching for a meaningful, stable career, becoming an RBT may be the perfect next step. The certification process is straightforward, and every milestone brings you closer to making a lasting impact on a child’s life.
 
-Whether you’re just exploring or ready to apply, [reach out](https://ontargetaba.com/contact/) to On Target ABA. We are here to help you begin that journey.
+Whether you’re just exploring or ready to apply, [reach out](/contact) to On Target ABA. We are here to help you begin that journey.
 
 ## **Frequently Asked Questions on Becoming a Certified RBT**
 

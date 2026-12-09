@@ -108,4 +108,4 @@ Home isn't just where we live—it's where we learn who we are.
 
 With in-home ABA therapy, families see progress unfold in familiar spaces, surrounded by love, comfort, and confidence.
 
-At [On Target ABA,](https://ontargetaba.com/our-services/) we're honored to help children grow stronger every day—one step, one word, and one smile at a time.
+At [On Target ABA,](/our-services) we're honored to help children grow stronger every day—one step, one word, and one smile at a time.

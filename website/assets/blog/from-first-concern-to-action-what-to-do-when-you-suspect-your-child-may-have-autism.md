@@ -145,7 +145,7 @@ With early intervention, some children with autism make so much progress that th
 
 ABA therapy is the most extensively researched and evidence-based intervention for autism. It supports the development of communication, social skills, daily living skills, and behavioral flexibility — and when it begins early, the outcomes are often remarkable.
 
-At On Target ABA, we serve children ages 2–12 across Ohio and Utah. We accept most [major insurance plans and Medicaid](https://ontargetaba.com/insurance/). Our team can guide families through the process of beginning ABA therapy — from the initial intake to the first session and beyond.
+At On Target ABA, we serve children ages 2–12 across Ohio and Utah. We accept most [major insurance plans and Medicaid](/insurance). Our team can guide families through the process of beginning ABA therapy — from the initial intake to the first session and beyond.
 
 ### What to Do While You Wait
 
@@ -206,8 +206,8 @@ ABA therapy is covered by most major insurance plans and Medicaid in Ohio and Ut
 
 _On Target ABA serves children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid and offer on-site autism evaluations._
 
-[→ Contact us to take the first step toward evaluation and therapy](https://ontargetaba.com/contact/)
+[→ Contact us to take the first step toward evaluation and therapy](/contact)
 [→ Access the Autism Speaks First Concern to Action Tool Kit at autismspeaks.org](https://www.autismspeaks.org/first-concern-action)
-[→ Complete the free M-CHAT-R screening at autismspeaks.org/screen-your-child](https://ontargetaba.com/2026/03/10/early-autism-screening/)
+[→ Complete the free M-CHAT-R screening at autismspeaks.org/screen-your-child](/blog/posts/early-autism-screening)
 [→ Read: Early autism screening — why it matters](/blog/posts/early-autism-screening)
-[→ Read: Does insurance cover ABA therapy? A complete guide](https://ontargetaba.com/2026/04/06/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know/)
+[→ Read: Does insurance cover ABA therapy? A complete guide](/blog/posts/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know)

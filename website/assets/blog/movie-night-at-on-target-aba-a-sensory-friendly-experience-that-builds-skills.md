@@ -100,7 +100,7 @@ For our staff, it was a beautiful reminder that learning happens everywhere — 
 
 ## Movie Night as Part of a Whole-Child Approach
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe therapy should support the whole child. Structured learning matters, but so does creating experiences that build confidence, connection, and happiness.
+At [On Target ABA](/our-process), we believe therapy should support the whole child. Structured learning matters, but so does creating experiences that build confidence, connection, and happiness.
 
 Movie Night helped children:
 

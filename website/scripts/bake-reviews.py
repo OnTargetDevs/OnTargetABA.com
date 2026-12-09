@@ -48,14 +48,16 @@ def block(ids, reviews):
     )
 
 
-def page_ids(own, data):
-    return list(dict.fromkeys(own + data["fill_order"] + list(data["reviews"])))
+def page_ids(name, own, data):
+    skip = set(data.get("exclude", {}).get(name, []))
+    return [i for i in dict.fromkeys(own + data["fill_order"] + list(data["reviews"])) if i not in skip]
 
 
 def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     reviews = data["reviews"]
     unknown = {i for ids in data["pages"].values() for i in ids} | set(data["fill_order"])
+    unknown |= {i for ids in data.get("exclude", {}).values() for i in ids}
     unknown -= set(reviews)
     if unknown:
         sys.exit(f"bake-reviews: unknown review ids {sorted(unknown)}")
@@ -74,7 +76,7 @@ def main():
             continue
         if blocks != 1:
             sys.exit(f"bake-reviews: {name} needs exactly one {START} ... {END} block")
-        rendered = block(page_ids(own, data), reviews).replace("\n", eol)
+        rendered = block(page_ids(name, own, data), reviews).replace("\n", eol)
         out = BLOCK_RE.sub(lambda _m: rendered, src)
         if "/assets/css/reviews.css" not in out:
             out = out.replace("</head>", f"{CSS_TAG}{eol}</head>", 1)

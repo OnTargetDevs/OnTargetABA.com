@@ -103,7 +103,7 @@ If you’ve been told that ABA is “only for kids with autism,” that’s simp
 
 This doesn’t mean ABA is right for every child or every situation. It does mean that the question worth asking isn’t “Does my child have autism?” but rather “Is there a behavioral challenge that a structured, evidence-based approach could help with?”
 
-For families in Ohio and Utah exploring support options for a child with autism, ADHD, developmental delays, or behavioral challenges, [On Target ABA](https://ontargetaba.com/our-process/) offers center-based, home-based, and school-based ABA therapy led by Board Certified Behavior Analysts (BCBAs). Our team creates individualized treatment plans rooted in the most current, ethical, and compassionate ABA practices — focused not just on reducing challenges but on building the skills that help children thrive.
+For families in Ohio and Utah exploring support options for a child with autism, ADHD, developmental delays, or behavioral challenges, [On Target ABA](/our-process) offers center-based, home-based, and school-based ABA therapy led by Board Certified Behavior Analysts (BCBAs). Our team creates individualized treatment plans rooted in the most current, ethical, and compassionate ABA practices — focused not just on reducing challenges but on building the skills that help children thrive.
 
 ## The Takeaway
 
@@ -119,7 +119,7 @@ That’s not an autism story. That’s a human one.
 [*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children)
 [*Autism Stigma: What It Really Looks Like and How Families Can Respond *](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond)
 [*Understanding Stimming: What It Is and Why It Matters
-*](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)*[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)*
+*](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed)*[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)*
 
 
 

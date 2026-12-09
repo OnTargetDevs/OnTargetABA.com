@@ -123,7 +123,7 @@ Autistic identity is not something to be fixed or minimized. It is a part of who
 
 ## How On Target ABA Supports Autistic Teenagers
 
-At [On Target ABA](https://ontargetaba.com/about/), our work doesn't stop when a child gets older. We provide individualized, evidence-based Applied Behavior Analysis services that meet teenagers exactly where they are — building communication skills, emotional regulation, social confidence, and the kind of self-advocacy that will serve them for life.
+At [On Target ABA](/about), our work doesn't stop when a child gets older. We provide individualized, evidence-based Applied Behavior Analysis services that meet teenagers exactly where they are — building communication skills, emotional regulation, social confidence, and the kind of self-advocacy that will serve them for life.
 
 We work in close partnership with families to make sure that the strategies teens are building in therapy are supported consistently at home and at school. Because the most powerful communication support isn't a single conversation — it's a team of consistent, caring adults all working together with the same goal.
 

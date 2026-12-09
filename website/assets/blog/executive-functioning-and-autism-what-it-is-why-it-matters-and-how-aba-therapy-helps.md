@@ -189,7 +189,7 @@ Our BCBAs conduct comprehensive assessments that include evaluation of executive
 
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
-_[→ Contact us to learn about our comprehensive approach to ABA therapy](https://ontargetaba.com/contact/)_
+_[→ Contact us to learn about our comprehensive approach to ABA therapy](/contact)_
 _[→ Read: Building independence in autistic children — 10 strategies that work](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)_
 _[→ Read: Autism and mental health — understanding co-occurring conditions](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support)_
 _[→ Read: What is ABA therapy? Your questions answered](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)_

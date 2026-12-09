@@ -204,7 +204,7 @@ ABA therapy is one of the most effective frameworks for teaching life skills to 
 
 Most people with autism benefit from clear, hands-on instruction in life skills that will help them to increase independence. Life Skills classes or independent living programs are common ways to learn these skills and are usually led by a teacher or therapist.
 
-[At On Target ABA](https://ontargetaba.com/about/), life skills instruction is embedded in every program we design — not as an afterthought but as a core clinical priority.
+[At On Target ABA](/about), life skills instruction is embedded in every program we design — not as an afterthought but as a core clinical priority.
 
 **Task analysis and chaining** — ABA therapy's systematic approach to breaking complex skills into teachable components is perfectly suited to life skills instruction. Every complex daily living skill can be analyzed, sequenced, and taught step by step, with data tracking progress at each stage.
 
@@ -252,7 +252,7 @@ It is never too late. The adolescent years are a critical window precisely becau
 
 *At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.*
 
-[→ Contact us to learn about our life skills and independence-focused ABA programs](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our life skills and independence-focused ABA programs](/contact)
 [→ Read: 10 ways to build your autistic child's independence — starting today](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)
 [→ Read: Autism transition planning — what happens after high school](/blog/posts/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success)
 [→ Read: Executive functioning and autism — what it is and how ABA helps](/blog/posts/executive-functioning-and-autism-what-it-is-why-it-matters-and-how-aba-therapy-helps)

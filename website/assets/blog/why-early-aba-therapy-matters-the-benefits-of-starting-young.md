@@ -106,4 +106,4 @@ If you’re exploring ABA therapy options for a young child, our team is here to
 
 ---
 
-*Ready to learn more? Reach out to [On Target ABA today](https://ontargetaba.com/contact/) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*
+*Ready to learn more? Reach out to [On Target ABA today](/contact) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*

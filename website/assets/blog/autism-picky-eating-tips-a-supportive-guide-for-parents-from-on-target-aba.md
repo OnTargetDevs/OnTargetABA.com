@@ -250,7 +250,7 @@ On Target ABA uses gentle, child-led feeding strategies that build trust, confid
 
 Picky eating in autism can feel overwhelming, but you are not alone — and your child is not "being difficult." With sensory support, gentle exposure, and ABA strategies rooted in compassion, your child can build a healthier relationship with food.
 
-At [On Target ABA](https://ontargetaba.com/about/), we celebrate progress in every form:
+At [On Target ABA](/about), we celebrate progress in every form:
 
 a sniff, a lick, a tiny bite, or simply sitting at the table longer.
 

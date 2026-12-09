@@ -145,12 +145,12 @@ Absolutely. Many women receive their first autism diagnosis in their 30s, 40s, a
 
 At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
-[→ Contact us to learn about evaluations and ABA therapy services](https://ontargetaba.com/contact/)
+[→ Contact us to learn about evaluations and ABA therapy services](/contact)
 
 [→ Read: Early autism screening — why it matters and how to get started](/blog/posts/early-autism-screening)
 
-[→ Read: ABA therapy myths vs. facts — what every family should know](https://ontargetaba.com/2026/01/20/myths-about-aba-therapy-what-parents-should-really-know/)
+[→ Read: ABA therapy myths vs. facts — what every family should know](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know)
 
-[→ Read: Stimming and autism — what it is and why it should never be suppressed](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)
+[→ Read: Stimming and autism — what it is and why it should never be suppressed](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed)
 
-[→ Read: 2025 autism statistics — what the numbers mean for families](https://ontargetaba.com/2026/04/21/2025-autism-by-the-numbers-what-the-latest-data-means-for-families/)
+[→ Read: 2025 autism statistics — what the numbers mean for families](/blog/posts/2025-autism-by-the-numbers-what-the-latest-data-means-for-families)

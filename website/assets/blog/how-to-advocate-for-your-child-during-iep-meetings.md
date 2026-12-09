@@ -140,4 +140,4 @@ Tip: Some parents also keep a digital version in Google Drive or Dropbox for qui
 
 Walking into an IEP meeting prepared doesn't just help you feel more confident — it can directly impact your child's success. With the right mindset, documentation, and communication strategies, you can ensure your child's needs are met both inside and outside the classroom.
 
-At On Target ABA, we're here to support you every step of the way. If you need help preparing for your next IEP meeting or want to learn how ABA therapy can complement school-based services, [contact us today](https://ontargetaba.com/contact/).
+At On Target ABA, we're here to support you every step of the way. If you need help preparing for your next IEP meeting or want to learn how ABA therapy can complement school-based services, [contact us today](/contact).

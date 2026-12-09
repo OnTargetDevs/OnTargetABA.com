@@ -205,7 +205,7 @@ Data. Every DTT session produces measurable data on your child's responses. Your
 
 _At On Target ABA, we use Discrete Trial Training as part of comprehensive, individualized ABA programs for children ages 2–12 across Ohio and Utah. We accept most major insurance plans and Medicaid._
 
-[→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)  
+[→ Contact us to learn about our approach to ABA therapy](/contact)  
 [→ Read: What is Natural Environment Teaching (NET)?](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  
 [→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)  
 [→ Read: ABA therapy myths vs. facts](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths)

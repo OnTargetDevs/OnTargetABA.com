@@ -163,7 +163,7 @@ But you're told to "wait and see."
 
 For many parents, waiting adds stress.
 
-That's why [access to autism testing in the Salt Lake City Valley](https://ontargetaba.com/on-target-aba-autism-testing-autism-evaluations/#insurance) without long waitlists makes such a difference.
+That's why [access to autism testing in the Salt Lake City Valley](/autism-testing#cost) without long waitlists makes such a difference.
 
 When answers come sooner, support can begin sooner.
 
@@ -213,7 +213,7 @@ If you're still wondering where can I get an autism diagnosis, the first step is
 
 Reach out.
 
-Our [intake process](https://ontargetaba.com/pre-intake-form/) is quick, clear, and supportive.
+Our [intake process](/pre-intake-form) is quick, clear, and supportive.
 
 You can submit an inquiry online in under 30 seconds, and our team will guide you through the next steps.
 

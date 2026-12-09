@@ -188,7 +188,7 @@ Research shows a mixed picture. Some siblings experience lasting effects — par
 
 At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
-[→ Contact us to learn about our family-centered approach to ABA therapy](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our family-centered approach to ABA therapy](/contact)
 
 [→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)
 

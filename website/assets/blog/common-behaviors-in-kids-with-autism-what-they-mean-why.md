@@ -142,4 +142,4 @@ If you’re noticing behaviors in your child that you’d like help understandin
 
 ---
 
-*Ready to learn more? Reach out to [On Target ABA today](https://ontargetaba.com/contact/) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*
+*Ready to learn more? Reach out to [On Target ABA today](/contact) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*

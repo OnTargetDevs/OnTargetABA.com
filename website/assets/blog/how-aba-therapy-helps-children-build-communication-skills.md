@@ -198,4 +198,4 @@ ABA therapy for communication isn't about teaching scripts — it's about buildi
 
 When children learn to express themselves, they experience the joy of being understood — and parents experience the relief of truly connecting.
 
-At [On Target ABA](https://ontargetaba.com/about/), every sound, sign, or smile matters. Because finding your voice isn't just progress — it's a celebration. 🌈
+At [On Target ABA](/about), every sound, sign, or smile matters. Because finding your voice isn't just progress — it's a celebration. 🌈

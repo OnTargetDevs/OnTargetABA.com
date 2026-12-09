@@ -20,7 +20,7 @@ Some call it robotic. Others say it's outdated. There are corners of the interne
 
 And here's the truth: some of those criticisms are rooted in real history. Early versions of ABA — practiced decades ago — did include techniques that modern behavior analysts would never use today. The field has evolved enormously. But the myths haven't kept up with the science, and that gap is costing families.
 
-Even though [ABA therapy](https://ontargetaba.com/everything-you-need-to-know-aba-therapy/) has been around for five decades and has been shown to be an effective method for helping individuals cope with difficult behaviors, there are still many myths and misconceptions that surround the therapy. Those misconceptions can become a genuine barrier to treatment — meaning children who could benefit from ABA never receive it because their parents encountered misinformation first.
+Even though [ABA therapy](/aba-therapy-guide) has been around for five decades and has been shown to be an effective method for helping individuals cope with difficult behaviors, there are still many myths and misconceptions that surround the therapy. Those misconceptions can become a genuine barrier to treatment — meaning children who could benefit from ABA never receive it because their parents encountered misinformation first.
 
 This post is about changing that. We're going through the most common myths about ABA therapy one by one, replacing them with what the research actually says, and giving you a clear picture of what modern, ethical, play-based ABA actually looks like — including at On Target ABA.
 
@@ -216,8 +216,8 @@ ABA, speech therapy (SLP), and occupational therapy (OT) often complement each o
 
 ---
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we serve families across Ohio and Utah with center-based, home-based, and school-based ABA therapy. Most families begin within weeks of contacting us. If you have questions about whether ABA is right for your child, we'd love to talk.
+At [On Target ABA](/our-process), we serve families across Ohio and Utah with center-based, home-based, and school-based ABA therapy. Most families begin within weeks of contacting us. If you have questions about whether ABA is right for your child, we'd love to talk.
 
-→ [Contact us to check availability in your area](https://ontargetaba.com/contact/)
-→ [Learn about our approach to ABA therapy](https://ontargetaba.com/our-process/)
+→ [Contact us to check availability in your area](/contact)
+→ [Learn about our approach to ABA therapy](/our-process)
 → [Read about what to expect in your child's first ABA session](/blog/posts/what-to-expect-starting-aba-therapy)

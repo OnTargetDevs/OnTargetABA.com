@@ -168,6 +168,6 @@ Movement helps children:
 * Sleep better
 * Feel proud of their accomplishments
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we encourage families to view fitness not as a task, but as an opportunity — a joyful, meaningful part of a child's development.
+At [On Target ABA](/our-process), we encourage families to view fitness not as a task, but as an opportunity — a joyful, meaningful part of a child's development.
 
 Whether your child is climbing, stretching, jumping, swinging, or simply walking beside you, that movement is building a stronger, more confident future.

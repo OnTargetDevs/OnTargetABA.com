@@ -167,6 +167,6 @@ Even smelling a new food is progress. With patience and support, those tiny step
 
 Feeding challenges are one of the most emotional parts of parenting a child with autism — but you do not need to carry that concern by yourself. A registered dietitian, paired with a supportive ABA team, can help you understand your child's nutritional needs, reduce mealtime stress, and build a healthier relationship with food at a pace that feels safe.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we partner closely with families so they feel informed, supported, and confident. Together, we celebrate every moment — from the first time your child tolerates a new food on their plate to the exciting day they finally taste it.
+At [On Target ABA](/our-process), we partner closely with families so they feel informed, supported, and confident. Together, we celebrate every moment — from the first time your child tolerates a new food on their plate to the exciting day they finally taste it.
 
 Your child deserves to thrive, body and mind — and we're here to help you get there.

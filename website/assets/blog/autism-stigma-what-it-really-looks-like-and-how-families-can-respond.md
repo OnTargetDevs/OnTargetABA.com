@@ -129,7 +129,7 @@ One of the most powerful antidotes to stigma is celebration. When your child mas
 
 At On Target ABA, we believe that the best therapy doesn’t feel like therapy. We do not measure success by how “normal” a child appears. We measure it by whether a child is building real skills that improve their quality of life — communication that helps them connect, regulation strategies that help them feel calm, independence that helps them participate in the world on their own terms.
 
-[Our team works with families](https://ontargetaba.com/our-process/) not to change who a child is, but to help that child build the tools they need to thrive as themselves. We see the whole child — their strengths, their challenges, their personality, their sense of humor, the things that make them, them.
+[Our team works with families](/our-process) not to change who a child is, but to help that child build the tools they need to thrive as themselves. We see the whole child — their strengths, their challenges, their personality, their sense of humor, the things that make them, them.
 
 If you have ever felt judged, dismissed, or misunderstood as an autism parent — we want you to know: we see you. We see your child. And we think they’re pretty amazing.
 
@@ -157,7 +157,7 @@ We approach therapy from a place of respect for each child’s individuality. Ou
 ---***At On Target ABA, we serve children ages 2–12 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how our team supports families, reach out today. You are not alone, and neither is your child.****Related Reading *
 
 [*What Is ABA Therapy? A Complete Guide for Parents
-*](/blog/posts/your-questions-about-aba-therapy-answered)*[Understanding Stimming: What It Is and Why It Matters](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)
+*](/blog/posts/your-questions-about-aba-therapy-answered)*[Understanding Stimming: What It Is and Why It Matters](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed)
 [Sleep and Autism: Why Rest Matters and How ABA Can Help](/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges)
 [How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)
 [Building Your Child’s Support Network: Finding Your People](/blog/posts/finding-your-community-a-guide-for-families-of-children-with-autism)

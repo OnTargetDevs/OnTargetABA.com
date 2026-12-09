@@ -98,7 +98,7 @@ Consistency is key. When parents and therapists communicate regularly, children 
 - Ask for feedback on reinforcement ideas or visual aids.
 - Attend parent training sessions or review data sheets with your BCBA.
 
-**Why It Matters:** [ABA therapy](https://ontargetaba.com/about/) works best when everyone uses the same strategies. By mirroring what your child experiences in therapy, you reinforce learning across environments.
+**Why It Matters:** [ABA therapy](/about) works best when everyone uses the same strategies. By mirroring what your child experiences in therapy, you reinforce learning across environments.
 
 ### 7. Celebrate Every Success — Big or Small
 
@@ -117,7 +117,7 @@ At On Target ABA, we remind families that growth looks different for every child
 
 ### How On Target ABA Supports Families
 
-Our mission at On Target ABA is to empower families with knowledge and confidence. From our [Autism Scholarship Program](https://ontargetaba.com/our-services/) (ASP) classrooms to our center-based and in-home services, we provide compassionate, data-driven therapy tailored to each child's needs.
+Our mission at On Target ABA is to empower families with knowledge and confidence. From our [Autism Scholarship Program](/our-services) (ASP) classrooms to our center-based and in-home services, we provide compassionate, data-driven therapy tailored to each child's needs.
 
 We believe parents are our most important partners — because real progress happens when therapy meets home.
 
@@ -125,4 +125,4 @@ We believe parents are our most important partners — because real progress hap
 
 When families embrace ABA strategies at home, they help their children reach milestones faster — and with more joy. You don't need hours of training or complex materials. Just small, consistent steps rooted in patience, praise, and play.
 
-At [On Target ABA](https://ontargetaba.com/contact/), we're here to support you every step of the way — helping your child grow at home, at school, and beyond.
+At [On Target ABA](/contact), we're here to support you every step of the way — helping your child grow at home, at school, and beyond.

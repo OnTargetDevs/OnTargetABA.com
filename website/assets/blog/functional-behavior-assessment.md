@@ -16,7 +16,7 @@ When a child bites, throws objects, refuses instructions, or engages in other be
 
 However, a Functional Behavior Assessment (FBA) begins with a different question: Why is this behavior happening? Rather than assigning labels such as “defiant” or “attention-seeking,” an FBA examines what happens before the behavior, what the child does, and what happens afterward. From this information, clinicians determine why the behavior continues to occur. 
 
-At [On Target ABA](https://ontargetaba.com/), Functional Behavior Assessments provide the foundation for treatment planning. The information gathered during an FBA allows our clinical team to develop strategies that teach replacement skills while reducing behaviors that interfere with learning and communication, as well as daily routines.
+At [On Target ABA](/), Functional Behavior Assessments provide the foundation for treatment planning. The information gathered during an FBA allows our clinical team to develop strategies that teach replacement skills while reducing behaviors that interfere with learning and communication, as well as daily routines.
 
 ## Key Takeaways on Functional Behavior Assessment
 
@@ -127,7 +127,7 @@ For children who receive special education services, the Behavior Intervention P
 
 At On Target ABA, Board Certified Behavior Analysts (BCBAs) conduct Functional Behavior Assessments to identify the factors influencing a child’s behavior and develop treatment plans based on the assessment findings. The assessment includes interviews with caregivers and various forms of data collection to develop a behavior support plan tailored to the child’s needs. 
 
-To learn more about Functional Behavior Assessments or schedule an assessment, [contact On Target ABA](https://ontargetaba.com/contact/). Our team can explain the assessment process, answer questions, and discuss the next steps for your child.
+To learn more about Functional Behavior Assessments or schedule an assessment, [contact On Target ABA](/contact). Our team can explain the assessment process, answer questions, and discuss the next steps for your child.
 
 ## FAQs on Functional Behavior Assessments
 

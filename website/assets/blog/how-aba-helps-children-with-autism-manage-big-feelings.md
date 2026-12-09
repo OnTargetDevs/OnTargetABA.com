@@ -239,4 +239,4 @@ Every small step is progress.
 
 And every moment of connection matters.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we walk with you through the big feelings, the small wins, and the beautiful growth in between.
+At [On Target ABA](/our-process), we walk with you through the big feelings, the small wins, and the beautiful growth in between.

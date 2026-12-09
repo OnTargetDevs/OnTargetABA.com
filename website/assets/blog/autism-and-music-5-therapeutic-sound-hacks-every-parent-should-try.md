@@ -20,7 +20,7 @@ Parenting an autistic child means navigating a world that is often too loud, too
 
 The good news? One of the most powerful, evidence-based tools for supporting neurodivergent development might already be sitting on your phone or in your living room: music.
 
-The connection between autism and music therapy is profound. While standard advice often focuses solely on silencing the environment, introducing structured sound can completely transform your daily routines. At [On Target ABA](https://ontargetaba.com/about/), we help families across Ohio and Utah bridge the gap between clinical strategies and real-world parenting hacks.
+The connection between autism and music therapy is profound. While standard advice often focuses solely on silencing the environment, introducing structured sound can completely transform your daily routines. At [On Target ABA](/about), we help families across Ohio and Utah bridge the gap between clinical strategies and real-world parenting hacks.
 
 Here are five field-tested music and sound hacks that go beyond generic advice to help your child thrive.
 
@@ -112,4 +112,4 @@ At On Target ABA, our clinical teams work side-by-side with families to design c
 
 ---
 
-*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 [Contact us today](https://ontargetaba.com/contact/) to learn how professional ABA therapy and evidence-based caregiver coaching can support your entire family’s athletic and developmental journey.*
+*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 [Contact us today](/contact) to learn how professional ABA therapy and evidence-based caregiver coaching can support your entire family’s athletic and developmental journey.*

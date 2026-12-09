@@ -12,7 +12,7 @@ hidden: false
 ---
 # ABA Therapy for Anxiety
 
-Anxiety is common among children and young adults with autism, and it often gets expressed in meltdowns, refusal, rigid routines, or trouble with transitions. ABA therapy for anxiety uses evidence-based strategies like gradual exposure, reinforcement, and coping skills training to help children face fears in manageable steps. In this guide, [On Target ABA](https://ontargetaba.com/) explains how ABA treatment for anxiety works and how parents can support progress at home. 
+Anxiety is common among children and young adults with autism, and it often gets expressed in meltdowns, refusal, rigid routines, or trouble with transitions. ABA therapy for anxiety uses evidence-based strategies like gradual exposure, reinforcement, and coping skills training to help children face fears in manageable steps. In this guide, [On Target ABA](/) explains how ABA treatment for anxiety works and how parents can support progress at home. 
 
 ## ABA Therapy for Anxiety: Key Takeaways
 
@@ -37,7 +37,7 @@ Anxiety in autism doesn’t always look like worry as we know it. Because many c
 | Avoidance or escape | Refusing to enter certain places or withdrawing from social situations. |
 | Meltdowns | Intense emotional responses when a situation feels unmanageable. |
 | Aggression or self-injury | Some children may hit, kick, or engage in self-injurious behavior to escape a stressful situation. |
-| Increased repetitive behaviors | More [stimming](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families), such as rocking or hand-flapping, which can help a child self-soothe. |
+| Increased repetitive behaviors | More [stimming](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed), such as rocking or hand-flapping, which can help a child self-soothe. |
 | Physical complaints | Stomachaches, headaches, or sleep difficulties without a clear medical cause. |
 
 ## Types of Anxiety Disorders ABA Therapy Can Address
@@ -72,7 +72,7 @@ ABA teaches coping skills as replacement behaviors, such as deep breathing, grou
 
 ## The Role of Parents and Caregivers in ABA Treatment for Anxiety
 
-Whether a child is receiving [in-home therapy](https://ontargetaba.com/in-home-aba-therapy/) or attends sessions at a center, parents and caregivers play a central role in ABA anxiety treatment. Anxiety rarely shows up only during therapy sessions. It surfaces at bedtime, at school drop-off, and in the grocery store. That’s why most ABA programs include parent training, where the BCBA teaches caregivers to use the same strategies between sessions, so progress becomes part of daily life.
+Whether a child is receiving [in-home therapy](/in-home-aba-therapy) or attends sessions at a center, parents and caregivers play a central role in ABA anxiety treatment. Anxiety rarely shows up only during therapy sessions. It surfaces at bedtime, at school drop-off, and in the grocery store. That’s why most ABA programs include parent training, where the BCBA teaches caregivers to use the same strategies between sessions, so progress becomes part of daily life.
 
 ### How Parents Can Support Progress at Home
 
@@ -94,7 +94,7 @@ There are several treatments that are often used alongside ABA to help alleviate
 
 ### Help Your Child Be Calmer With On Target ABA
 
-At On Target ABA, our BCBAs create individualized, evidence-based treatment plans that help children and young adults with autism manage anxiety and build lasting coping skills. [Reach out](https://ontargetaba.com/contact/) to our team to learn how ABA therapy can help your child feel calmer and more confident. 
+At On Target ABA, our BCBAs create individualized, evidence-based treatment plans that help children and young adults with autism manage anxiety and build lasting coping skills. [Reach out](/contact) to our team to learn how ABA therapy can help your child feel calmer and more confident. 
 
 ## FAQS About ABA Therapy for Anxiety
 
@@ -112,7 +112,7 @@ At On Target ABA, our BCBAs create individualized, evidence-based treatment plan
 
 ### Can ABA help for separation anxiety?
 
-**Yes, ABA can help with separation anxiety by gradually increasing the time and distance a child spends apart from a parent, while reinforcing calm behavior and teaching coping skills.** A therapist, like those serving children in [Murray, Utah](https://ontargetaba.com/aba-therapy-murray-utah/), may also use visual schedules or predictable routines to make separations at school or bedtime feel safer and more manageable. 
+**Yes, ABA can help with separation anxiety by gradually increasing the time and distance a child spends apart from a parent, while reinforcing calm behavior and teaching coping skills.** A therapist, like those serving children in [Murray, Utah](/murray-utah), may also use visual schedules or predictable routines to make separations at school or bedtime feel safer and more manageable. 
 
 ### What to do if my child with ASD is having a panic attack?
 

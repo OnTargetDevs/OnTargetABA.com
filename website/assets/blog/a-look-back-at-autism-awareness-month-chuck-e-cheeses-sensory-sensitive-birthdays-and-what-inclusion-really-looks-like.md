@@ -77,7 +77,7 @@ Communication in the moment. Being able to say “I need a break,” “I don’
 
 Emotional regulation. When something unexpected happens — the cake looks different from what was expected, a game makes a startling noise, there’s a longer wait than anticipated — emotional regulation skills are what allow a child to stay present rather than shut down. ABA therapy builds these skills systematically, with strategies that can be used across all environments.
 
-[At On Target ABA](https://ontargetaba.com/our-process/), we work with families not just in the clinic but across everyday settings — including social events, community outings, and celebrations. The goal of ABA is never to prepare children for a perfect, controlled world. It is to equip them for the real one.
+[At On Target ABA](/our-process), we work with families not just in the clinic but across everyday settings — including social events, community outings, and celebrations. The goal of ABA is never to prepare children for a perfect, controlled world. It is to equip them for the real one.
 
 ## What We Hope Stays After April
 

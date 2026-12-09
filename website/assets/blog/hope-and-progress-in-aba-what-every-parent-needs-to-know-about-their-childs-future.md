@@ -103,4 +103,4 @@ When parents ask, "Will my child be okay?" we smile and say:
 
 Because every small step, every laugh, and every breakthrough is proof that your child is capable of amazing things.
 
-At [On Target ABA](https://ontargetaba.com/our-services/), we're honored to walk beside families through every challenge and every triumph — one milestone, one moment, and one smile at a time.
+At [On Target ABA](/our-services), we're honored to walk beside families through every challenge and every triumph — one milestone, one moment, and one smile at a time.

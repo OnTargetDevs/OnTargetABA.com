@@ -123,7 +123,7 @@ You'll leave with a deeper understanding of your child's strengths and where ABA
 
 ## What About Cost and Coverage?
 
-Worried about affordability? You're not alone — but most families are surprised to learn that [ABA therapy is covered by insurance](https://ontargetaba.com/insurance/), including Medicaid.
+Worried about affordability? You're not alone — but most families are surprised to learn that [ABA therapy is covered by insurance](/insurance), including Medicaid.
 
 Coverage typically includes:
 

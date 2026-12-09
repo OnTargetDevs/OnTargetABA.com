@@ -26,7 +26,7 @@ Let's walk through the full ABA therapy team — who they are, what they do, and
 
 ### The ABA Therapy Team: Who's Involved?
 
-Every member of your child's [ABA therapy team](https://ontargetaba.com/our-process/) contributes to progress in unique and meaningful ways. Whether your child receives therapy in a center, at home, or in both environments, this team works closely to support consistent growth.
+Every member of your child's [ABA therapy team](/our-process) contributes to progress in unique and meaningful ways. Whether your child receives therapy in a center, at home, or in both environments, this team works closely to support consistent growth.
 
 The main roles include:
 
@@ -202,7 +202,7 @@ These questions help parents feel connected and empowered.
 
 ### How On Target ABA Builds Strong Therapy Teams
 
-Every [On Target ABA](https://ontargetaba.com/about/) location is staffed with trained, compassionate professionals who prioritize your child's growth and safety.
+Every [On Target ABA](/about) location is staffed with trained, compassionate professionals who prioritize your child's growth and safety.
 
 Learn more about our centers:
 

@@ -10,7 +10,7 @@ source_url: "https://ontargetaba.com/2026/03/26/early-signs-symptoms-of-autism/"
 draft: false
 hidden: false
 ---
-As a parent, it can be difficult to know whether certain behaviors are simply part of normal development or possible early signs of autism. Because of this, understanding how to recognize the early signs of autism is important, especially since earlier diagnosis and support are associated with better developmental outcomes. At [On Target ABA](https://ontargetaba.com/), we’ve seen that when parents are vigilant and informed, their children are more likely to receive the support they need.
+As a parent, it can be difficult to know whether certain behaviors are simply part of normal development or possible early signs of autism. Because of this, understanding how to recognize the early signs of autism is important, especially since earlier diagnosis and support are associated with better developmental outcomes. At [On Target ABA](/), we’ve seen that when parents are vigilant and informed, their children are more likely to receive the support they need.
 
 ## Key Takeaways: Early Signs of Autism
 
@@ -108,13 +108,13 @@ A developmental pediatrician, child psychologist, or pediatric neurologist can c
 
 ### Step 3: Don’t Wait for the Evaluation to Seek Support
 
-In many areas, the wait for a formal evaluation can be months long. Many states allow children to access [early intervention services](https://ontargetaba.com/early-intervention-autism-program/) (for children under three) or ABA therapy with a suspected diagnosis while awaiting formal evaluation. Ask your pediatrician what’s available in your area.
+In many areas, the wait for a formal evaluation can be months long. Many states allow children to access [early intervention services](/early-intervention-autism-program) (for children under three) or ABA therapy with a suspected diagnosis while awaiting formal evaluation. Ask your pediatrician what’s available in your area.
 
 ### Early Intervention Makes a Real Difference
 
 If you’re a parent noticing these signs, it’s important to recognize the value of what you’ve observed. Many early indicators can be subtle and easy to miss. You’ve taken an important step by paying attention and seeking clarity. From here, the next step is to connect with professionals who can guide you through the process.
 
-Whether you already have a diagnosis or need help obtaining one, we’re here to support you. We guide families through every step of the process, so you’re never navigating it alone. Early support can make a meaningful difference in your child’s progress and long-term outcomes. [Reach out](https://ontargetaba.com/contact/) to get started.
+Whether you already have a diagnosis or need help obtaining one, we’re here to support you. We guide families through every step of the process, so you’re never navigating it alone. Early support can make a meaningful difference in your child’s progress and long-term outcomes. [Reach out](/contact) to get started.
 
 ## FAQs on Early Signs of Autism
 

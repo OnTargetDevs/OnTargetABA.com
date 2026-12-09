@@ -201,7 +201,7 @@ The more natural and playful the learning feels, the more your child will engage
 
 If your child struggles significantly with emotional regulation or expression, working with an ABA provider can help. A Board Certified Behavior Analyst (BCBA) can design a structured plan using emotion cards in ABA therapy and tailor it to your child's needs.
 
-At [On Target ABA](https://ontargetaba.com/about/), we help families build these skills step by step in both center-based and home-based settings. We also guide parents on how to continue the learning at home so progress feels consistent and supportive.
+At [On Target ABA](/about), we help families build these skills step by step in both center-based and home-based settings. We also guide parents on how to continue the learning at home so progress feels consistent and supportive.
 
 ## Final Thoughts: Small Steps Lead to Big Growth
 

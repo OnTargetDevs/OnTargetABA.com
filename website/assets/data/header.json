@@ -879,10 +879,10 @@
           "href": "/locations"
         },
         {
-          "heading": "Utah"
+          "heading": "Salt Lake Valley, Utah"
         },
         {
-          "label": "Salt Lake City",
+          "label": "Salt Lake City area",
           "href": "/salt-lake-city"
         },
         {
@@ -890,10 +890,10 @@
           "href": "/murray-utah"
         },
         {
-          "heading": "Ohio"
+          "heading": "Cleveland, Ohio"
         },
         {
-          "label": "Cleveland",
+          "label": "Cleveland area",
           "href": "/cleveland"
         },
         {
@@ -901,7 +901,14 @@
           "href": "/mayfield-ohio"
         },
         {
-          "label": "Columbus",
+          "label": "Nela Park, East Cleveland",
+          "href": "/locations#nela-park"
+        },
+        {
+          "heading": "Columbus, Ohio"
+        },
+        {
+          "label": "Columbus area",
           "href": "/columbus"
         },
         {

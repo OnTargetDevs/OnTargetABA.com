@@ -329,4 +329,4 @@ Your child doesn't need a perfect parent.
 
 They need you — supported, strengthened, and seen.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we are here to support the entire family. Always.
+At [On Target ABA](/our-process), we are here to support the entire family. Always.

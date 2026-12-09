@@ -93,7 +93,7 @@ If you are asking where to get an autism diagnosis, your instincts may already b
 
 Many parents hesitate because they're unsure about cost.
 
-The good news is that most [private insurance plans cover autism testing](https://ontargetaba.com/on-target-aba-autism-testing-autism-evaluations/#insurance) when medically necessary. In Ohio and many other states, insurance mandates require coverage for autism-related services.
+The good news is that most [private insurance plans cover autism testing](/autism-testing#cost) when medically necessary. In Ohio and many other states, insurance mandates require coverage for autism-related services.
 
 Medicaid also typically covers autism evaluations for eligible children.
 
@@ -138,7 +138,7 @@ This is one of the most common questions.
 
 The short answer: if there are concerns, earlier evaluation is better.
 
-Autism can sometimes be reliably diagnosed as early as 18–24 months. [Early intervention](https://ontargetaba.com/early-intervention-autism-program/) during toddler and preschool years can significantly improve communication, social, and adaptive skills.
+Autism can sometimes be reliably diagnosed as early as 18–24 months. [Early intervention](/early-intervention-autism-program) during toddler and preschool years can significantly improve communication, social, and adaptive skills.
 
 Waiting rarely improves clarity. Evaluation brings direction.
 
@@ -167,7 +167,7 @@ While hospitals and pediatric offices provide evaluations, specialized autism te
 * Direct connection to therapy services
 * Streamlined insurance coordination
 
-At [On Target ABA](https://ontargetaba.com/about/), our autism testing and evaluation services are designed to help families move from concern to clarity without unnecessary delays.
+At [On Target ABA](/about), our autism testing and evaluation services are designed to help families move from concern to clarity without unnecessary delays.
 
 We understand that waiting lists can be stressful. That's why access and communication matter deeply to us.
 

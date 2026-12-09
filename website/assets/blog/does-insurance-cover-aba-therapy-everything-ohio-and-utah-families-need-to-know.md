@@ -136,7 +136,7 @@ Utah also has an autism insurance mandate requiring coverage for ABA therapy. Ke
 
 ## How On Target ABA Handles Insurance For You
 
-We understand that navigating insurance is one of the most stressful parts of getting started with ABA therapy. That's why we've built [our intake process](https://ontargetaba.com/pre-intake-form/) to make it as simple as possible for families.
+We understand that navigating insurance is one of the most stressful parts of getting started with ABA therapy. That's why we've built [our intake process](/pre-intake-form) to make it as simple as possible for families.
 
 Here's what we do on your behalf:
 
@@ -178,7 +178,7 @@ Don't let an unanswered insurance question stand between your child and the supp
 
 Because every week matters. And we're here to help you get started.
 
-[→ Contact us to verify your insurance benefits — free, fast, and no obligation](https://ontargetaba.com/contact/)
+[→ Contact us to verify your insurance benefits — free, fast, and no obligation](/contact)
 
 [→ Read: What to do while you're on an ABA waitlist](/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait)
 

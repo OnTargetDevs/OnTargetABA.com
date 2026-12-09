@@ -200,7 +200,7 @@ ABA therapy is one of the most effective tools for building independence in auti
 
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
-[→ Contact us to learn about our approach to independence-focused ABA therapy](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our approach to independence-focused ABA therapy](/contact)
 
 [→ Read: Autism transition planning — what happens after high school](/blog/posts/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success)
 

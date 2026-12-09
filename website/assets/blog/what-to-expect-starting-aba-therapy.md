@@ -18,9 +18,9 @@ Starting ABA therapy for your child can feel overwhelming, especially if you're 
 
 ---
 
-When your child receives an autism diagnosis, it's natural to feel a mix of motions—uncertainty, fear, hope, and determination. One of the first recommendations many families hear is "Start ABA therapy." But what does that mean? What does the process look like?
+When your child receives an autism diagnosis, it's natural to feel a mix of emotions—uncertainty, fear, hope, and determination. One of the first recommendations many families hear is "Start ABA therapy." But what does that mean? What does the process look like?
 
-At [On Target ABA](https://ontargetaba.com/), we understand how overwhelming this journey can feel—and we're here to walk with you every step of the way. That's why we've created this simple, transparent guide for what to expect as you begin Applied Behavior Analysis (ABA) therapy for your child.
+At [On Target ABA](/), we understand how overwhelming this journey can feel—and we're here to walk with you every step of the way. That's why we've created this simple, transparent guide for what to expect as you begin Applied Behavior Analysis (ABA) therapy for your child.
 
 Even better? With us, you won't be waiting months to start. You can get started usually within days, not weeks.
 
@@ -33,7 +33,7 @@ Your journey begins with a phone call or online inquiry. During this initial con
 * Your location and preferred therapy setting (home, clinic, or both)
 * Any immediate concerns or goals you have
 
-Visit our [Contact Us page](https://ontargetaba.com/contact/) to start the process today.
+Visit our [Contact Us page](/contact) to start the process today.
 
 ### Step 2: Insurance Verification
 
@@ -44,7 +44,7 @@ We work with most major providers, including:
 * Aetna
 * Humana
 * Buckeye Health Plan
-* ambetter
+* Ambetter
 * Cigna
 * Molina
 * Medical Mutual
@@ -112,7 +112,7 @@ ABA therapy isn't just for your child—it's for your whole family. You'll be pa
 * Progress reports so you can celebrate wins and track growth
 * Support during IEP meetings, school transitions, and beyond
 
-If you're wondering how we support parents directly, please [reach out to us](https://ontargetaba.com/contact/) or ask about parent training during your intake call.
+If you're wondering how we support parents directly, please [reach out to us](/contact) or ask about parent training during your intake call.
 
 ### Real Impact, Real Results
 
@@ -145,4 +145,4 @@ We serve families across Ohio with compassion, urgency, and a commitment to qual
 
 You don't have to wait. You don't have to feel stuck. Help is just a phone call—or click—away.
 
-[Contact us today](https://ontargetaba.com/contact/) to start ABA therapy.
+[Contact us today](/contact) to start ABA therapy.

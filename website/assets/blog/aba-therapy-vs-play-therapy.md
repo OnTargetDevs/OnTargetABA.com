@@ -14,7 +14,7 @@ hidden: false
 
 If you’re looking into therapy for your child, there are two approaches you’ll likely encounter: ABA therapy and play therapy. Both approaches involve toys, games, and play during sessions, but with different purposes and goals. When comparing ABA therapy vs play therapy, ABA therapy focuses on teaching skills and addressing behaviors that affect daily life, while play therapy focuses primarily on emotions and relationships. 
 
-At [On Target ABA](https://ontargetaba.com/), we work with children with autism to build practical skills through individualized, BCBA-supervised treatment. Understanding what each therapy is designed to address and what happens during sessions gives you information to use when making decisions about your child’s care. 
+At [On Target ABA](/), we work with children with autism to build practical skills through individualized, BCBA-supervised treatment. Understanding what each therapy is designed to address and what happens during sessions gives you information to use when making decisions about your child’s care. 
 
 ## Key Takeaways on Play Therapy vs ABA
 
@@ -94,7 +94,7 @@ Age, communication abilities, current skills, and the concerns that prompted the
 
 At On Target ABA, we provide individualized ABA therapy based on each child’s needs and treatment goals, in our clinics or at home. Our team works with children and families to build practical living skills while addressing behaviors that interfere with everyday activities.
 
-If you’re considering ABA therapy for your child, or want to learn more about ABA therapy vs play therapy, [contact On Target ABA](https://ontargetaba.com/contact/) to learn more about our services and the next steps for getting started.
+If you’re considering ABA therapy for your child, or want to learn more about ABA therapy vs play therapy, [contact On Target ABA](/contact) to learn more about our services and the next steps for getting started.
 
 ## Frequently Asked Questions on ABA Therapy vs Play Therapy
 
@@ -104,7 +104,7 @@ If you’re considering ABA therapy for your child, or want to learn more about 
 
 ### Is ABA or play therapy better for children with autism?
 
-**Neither ABA nor play therapy is better for every child with autism; it depends on** **what you want therapy to help your child with.** ABA may be a better fit for developing everyday skills or working on distinct behaviors, while play therapy may suit a child who needs support with emotions or relationships. Some children receive both for different reasons. If you’re not sure where to start, your [nearest On Target ABA location](https://ontargetaba.com/locations/) can walk you through your options. 
+**Neither ABA nor play therapy is better for every child with autism; it depends on** **what you want therapy to help your child with.** ABA may be a better fit for developing everyday skills or working on distinct behaviors, while play therapy may suit a child who needs support with emotions or relationships. Some children receive both for different reasons. If you’re not sure where to start, your [nearest On Target ABA location](/locations) can walk you through your options. 
 
 ### Can a child receive ABA and play therapy at the same time?
 

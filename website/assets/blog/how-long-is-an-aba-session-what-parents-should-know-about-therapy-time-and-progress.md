@@ -41,7 +41,7 @@ ABA sessions use positive reinforcement and play-based activities — so while i
 
 At On Target ABA, most ABA sessions last between 2 to 6 hours, depending on the child's therapy plan.
 
-However, many children in full-day center-based programs may receive **[25–40 hours of ABA therapy per week](https://ontargetaba.com/our-services/)**, spread across several sessions.
+However, many children in full-day center-based programs may receive **[25–40 hours of ABA therapy per week](/our-services)**, spread across several sessions.
 
 **Common Session Lengths:**
 
@@ -169,4 +169,4 @@ When parents ask "How long is an ABA session?", the answer isn't just about hour
 
 Some children thrive with shorter, focused sessions. Others benefit from full-day, immersive learning. What matters most is that therapy is consistent, personalized, and joyful.
 
-At [On Target ABA](https://ontargetaba.com/about/), we make every moment count — because every minute spent helping your child grow, connect, and thrive brings them one step closer to their full potential. 🌈
+At [On Target ABA](/about), we make every moment count — because every minute spent helping your child grow, connect, and thrive brings them one step closer to their full potential. 🌈

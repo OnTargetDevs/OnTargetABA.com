@@ -68,7 +68,7 @@ While the raw retail numbers can seem daunting, the vast majority of families ne
 
 ### Private Commercial Insurance
 
-Thanks to state [insurance](https://ontargetaba.com/insurance/) mandates across the country and federal mental health parity laws, private insurance plans are legally required to provide coverage for autism treatments. Under a private plan, families are only responsible for their standard policy rules, bringing costs down to predictable per-visit co-pays (typically $20 to $50) or meeting an annual out-of-pocket maximum.
+Thanks to state [insurance](/insurance) mandates across the country and federal mental health parity laws, private insurance plans are legally required to provide coverage for autism treatments. Under a private plan, families are only responsible for their standard policy rules, bringing costs down to predictable per-visit co-pays (typically $20 to $50) or meeting an annual out-of-pocket maximum.
 
 ### Medicaid & State-Funded Support
 

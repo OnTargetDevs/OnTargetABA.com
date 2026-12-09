@@ -52,7 +52,7 @@ Here's what caregivers learn:
 
 One of the central goals of CST is helping parents understand how to create communication opportunities throughout the day — not in formal, structured settings, but in the natural flow of daily life.
 
-This includes techniques like following the child's lead during play, expanding on the child's attempts to communicate, using simple and clear language, and responding consistently to all forms of communication — verbal and nonverbal. These are the same principles that underpin [quality ABA therapy](https://ontargetaba.com/our-process/) — brought home.
+This includes techniques like following the child's lead during play, expanding on the child's attempts to communicate, using simple and clear language, and responding consistently to all forms of communication — verbal and nonverbal. These are the same principles that underpin [quality ABA therapy](/our-process) — brought home.
 
 #### Engagement and Joint Attention
 
@@ -163,7 +163,7 @@ Programs like CST exist to close that gap. And we are grateful they exist.
 
 At On Target ABA, we serve families across Ohio and Utah with center-based, home-based, and school-based ABA therapy. Every program we design includes parent training — because we know that the most powerful learning happens at home, in the real moments of daily life that are yours.
 
-If you'd like to learn more about our approach to parent training, or if you're looking for ABA therapy services in Ohio or Utah, we'd love to connect. → [Contact us to learn about ABA therapy services in Ohio and Utah](https://ontargetaba.com/contact/)
+If you'd like to learn more about our approach to parent training, or if you're looking for ABA therapy services in Ohio or Utah, we'd love to connect. → [Contact us to learn about ABA therapy services in Ohio and Utah](/contact)
 
 [→ Access the CST program free at autismspeaks.org/caregiver-skills-training-program](https://www.autismspeaks.org/caregiver-skills-training-program)
 

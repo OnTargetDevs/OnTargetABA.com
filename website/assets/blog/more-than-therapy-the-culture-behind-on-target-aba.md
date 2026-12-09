@@ -92,7 +92,7 @@ Responsiveness is a value that shows up most clearly in the small moments: the f
 
 ### The Team That Makes It Happen
 
-Values are only as real as the people who hold them. [At On Target ABA](https://ontargetaba.com/about/), the clinical leadership team embodies everything described above.
+Values are only as real as the people who hold them. [At On Target ABA](/about), the clinical leadership team embodies everything described above.
 
 **Brittany Baird, Director of Operations**, has been a BCBA since 2016 and working in the field since 2011. She holds degrees from Ohio State and Western Michigan University. Brittany keeps On Target running smoothly — and is deeply committed to mentoring the next generation of BCBAs through coaching, supervision, and genuine investment in their professional development. What she loves most about On Target? The people. A team where everyone shows up with the same purpose.
 
@@ -152,7 +152,7 @@ Reach out — by phone, by the contact form on our website, or by email. The fir
 
 At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
-[→ Contact us to take the first step](https://ontargetaba.com/contact/)
+[→ Contact us to take the first step](/contact)
 [→ Read: How to get started with ABA therapy — a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
 [→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)
 [→ Read: What is ABA therapy? A complete guide for families](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)

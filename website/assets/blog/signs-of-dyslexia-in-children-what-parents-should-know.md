@@ -130,4 +130,4 @@ Dyslexia is common, well understood, and highly manageable with the right suppor
 
 ---
 
-*If you have questions about how structured support can help your child build confidence and key learning skills, [our team is here to help](https://ontargetaba.com/about/) guide you toward the right next steps.*
+*If you have questions about how structured support can help your child build confidence and key learning skills, [our team is here to help](/about) guide you toward the right next steps.*

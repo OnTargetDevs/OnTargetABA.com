@@ -10,7 +10,7 @@ source_url: "https://ontargetaba.com/2026/03/10/early-autism-screening/"
 draft: false
 hidden: false
 ---
-Early autism screening is a standard check given to children to determine if further evaluation for autism is necessary. You may have noticed the term on the recommended list of well checks your pediatrician provides, and you can request a screening for your child at any time. In this article, [On Target ABA](https://ontargetaba.com/), experienced providers of ABA therapy, explain what early autism screening is, when it takes place, and what you can expect if you take your child for autism screening.
+Early autism screening is a standard check given to children to determine if further evaluation for autism is necessary. You may have noticed the term on the recommended list of well checks your pediatrician provides, and you can request a screening for your child at any time. In this article, [On Target ABA](/), experienced providers of ABA therapy, explain what early autism screening is, when it takes place, and what you can expect if you take your child for autism screening.
 
 ## Key Takeaways on Early Autism Screening
 
@@ -30,7 +30,7 @@ Because brain development happens rapidly in the first few years of life, identi
 
 ## The Importance of Early Screening for Autism
 
-[Research](https://autism.org/earlier-intervention-leads-to-greater-benefits-for-kids-with-autism/) consistently shows that [early intervention](https://ontargetaba.com/early-intervention-autism-program/) improves outcomes for children with autism. Therefore, early autism screening plays a key role in enabling earlier access to support.
+[Research](https://autism.org/earlier-intervention-leads-to-greater-benefits-for-kids-with-autism/) consistently shows that [early intervention](/early-intervention-autism-program) improves outcomes for children with autism. Therefore, early autism screening plays a key role in enabling earlier access to support.
 
 The brain is especially adaptable in early childhood. When intervention begins early, children often make stronger gains in:
 
@@ -134,7 +134,7 @@ Autism screening is a simple yet powerful first step in identifying children who
 
 If you are concerned about your child’s development, trust your instincts. Pediatricians expect and welcome these conversations.
 
-If you are seeking support for a child with autism and wish to access therapeutic services, [reach out](https://ontargetaba.com/contact/) to us at On Target ABA. We are here to help!
+If you are seeking support for a child with autism and wish to access therapeutic services, [reach out](/contact) to us at On Target ABA. We are here to help!
 
 ## Frequently Asked Questions on Early Autism Screening
 

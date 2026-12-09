@@ -38,7 +38,7 @@ This is a question many families ask — and it is an important one.
 
 PRT is not a separate therapy from ABA. It is an approach within ABA — one that shares the same foundational principles of applied behavior analysis but applies them in a distinctly naturalistic, child-led way.
 
-In contrast to [traditional ABA](https://ontargetaba.com/about/), PRT reinforces both correct behavioral responses and any valid attempts made by the child en route to skill acquisition, thus increasing frequency of exposure to response-reinforcement contingency, in order to help maintain and increase child's motivation throughout the intervention.
+In contrast to [traditional ABA](/about), PRT reinforces both correct behavioral responses and any valid attempts made by the child en route to skill acquisition, thus increasing frequency of exposure to response-reinforcement contingency, in order to help maintain and increase child's motivation throughout the intervention.
 
 This distinction is significant. In more structured ABA approaches, reinforcement is typically contingent on a correct response. In PRT, reinforcement is also provided for genuine attempts — for a child who tries, even when the try isn't yet successful. This keeps motivation high, reduces frustration, and creates a learning environment that is inherently more positive and more aligned with how natural learning works.
 
@@ -185,7 +185,7 @@ Yes. PRT is delivered within the framework of ABA therapy, which is covered by m
 
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
-_[→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)_  
+_[→ Contact us to learn about our approach to ABA therapy](/contact)_  
 _[→ Read: What is Natural Environment Teaching? ABA meets real life](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)_  
 _[→ Read: What is Discrete Trial Training? A complete guide for families](/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families)_  
 _[→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)_  

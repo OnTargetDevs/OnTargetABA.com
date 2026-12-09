@@ -133,7 +133,7 @@ Many families of autistic children encounter information about special diets —
 ## Moving Forward: Patience, Progress, and the Right Team
 Feeding challenges in autism are real, they are complex, and they deserve to be taken seriously. If mealtimes in your home are consistently difficult, the answer is not to try harder or to wait longer — it is to build the right team around your child and approach the challenge systematically, compassionately, and with evidence behind every step.
 Progress in feeding is often slower than families hope, and setbacks are a normal part of the process. But with the right support, most children can meaningfully expand their dietary repertoire, improve their nutritional status, and experience mealtimes with less fear and more connection.
-At [On Target ABA](https://ontargetaba.com/about/), we are committed to supporting the whole child — including their relationship with food. If you are concerned about your child’s feeding challenges and want to explore how ABA therapy can support your family, contact our team today.
+At [On Target ABA](/about), we are committed to supporting the whole child — including their relationship with food. If you are concerned about your child’s feeding challenges and want to explore how ABA therapy can support your family, contact our team today.
 
 
 ---

@@ -177,7 +177,7 @@ Even without ongoing therapy, occasional check-ins with professionals can be hel
 
 ***Is this the right time and approach for my child?***
 
-[ABA therapy](https://ontargetaba.com/everything-you-need-to-know-aba-therapy/) is most effective when it is consistent, individualized, and aligned with your child's needs. Before making a decision, it's important to review progress, communicate with your care team, and consider all available options.
+[ABA therapy](/aba-therapy-guide) is most effective when it is consistent, individualized, and aligned with your child's needs. Before making a decision, it's important to review progress, communicate with your care team, and consider all available options.
 
 In many cases, adjustments—not cancellation—can lead to better outcomes.
 

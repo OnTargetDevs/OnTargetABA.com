@@ -106,7 +106,7 @@ Not sure where to start? Our intake team at On Target ABA can help you evaluate 
 
 ### The On Target ABA Difference
 
-At [On Target ABA](https://ontargetaba.com/about/), we believe that communication is at the heart of every success.
+At [On Target ABA](/about), we believe that communication is at the heart of every success.
 
 Our BCBAs and RBTs collaborate closely with parents — and when possible, with speech therapists — to make sure every goal supports the next.
 

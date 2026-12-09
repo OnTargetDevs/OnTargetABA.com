@@ -14,7 +14,7 @@ hidden: false
 
 After your child receives an autism diagnosis, their treatment plan may include Applied Behavior Analysis (ABA) therapy, occupational therapy (OT), or both. These therapies work on skills children use in everyday life. While some goals overlap, they approach them from different perspectives. 
 
-So, what does each therapy address, and how do you know where each one fits into your child’s treatment plan? At [On Target ABA](https://ontargetaba.com/), we provide ABA therapy as part of the broader support a child receives. Below, we look at ABA vs OT for autism and where they overlap. 
+So, what does each therapy address, and how do you know where each one fits into your child’s treatment plan? At [On Target ABA](/), we provide ABA therapy as part of the broader support a child receives. Below, we look at ABA vs OT for autism and where they overlap. 
 
 ## Key Takeaways on Occupational Therapy vs ABA
 
@@ -51,7 +51,7 @@ While there are several overlapping features, the difference between ABA and occ
 | **Methods** | Breaks skills into smaller steps and uses practice, prompting, modeling, and reinforcement to teach them. | Uses practice, play, movement, and changes to the task or environment to work on practical skills. |
 | **Skills addressed** | Includes communication, social skills, play, following routines, and behaviors that interfere with general life and learning. | Includes fine motor skills, coordination, self-care, sensory processing, and skills involved in activities at home, school, and in the community. |
 | **How progress is tracked** | Therapists collect data on specific behaviors and skills throughout treatment. | Therapists assess changes in the child’s ability to perform and participate in targeted activities. |
-| **Treatment settings** | Takes place in settings such as the [home or ABA clinic](https://ontargetaba.com/locations/) | Takes place in settings such as clinics, schools, hospitals, the home, and community settings. |
+| **Treatment settings** | Takes place in settings such as the [home or ABA clinic](/locations) | Takes place in settings such as clinics, schools, hospitals, the home, and community settings. |
 
 ![Therapist showing boy card while sitting together on rug surrounded by toys during a therapy session.](/assets/blog/images/occupational-therapy-vs-aba/Picture4.webp)
 
@@ -81,7 +81,7 @@ At On Target ABA, we provide individualized ABA therapy based on each child’s 
 
 If your child also receives occupational therapy or other services, our team coordinates with other providers as part of their care plan. We don’t look at which is better, OT or ABA; we believe that working as a broader team helps everyone involved in your child’s care understand what they are working toward and how their respective treatment goals relate.
 
-ABA vs OT for autism doesn’t have to be an either-or choice. [Contact On Target ABA](https://ontargetaba.com/contact/) to learn more about our ABA therapy services and discuss the next steps for your child.
+ABA vs OT for autism doesn’t have to be an either-or choice. [Contact On Target ABA](/contact) to learn more about our ABA therapy services and discuss the next steps for your child.
 
 ## FAQs on ABA vs OT
 

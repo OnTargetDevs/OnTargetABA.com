@@ -152,7 +152,7 @@ When an [autistic student appears to be "acting out,"](/blog/posts/meltdowns-vs-
 
 **True inclusion isn't just placing a student with autism in a general education classroom and hoping for the best. It is the deliberate, consistent work of building environments, relationships, and instructional approaches that allow every student to participate meaningfully. When done well, it doesn't just benefit autistic students — it creates classrooms that are more empathetic, more flexible, and more responsive to the full range of human experience.**
 
-**[At On Target ABA](https://ontargetaba.com/about/), we believe that the quality of a child's educational experience is shaped by every adult in their life — including and especially their general education teachers. We are proud to partner with families and school teams to provide the support, strategies, and collaboration that help autistic children reach their full potential, in every classroom, every day.**
+**[At On Target ABA](/about), we believe that the quality of a child's educational experience is shaped by every adult in their life — including and especially their general education teachers. We are proud to partner with families and school teams to provide the support, strategies, and collaboration that help autistic children reach their full potential, in every classroom, every day.**
 
 ---
 

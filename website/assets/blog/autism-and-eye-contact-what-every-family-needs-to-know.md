@@ -160,7 +160,7 @@ Joint attention is the shared awareness of a moment, object, or experience betwe
 
 At *On Target ABA*, we believe every child deserves therapy that honors how their brain actually works. If you have questions about how we approach social development for your child, we'd love to talk.
 
-[→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our approach to ABA therapy](/contact)
 
 [→ Read: What is Natural Environment Teaching?](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)
 

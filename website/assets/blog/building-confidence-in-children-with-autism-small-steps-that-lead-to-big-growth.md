@@ -221,7 +221,7 @@ Every child deserves to feel proud of themselves.
 
 Every child deserves to feel understood.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), confidence isn't just a goal—it's a philosophy. Our therapists work hand-in-hand with families to help children:
+At [On Target ABA](/our-process), confidence isn't just a goal—it's a philosophy. Our therapists work hand-in-hand with families to help children:
 
 * discover their strengths
 * explore their world with joy

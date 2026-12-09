@@ -160,4 +160,4 @@ Our [BCBAs and RBTs](/blog/posts/who-works-with-my-child-in-aba-therapy-understa
 
 ---
 
-*[Contact On Target ABA](https://ontargetaba.com/contact/) today to learn how early ABA therapy can help build your child’s foundation for a confident, independent future.*
+*[Contact On Target ABA](/contact) today to learn how early ABA therapy can help build your child’s foundation for a confident, independent future.*

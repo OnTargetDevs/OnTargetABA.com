@@ -81,14 +81,14 @@ The answers will tell you a great deal about what your child’s actual experien
 
 ## The On Target ABA Approach
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we deliberately keep our BCBAs’ caseloads small. This isn’t just a marketing statement — it’s a clinical decision we’re committed to, because we’ve seen firsthand what happens when a BCBA genuinely knows a child.
+At [On Target ABA](/our-process), we deliberately keep our BCBAs’ caseloads small. This isn’t just a marketing statement — it’s a clinical decision we’re committed to, because we’ve seen firsthand what happens when a BCBA genuinely knows a child.
 
 Our BCBAs know your child’s name before they walk in the door. They know what motivates them, what time of day they’re at their best, and when a strategy needs to be reworked. They’re available when you call. They’re updating your child’s program based on this week’s data — not last month’s.
 
 That level of attention is possible because we refuse to overload our clinical team. Your child’s care is worth that.
 
-→ [Learn how our intake process works](https://ontargetaba.com/pre-intake-form/)  
+→ [Learn how our intake process works](/pre-intake-form)  
 → [Read about what to expect in the first ABA session](/blog/posts/the-first-week-of-aba-therapy-what-parents-can-expect)  
-→ [Contact us to see if we have availability in your area](https://ontargetaba.com/contact/)
+→ [Contact us to see if we have availability in your area](/contact)
 
 > The quality of your child’s ABA therapy depends enormously on who their BCBA is — and how much time that BCBA has for them.
