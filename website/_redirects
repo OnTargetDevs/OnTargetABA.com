@@ -193,6 +193,9 @@
 # The map pages' /index.html form has 4 segments and would hit the /:year/:month/:day/:slug rule below.
 /blog/wp_mapit_map/ohio-map/index.html   /blog/wp_mapit_map/ohio-map/   301
 /blog/wp_mapit_map/utah-map/index.html   /blog/wp_mapit_map/utah-map/   301
+# UnitedHealthcare page folded into /insurance (12/08 one plan list).
+/insurance-united-healthcare   /insurance   301
+/insurance-united-healthcare/   /insurance   301
 
 # ===== Dynamic rules (placeholders / splats) - keep below every static rule =====
 /:year/:month/:day/:slug/   /blog/posts/:slug   301
@@ -234,5 +237,3 @@
 # serves as the nearest 404 page; its JS shows "Post not found" and sets
 # noindex, now with a real 404 status.
 # =============================================================
-/insurance-united-healthcare   /insurance   301
-/insurance-united-healthcare/   /insurance   301
