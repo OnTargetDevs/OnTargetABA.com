@@ -1,24 +1,24 @@
 ---
-title: What Is a BCBA? Understanding the Clinical Heart of ABA Therapy
+title: What Does BCBA Stand For? What a BCBA Is and Does in ABA Therapy
 date: 2026-05-27
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-mikhail-nilov-8923078-1024x683.jpg
-excerpt: Board Certified Behavior Analysts serve as the clinical backbone of quality ABA therapy programs, designing individualized treatment plans and supervising...
+excerpt: "BCBA stands for Board Certified Behavior Analyst: the clinician who designs and supervises your child's ABA therapy. See what a BCBA does and what makes a great one."
 read_time: 12 min read
 source_url: "https://ontargetaba.com/2026/05/27/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy/"
 draft: false
 hidden: false
 ---
-# What Is a BCBA? Understanding the Clinical Heart of ABA Therapy
-
-## What is a BCBA?
-
-A BCBA is a Board Certified Behavior Analyst, the clinician who leads a child's ABA therapy program. To earn the credential, a BCBA completes a master's degree with coursework in behavior analysis, at least 2,000 hours of supervised fieldwork (or 1,500 hours of concentrated fieldwork), and a national certification exam. Most states and most insurance companies require a BCBA as the clinical supervisor of an ABA program.
+# What Does BCBA Stand For? What a BCBA Is and Does in ABA Therapy
 
 ## What does BCBA stand for?
 
-BCBA stands for Board Certified Behavior Analyst. The certification is administered by the Behavior Analyst Certification Board (BACB), the internationally recognized credentialing organization for applied behavior analysis. A BCBA who also holds a doctoral degree is a BCBA-D.
+BCBA stands for Board Certified Behavior Analyst. It's the clinician who designs and supervises your child's ABA therapy program. The certification is administered by the Behavior Analyst Certification Board (BACB), the internationally recognized credentialing organization for applied behavior analysis. A BCBA who also holds a doctoral degree is a BCBA-D.
+
+## What is a BCBA?
+
+A BCBA is the clinician who leads a child's ABA therapy program. To earn the credential, a BCBA completes a master's degree with coursework in behavior analysis, at least 2,000 hours of supervised fieldwork (or 1,500 hours of concentrated fieldwork), and a national certification exam. Most states and most insurance companies require a BCBA as the clinical supervisor of an ABA program.
 
 ## What is BCBA therapy in ABA?
 
