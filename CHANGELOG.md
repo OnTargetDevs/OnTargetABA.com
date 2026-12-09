@@ -14,6 +14,19 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-09
 
+### Changed
+
+- convert 6 PNG insurance logos to WebP on 4 main pages
+
+### Fixed
+
+- clear label-content-name-mismatch on 3 static pages
+- rewrite 507 WordPress absolute links to root-relative paths in 215 posts
+- replace 5 broken inline cross-links with static-site relative paths
+
+
+## [Unreleased] &mdash; 2026-12-09
+
 ### Added
 
 - add standalone MedicalClinic nodes to all center pages
