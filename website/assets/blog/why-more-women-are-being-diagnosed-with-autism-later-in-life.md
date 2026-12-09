@@ -151,6 +151,6 @@ At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center
 
 [→ Read: ABA therapy myths vs. facts — what every family should know](https://ontargetaba.com/2026/01/20/myths-about-aba-therapy-what-parents-should-really-know/)
 
-[→ Read: Stimming and autism — what it is and why it should never be suppressed](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)
+[→ Read: Stimming and autism — what it is and why it should never be suppressed](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed)
 
 [→ Read: 2025 autism statistics — what the numbers mean for families](https://ontargetaba.com/2026/04/21/2025-autism-by-the-numbers-what-the-latest-data-means-for-families/)

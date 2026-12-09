@@ -1,5 +1,5 @@
 ---
-title: "Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressedby the Numbers: What the Latest Data Means for Families"
+title: "Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressed"
 date: 2026-04-22
 category: ABA Therapy Basics
 author: On Target ABA

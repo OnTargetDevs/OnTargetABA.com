@@ -190,6 +190,13 @@
 /blog/category     /blog   301
 /blog/author       /blog   301
 
+# Duplicate stimming post (WordPress glued two titles into its slug); the clean slug is the one post.
+/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/   /blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed   301
+/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families   /blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed   301
+/blog/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/   /blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed   301
+/blog/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families   /blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed   301
+/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families   /blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed   301
+
 # The map pages' /index.html form has 4 segments and would hit the /:year/:month/:day/:slug rule below.
 /blog/wp_mapit_map/ohio-map/index.html   /blog/wp_mapit_map/ohio-map/   301
 /blog/wp_mapit_map/utah-map/index.html   /blog/wp_mapit_map/utah-map/   301

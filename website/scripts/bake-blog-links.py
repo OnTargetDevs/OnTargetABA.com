@@ -76,6 +76,14 @@ def main() -> int:
         rf'\g<1>{len(posts)}\g<2>',
         new_src
     )
+    # Bake the counts the page JS fills in, so no-JS readers never see "0" or a dash
+    topics = {c.strip() for p in posts for c in (p.get("category") or "").split(",") if c.strip()}
+    for el_id, n in (("total-count", len(posts)), ("count-all", len(posts)), ("cat-count", len(topics))):
+        new_src = re.sub(
+            rf'(<span[^>]*\bid="{el_id}"[^>]*>)(?:\d+|&mdash;|—)(</span>)',
+            rf'\g<1>{n}\g<2>',
+            new_src
+        )
     HTML.write_text(new_src, encoding="utf-8")
     n_cats = len(groups)
     print(f"Baked {len(posts)} posts in {n_cats} categories into blog.html.")

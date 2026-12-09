@@ -37,7 +37,7 @@ Anxiety in autism doesn’t always look like worry as we know it. Because many c
 | Avoidance or escape | Refusing to enter certain places or withdrawing from social situations. |
 | Meltdowns | Intense emotional responses when a situation feels unmanageable. |
 | Aggression or self-injury | Some children may hit, kick, or engage in self-injurious behavior to escape a stressful situation. |
-| Increased repetitive behaviors | More [stimming](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families), such as rocking or hand-flapping, which can help a child self-soothe. |
+| Increased repetitive behaviors | More [stimming](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed), such as rocking or hand-flapping, which can help a child self-soothe. |
 | Physical complaints | Stomachaches, headaches, or sleep difficulties without a clear medical cause. |
 
 ## Types of Anxiety Disorders ABA Therapy Can Address
