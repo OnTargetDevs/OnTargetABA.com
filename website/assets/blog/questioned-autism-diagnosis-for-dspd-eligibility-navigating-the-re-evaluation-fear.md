@@ -56,7 +56,7 @@ When DSPD informs you that an internal evaluation is mandatory, you have the rig
 2. Compile an Comprehensive “Unfiltered” Behavior Log
 Do not rely entirely on how your daughter behaves inside the quiet evaluation room. For the two weeks leading up to the appointment, keep a detailed daily journal mapping out her hidden behavioral deficits. Document:
 
-- The After-School/After-Public Collapse: Document if she suffers [intense emotional meltdowns](https://ontargetaba.com/blog/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/) at home after masking all day in structured environments.
+- The After-School/After-Public Collapse: Document if she suffers [intense emotional meltdowns](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help) at home after masking all day in structured environments.
 
 - Executive Function Deficits: Write down exactly how much hands-on prompting she requires to complete basic tasks like brushing teeth, getting dressed, or transitioning between activities.
 

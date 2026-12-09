@@ -98,7 +98,7 @@ This not only strengthens life skills but also creates meaningful family bonding
 
 It's easy to think of therapy as serious work, but fun is a critical part of learning. Children are more motivated when they are enjoying themselves, and positive experiences reinforce skills that stick.
 
-At On Target ABA, we believe [therapy should feel like play](https://ontargetaba.com/2025/10/18/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day/) while still targeting important developmental goals. Activities like making energy balls remind us that laughter, smiles, and creativity belong in every child's learning journey.
+At On Target ABA, we believe [therapy should feel like play](/blog/posts/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day) while still targeting important developmental goals. Activities like making energy balls remind us that laughter, smiles, and creativity belong in every child's learning journey.
 
 ### Conclusion
 

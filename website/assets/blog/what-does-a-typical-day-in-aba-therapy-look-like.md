@@ -53,7 +53,7 @@ For example:
 * A child practices naming objects → earns bubbles time.
 * A child completes a puzzle → gets to play with favorite toys for two minutes.
 
-[Therapy is customized to your child's learning pace.](https://ontargetaba.com/2025/10/28/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child/)
+[Therapy is customized to your child's learning pace.](/blog/posts/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child)
 
 > At On Target ABA, we believe structure and joy can coexist — every goal is wrapped in play.
 

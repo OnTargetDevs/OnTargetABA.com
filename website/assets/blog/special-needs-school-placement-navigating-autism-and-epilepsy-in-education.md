@@ -56,7 +56,7 @@ The IHP must be stapled directly to the IEP and must clearly specify:
 
 - A comprehensive list of daily maintenance medications and known medication side effects.
 
-- Clear environmental and [sensory triggers](https://ontargetaba.com/blog/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help/) that the school must eliminate (e.g., strobe lights, unshaded playground glare, specific synthetic scents, or chronic sleep-deprivation tracking).
+- Clear environmental and [sensory triggers](/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help) that the school must eliminate (e.g., strobe lights, unshaded playground glare, specific synthetic scents, or chronic sleep-deprivation tracking).
 
 - Explicit, step-by-step instructions for delivering emergency rescue medications (like intranasal midazolam or rectal Diazepam) and clear thresholds for when the school nurse or a teacher must immediately contact emergency services.
 
@@ -88,6 +88,6 @@ Demand a document called Prior Written Notice (PWN). Under federal law, the scho
 
 No parent should ever be forced to choose between their child’s academic development and their physical medical safety. Navigating special needs school placement requires immense emotional stamina, but standing firm on your child’s clinical data ensures they are placed in an environment that respects both their neurodivergent mind and their medical reality.
 
-At [On Target ABA](https://ontargetaba.com/about/), we believe that an exceptional behavioral care path must always extend past the clinic doors to wrap completely around your child’s school routine. [Our Board Certified Behavior Analysts (BCBAs)](https://ontargetaba.com/blog/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy/) and Registered Behavior Technicians (RBTs) across our behavior centers are highly experienced in collaborating directly with school IEP teams, educational advocates, and pediatric medical specialists.
+At [On Target ABA](https://ontargetaba.com/about/), we believe that an exceptional behavioral care path must always extend past the clinic doors to wrap completely around your child’s school routine. [Our Board Certified Behavior Analysts (BCBAs)](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) and Registered Behavior Technicians (RBTs) across our behavior centers are highly experienced in collaborating directly with school IEP teams, educational advocates, and pediatric medical specialists.
 
 We actively share our structured behavioral data charts, sensory desensitization profiles, and communication milestone tracking to give local school districts the exact clinical baseline they need to construct a highly protective, legally compliant, and deeply encouraging placement pathway where your child can safely learn, grow, and thrive.

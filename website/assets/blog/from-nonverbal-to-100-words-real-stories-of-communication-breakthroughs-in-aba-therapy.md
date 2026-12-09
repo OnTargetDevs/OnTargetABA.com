@@ -33,7 +33,7 @@ When we celebrate a communication breakthrough in ABA therapy, we're celebrating
 
 ## How ABA Therapy Builds Communication Skills
 
-[ABA therapy](https://ontargetaba.com/2026/03/25/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths/) approaches communication through the lens of behavior science: every attempt to communicate is a behavior that can be reinforced, shaped, and expanded. Here's what that looks like in practice:
+[ABA therapy](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths) approaches communication through the lens of behavior science: every attempt to communicate is a behavior that can be reinforced, shaped, and expanded. Here's what that looks like in practice:
 
 ### Functional Communication Training (FCT)
 
@@ -92,13 +92,13 @@ At On Target ABA, we work with children across the full spectrum of communicatio
 
 And we believe, with everything we have, that your child has something to say. Our job is to help them find the way to say it.
 
-[→ Learn about our communication-focused ABA therapy approach](https://ontargetaba.com/2025/11/11/how-aba-therapy-helps-children-build-communication-skills/)
+[→ Learn about our communication-focused ABA therapy approach](/blog/posts/how-aba-therapy-helps-children-build-communication-skills)
 
-[→ Read: Early signs of autism in toddlers](https://ontargetaba.com/2026/03/26/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know/)
+[→ Read: Early signs of autism in toddlers](/blog/posts/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know)
 
-[→ Read: Meltdowns vs. tantrums — what's the difference?](https://ontargetaba.com/2026/04/06/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/)
+[→ Read: Meltdowns vs. tantrums — what's the difference?](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)
 
-[→ Read: How long does ABA therapy take to work?](https://ontargetaba.com/2025/11/11/how-long-does-it-take-for-aba-therapy-to-work/)
+[→ Read: How long does ABA therapy take to work?](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
 
 [→ Contact us to start your child's ABA journey](https://ontargetaba.com/contact/)
 

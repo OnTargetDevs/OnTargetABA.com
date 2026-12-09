@@ -101,7 +101,7 @@ In practice, this means your child's BCBA should not become your social friend, 
 
 Everything shared in the context of ABA therapy — your child's diagnosis, their behavioral data, your family circumstances, your child's progress — is confidential. Behavior analysts are required to protect client privacy and to share information only with appropriate consent and in appropriate contexts.
 
-Ask any [ABA provider](https://ontargetaba.com/2025/11/04/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider/) how they handle data storage, who has access to your child's records, and under what circumstances information might be shared with schools, insurance companies, or other providers.
+Ask any [ABA provider](/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider) how they handle data storage, who has access to your child's records, and under what circumstances information might be shared with schools, insurance companies, or other providers.
 
 ### Supervision Requirements
 
@@ -152,7 +152,7 @@ At On Target ABA, ethics aren't a compliance requirement — they're the foundat
 
 Our BCBAs maintain deliberately small caseloads because we know that adequate supervision and genuine individualization are ethical obligations, not optional enhancements. Our RBTs are supervised consistently, observed regularly, and supported by a clinical team that takes their professional development seriously.
 
-Our goals are built around [each child's quality of life](https://ontargetaba.com/2026/01/15/a-transformed-life-for-children-with-autism-what-healing-really-looks-like/), communication, independence, and joy — not around making any child appear more typical than they are. Every treatment plan is explained to families in plain language. Every parent question is welcomed. Every family's cultural context is considered.
+Our goals are built around [each child's quality of life](/blog/posts/a-transformed-life-for-children-with-autism-what-healing-really-looks-like), communication, independence, and joy — not around making any child appear more typical than they are. Every treatment plan is explained to families in plain language. Every parent question is welcomed. Every family's cultural context is considered.
 
 We believe that ethical ABA and effective ABA are the same thing. When therapy is designed with integrity, implemented with compassion, and continuously evaluated with honesty — that's when children grow. That's when families feel genuinely supported. And that's when the field earns the trust families are placing in it.
 
@@ -182,8 +182,8 @@ At *On Target ABA*, we welcome questions about our clinical practices, supervisi
 
 [→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)
 
-[→ Read: What is a BCBA and why does caseload size matter?](https://ontargetaba.com/2026/03/23/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/)
+[→ Read: What is a BCBA and why does caseload size matter?](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter)
 
-[→ Read: ABA therapy myths vs. facts](https://ontargetaba.com/2026/03/25/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths/)
+[→ Read: ABA therapy myths vs. facts](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths)
 
-[→ Read: What to expect in your child's first ABA session](https://ontargetaba.com/2025/11/04/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress/)
+[→ Read: What to expect in your child's first ABA session](/blog/posts/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress)

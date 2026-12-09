@@ -82,7 +82,7 @@ If the screaming is driven by automatic sensory needs or structural overload, pu
 
 ### Hack #4: Pivot with Planned Ignoring (For Attention-Seeking Only)
 
-If you are 100% certain the vocal outburst is purely an attention-seeking mechanism—meaning there is zero safety risk and no [sensory distress](https://ontargetaba.com/2026/03/11/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help/) involved—any reaction from you will fuel the loop.
+If you are 100% certain the vocal outburst is purely an attention-seeking mechanism—meaning there is zero safety risk and no [sensory distress](/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help) involved—any reaction from you will fuel the loop.
 
 - The Strategy: Safely keep an eye on your child but completely turn your face, torso, and vocal attention away the second the scream begins. The very moment the screaming pauses for even two seconds, immediately pivot back with intense warmth, praise, and physical interaction (*“I love how quietly you are sitting next to me!”*). Teach them that silence draws you closer, while screaming makes you boring.
 

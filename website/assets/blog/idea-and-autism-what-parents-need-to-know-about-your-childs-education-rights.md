@@ -86,7 +86,7 @@ ABA Therapy in the IEP
 
 One of the most important — and often misunderstood — aspects of the IEP is the section on related services. Under IDEA, related services are defined as developmental, corrective, and other supportive services required to help a child with a disability benefit from special education.
 
-[Applied Behavior Analysis (ABA) therapy](https://ontargetaba.com/2026/05/15/your-questions-about-aba-therapy-answered/) is widely recognized as an evidence-based treatment for autism, and it can absolutely be written into a child’s IEP as a related service. When ABA is included in the IEP, the school district is legally required to provide or fund it. This means:
+[Applied Behavior Analysis (ABA) therapy](/blog/posts/your-questions-about-aba-therapy-answered) is widely recognized as an evidence-based treatment for autism, and it can absolutely be written into a child’s IEP as a related service. When ABA is included in the IEP, the school district is legally required to provide or fund it. This means:
 
 - The school must find a qualified provider
 
@@ -99,7 +99,7 @@ One of the most important — and often misunderstood — aspects of the IEP is 
 If ABA has been clinically recommended for your child and the school has not included it in their IEP, you have the right to request that it be considered. Bring documentation from your child’s BCBA or treating clinician to the meeting.
 
 ## Least Restrictive Environment (LRE): Your Child’s Right to Belong
-The Least Restrictive Environment provision is one of the most powerful — and sometimes most misunderstood — parts of IDEA. It states that children with disabilities must be educated alongside their non-disabled peers to the maximum extent appropriate.This does not mean that every [child with autism](https://ontargetaba.com/2026/03/12/are-more-children-being-diagnosed-with-autism-understanding-asd-prevalence/) must be placed in a general education classroom all day. It means that the default assumption should always start with inclusion, and any removal from the general education setting must be justified by the child’s individual needs — not administrative convenience, cost, or a blanket school policy.
+The Least Restrictive Environment provision is one of the most powerful — and sometimes most misunderstood — parts of IDEA. It states that children with disabilities must be educated alongside their non-disabled peers to the maximum extent appropriate.This does not mean that every [child with autism](/blog/posts/are-more-children-being-diagnosed-with-autism-understanding-asd-prevalence) must be placed in a general education classroom all day. It means that the default assumption should always start with inclusion, and any removal from the general education setting must be justified by the child’s individual needs — not administrative convenience, cost, or a blanket school policy.
 LRE exists on a continuum: 
 
 - Full inclusion in a general education classroom with supports 
@@ -151,7 +151,7 @@ If your child’s IEP team has not discussed ESY, bring it up. Ask specifically:
 
 At On Target ABA, we understand that the IEP process can feel isolating — even adversarial at times. Our clinical team works closely with families to ensure that the ABA goals we are working toward in therapy are aligned with the educational goals outlined in your child’s IEP. We believe that the best outcomes happen when therapy and school are speaking the same language. 
 
-Our [Board Certified Behavior Analysts (BCBAs)](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) can provide documentation and clinical recommendations to support IEP conversations, help families understand what to ask for, and communicate with school teams about your child’s progress. We see the whole child — and we know that what happens in the classroom matters just as much as what happens in our centers. 
+Our [Board Certified Behavior Analysts (BCBAs)](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) can provide documentation and clinical recommendations to support IEP conversations, help families understand what to ask for, and communicate with school teams about your child’s progress. We see the whole child — and we know that what happens in the classroom matters just as much as what happens in our centers. 
 
 We serve children ages 2 to 12 across Ohio and Utah, and most insurance is accepted. Whether you are just beginning the evaluation process, navigating your first IEP meeting, or advocating for more intensive services, we are here to walk alongside you.
 
@@ -176,8 +176,8 @@ Yes. ABA therapy is recognized as an evidence-based intervention for autism and 
 ---***At On Target ABA, we serve children ages 2–12 across Ohio and Utah, providing evidence-based ABA therapy that builds real skills in real places. Most insurance is accepted. If you have questions about your child’s IEP, how ABA fits into their school plan, or how to advocate for their rights under IDEA, we are here to help. Reach out to our team today — because every child deserves an education that works for them.****Related Reading *
 
 [*What Is ABA Therapy? A Complete Guide for Parents
-*](https://ontargetaba.com/2026/05/14/more-than-therapy-the-culture-behind-on-target-aba/)[*How to Prepare for Your Child’s First IEP Meeting
-*](https://ontargetaba.com/2026/05/04/how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know/)*[Understanding Autism Evaluations: What Happens and What to Expect](https://ontargetaba.com/2025/12/24/on-target-aba-blog-what-to-expect-when-getting-an-adult-autism-diagnosis/)
-[ESY Services: Does My Child Qualify for Extended School Year?](https://ontargetaba.com/2026/06/05/what-is-extended-school-year-esy-a-complete-guide-for-families-of-children-with-autism/)
-[How ABA Therapy Supports Social Skills Development in Children with Autism](https://ontargetaba.com/2026/02/27/aba-therapy-in-public-settings-teaching-real-world-skills-that-last/)
+*](/blog/posts/more-than-therapy-the-culture-behind-on-target-aba)[*How to Prepare for Your Child’s First IEP Meeting
+*](/blog/posts/how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know)*[Understanding Autism Evaluations: What Happens and What to Expect](/blog/posts/on-target-aba-blog-what-to-expect-when-getting-an-adult-autism-diagnosis)
+[ESY Services: Does My Child Qualify for Extended School Year?](/blog/posts/what-is-extended-school-year-esy-a-complete-guide-for-families-of-children-with-autism)
+[How ABA Therapy Supports Social Skills Development in Children with Autism](/blog/posts/aba-therapy-in-public-settings-teaching-real-world-skills-that-last)
   *

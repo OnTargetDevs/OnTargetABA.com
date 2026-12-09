@@ -125,7 +125,7 @@ Small shifts in color — bedding, curtains, or rugs — can create a calmer atm
 
 #### **Provide Sensory Outlets Throughout the Day**
 
-[Sensory tools are essential for emotional regulation](https://ontargetaba.com/2025/10/20/hands-on-learning-in-aba-how-making-energy-balls-supports-kids-in-the-autism-scholarship-program/). Some children benefit from movement, others from tactile input, and others from visual or auditory supports.
+[Sensory tools are essential for emotional regulation](/blog/posts/hands-on-learning-in-aba-how-making-energy-balls-supports-kids-in-the-autism-scholarship-program). Some children benefit from movement, others from tactile input, and others from visual or auditory supports.
 
 You might offer:
 
@@ -168,7 +168,7 @@ Through collaboration, your BCBA can:
 * Increase communication skills
 * Reduce challenging behaviors
 
-Creating a [calm home environment for autism](https://ontargetaba.com/2025/10/23/why-families-love-in-home-aba-therapy-for-personalized-autism-support/) becomes much easier when surrounded by a team that sees your child's strengths.
+Creating a [calm home environment for autism](/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support) becomes much easier when surrounded by a team that sees your child's strengths.
 
 ### Final Thoughts
 

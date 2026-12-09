@@ -119,7 +119,7 @@ The research on DTT is substantial. In fact, ABA as a field built much of its sc
 
 The data is compelling. Over 63% of children with autism show improvement in behavior and communication through ABA therapy. DTT, as one of ABA's primary delivery mechanisms, has been at the center of this research for decades.
 
-Studies have demonstrated that DTT produces significant improvements in communication skills, social interaction, [self-help abilities](https://ontargetaba.com/2025/10/27/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves/), and academic performance. Research published in the Journal of Autism and Developmental Disorders showed that DTT helped children with autism improve markedly in communication. Additional research in the Journal of Early Intervention demonstrated that DTT reduced challenging behaviors while increasing positive ones.
+Studies have demonstrated that DTT produces significant improvements in communication skills, social interaction, [self-help abilities](/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves), and academic performance. Research published in the Journal of Autism and Developmental Disorders showed that DTT helped children with autism improve markedly in communication. Additional research in the Journal of Early Intervention demonstrated that DTT reduced challenging behaviors while increasing positive ones.
 
 By pairing clear instructions with consistent reinforcement and data collection, discrete trial training supports reliable progress in communication, social skills, and daily living tasks.
 
@@ -146,7 +146,7 @@ A well-run DTT session doesn't feel robotic or cold. It feels purposeful, respon
 
 ### DTT and Natural Environment Teaching: Partners, Not Competitors
 
-One of the most important developments in modern ABA practice is the recognition that DTT and [Natural Environment Teaching (NET)](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/) work best together — not in isolation.
+One of the most important developments in modern ABA practice is the recognition that DTT and [Natural Environment Teaching (NET)](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families) work best together — not in isolation.
 
 Using Discrete Trial Training alongside other ABA techniques often creates the best results for children with autism. DTT excels at teaching specific skills in a controlled environment. However, children also need to practice using these acquired skills in real-world situations. Natural Environment Training helps children use what they've learned during DTT in everyday settings.
 
@@ -206,6 +206,6 @@ Data. Every DTT session produces measurable data on your child's responses. Your
 _At On Target ABA, we use Discrete Trial Training as part of comprehensive, individualized ABA programs for children ages 2–12 across Ohio and Utah. We accept most major insurance plans and Medicaid._
 
 [→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)  
-[→ Read: What is Natural Environment Teaching (NET)?](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/)  
-[→ Read: Why the best ABA therapy feels like play](https://ontargetaba.com/2026/04/10/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point/)  
-[→ Read: ABA therapy myths vs. facts](https://ontargetaba.com/2026/03/25/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths/)
+[→ Read: What is Natural Environment Teaching (NET)?](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  
+[→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)  
+[→ Read: ABA therapy myths vs. facts](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths)

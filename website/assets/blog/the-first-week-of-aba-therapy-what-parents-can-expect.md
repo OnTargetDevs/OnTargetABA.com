@@ -36,17 +36,17 @@ This information helps the team design a personalized treatment plan tailored to
 
 You'll also receive your child's therapy schedule and learn who their RBT (Registered Behavior Technician) and supervising BCBA will be.
 
-> At On Target ABA, [every therapy plan is unique](https://ontargetaba.com/2025/10/28/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child/) — because no two children learn or grow the same way.
+> At On Target ABA, [every therapy plan is unique](/blog/posts/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child) — because no two children learn or grow the same way.
 
 ## Day 1: Meeting the Team
 
-The [first day of ABA therapy](https://ontargetaba.com/2025/11/04/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress/) focuses on comfort and connection. Instead of jumping straight into formal teaching, your child spends time getting to know their therapist.
+The [first day of ABA therapy](/blog/posts/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress) focuses on comfort and connection. Instead of jumping straight into formal teaching, your child spends time getting to know their therapist.
 
 Expect to see:
 
 * Play-based interactions
 * Gentle introductions to toys and materials
-* [Positive reinforcement](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/) for exploring and engaging
+* [Positive reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) for exploring and engaging
 * Lots of smiles and patience
 
 The therapist observes your child's reactions — what excites them, what causes frustration, and how they communicate. These observations guide future session planning.
@@ -178,7 +178,7 @@ Common examples include:
 
 When parents participate, therapy becomes a partnership — and progress multiplies.
 
-> Learn more about how parents support therapy in our post: [Parent Training in ABA Therapy: Building Success Beyond the Session.](https://ontargetaba.com/2025/11/07/parent-training-in-aba-therapy-building-success-beyond-the-session/)
+> Learn more about how parents support therapy in our post: [Parent Training in ABA Therapy: Building Success Beyond the Session.](/blog/posts/parent-training-in-aba-therapy-building-success-beyond-the-session)
 
 ## The Heart of the First Week
 

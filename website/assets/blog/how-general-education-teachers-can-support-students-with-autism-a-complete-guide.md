@@ -112,7 +112,7 @@ Effective instruction for autistic students often looks like effective instructi
 
 Anxiety is one of the most common co-occurring conditions alongside autism. Many autistic students carry significant anxiety that may not be immediately visible — until it becomes a behavioral response. Understanding the connection between anxiety, sensory overload, and behavior is essential for general education teachers.
 
-When an [autistic student appears to be "acting out,"](https://ontargetaba.com/2026/04/06/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/) it is worth pausing to ask: what is this behavior communicating? Behaviors are often a form of communication, particularly for students who have limited verbal outlets for their internal experiences. A student who melts down before a fire drill may be responding to anticipated sensory overwhelm. A student who refuses to transition may be anxious about an unknown variable in the next activity. A student who becomes aggressive during a group project may be overwhelmed by unpredictable social dynamics.
+When an [autistic student appears to be "acting out,"](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help) it is worth pausing to ask: what is this behavior communicating? Behaviors are often a form of communication, particularly for students who have limited verbal outlets for their internal experiences. A student who melts down before a fire drill may be responding to anticipated sensory overwhelm. A student who refuses to transition may be anxious about an unknown variable in the next activity. A student who becomes aggressive during a group project may be overwhelmed by unpredictable social dynamics.
 
 **This framing** — behavior as communication — shifts the teacher's role from disciplinarian to detective. Some supportive approaches include:
 
@@ -125,7 +125,7 @@ When an [autistic student appears to be "acting out,"](https://ontargetaba.com/2
 
 **Autistic students are rarely supported by only one person, and the most effective outcomes happen when everyone on the team operates consistently and collaboratively. As a general education teacher, you are one important member of a larger network that may include ABA therapists, special education teachers, speech-language pathologists, occupational therapists, parents, and paraprofessionals.**
 
-**ABA (Applied Behavior Analysis) providers, like the team at On Target ABA, work with students on specific [skill-building goals](https://ontargetaba.com/2026/05/25/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age/) related to communication, behavior, social interaction, and daily functioning. When educators and ABA providers are aligned on strategies, reinforcement approaches, and language, students benefit from that consistency across environments. If your student receives ABA services, ask to connect with their provider — even a brief communication can result in meaningful carryover.**
+**ABA (Applied Behavior Analysis) providers, like the team at On Target ABA, work with students on specific [skill-building goals](/blog/posts/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age) related to communication, behavior, social interaction, and daily functioning. When educators and ABA providers are aligned on strategies, reinforcement approaches, and language, students benefit from that consistency across environments. If your student receives ABA services, ask to connect with their provider — even a brief communication can result in meaningful carryover.**
 
 **A few best practices for collaboration:**
 
@@ -141,7 +141,7 @@ When an [autistic student appears to be "acting out,"](https://ontargetaba.com/2
 
 1. **Read your student's IEP or 504 plan** before they walk through your door. Know their goals, accommodations, and the supports they're entitled to.
 2. **Connect with parents early.** Send a brief welcome note or hold a quick call in the first week of school. Ask what they want you to know.
-3. **Post a [visual daily schedule](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/)** and walk students through it every morning.
+3. **Post a [visual daily schedule](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive)** and walk students through it every morning.
 4. **Create a low-sensory corner** or designated calm space somewhere in your room.
 5. **Learn about their interests.** Ask the student directly — and then use those interests every chance you get.
 6. **Give transition warnings.** Five minutes before every activity change is a small habit with a big impact.
@@ -158,6 +158,6 @@ When an [autistic student appears to be "acting out,"](https://ontargetaba.com/2
 
 ## About On Target ABA
 
-On Target ABA provides individualized, evidence-based Applied Behavior Analysis therapy for children with autism and related developmental conditions. [Our team](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) works closely with families, schools, and communities to create comprehensive support plans that follow children wherever they learn and grow. To learn more about how we support students in educational settings, contact us today.
+On Target ABA provides individualized, evidence-based Applied Behavior Analysis therapy for children with autism and related developmental conditions. [Our team](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) works closely with families, schools, and communities to create comprehensive support plans that follow children wherever they learn and grow. To learn more about how we support students in educational settings, contact us today.
 
 **Sources and further reading:** Autism Speaks, Individuals with Disabilities Education Act (IDEA), Section 504 of the Rehabilitation Act, Centers for Disease Control and Prevention (CDC), Vanderbilt Iris Center for Faculty and Institutional Development.

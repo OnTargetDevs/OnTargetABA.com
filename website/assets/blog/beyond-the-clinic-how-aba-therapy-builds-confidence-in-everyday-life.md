@@ -40,7 +40,7 @@ Confidence grows through repetition, success, and encouragement. ABA therapy sup
 Every word, gesture, or sign empowers children to express themselves. Whether it's asking for help or joining a conversation, communication builds social confidence.
 
 **Master Daily Living Skills**
-From dressing and brushing teeth to organizing toys, [ABA breaks each task into manageable steps.](https://ontargetaba.com/2025/10/20/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy/) As independence increases, so does self-esteem.
+From dressing and brushing teeth to organizing toys, [ABA breaks each task into manageable steps.](/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy) As independence increases, so does self-esteem.
 
 **Develop Social Connections**
 Group activities, games, and circle time teach cooperation, sharing, and empathy—skills that make community participation more natural.

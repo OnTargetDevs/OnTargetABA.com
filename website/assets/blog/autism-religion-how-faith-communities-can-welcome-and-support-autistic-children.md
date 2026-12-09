@@ -96,7 +96,7 @@ Parents know their child best. Simple questions such as:
 
 can help a community support that child more effectively.
 
-Some communities even collaborate with [ABA providers](https://ontargetaba.com/2025/11/04/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider/) (like On Target ABA) to create plans that help children succeed.
+Some communities even collaborate with [ABA providers](/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider) (like On Target ABA) to create plans that help children succeed.
 
 ### Why Inclusion Matters
 

@@ -14,7 +14,7 @@ hidden: false
 
 Following Mattel’s announcement of the first-ever autistic Barbie doll, autism advocacy groups and experts have responded with widespread praise — calling the doll a meaningful step toward inclusion, representation, and positive identity-building for autistic children. This is Part 2 of our coverage, diving deeper into what advocacy groups are saying, why the doll’s specific design details matter, and what this moment means for the autism community and the families we serve every day.
 
-## Autism Barbie: What Advocacy Groups Are Saying and Why It Matters for Your Child***This is Part 2 of our coverage of [Mattel’s first autistic Barbie doll](https://ontargetaba.com/2026/01/24/why-representation-matters-what-the-new-autism-barbie-means-for-our-children/). If you missed Part 1, we covered the initial announcement — including the doll’s design details and what makes it a first-of-its-kind moment for the autism community.
+## Autism Barbie: What Advocacy Groups Are Saying and Why It Matters for Your Child***This is Part 2 of our coverage of [Mattel’s first autistic Barbie doll](/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children). If you missed Part 1, we covered the initial announcement — including the doll’s design details and what makes it a first-of-its-kind moment for the autism community.
 *
 
 When Mattel announced the first-ever Barbie doll with autism, the response from the autism community was immediate. Parents shared the news across social media. Children who had never seen themselves reflected in a toy aisle suddenly had a name for what they were feeling: seen.
@@ -134,10 +134,10 @@ Representation and therapy work together. When a child sees themselves reflected
 
 ---***At On Target ABA, we serve children ages 2–12 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how ABA therapy supports your child’s growth, confidence, and quality of life, reach out to our team today. Because every child deserves to be fully seen — in therapy, in culture, and in the toy aisle.****Related Reading *
 
-[*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](https://ontargetaba.com/2026/01/24/why-representation-matters-what-the-new-autism-barbie-means-for-our-children/)
-[*Autism Stigma: What It Really Looks Like and How Families Can Respond *](https://ontargetaba.com/2026/06/12/autism-stigma-what-it-really-looks-like-and-how-families-can-respond/)
+[*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children)
+[*Autism Stigma: What It Really Looks Like and How Families Can Respond *](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond)
 [*Understanding Stimming: What It Is and Why It Matters
-*](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)*[How ABA Therapy Builds Confidence, Not Just Compliance](https://ontargetaba.com/2026/02/17/building-confidence-in-children-with-autism-through-aba-therapy/)
+*](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)*[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)
 
 
 

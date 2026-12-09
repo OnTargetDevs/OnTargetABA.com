@@ -195,7 +195,7 @@ In most states, yes. ABA therapy is covered by insurance for all autism diagnose
 ---
 
 - [Contact us to learn about ABA therapy for your child](https://ontargetaba.com/contact/)
-- [ABA therapy myths vs. facts — what every family should know](https://ontargetaba.com/2026/01/20/myths-about-aba-therapy-what-parents-should-really-know/)
-- [What is ABA therapy? A complete guide for families](https://ontargetaba.com/2025/11/04/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress/)
-- [Autism and mental health — understanding co-occurring conditions](https://ontargetaba.com/2026/04/30/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support/)
-- [From first concern to action — what to do when you suspect autism](https://ontargetaba.com/2026/04/29/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism/)
+- [ABA therapy myths vs. facts — what every family should know](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know)
+- [What is ABA therapy? A complete guide for families](/blog/posts/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress)
+- [Autism and mental health — understanding co-occurring conditions](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support)
+- [From first concern to action — what to do when you suspect autism](/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism)

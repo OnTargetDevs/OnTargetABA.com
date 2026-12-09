@@ -18,7 +18,7 @@ Applied Behavior Analysis (ABA) therapy often looks like ordinary play, snacks, 
 
 If you peeked into an ABA therapy session, you might think you were watching a playdate. A child stacks blocks. Someone shares crackers at a small table. A therapist jots tally marks on a clipboard. Nothing about it looks especially clinical.
 
-That is exactly the point. [Applied Behavior Analysis (ABA)](https://ontargetaba.com/blog/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it/) therapy works best when learning feels natural, playful, and woven into everyday life. But behind each ordinary moment, a trained Registered Behavior Technician (RBT) or Board Certified Behavior Analyst (BCBA) is working with real purpose.
+That is exactly the point. [Applied Behavior Analysis (ABA)](/blog/posts/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it) therapy works best when learning feels natural, playful, and woven into everyday life. But behind each ordinary moment, a trained Registered Behavior Technician (RBT) or Board Certified Behavior Analyst (BCBA) is working with real purpose.
 
 So what happens in ABA therapy, really? Below, we walk through five everyday scenes and show what our team at On Target ABA sees in each one. Think of it as a split screen: what it looks like on the left, and what is truly happening on the right.
 
@@ -109,7 +109,7 @@ At On Target ABA, our care team includes:
 
 - Support and intake staff: They help families navigate insurance, scheduling, and getting started.
 
-The difference our team makes is not only in mastered goals. It is in the high-fives, the first waves goodbye, and the parent who finally gets to hear their child ask for what they need. [That kind of impact is why our clinicians do what they do.](https://ontargetaba.com/blog/what-most-people-dont-know-about-kids-who-do-aba-therapy/)
+The difference our team makes is not only in mastered goals. It is in the high-fives, the first waves goodbye, and the parent who finally gets to hear their child ask for what they need. [That kind of impact is why our clinicians do what they do.](/blog/posts/what-most-people-dont-know-about-kids-who-do-aba-therapy)
 
 ## What Families Can Look for in Quality ABA Therapy
 

@@ -24,7 +24,7 @@ If you’re thinking about a career in behavioral science and wondering how to b
 
 ## **What is an RBT?**
 
-**A Registered Behavior Technician (RBT) is a trained professional who provides direct, one-to-one support to individuals receiving Applied Behavior Analysis (ABA) therapy.** Working under the supervision of a Board Certified Behavior Analyst (BCBA), RBTs implement personalized treatment plans that help clients [develop communication](https://ontargetaba.com/2026/01/29/7-ways-to-help-a-child-with-nonverbal-autism-learn-to-communicate/) and daily living skills while reducing behaviors that may interfere with learning or independence. 
+**A Registered Behavior Technician (RBT) is a trained professional who provides direct, one-to-one support to individuals receiving Applied Behavior Analysis (ABA) therapy.** Working under the supervision of a Board Certified Behavior Analyst (BCBA), RBTs implement personalized treatment plans that help clients [develop communication](/blog/posts/7-ways-to-help-a-child-with-nonverbal-autism-learn-to-communicate) and daily living skills while reducing behaviors that may interfere with learning or independence. 
 
 Although many RBTs work with children with autism spectrum disorder (ASD), they can support people of all ages and with a range of developmental and behavioral needs. For those looking for a meaningful career that lets them make a positive impact every day, becoming an RBT is an excellent first step into behavior analysis. 
 

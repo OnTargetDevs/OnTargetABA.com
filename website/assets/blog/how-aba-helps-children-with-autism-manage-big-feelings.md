@@ -77,7 +77,7 @@ Here's how:
 Children regulate best when life feels predictable and safe. ABA helps create:
 
 * visual schedules
-* [consistent routines](https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/)
+* [consistent routines](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive)
 * clear expectations
 * structured transitions
 
@@ -233,7 +233,7 @@ Their nervous systems simply process the world differently.
 
 With support, practice, and the right strategies, children can learn emotional regulation skills that help them feel safer and more confident every day.
 
-[ABA emotional regulation](https://ontargetaba.com/2026/01/22/autism-and-anxiety-understanding-the-connection-and-supporting-your-child-for-the-future/) support is not about perfection—it's about progress, empowerment, and understanding.
+[ABA emotional regulation](/blog/posts/autism-and-anxiety-understanding-the-connection-and-supporting-your-child-for-the-future) support is not about perfection—it's about progress, empowerment, and understanding.
 
 Every small step is progress.
 

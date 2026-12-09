@@ -54,7 +54,7 @@ Post the schedule somewhere visible — your child's bedroom wall, the kitchen, 
 
 ## Tip 3: Give Transition Warnings
 
-Transitions — moving from one activity to another — are one of the most common triggers for [meltdowns in children with autism](https://ontargetaba.com/2025/10/18/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy/). The sudden end of a preferred activity, the shift to something unfamiliar or less enjoyable, the loss of control that comes with someone else deciding it's time to stop — all of these can push a child past their regulatory threshold.
+Transitions — moving from one activity to another — are one of the most common triggers for [meltdowns in children with autism](/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy). The sudden end of a preferred activity, the shift to something unfamiliar or less enjoyable, the loss of control that comes with someone else deciding it's time to stop — all of these can push a child past their regulatory threshold.
 
 The solution is deceptively simple: give warnings before transitions happen.
 
@@ -172,7 +172,7 @@ A rested, resourced caregiver is a better caregiver. That's not a judgment — i
 
 ## How ABA Therapy Supports Daily Life Skills
 
-Everything in this guide connects to what happens in ABA therapy. When your child's [BCBA designs a program](https://ontargetaba.com/2026/03/23/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/), they're not just targeting behaviors in a clinic — they're building skills that are meant to generalize into every meal, every morning routine, every outing, and every bedtime.
+Everything in this guide connects to what happens in ABA therapy. When your child's [BCBA designs a program](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter), they're not just targeting behaviors in a clinic — they're building skills that are meant to generalize into every meal, every morning routine, every outing, and every bedtime.
 
 Your BCBA and RBTs will:
 
@@ -221,6 +221,6 @@ That's already enough. And it's more than most people will ever know.
 At On Target ABA, we support children and families across Ohio and Utah with center-based, home-based, and school-based ABA therapy. Our BCBAs work closely with parents to build strategies that carry from the therapy room into daily life.
 
 [→ Contact us to learn about our parent training approach](https://ontargetaba.com/contact/)
-[→ Read: Meltdowns vs. tantrums — what's the difference?](https://ontargetaba.com/2026/04/06/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/)
-[→ Read: How to talk to your child's teacher about ABA therapy](https://ontargetaba.com/2025/12/20/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team/)
-[→ Read: Easter self-care for autism caregivers](https://ontargetaba.com/2026/04/01/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers/)
+[→ Read: Meltdowns vs. tantrums — what's the difference?](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)
+[→ Read: How to talk to your child's teacher about ABA therapy](/blog/posts/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team)
+[→ Read: Easter self-care for autism caregivers](/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers)

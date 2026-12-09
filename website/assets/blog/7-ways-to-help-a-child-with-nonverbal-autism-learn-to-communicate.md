@@ -56,7 +56,7 @@ One of the most common myths is that AAC (Augmentative and Alternative Communica
 
 AAC may include:
 
-* [Picture Exchange Communication System (PECS)](https://ontargetaba.com/2025/12/22/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/)
+* [Picture Exchange Communication System (PECS)](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system)
 * Visual choice boards
 * Speech-generating devices
 * Communication apps
@@ -115,7 +115,7 @@ You are an essential part of the process — when home and therapy routines matc
 
 ### The Most Important Message: Your Child Can Communicate
 
-[Your child already has a voice](https://ontargetaba.com/2025/12/15/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most/) — even if it's not spoken yet.
+[Your child already has a voice](/blog/posts/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most) — even if it's not spoken yet.
 
 With patience, the right tools, and a supportive team, many children with nonverbal autism go on to develop words, gestures, signs, or AAC-based communication that allows them to connect with the world in meaningful ways.
 

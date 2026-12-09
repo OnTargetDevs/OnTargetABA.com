@@ -54,7 +54,7 @@ Previously, diagnoses were separated into categories such as:
 
 Today, these conditions are grouped under the umbrella of autism spectrum disorder (ASD).
 
-Because the [diagnostic framework](https://ontargetaba.com/2025/11/07/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare/) broadened, more children now meet criteria under the unified spectrum model.
+Because the [diagnostic framework](/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare) broadened, more children now meet criteria under the unified spectrum model.
 
 Therefore, part of the increase in autism prevalence reflects a shift in classification rather than a sudden surge in cases.
 
@@ -75,7 +75,7 @@ Importantly, prevalence rates still vary across communities. Some areas report h
 
 Children today are often diagnosed at younger ages than in previous decades.
 
-[Early screening guidelines](https://ontargetaba.com/2026/03/10/early-autism-screening/) recommend autism-specific screening at 18 and 24 months. Because pediatricians actively monitor development, signs are recognized sooner.
+[Early screening guidelines](/blog/posts/early-autism-screening) recommend autism-specific screening at 18 and 24 months. Because pediatricians actively monitor development, signs are recognized sooner.
 
 Earlier diagnosis increases recorded prevalence within tracking age groups.
 

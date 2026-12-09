@@ -79,7 +79,7 @@ If mealtimes have become stressful or if you feel uncertain about whether your c
 
 ### Understanding Nutrient Deficiencies in Autism
 
-[Children with autism](https://ontargetaba.com/2025/10/28/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together/) are not automatically at risk for nutrient deficiencies — but restrictive eating patterns can increase the likelihood, especially when children avoid vegetables, proteins, or high-fiber foods.
+[Children with autism](/blog/posts/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together) are not automatically at risk for nutrient deficiencies — but restrictive eating patterns can increase the likelihood, especially when children avoid vegetables, proteins, or high-fiber foods.
 
 Common nutrients children may lack include:
 
@@ -117,7 +117,7 @@ ABA can help with:
 
 **Building Mealtime Routines**
 
-[Consistency reduces anxiety](https://ontargetaba.com/2025/12/13/autism-picky-eating-tips-a-supportive-guide-for-parents-from-on-target-aba/) and creates predictability.
+[Consistency reduces anxiety](/blog/posts/autism-picky-eating-tips-a-supportive-guide-for-parents-from-on-target-aba) and creates predictability.
 
 **Expanding Food Variety**
 

@@ -53,11 +53,11 @@ Learning to request a break doesn't happen overnight. It happens through gentle 
 
 In ABA therapy, we start by helping the child understand that the card has power — power to pause demands, power to move away, and power to self-regulate. Therapists pair the break card with real breaks so the child naturally connects the card with relief.
 
-As the [child becomes more confident](https://ontargetaba.com/2025/10/23/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive/), they begin to use the card independently. Some children hand it over enthusiastically. Others quietly tap it. Some will point to a visual schedule that includes a break icon.
+As the [child becomes more confident](/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive), they begin to use the card independently. Some children hand it over enthusiastically. Others quietly tap it. Some will point to a visual schedule that includes a break icon.
 
 The goal is not perfection. The goal is communication.
 
-Over time, this simple tool becomes part of their day, just like any other [self-advocacy skill](https://ontargetaba.com/2025/10/27/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves/). A child who used to melt down during transitions may become a child who picks up their break card, takes a breath, and walks calmly to a quiet space.
+Over time, this simple tool becomes part of their day, just like any other [self-advocacy skill](/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves). A child who used to melt down during transitions may become a child who picks up their break card, takes a breath, and walks calmly to a quiet space.
 
 That's progress.
 

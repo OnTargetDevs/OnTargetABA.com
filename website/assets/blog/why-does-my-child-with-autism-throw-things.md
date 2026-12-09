@@ -29,7 +29,7 @@ It happens in an instant. One moment your child is playing, and the next a toy i
 
 Throwing is one of the most commonly reported challenging behaviors in children with Autism Spectrum Disorder, and it shows up across all ages and developmental levels. For many families, it is also one of the most exhausting and difficult to address, not just because of the safety concerns, but because it can feel completely unpredictable. 
 
-But throwing [behavior in autism](https://ontargetaba.com/2025/10/18/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy/) is often not random. Identifying what may be triggering or maintaining the behavior can help us develop strategies to address it.
+But throwing [behavior in autism](/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy) is often not random. Identifying what may be triggering or maintaining the behavior can help us develop strategies to address it.
 
 The three most common reasons for throwing things in autism are:
 
@@ -99,7 +99,7 @@ One effective visual support is a First/Then board, with a picture of the desire
 
 When a behavior is followed by something that is valued, such as a reward, the child is more likely to repeat that behavior. In the early stages of introducing a new skill or replacement behavior, reward the child the moment the desired behavior occurs. Even an attempt toward the desired behavior should be freely rewarded.
 
-[Reinforcement](https://ontargetaba.com/blog/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/) needs to be immediate and meaningful to the individual child. Generic praise alone is rarely sufficient. The reinforcer must be something the child values.
+[Reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) needs to be immediate and meaningful to the individual child. Generic praise alone is rarely sufficient. The reinforcer must be something the child values.
 
 ### Environmental Modifications to Help Prevent Throwing
 

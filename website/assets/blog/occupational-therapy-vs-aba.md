@@ -30,7 +30,7 @@ So, what does each therapy address, and how do you know where each one fits into
 
 Depending on your child, therapy goals can include communicating what they want, getting through a morning routine, playing with another child, or learning what to do when plans change. Therapists break skills into smaller parts so they can learn and practice each part before bringing them together as a complete skill, using reinforcement to encourage the behaviors they are learning. 
 
-[Data tracking in ABA](https://ontargetaba.com/blog/why-data-matters-in-aba-therapy-turning-small-wins-into-big-results/) also plays a key role. The therapist tracks how your child responds during sessions and uses this information to see how their performance changes. This shows whether the teaching approach is working or needs to change. Data tracking is important in ABA because it keeps the focus on the individual child rather than following a fixed program.
+[Data tracking in ABA](/blog/posts/why-data-matters-in-aba-therapy-turning-small-wins-into-big-results) also plays a key role. The therapist tracks how your child responds during sessions and uses this information to see how their performance changes. This shows whether the teaching approach is working or needs to change. Data tracking is important in ABA because it keeps the focus on the individual child rather than following a fixed program.
 
 ## What Is Occupational Therapy for Autism?
 

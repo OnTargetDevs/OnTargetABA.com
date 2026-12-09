@@ -89,7 +89,7 @@ At On Target ABA, therapists often combine these methods to help children unders
 
 Technology brings excitement to therapy sessions while reinforcing skills in creative ways:
 
-* [Gamified reinforcement systems](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/): Children earn tokens or stars for completing goals.
+* [Gamified reinforcement systems](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change): Children earn tokens or stars for completing goals.
 * Interactive visuals: Animated feedback rewards attention and persistence.
 * Custom playlists: Music and sensory apps encourage calm and focus.
 

@@ -88,4 +88,4 @@ Whether through our [Autism Scholarship Program (ASP)](https://ontargetaba.com/o
 
 ### Conclusion: Every Connection Counts
 
-Friendships start with a smile, a gesture, or a simple "Can I play too?" Through social skills ABA therapy, [children with autism](https://ontargetaba.com/2025/10/23/why-families-love-in-home-aba-therapy-for-personalized-autism-support/) learn that connection is something they can create — one shared moment at a time. At On Target ABA, we're honored to guide those moments, celebrate every milestone, and help each child not just learn social skills — but live them.
+Friendships start with a smile, a gesture, or a simple "Can I play too?" Through social skills ABA therapy, [children with autism](/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support) learn that connection is something they can create — one shared moment at a time. At On Target ABA, we're honored to guide those moments, celebrate every milestone, and help each child not just learn social skills — but live them.

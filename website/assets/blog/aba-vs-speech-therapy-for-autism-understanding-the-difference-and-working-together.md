@@ -86,7 +86,7 @@ The result? Consistency and faster progress!
 
 ### When to Start ABA or Speech Therapy
 
-[Early intervention is key](https://ontargetaba.com/2025/10/25/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism/). Most children begin ABA therapy or speech therapy for autism between ages 2–5 — when language and learning are rapidly developing.
+[Early intervention is key](/blog/posts/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism). Most children begin ABA therapy or speech therapy for autism between ages 2–5 — when language and learning are rapidly developing.
 
 At On Target ABA, we see tremendous growth in early learners who receive both therapies together. Parents often share stories like:
 

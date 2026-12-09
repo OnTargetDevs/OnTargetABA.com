@@ -59,7 +59,7 @@ These give your child quick, familiar ways to regulate.
 
 In ABA therapy at On Target, we often use "sensory reset breaks" to help a child stay regulated. You can use the same strategy at Disneyland by intentionally scheduling quiet moments throughout the day — even when your child seems okay.
 
-[A regulated child stays regulated.](https://ontargetaba.com/2025/12/06/what-progress-actually-looks-like-in-aba-beyond-big-milestones/)
+[A regulated child stays regulated.](/blog/posts/what-progress-actually-looks-like-in-aba-beyond-big-milestones)
 
 ### Using the Disney Disability Access Service (DAS)
 
@@ -249,7 +249,7 @@ A Disneyland visit with a child with autism takes preparation — but that prepa
 
 With sensory strategies, calm spaces, the DAS system, and a flexible mindset, your family can have a joyful, connected, laughter-filled day together.
 
-At On Target ABA, we believe every child deserves [meaningful community experiences](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/), and every family deserves moments of magic. Disneyland can be one of those moments — not because everything goes perfectly, but because you showed up with intention, love, and support.
+At On Target ABA, we believe every child deserves [meaningful community experiences](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life), and every family deserves moments of magic. Disneyland can be one of those moments — not because everything goes perfectly, but because you showed up with intention, love, and support.
 
 If you need help building travel readiness skills, flexibility, communication tools, or sensory strategies, our ABA team is always here to guide you.
 

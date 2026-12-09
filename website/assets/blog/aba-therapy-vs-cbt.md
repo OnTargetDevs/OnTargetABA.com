@@ -79,7 +79,7 @@ The greatest improvements were seen in intellectual abilities and expressive lan
 
 In addition to the study, ABA has been shown to improve the following in children with autism:
 
-- [Communication](https://ontargetaba.com/2025/10/21/communication-skills-in-aba-from-gestures-to-words-and-beyond/): For both verbal and non-verbal skills
+- [Communication](/blog/posts/communication-skills-in-aba-from-gestures-to-words-and-beyond): For both verbal and non-verbal skills
 - Behavior: A reduction in harmful or undesirable actions
 - Social Skills: Interactions with peers and effectiveness in picking up on social cues
 - Adaptive skills: Including everyday activities, such as brushing teeth and dressing oneself
@@ -132,7 +132,7 @@ ABA can also help build behavioral and communication skills that can be a first 
 
 ### How to Choose Between ABA Therapy and CBT
 
-If you’re trying to decide between ABA therapy vs behavioral therapy, it helps to consider your child’s developmental level, along with communication abilities and the main goals of therapy. If you’re unsure whether [ABA therapy is the right choice](https://ontargetaba.com/blog/does-my-child-really-need-aba-therapy-or-something-else/) for your child, learning more about when it may be recommended can help you make an informed decision.
+If you’re trying to decide between ABA therapy vs behavioral therapy, it helps to consider your child’s developmental level, along with communication abilities and the main goals of therapy. If you’re unsure whether [ABA therapy is the right choice](/blog/posts/does-my-child-really-need-aba-therapy-or-something-else) for your child, learning more about when it may be recommended can help you make an informed decision.
 
 ABA therapy focuses on building basic life skills, communication, and behavior management through structured, reward-based practice, making it ideal for young children or individuals needing direct care or intervention.
 
@@ -146,7 +146,7 @@ On Target ABA provides individualized, evidence-based ABA therapy designed to bu
 
 ### **Is ABA Therapy Only for Children With Autism?**
 
-**No, while ABA is most commonly associated with autism, it can also be used to treat** [**other developmental and behavioral challenges**](https://ontargetaba.com/blog/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it/)**.** ABA is most commonly associated with autism, but its behavioral principles can also be used for people with other developmental and behavioral needs.
+**No, while ABA is most commonly associated with autism, it can also be used to treat** [**other developmental and behavioral challenges**](/blog/posts/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it)**.** ABA is most commonly associated with autism, but its behavioral principles can also be used for people with other developmental and behavioral needs.
 
 ### **Can CBT Work for Nonverbal Children?**
 

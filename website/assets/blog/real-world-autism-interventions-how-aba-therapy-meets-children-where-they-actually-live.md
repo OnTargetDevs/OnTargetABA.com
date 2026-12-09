@@ -191,7 +191,7 @@ This is a generalization challenge — one of the most common and most solvable 
 At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
 [→ Contact us to learn about our real-world approach to ABA therapy](https://ontargetaba.com/contact/)
-[→ Read: What is Natural Environment Teaching — ABA meets real life](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/)
-[→ Read: How to get started with ABA therapy at On Target ABA](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/)
-[→ Read: ABA in the classroom — school-based therapy explained](https://ontargetaba.com/2026/03/30/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/)
-[→ Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/)
+[→ Read: What is Natural Environment Teaching — ABA meets real life](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)
+[→ Read: How to get started with ABA therapy at On Target ABA](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
+[→ Read: ABA in the classroom — school-based therapy explained](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
+[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)

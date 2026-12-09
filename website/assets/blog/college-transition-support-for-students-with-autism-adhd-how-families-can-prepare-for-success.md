@@ -61,7 +61,7 @@ Over time, students begin to trust themselves more. And when self-confidence gro
 
 Parents often wonder when they should start preparing their teen for college. The truth? It's never too early to build the foundation.
 
-Even in middle school, families can strengthen [early independence skills](https://ontargetaba.com/2025/10/25/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism/) like planning ahead, choosing clothing, using calendars, or managing small responsibilities.
+Even in middle school, families can strengthen [early independence skills](/blog/posts/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism) like planning ahead, choosing clothing, using calendars, or managing small responsibilities.
 
 In high school, families can gradually step back so teens can step forward.
 

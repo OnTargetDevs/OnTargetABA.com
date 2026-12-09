@@ -87,7 +87,7 @@ At On Target ABA, this includes:
 3️⃣ Identifying skill gaps and behavioral strengths
 4️⃣ Building a personalized treatment plan
 
-This process also serves as your insurance pre-authorization step. Most providers, including [Medicaid](https://ontargetaba.com/2025/11/05/understanding-medicaid-aba-therapy-what-parents-need-to-know/), require this assessment before approving services.
+This process also serves as your insurance pre-authorization step. Most providers, including [Medicaid](/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know), require this assessment before approving services.
 
 ## How to Prepare for Your Child’s Autism Evaluation
 

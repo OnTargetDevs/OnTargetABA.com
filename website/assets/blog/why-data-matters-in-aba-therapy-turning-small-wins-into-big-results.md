@@ -114,7 +114,7 @@ Then, they update your child's therapy plan to target the next steps in developm
 
 This constant cycle — collect, analyze, adjust — ensures therapy is always relevant and responsive to your child's growth.
 
-> Learn more about this process in our related post: [How Long Does It Take for ABA Therapy to Work?](https://ontargetaba.com/2025/11/11/how-long-does-it-take-for-aba-therapy-to-work/)
+> Learn more about this process in our related post: [How Long Does It Take for ABA Therapy to Work?](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
 
 ## Data Helps Keep Everyone Aligned
 

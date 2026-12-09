@@ -151,7 +151,7 @@ The key is consistency, compassion, and realistic expectations. Progress may fee
 
 ### When to Seek Additional Autism Sleep Help
 
-Sometimes, even with [routines and sensory support](https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/), sleep challenges remain overwhelming. If that happens, it doesn't mean you've failed — it simply means your child may need more specialized support.
+Sometimes, even with [routines and sensory support](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive), sleep challenges remain overwhelming. If that happens, it doesn't mean you've failed — it simply means your child may need more specialized support.
 
 You might consider reaching out for additional guidance if your child:
 

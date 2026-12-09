@@ -17,7 +17,7 @@ This blog explores the lesser-known truths about children who participate in ABA
 ## The Misconceptions Start Before Therapy Even Does
 
 
-When most people hear that a child is in ABA therapy, they often picture something rigid, clinical, or even limiting. The truth is almost the complete opposite. [ABA therapy](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/) — Applied Behavior Analysis — is one of the most personalized, child-centered approaches in all of developmental care. And the kids who go through it? They are some of the most resilient, creative, and determined children you will ever meet.
+When most people hear that a child is in ABA therapy, they often picture something rigid, clinical, or even limiting. The truth is almost the complete opposite. [ABA therapy](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide) — Applied Behavior Analysis — is one of the most personalized, child-centered approaches in all of developmental care. And the kids who go through it? They are some of the most resilient, creative, and determined children you will ever meet.
 
 There is a lot that the general public simply does not know about children in ABA therapy. Some of it will surprise you. Some of it will move you. All of it matters — because understanding these kids more deeply means supporting them more effectively.
 
@@ -25,7 +25,7 @@ There is a lot that the general public simply does not know about children in AB
 
 One of the biggest misconceptions is that ABA therapy follows a one-size-fits-all script. In reality, every single child who enters an ABA program like On Target ABA receives an individualized treatment plan built specifically around their needs, goals, and learning style.
 
-Before therapy even begins, a [Board Certified Behavior Analyst (BCBA)](https://ontargetaba.com/2026/05/27/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy/) conducts a detailed assessment. This evaluation looks at the child’s communication abilities, social skills, daily living habits, and behavioral patterns. From there, a custom plan is created that targets the exact skills that child needs to grow.
+Before therapy even begins, a [Board Certified Behavior Analyst (BCBA)](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) conducts a detailed assessment. This evaluation looks at the child’s communication abilities, social skills, daily living habits, and behavioral patterns. From there, a custom plan is created that targets the exact skills that child needs to grow.
 
 What this means in practice is remarkable:
 
@@ -33,7 +33,7 @@ What this means in practice is remarkable:
 
 - A child who has difficulty with transitions might work on coping strategies and visual schedules.
 
-- A child who is close to independence might be working on [self-care skills](https://ontargetaba.com/2026/05/25/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age/) like dressing, brushing teeth, or preparing a simple snack.
+- A child who is close to independence might be working on [self-care skills](/blog/posts/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age) like dressing, brushing teeth, or preparing a simple snack.
 
 No two plans look alike — because no two children are alike.
 
@@ -53,7 +53,7 @@ That is entirely intentional.
 
 Most people do not realize that play is one of the primary vehicles for learning in ABA therapy. Therapists are trained to embed therapeutic goals naturally into play-based activities, so the child is learning without the experience feeling like work. Research consistently shows that children learn faster, generalize skills more effectively, and stay more engaged when learning happens through activities they enjoy.
 
-This approach — known as [Natural Environment Teaching (NET)](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/) — is a cornerstone of modern ABA practice. It means that a simple game of catch can be teaching turn-taking, following directions, and social interaction all at the same time.
+This approach — known as [Natural Environment Teaching (NET)](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families) — is a cornerstone of modern ABA practice. It means that a simple game of catch can be teaching turn-taking, following directions, and social interaction all at the same time.
 
 ## 4. ABA Therapy Is Not Just for Children With Autism
 
@@ -126,10 +126,10 @@ Ready to learn more? Contact On Target ABA today to speak with a member of our t
 
 ---***At On Target ABA, we serve children ages 2–12 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how ABA therapy supports your child’s growth, confidence, and quality of life, reach out to our team today. Because every child deserves to be fully seen — in therapy, in culture, and in the toy aisle.****Related Reading *
 
-[*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](https://ontargetaba.com/2026/01/24/why-representation-matters-what-the-new-autism-barbie-means-for-our-children/)
-[*Autism Stigma: What It Really Looks Like and How Families Can Respond *](https://ontargetaba.com/2026/06/12/autism-stigma-what-it-really-looks-like-and-how-families-can-respond/)
+[*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children)
+[*Autism Stigma: What It Really Looks Like and How Families Can Respond *](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond)
 [*Understanding Stimming: What It Is and Why It Matters
-*](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)*[How ABA Therapy Builds Confidence, Not Just Compliance](https://ontargetaba.com/2026/02/17/building-confidence-in-children-with-autism-through-aba-therapy/)*
+*](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)*[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)*
 
 
 

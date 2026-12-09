@@ -78,7 +78,7 @@ ABA and play therapy do not always have to be an either-or choice. A child may r
 
 Play-based ABA therapy uses play as the main way to teach skills, especially with young children. Instead of teaching every skill through structured exercises, therapists often use toys, games, and activities the child already enjoys. Therapists use these moments to teach and reinforce goals.
 
-For example, while playing with a train set, a therapist may encourage a child to ask for a particular piece or take turns adding cars to the train. This gives the child a chance to practice skills while doing something they enjoy. [Natural Environment Teaching](https://ontargetaba.com/blog/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/) (NET) uses the same idea: teaching and practicing skills as opportunities arise during play-based ABA therapy to introduce skills used in everyday activities.
+For example, while playing with a train set, a therapist may encourage a child to ask for a particular piece or take turns adding cars to the train. This gives the child a chance to practice skills while doing something they enjoy. [Natural Environment Teaching](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families) (NET) uses the same idea: teaching and practicing skills as opportunities arise during play-based ABA therapy to introduce skills used in everyday activities.
 
 ## How to Choose Between ABA Therapy and Play Therapy
 

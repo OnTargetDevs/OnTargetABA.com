@@ -28,7 +28,7 @@ A common point of confusion for many families is the word “spectrum.” People
 
 An individual might have highly advanced capabilities in language and speech, but face significant daily barriers with sensory processing or executive functioning. Another person might be completely non-verbal but possess exceptional visual memory and motor skills.
 
-[Understanding autism spectrum disorder](https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders) requires looking at the whole child rather than trying to fit them into a rigid category. This individualized view is precisely why personalized clinical interventions, such as [Applied Behavior Analysis (ABA),](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/) are so effective—they adapt entirely to the unique blueprint of the child.
+[Understanding autism spectrum disorder](https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders) requires looking at the whole child rather than trying to fit them into a rigid category. This individualized view is precisely why personalized clinical interventions, such as [Applied Behavior Analysis (ABA),](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide) are so effective—they adapt entirely to the unique blueprint of the child.
 
 ## 3 Core Truths About the Autism Spectrum
 
@@ -42,7 +42,7 @@ One of the most vital facts to recognize is that communication is not limited to
 
 - Non-Verbal or Minimally Verbal Individuals: A significant portion of the autistic community does not use spoken words to communicate.
 
-- Alternative Communication: Non-verbal does not mean unable to connect. Many individuals utilize American Sign Language (ASL),[Picture Exchange Communication Systems (PECS)](https://ontargetaba.com/2025/12/22/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/), or high-tech Augmentative and Alternative Communication (AAC) speech-generating tablet devices.
+- Alternative Communication: Non-verbal does not mean unable to connect. Many individuals utilize American Sign Language (ASL),[Picture Exchange Communication Systems (PECS)](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system), or high-tech Augmentative and Alternative Communication (AAC) speech-generating tablet devices.
 
 True inclusivity means treating all forms of communication with equal respect and patience.
 

@@ -97,7 +97,7 @@ For example:
 *   "What do we say when Aunt Mary says hello?"
 *   "How do we ask for a break?"
 
-[ABA therapy uses modeling and repetition](https://ontargetaba.com/2025/10/27/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves/) — you can use the same strategy at home to help your child feel ready and confident.
+[ABA therapy uses modeling and repetition](/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves) — you can use the same strategy at home to help your child feel ready and confident.
 
 **5️⃣ Advocate Calmly and Confidently**
 

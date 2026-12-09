@@ -94,7 +94,7 @@ Small predictability equals big progress.
 
 #### 3. Using Reinforcement to Celebrate Bravery
 
-Children learn faster when progress — even tiny progress — is rewarded. For autism picky eating [ABA programs, reinforcement](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/) might include:
+Children learn faster when progress — even tiny progress — is rewarded. For autism picky eating [ABA programs, reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) might include:
 
 * Stickers
 * Small praise
@@ -203,6 +203,6 @@ Picky eating in autism is not stubbornness. It is not defiance. It is often anxi
 
 Your child isn't resisting to be difficult — they are trying to feel safe.
 
-With [ABA support, gentle reinforcement, predictable exposure](https://ontargetaba.com/2025/11/27/how-to-create-a-calm-home-environment-for-a-child-with-autism/), and a calm mealtime environment, your child can slowly learn to trust new foods, explore new textures, and eventually expand their diet in a way that feels comfortable.
+With [ABA support, gentle reinforcement, predictable exposure](/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism), and a calm mealtime environment, your child can slowly learn to trust new foods, explore new textures, and eventually expand their diet in a way that feels comfortable.
 
 You never need to tackle this alone. We're here to support your child, your family, and your mealtime journey — every step of the way.

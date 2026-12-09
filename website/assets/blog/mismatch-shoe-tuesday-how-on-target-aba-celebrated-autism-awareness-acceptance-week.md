@@ -68,7 +68,7 @@ At On Target ABA, acceptance is not a talking point. It is woven into every clin
 - We involve families as partners, not recipients, because parents know their children in ways no therapist ever fully will
 - We recruit and develop professionals who understand that this work is a privilege &mdash; and who show up for the children they serve with genuine investment, not just clinical obligation
 
-Autism acceptance, in practice, looks like a [BCBA designing a program](https://ontargetaba.com/2026/03/23/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/) around a child&rsquo;s obsession with trains because that&rsquo;s where the learning will actually happen. It looks like an RBT following a child&rsquo;s lead during a play session instead of redirecting them to a table. It looks like a team celebrating a child&rsquo;s first word at age four with the same joy and reverence that the child&rsquo;s mother feels.
+Autism acceptance, in practice, looks like a [BCBA designing a program](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter) around a child&rsquo;s obsession with trains because that&rsquo;s where the learning will actually happen. It looks like an RBT following a child&rsquo;s lead during a play session instead of redirecting them to a table. It looks like a team celebrating a child&rsquo;s first word at age four with the same joy and reverence that the child&rsquo;s mother feels.
 
 And sometimes, it looks like a team showing up to work in mismatched shoes. Because joy is not frivolous &mdash; it is part of the culture that makes great therapy possible.
 
@@ -129,6 +129,6 @@ Just like every pair of shoes looks different &mdash; every person is unique in 
 _On Target ABA_ serves children ages 2&ndash;12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. [We accept most major insurance plans and Medicaid.](https://ontargetaba.com/insurance/)
 
 - [Contact us to learn more about our approach to ABA therapy](https://ontargetaba.com/contact/)
-- [Read: ABA therapy ethics &mdash; what every family should know](https://ontargetaba.com/2026/04/08/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider/)
-- [Read: Why the best ABA therapy feels like play](https://ontargetaba.com/2026/04/10/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point/)
-- [Read: The reality of autism caregiving &mdash; from both sides](https://ontargetaba.com/2026/04/10/both-sides-of-autism-caregiving-the-reality-no-one-talks-about-enough/)
+- [Read: ABA therapy ethics &mdash; what every family should know](/blog/posts/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider)
+- [Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)
+- [Read: The reality of autism caregiving &mdash; from both sides](/blog/posts/both-sides-of-autism-caregiving-the-reality-no-one-talks-about-enough)

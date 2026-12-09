@@ -85,7 +85,7 @@ You can observe how your child learns new skills, interacts with others, and res
 
 Children can receive both ABA and Floortime at the same time or at different stages. ABA sessions might address skills such as following instructions or asking for help, while Floortime sessions focus on communication and connection through play.
 
-[Pivotal Response Training](https://ontargetaba.com/blog/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families/) provides one area of overlap. This form of ABA follows the child’s interests rather than relying on a fully therapist-led session. For example, a therapist joins a child playing with trains and uses the activity to practice requesting or taking turns.
+[Pivotal Response Training](/blog/posts/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families) provides one area of overlap. This form of ABA follows the child’s interests rather than relying on a fully therapist-led session. For example, a therapist joins a child playing with trains and uses the activity to practice requesting or taking turns.
 
 When a child receives both therapies, the providers should discuss with each other and with you what they are working on and how they respond to the child during sessions. Without this coordination, one provider could encourage a response the other approaches differently, leaving you with conflicting instructions for the same behavior. 
 
@@ -97,7 +97,7 @@ Floortime coverage differs by state and insurer. Without coverage, you’ll need
 
 ## How to Choose the Right Therapy for Your Child
 
-When weighing ABA vs Floortime therapy, a [developmental assessment](https://ontargetaba.com/blog/planning-and-ongoing-assessment-in-aba-therapy/) is the best place to start. This examines how your child handles everyday activities, such as communication and social interactions. These findings provide a basis for setting treatment goals. ABA focuses on teaching defined skills and changing specific behaviors, while Floortime focuses on engagement and emotional connection. Children working in both areas receive a combination of the two approaches. 
+When weighing ABA vs Floortime therapy, a [developmental assessment](/blog/posts/planning-and-ongoing-assessment-in-aba-therapy) is the best place to start. This examines how your child handles everyday activities, such as communication and social interactions. These findings provide a basis for setting treatment goals. ABA focuses on teaching defined skills and changing specific behaviors, while Floortime focuses on engagement and emotional connection. Children working in both areas receive a combination of the two approaches. 
 
 Ask the therapist about their training and experience with children who have needs similar to your child’s. Ask what happens during sessions, including which goals they plan to address and how they record changes.
 

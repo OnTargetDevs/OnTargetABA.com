@@ -125,7 +125,7 @@ We break the routine into tiny steps the child can learn one at a time — like 
 
 #### **Positive Reinforcement**
 
-When a child completes a step ("You held my hand and waited—great job!"), praise and [rewards motivate future success](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/).
+When a child completes a step ("You held my hand and waited—great job!"), praise and [rewards motivate future success](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change).
 
 #### **Prompting and Fading**
 
@@ -143,7 +143,7 @@ Communication doesn't need to be verbal. The goal is helping children express ne
 
 Some children benefit from:
 
-* [picture cards](https://ontargetaba.com/2025/12/22/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/) ("help," "stop," "break")
+* [picture cards](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system) ("help," "stop," "break")
 * simple phrases ("all done," "my seat," "quiet please")
 * gestures or signs
 * AAC device shortcuts

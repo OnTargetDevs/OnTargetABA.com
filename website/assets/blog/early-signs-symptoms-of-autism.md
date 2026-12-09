@@ -104,7 +104,7 @@ Ask for a developmental screening using a validated tool like the [M-CHAT-R](htt
 
 ### Step 2: Request a Formal Evaluation
 
-A developmental pediatrician, child psychologist, or pediatric neurologist can conduct a [comprehensive autism evaluation](https://ontargetaba.com/2025/11/07/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare/). These evaluations assess your child’s developmental history, communication, behavior, and adaptive skills.
+A developmental pediatrician, child psychologist, or pediatric neurologist can conduct a [comprehensive autism evaluation](/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare). These evaluations assess your child’s developmental history, communication, behavior, and adaptive skills.
 
 ### Step 3: Don’t Wait for the Evaluation to Seek Support
 

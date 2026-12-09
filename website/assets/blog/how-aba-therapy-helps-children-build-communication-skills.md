@@ -125,7 +125,7 @@ Simple daily strategies include:
 
 When parents and therapists work together, children generalize communication skills faster — using them naturally in new settings.
 
-> Read more: [Parent Training in ABA Therapy: Building Success Beyond the Session](https://ontargetaba.com/2025/11/07/parent-training-in-aba-therapy-building-success-beyond-the-session/).
+> Read more: [Parent Training in ABA Therapy: Building Success Beyond the Session](/blog/posts/parent-training-in-aba-therapy-building-success-beyond-the-session).
 
 ## Collaboration with Speech Therapists
 
@@ -171,7 +171,7 @@ Key factors include:
 
 Even small steps, like pointing or using a picture card, are signs of progress. Every new way of communicating builds momentum.
 
-> For more insight, read our blog [How Long Does It Take for ABA Therapy to Work?](https://ontargetaba.com/2025/11/11/how-long-does-it-take-for-aba-therapy-to-work/).
+> For more insight, read our blog [How Long Does It Take for ABA Therapy to Work?](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work).
 
 ## The Emotional Impact for Families
 

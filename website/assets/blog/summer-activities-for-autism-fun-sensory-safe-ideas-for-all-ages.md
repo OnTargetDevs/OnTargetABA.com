@@ -50,7 +50,7 @@ Adults on the spectrum face a different set of challenges during the summer, oft
 
 ### 1. Structured Volunteering and Special Interests
 
-Many [neurodivergent adults find deep fulfillment in pursuing specific areas of intense interest](https://ontargetaba.com/blog/autism-and-trains-why-so-many-autistic-children-love-them-and-how-to-use-that-love/). Summer is an ideal window to turn those passions into structured, low-stress social interactions.
+Many [neurodivergent adults find deep fulfillment in pursuing specific areas of intense interest](/blog/posts/autism-and-trains-why-so-many-autistic-children-love-them-and-how-to-use-that-love). Summer is an ideal window to turn those passions into structured, low-stress social interactions.
 
 - The Strategy: Look into volunteer opportunities at local animal shelters, botanical gardens, community food pantries, or historical societies. These settings offer a quiet, highly structured environment centered around explicit tasks, allowing adults to socialize naturally over a shared goal without the pressure of unstructured small talk.
 

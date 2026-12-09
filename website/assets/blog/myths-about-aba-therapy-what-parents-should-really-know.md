@@ -63,7 +63,7 @@ At On Target ABA, we celebrate neurodiversity. We don't ask children to mask who
 
 **The truth:**
 
-Today's [ABA is flexible](https://ontargetaba.com/2025/11/04/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider/), compassionate, and responsive to each child's needs.
+Today's [ABA is flexible](/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider), compassionate, and responsive to each child's needs.
 
 Therapy might include:
 
@@ -119,7 +119,7 @@ ABA is not just behavior management — it's whole-child support.
 
 The skills children learn in ABA are designed to last.
 
-Because [ABA builds foundational skills](https://ontargetaba.com/2025/11/11/how-aba-therapy-helps-children-build-communication-skills/) — communication, coping tools, independence — the benefits continue long after therapy ends.
+Because [ABA builds foundational skills](/blog/posts/how-aba-therapy-helps-children-build-communication-skills) — communication, coping tools, independence — the benefits continue long after therapy ends.
 
 Children often carry these skills into:
 

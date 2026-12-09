@@ -157,8 +157,8 @@ We approach therapy from a place of respect for each child’s individuality. Ou
 ---***At On Target ABA, we serve children ages 2–12 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how our team supports families, reach out today. You are not alone, and neither is your child.****Related Reading *
 
 [*What Is ABA Therapy? A Complete Guide for Parents
-*](https://ontargetaba.com/2026/05/15/your-questions-about-aba-therapy-answered/)*[Understanding Stimming: What It Is and Why It Matters](https://ontargetaba.com/2026/04/22/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/)
-[Sleep and Autism: Why Rest Matters and How ABA Can Help](https://ontargetaba.com/2026/01/08/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges/)
-[How ABA Therapy Builds Confidence, Not Just Compliance](https://ontargetaba.com/2026/02/17/building-confidence-in-children-with-autism-through-aba-therapy/)
-[Building Your Child’s Support Network: Finding Your People](https://ontargetaba.com/2026/01/27/finding-your-community-a-guide-for-families-of-children-with-autism/)
+*](/blog/posts/your-questions-about-aba-therapy-answered)*[Understanding Stimming: What It Is and Why It Matters](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families)
+[Sleep and Autism: Why Rest Matters and How ABA Can Help](/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges)
+[How ABA Therapy Builds Confidence, Not Just Compliance](/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy)
+[Building Your Child’s Support Network: Finding Your People](/blog/posts/finding-your-community-a-guide-for-families-of-children-with-autism)
   *

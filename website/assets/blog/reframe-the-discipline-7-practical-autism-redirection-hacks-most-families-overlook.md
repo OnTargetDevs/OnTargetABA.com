@@ -113,7 +113,7 @@ Keep the “First” statement brief and non-negotiable. Do not offer the “The
 
 Verbal lectures during a tense moment add unnecessary auditory noise to an already stressed nervous system. When a child is upset, their ability to process spoken language drops significantly.
 
-Create simple, [laminated visual scripts](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/) for common household rules:
+Create simple, [laminated visual scripts](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive) for common household rules:
 
 1. A picture of a clean table → “Clear plate.”
 
@@ -125,7 +125,7 @@ When your child acts out or misses a step, point to the visual script instead of
 
 ### 7. Enforce Immediate, Natural Consequences
 
-[Delayed consequences](https://ontargetaba.com/2026/06/08/why-does-my-child-with-autism-throw-things-understanding-and-addressing-throwing-behavior/)—such as canceling a weekend trip because of an issue that happened on Tuesday—do not work when disciplining a child with autism. The timeline is too distant for their brain to create a meaningful cause-and-effect link.
+[Delayed consequences](/blog/posts/why-does-my-child-with-autism-throw-things-understanding-and-addressing-throwing-behavior)—such as canceling a weekend trip because of an issue that happened on Tuesday—do not work when disciplining a child with autism. The timeline is too distant for their brain to create a meaningful cause-and-effect link.
 
 Consequences must be immediate, logical, and directly tied to the action:
 

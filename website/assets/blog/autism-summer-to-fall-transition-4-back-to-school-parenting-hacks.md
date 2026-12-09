@@ -40,7 +40,7 @@ Hang a physical, high-contrast monthly calendar at your child’s eye level. Use
 
 ## 3. Sensory Priming: Visit the School Before Day One
 
-Anxiety thrives on the unknown. A new classroom represents a mountain of unpredictable sensory inputs—different fluorescent lights, new hallway echoes, unfamiliar smells, and foreign seating arrangements. [Sensory priming](https://ontargetaba.com/blog/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help/) eliminates the fear of the unknown by introducing the environment on low-stress terms.
+Anxiety thrives on the unknown. A new classroom represents a mountain of unpredictable sensory inputs—different fluorescent lights, new hallway echoes, unfamiliar smells, and foreign seating arrangements. [Sensory priming](/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help) eliminates the fear of the unknown by introducing the environment on low-stress terms.
 
 ### The Strategy:
 

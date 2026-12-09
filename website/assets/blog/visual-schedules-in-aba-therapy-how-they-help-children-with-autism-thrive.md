@@ -38,7 +38,7 @@ When children understand what's happening next, they can navigate their day with
 
 ## Why Visual Schedules Work So Well for Children With Autism
 
-Visual schedules are widely used across [ABA therapy](https://ontargetaba.com/2026/01/20/myths-about-aba-therapy-what-parents-should-really-know/), early intervention programs, and autism classrooms. They work because many autistic children are strong visual learners. They process information more successfully when they can see it rather than just hear it.
+Visual schedules are widely used across [ABA therapy](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know), early intervention programs, and autism classrooms. They work because many autistic children are strong visual learners. They process information more successfully when they can see it rather than just hear it.
 
 Here are a few key benefits:
 
@@ -73,7 +73,7 @@ Even small shows of flexibility—like switching the order of two activities—b
 
 Not all children can ask, "What's next?" or "When are we done?" A visual schedule answers these questions without requiring speech.
 
-For children who use [PECS](https://ontargetaba.com/2025/12/22/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/) or AAC, visual schedules naturally support communication growth.
+For children who use [PECS](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system) or AAC, visual schedules naturally support communication growth.
 
 ### 5. Helps Children Understand Time and Sequence
 
@@ -218,4 +218,4 @@ Visual schedules may look simple, but they hold tremendous power. They help chil
 
 At On Target ABA, visual schedules are a core part of teaching because they empower children to navigate the world with clarity and comfort.
 
-Whether at the clinic, school, or home, visual schedules open doors for [children who learn best by seeing the plan](https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/)—and that small spark of understanding often leads to big, beautiful growth.
+Whether at the clinic, school, or home, visual schedules open doors for [children who learn best by seeing the plan](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive)—and that small spark of understanding often leads to big, beautiful growth.

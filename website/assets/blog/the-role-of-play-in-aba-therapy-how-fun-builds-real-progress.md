@@ -112,7 +112,7 @@ These activities can help reduce anxiety, increase attention, and make learning 
 
 ## How Parents Can Encourage Play at Home
 
-[Parents play a huge role in extending what children learn in therapy.](https://ontargetaba.com/2025/10/18/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day/) You can encourage learning through play at home by:
+[Parents play a huge role in extending what children learn in therapy.](/blog/posts/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day) You can encourage learning through play at home by:
 
 💙 Setting aside daily "play time" — even 10 minutes of focused interaction makes a difference.
 💙 Following your child's lead — play with what they enjoy most.

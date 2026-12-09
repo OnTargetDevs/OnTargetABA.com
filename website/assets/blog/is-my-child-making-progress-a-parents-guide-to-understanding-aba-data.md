@@ -101,7 +101,7 @@ up, down, up, sideways, up
 
 Progress goes up, down, sideways, and then up again.
 
-This is normal for all skill development — whether it's walking, reading, potty training, or [emotional regulation](https://ontargetaba.com/2025/10/18/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy/). Your child is learning through practice, not perfection.
+This is normal for all skill development — whether it's walking, reading, potty training, or [emotional regulation](/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy). Your child is learning through practice, not perfection.
 
 ### How Data Reflects Small but Meaningful Wins
 
@@ -186,7 +186,7 @@ Some experience bursts of progress followed by plateaus.
 
 There is no "right" pace — only your child's pace.
 
-Your [BCBA's job](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) is to understand the data patterns and adjust the plan to support steady, meaningful learning.
+Your [BCBA's job](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) is to understand the data patterns and adjust the plan to support steady, meaningful learning.
 
 ### Helpful Questions to Ask Your BCBA About Progress
 
@@ -198,7 +198,7 @@ Parents often feel more confident when they ask:
 * "What should I expect next?"
 * "Are we ready to update goals?"
 
-Your voice matters — [collaboration leads to better outcomes.](https://ontargetaba.com/2025/12/20/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team/)
+Your voice matters — [collaboration leads to better outcomes.](/blog/posts/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team)
 
 ### Final Thoughts: Data Tells a Story of Growth
 

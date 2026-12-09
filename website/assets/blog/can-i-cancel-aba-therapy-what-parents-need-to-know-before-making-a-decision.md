@@ -92,7 +92,7 @@ They may suggest alternatives such as reducing hours instead of stopping complet
 
 ### 2. Review Progress Data
 
-[ABA therapy is data-driven](https://ontargetaba.com/2026/02/07/is-my-child-making-progress-a-parents-guide-to-understanding-aba-data/). Reviewing your child's progress can help you make a more informed decision.
+[ABA therapy is data-driven](/blog/posts/is-my-child-making-progress-a-parents-guide-to-understanding-aba-data). Reviewing your child's progress can help you make a more informed decision.
 
 Ask questions like:
 

@@ -34,7 +34,7 @@ To [tackle hygiene resistance](https://autisticgirlsnetwork.org/knowledge_base/r
 
 ## 1. Create a Calming, Sensory-Friendly Bathroom Space
 
-Before asking your child to complete a routine, optimize the physical space to [reduce sensory stress.](https://ontargetaba.com/2026/03/11/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help/)
+Before asking your child to complete a routine, optimize the physical space to [reduce sensory stress.](/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help)
 
 ### Adjust the Lighting
 

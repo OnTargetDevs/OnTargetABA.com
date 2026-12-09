@@ -67,7 +67,7 @@ Children with autism often have slower auditory processing speeds. When parents 
 Count silently to 10. Stay calm. You’ll often be amazed that the child responds on their own — right around second seven or eight.
 Sensory Management Hacks for the Home
 
-The [home environment](https://ontargetaba.com/2025/11/27/how-to-create-a-calm-home-environment-for-a-child-with-autism/) plays a huge role in a child’s regulation throughout the day. Small changes can dramatically reduce the sensory load your child is carrying.
+The [home environment](/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism) plays a huge role in a child’s regulation throughout the day. Small changes can dramatically reduce the sensory load your child is carrying.
 
 ### Rethink Your Lighting
 

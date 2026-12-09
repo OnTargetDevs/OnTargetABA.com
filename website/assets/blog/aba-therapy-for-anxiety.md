@@ -37,7 +37,7 @@ Anxiety in autism doesn’t always look like worry as we know it. Because many c
 | Avoidance or escape | Refusing to enter certain places or withdrawing from social situations. |
 | Meltdowns | Intense emotional responses when a situation feels unmanageable. |
 | Aggression or self-injury | Some children may hit, kick, or engage in self-injurious behavior to escape a stressful situation. |
-| Increased repetitive behaviors | More [stimming](https://ontargetaba.com/blog/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families/), such as rocking or hand-flapping, which can help a child self-soothe. |
+| Increased repetitive behaviors | More [stimming](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressedby-the-numbers-what-the-latest-data-means-for-families), such as rocking or hand-flapping, which can help a child self-soothe. |
 | Physical complaints | Stomachaches, headaches, or sleep difficulties without a clear medical cause. |
 
 ## Types of Anxiety Disorders ABA Therapy Can Address
@@ -68,7 +68,7 @@ Social situations that feel unpredictable may induce a great deal of anxiety. So
 
 ### Coping Skills and Emotional Regulation
 
-ABA teaches coping skills as replacement behaviors, such as deep breathing, grounding techniques, using a visual schedule, or asking for a break, so the child has a safer way to handle distress. Children also learn to recognize and name their feelings, which builds [emotional regulation](https://ontargetaba.com/blog/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings/) over time. 
+ABA teaches coping skills as replacement behaviors, such as deep breathing, grounding techniques, using a visual schedule, or asking for a break, so the child has a safer way to handle distress. Children also learn to recognize and name their feelings, which builds [emotional regulation](/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings) over time. 
 
 ## The Role of Parents and Caregivers in ABA Treatment for Anxiety
 

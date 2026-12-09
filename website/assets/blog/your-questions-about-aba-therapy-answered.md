@@ -39,7 +39,7 @@ The emphasis on the child's existing interests is important — and it is one of
 
 ## Is ABA Therapy Just Drills and Flashcards?
 
-This is one of the most persistent and most damaging [myths about ABA](https://ontargetaba.com/2026/01/20/myths-about-aba-therapy-what-parents-should-really-know/) — and it deserves a direct answer.
+This is one of the most persistent and most damaging [myths about ABA](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know) — and it deserves a direct answer.
 
 No. Quality ABA therapy is not just drills and flashcards.
 
@@ -198,7 +198,7 @@ Call us, fill out our contact form at ontargetaba.com, or send us an email. No r
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
 [→ Contact us to take the first step — no referral needed](https://ontargetaba.com/contact/)
-[→ Read: How to get started with ABA therapy at On Target ABA — a step-by-step guide](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/)
-[→ Read: ABA therapy myths vs. facts — what every family should know](https://ontargetaba.com/2026/01/20/myths-about-aba-therapy-what-parents-should-really-know/)
-[→ Read: What is Pivotal Response Treatment (PRT)?](https://ontargetaba.com/2026/05/12/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families/)
-[→ Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/)
+[→ Read: How to get started with ABA therapy at On Target ABA — a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
+[→ Read: ABA therapy myths vs. facts — what every family should know](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know)
+[→ Read: What is Pivotal Response Treatment (PRT)?](/blog/posts/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families)
+[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)

@@ -42,7 +42,7 @@ Helpful visual tools include:
 - Step-by-step picture directions
 - Labeled bins and toy boxes
 
-Visuals reduce anxiety, [make routines predictable](https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/), and give your child the clarity they need to complete tasks independently.
+Visuals reduce anxiety, [make routines predictable](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive), and give your child the clarity they need to complete tasks independently.
 
 ### 3. Model the Skill First
 
@@ -126,7 +126,7 @@ Every attempt matters—and every win deserves recognition.
 
 ### When ABA Therapy Helps Most
 
-[ABA therapy supports independence](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/) by breaking skills into smaller parts, teaching each step clearly, and reinforcing success along the way. At On Target ABA, we help children learn:
+[ABA therapy supports independence](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life) by breaking skills into smaller parts, teaching each step clearly, and reinforcing success along the way. At On Target ABA, we help children learn:
 
 - Self-care routines
 - Communication skills

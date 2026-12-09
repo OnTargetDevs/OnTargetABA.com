@@ -253,7 +253,7 @@ It is never too late. The adolescent years are a critical window precisely becau
 *At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.*
 
 [→ Contact us to learn about our life skills and independence-focused ABA programs](https://ontargetaba.com/contact/)
-[→ Read: 10 ways to build your autistic child's independence — starting today](https://ontargetaba.com/2026/05/18/10-ways-to-build-your-autistic-childs-independence-starting-today/)
-[→ Read: Autism transition planning — what happens after high school](https://ontargetaba.com/2025/12/10/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success/)
-[→ Read: Executive functioning and autism — what it is and how ABA helps](https://ontargetaba.com/2026/05/19/executive-functioning-and-autism-what-it-is-why-it-matters-and-how-aba-therapy-helps/)
-[→ Read: How to get started with ABA therapy at On Target ABA](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/)
+[→ Read: 10 ways to build your autistic child's independence — starting today](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)
+[→ Read: Autism transition planning — what happens after high school](/blog/posts/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success)
+[→ Read: Executive functioning and autism — what it is and how ABA helps](/blog/posts/executive-functioning-and-autism-what-it-is-why-it-matters-and-how-aba-therapy-helps)
+[→ Read: How to get started with ABA therapy at On Target ABA](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)

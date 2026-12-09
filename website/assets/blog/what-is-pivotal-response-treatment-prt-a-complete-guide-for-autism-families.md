@@ -116,7 +116,7 @@ A randomized controlled trial published in a peer-reviewed journal found that au
 
 The generalization finding is particularly important. Skills that transfer to new environments and new people — and that hold over time — are the skills that actually change a child's daily life. PRT consistently produces this kind of durable, generalizable change.
 
-Since its original conception, PRT has received much empirical support for eliciting therapeutic gains for promoting greater use of functional social communication skills in individuals with ASD, ranging from increased self-initiated social responses to advancing collateral language acquisition following increased question-asking behavior. Increased adaptive use of language and social responses have also been linked to secondary clinical gains such as reduced [disruptive behavior](https://ontargetaba.com/2026/04/06/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/) and restrictive and repetitive behaviors.
+Since its original conception, PRT has received much empirical support for eliciting therapeutic gains for promoting greater use of functional social communication skills in individuals with ASD, ranging from increased self-initiated social responses to advancing collateral language acquisition following increased question-asking behavior. Increased adaptive use of language and social responses have also been linked to secondary clinical gains such as reduced [disruptive behavior](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help) and restrictive and repetitive behaviors.
 
 That last point deserves emphasis: when children become better communicators — when they can initiate, request, comment, and connect — their challenging behaviors often reduce as a secondary effect. Not because the behaviors were directly targeted, but because communication is often what those behaviors were trying to achieve.
 
@@ -186,7 +186,7 @@ Yes. PRT is delivered within the framework of ABA therapy, which is covered by m
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
 _[→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)_  
-_[→ Read: What is Natural Environment Teaching? ABA meets real life](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/)_  
-_[→ Read: What is Discrete Trial Training? A complete guide for families](https://ontargetaba.com/2026/04/16/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families/)_  
-_[→ Read: Why the best ABA therapy feels like play](https://ontargetaba.com/2026/04/10/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point/)_  
-_[→ Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/)_
+_[→ Read: What is Natural Environment Teaching? ABA meets real life](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)_  
+_[→ Read: What is Discrete Trial Training? A complete guide for families](/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families)_  
+_[→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)_  
+_[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)_

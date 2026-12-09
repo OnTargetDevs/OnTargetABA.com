@@ -94,7 +94,7 @@ The goal is not performance. It is building a body that stays healthy and a chil
 
 ### Take Sleep Seriously
 
-If your [child struggles with sleep](https://ontargetaba.com/2026/05/05/autism-and-sleep-why-children-struggle-and-what-actually-helps/) &mdash; and many autistic children do &mdash; this is worth prioritizing, not just for their behavior and learning, but for their long-term cardiovascular health. Chronic sleep deprivation in childhood is linked to higher rates of obesity, hypertension, and metabolic dysfunction.
+If your [child struggles with sleep](/blog/posts/autism-and-sleep-why-children-struggle-and-what-actually-helps) &mdash; and many autistic children do &mdash; this is worth prioritizing, not just for their behavior and learning, but for their long-term cardiovascular health. Chronic sleep deprivation in childhood is linked to higher rates of obesity, hypertension, and metabolic dysfunction.
 
 Talk to your child's physician about sleep hygiene strategies, melatonin if appropriate, and any sensory or anxiety-related barriers to sleep your child may be experiencing. ABA therapy can also address bedtime routine behaviors directly and effectively.
 
@@ -119,7 +119,7 @@ We see the whole child. Always.
 
 At On Target ABA, we are not just focused on what a child can do in our center. We are focused on the life they are building &mdash; at home, at school, in their community, and in their body.
 
-Our [clinical team of BCBAs](https://ontargetaba.com/2026/05/27/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy/) works collaboratively with families, pediatricians, school teams, and other providers to ensure that every child's plan reflects their full range of needs. When research like this comes out &mdash; research that tells us the health stakes are higher and broader than we once thought &mdash; we take it seriously. We update how we think about whole-child care. We bring it into our conversations with families. And we advocate for every child we serve to have access to the support they need.
+Our [clinical team of BCBAs](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) works collaboratively with families, pediatricians, school teams, and other providers to ensure that every child's plan reflects their full range of needs. When research like this comes out &mdash; research that tells us the health stakes are higher and broader than we once thought &mdash; we take it seriously. We update how we think about whole-child care. We bring it into our conversations with families. And we advocate for every child we serve to have access to the support they need.
 
 We serve children ages 2 to 12 across Ohio and Utah. Most insurance is accepted. If you have questions about your child's ABA program, how our services fit into a whole-child health approach, or how to connect with our clinical team, we would love to hear from you.
 
@@ -151,8 +151,8 @@ At On Target ABA, we serve children ages 2&ndash;12 across Ohio and Utah, provid
 
 ### Related Reading
 
-* [What Is ABA Therapy? A Complete Guide for Parents](https://ontargetaba.com/2026/05/15/your-questions-about-aba-therapy-answered/)
-* [How ABA Therapy Supports Daily Living Skills in Children with Autism](https://ontargetaba.com/2026/05/18/10-ways-to-build-your-autistic-childs-independence-starting-today/)
-* [Sleep and Autism: Why Rest Matters and How ABA Can Help](https://ontargetaba.com/2026/01/08/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges/)
-* [Feeding Therapy and Autism: Expanding Your Child's Diet Step by Step](https://ontargetaba.com/2026/06/05/autism-and-nutrition-understanding-feeding-challenges-and-how-to-help-your-child-thrive/)
-* [Understanding Co-Occurring Conditions in Autism: A Parent's Guide](https://ontargetaba.com/2026/04/30/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support/)
+* [What Is ABA Therapy? A Complete Guide for Parents](/blog/posts/your-questions-about-aba-therapy-answered)
+* [How ABA Therapy Supports Daily Living Skills in Children with Autism](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)
+* [Sleep and Autism: Why Rest Matters and How ABA Can Help](/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges)
+* [Feeding Therapy and Autism: Expanding Your Child's Diet Step by Step](/blog/posts/autism-and-nutrition-understanding-feeding-challenges-and-how-to-help-your-child-thrive)
+* [Understanding Co-Occurring Conditions in Autism: A Parent's Guide](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support)

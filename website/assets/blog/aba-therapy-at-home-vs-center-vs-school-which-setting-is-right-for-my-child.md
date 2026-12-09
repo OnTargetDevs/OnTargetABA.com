@@ -39,7 +39,7 @@ Our centers are designed with children in mind: structured but warm, clinical bu
 
 For Ohio families, our centers offer something especially valuable: the Autism Scholarship Program (ASP). This state-funded program allows eligible children to receive both expert ABA therapy and full educational instruction at our centers — combining specialized learning and evidence-based therapy under one roof.
 
-[→ Learn more about the Ohio Autism Scholarship Program](https://ontargetaba.com/2026/03/04/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child/)
+[→ Learn more about the Ohio Autism Scholarship Program](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child)
 
 ### Home-Based ABA Therapy
 
@@ -98,7 +98,7 @@ At On Target ABA, our intake process is designed to answer exactly these questio
 
 [→ Explore our services: center, home, and school-based therapy](https://ontargetaba.com/our-services/)
 
-[→ Read about what to expect in your child's first ABA session](https://ontargetaba.com/2025/10/25/inside-an-aba-session-what-parents-can-expect-from-day-one/)
+[→ Read about what to expect in your child's first ABA session](/blog/posts/inside-an-aba-session-what-parents-can-expect-from-day-one)
 
 [→ Get in touch to discuss the right setting for your child](https://ontargetaba.com/contact/)
 

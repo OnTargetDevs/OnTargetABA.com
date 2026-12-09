@@ -44,7 +44,7 @@ Before you can teach a new communication skill, you must understand the underlyi
 
 4. Sensory/Automatic: Engaging in a behavior because it feels good or relieves physical discomfort internally (e.g., rocking or humming).
 
-FCT is entirely dependent on accurately pinpointing this function through a [Functional Behavior Assessment (FBA)](https://www.understood.org/en/articles/functional-behavioral-assessment-what-it-is-and-how-it-works)conducted by a [Board Certified Behavior Analyst (BCBA)](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/). If a child bites because they want to escape a math worksheet, teaching them to sign for “juice” will not fix the problem. The new communication choice must match the original function perfectly.
+FCT is entirely dependent on accurately pinpointing this function through a [Functional Behavior Assessment (FBA)](https://www.understood.org/en/articles/functional-behavioral-assessment-what-it-is-and-how-it-works)conducted by a [Board Certified Behavior Analyst (BCBA)](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team). If a child bites because they want to escape a math worksheet, teaching them to sign for “juice” will not fix the problem. The new communication choice must match the original function perfectly.
 
 ## Step-by-Step: How FCT Works in Practice
 

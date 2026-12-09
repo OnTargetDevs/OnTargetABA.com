@@ -173,6 +173,6 @@ Thank you for choosing this. Thank you for staying.
 At On Target ABA, we serve families and support professionals across Ohio and Utah. If you're looking for a partner who truly understands both sides of this journey — we'd love to connect.
 
 [→ Contact us to learn about our services](https://ontargetaba.com/contact/)
-[→ Read: Practical daily life tips for autism caregivers](https://ontargetaba.com/2026/04/07/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism/)
-[→ Read: Easter self-care for autism caregivers](https://ontargetaba.com/2026/04/01/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers/)
-[→ Read: What is a BCBA and why does caseload size matter?](https://ontargetaba.com/2026/03/23/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/)
+[→ Read: Practical daily life tips for autism caregivers](/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism)
+[→ Read: Easter self-care for autism caregivers](/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers)
+[→ Read: What is a BCBA and why does caseload size matter?](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter)

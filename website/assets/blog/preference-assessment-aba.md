@@ -39,7 +39,7 @@ For example, if a child enjoys bubbles, a therapist may use bubbles after a chil
 
 Every child learns differently. Something that works well for one child may not work for another, which is why therapists need to understand what is meaningful to the individual child.
 
-When children are working with things that are meaningful to them, they are likely to be more willing to take part in learning opportunities that build communication, social, and [everyday life skills](https://ontargetaba.com/blog/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age/).
+When children are working with things that are meaningful to them, they are likely to be more willing to take part in learning opportunities that build communication, social, and [everyday life skills](/blog/posts/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age).
 
 Preference assessments also help therapists adjust their approach. If something that was once effective is no longer working well, the therapist can explore other options.
 
@@ -119,7 +119,7 @@ Parents can share observations about their child’s likes, dislikes, and changi
 
 ## **The Difference Between Preference and Reinforcement**
 
-A preference is something a child likes or chooses. A reinforcer is something used to encourage and [reinforce a positive behavior](https://ontargetaba.com/blog/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/) or increase the likelihood that a child will continue an activity.
+A preference is something a child likes or chooses. A reinforcer is something used to encourage and [reinforce a positive behavior](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) or increase the likelihood that a child will continue an activity.
 
 For example, a child may enjoy playing with a certain toy. That toy becomes a reinforcer when a therapist uses it after a child practices a skill or completes a task.
 

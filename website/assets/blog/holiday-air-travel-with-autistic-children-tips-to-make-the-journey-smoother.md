@@ -171,7 +171,7 @@ Many major airlines have developed programs and policies for passengers with dis
 At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
 - [Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)
-- [Read: Autism and transitions — why change is hard and how to make it easier](https://ontargetaba.com/2026/05/06/if-my-child-can-talk-they-dont-need-aba-why-this-myth-is-holding-families-back/)
-- [Read: Autism and sensory processing — what families need to know](https://ontargetaba.com/2026/03/11/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help/)
-- [Read: Practical daily life tips for autism caregivers](https://ontargetaba.com/2026/04/01/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers/)
-- [Read: From first concern to action — what to do when you suspect autism](https://ontargetaba.com/2026/04/29/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism/)
+- [Read: Autism and transitions — why change is hard and how to make it easier](/blog/posts/if-my-child-can-talk-they-dont-need-aba-why-this-myth-is-holding-families-back)
+- [Read: Autism and sensory processing — what families need to know](/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help)
+- [Read: Practical daily life tips for autism caregivers](/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers)
+- [Read: From first concern to action — what to do when you suspect autism](/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism)

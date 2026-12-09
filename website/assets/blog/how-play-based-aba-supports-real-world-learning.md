@@ -40,7 +40,7 @@ When a child is engaged in play, three important things happen:
 
 #### **1. Their motivation increases**
 
-Children are more willing to learn when activities feel enjoyable and safe. Play creates natural motivation—something [ABA therapists](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) call "reinforcement." Instead of forcing a child to practice skills, we use activities they already love to invite learning.
+Children are more willing to learn when activities feel enjoyable and safe. Play creates natural motivation—something [ABA therapists](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) call "reinforcement." Instead of forcing a child to practice skills, we use activities they already love to invite learning.
 
 #### **2. Their brain is more receptive to learning**
 
@@ -110,7 +110,7 @@ Water play, shaving cream, sand, slime, or play dough help children:
 * practice turn-taking
 * communicate requests
 
-[Sensory activities](https://ontargetaba.com/2026/02/04/aba-therapy-sensory-play-how-it-works-and-how-to-tell-your-child-is-making-progress/) also help reduce challenging behaviors triggered by overwhelm.
+[Sensory activities](/blog/posts/aba-therapy-sensory-play-how-it-works-and-how-to-tell-your-child-is-making-progress) also help reduce challenging behaviors triggered by overwhelm.
 
 #### **Building Toys, Blocks, Puzzles**
 
@@ -230,7 +230,7 @@ Your presence is the most powerful reinforcement.
 
 ### Final Thoughts
 
-[Play-based ABA therapy](https://ontargetaba.com/2025/11/13/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress/) works because it honors the way children learn—through joy, curiosity, movement, imagination, and connection. It supports:
+[Play-based ABA therapy](/blog/posts/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress) works because it honors the way children learn—through joy, curiosity, movement, imagination, and connection. It supports:
 
 * communication
 * social skills

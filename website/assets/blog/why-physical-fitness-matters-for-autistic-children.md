@@ -137,7 +137,7 @@ Physical fitness can help regulate melatonin cycles, reduce nighttime restlessne
 
 A well-moved body is often a well-rested body.
 
-"[Better sleep means better behavior](https://ontargetaba.com/2026/01/08/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges/), better attention, and better learning — benefits that reach far beyond bedtime."
+"[Better sleep means better behavior](/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges), better attention, and better learning — benefits that reach far beyond bedtime."
 
 ### Making Fitness Part of Your Family Routine
 

@@ -215,10 +215,10 @@ _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with cente
 
 _→ [Contact us to learn about our BCBA-led approach to ABA therapy](https://ontargetaba.com/contact/)_
 
-_→ [Read: How to get started with ABA therapy at On Target ABA — a step-by-step guide](https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/)_
+_→ [Read: How to get started with ABA therapy at On Target ABA — a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)_
 
-_→ [Read: What is ABA therapy? Your questions answered](https://ontargetaba.com/2026/05/15/your-questions-about-aba-therapy-answered/)_
+_→ [Read: What is ABA therapy? Your questions answered](/blog/posts/your-questions-about-aba-therapy-answered)_
 
-_→ [Read: The culture of On Target ABA — more than therapy](https://ontargetaba.com/2026/05/14/more-than-therapy-the-culture-behind-on-target-aba/)_
+_→ [Read: The culture of On Target ABA — more than therapy](/blog/posts/more-than-therapy-the-culture-behind-on-target-aba)_
 
-_→ [Read: When it comes to your child's progress, we move mountains](https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/)_
+_→ [Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)_

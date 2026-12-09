@@ -225,7 +225,7 @@ Just clarity.
 
 ## Final Thoughts
 
-Asking "where can I get an [autism diagnosis](https://ontargetaba.com/2025/12/24/on-target-aba-blog-what-to-expect-when-getting-an-adult-autism-diagnosis/)" is not a sign of fear.
+Asking "where can I get an [autism diagnosis](/blog/posts/on-target-aba-blog-what-to-expect-when-getting-an-adult-autism-diagnosis)" is not a sign of fear.
 
 It is a sign of advocacy.
 

@@ -24,7 +24,7 @@ In this post, we’re going to pull back the curtain on one of the most importan
 
 ## What Is a BCBA?
 
-[BCBA stands for Board Certified Behavior Analyst.](https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/) It’s a professional certification that requires a graduate-level degree in behavior analysis or a related field, supervised clinical experience (typically 1,500–2,000+ hours), and passing a rigorous national certification exam.
+[BCBA stands for Board Certified Behavior Analyst.](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) It’s a professional certification that requires a graduate-level degree in behavior analysis or a related field, supervised clinical experience (typically 1,500–2,000+ hours), and passing a rigorous national certification exam.
 
 BCBAs are the clinical leaders of ABA therapy. They are the professionals who:
 
@@ -68,7 +68,7 @@ You deserve a BCBA who actually has time to talk with you — to explain what th
 
 The Behavior Analyst Certification Board (BACB) — the organization that oversees BCBA certification — provides ethical guidelines but doesn’t mandate a specific client-to-BCBA ratio. Many practitioners favor small caseloads, so each BCBA has time for close, personalized supervision of every client.
 
-Many large [ABA provider](https://ontargetaba.com/2025/11/04/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider/) networks push BCBAs to manage 15, 20, or even 25+ clients. At those numbers, the math simply doesn’t work for individualized, attentive care.
+Many large [ABA provider](/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider) networks push BCBAs to manage 15, 20, or even 25+ clients. At those numbers, the math simply doesn’t work for individualized, attentive care.
 
 ## When you call an ABA provider, ask these questions directly:
 
@@ -88,7 +88,7 @@ Our BCBAs know your child’s name before they walk in the door. They know what 
 That level of attention is possible because we refuse to overload our clinical team. Your child’s care is worth that.
 
 → [Learn how our intake process works](https://ontargetaba.com/pre-intake-form/)  
-→ [Read about what to expect in the first ABA session](https://ontargetaba.com/2025/11/10/the-first-week-of-aba-therapy-what-parents-can-expect/)  
+→ [Read about what to expect in the first ABA session](/blog/posts/the-first-week-of-aba-therapy-what-parents-can-expect)  
 → [Contact us to see if we have availability in your area](https://ontargetaba.com/contact/)
 
 > The quality of your child’s ABA therapy depends enormously on who their BCBA is — and how much time that BCBA has for them.

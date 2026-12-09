@@ -22,7 +22,7 @@ If you’re a parent wondering how to [support math for kids with autism](https:
 
 ## Every Autistic Child Learns Math Differently
 
-There’s a [common stereotype](https://ontargetaba.com/blog/autism-stigma-what-it-really-looks-like-and-how-families-can-respond/) that all autistic children are “math geniuses.” While some autistic kids do show impressive strengths in calculation, memorizing number facts, or spotting patterns, research shows a much wider picture. Math abilities in autistic children vary a lot. Some are ahead of their peers, many are right on track, and some experience real difficulty, especially with word problems and abstract reasoning.
+There’s a [common stereotype](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond) that all autistic children are “math geniuses.” While some autistic kids do show impressive strengths in calculation, memorizing number facts, or spotting patterns, research shows a much wider picture. Math abilities in autistic children vary a lot. Some are ahead of their peers, many are right on track, and some experience real difficulty, especially with word problems and abstract reasoning.
 
 A quick note on the research: much of the published work on autism and math has focused on school-age children without intellectual disability, and study samples have historically included more boys than girls. That means findings may not fully reflect younger children, girls, or children with higher support needs. The best approach is always to look at your own child’s strengths and needs rather than a general label.
 

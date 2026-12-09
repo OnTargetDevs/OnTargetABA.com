@@ -177,8 +177,8 @@ You don't have to figure this out alone. There are people who have dedicated the
 
 [→ Contact On Target ABA to learn about ABA therapy services in Ohio and Utah](https://ontargetaba.com/contact/)
 
-[→ Read: What to do while you're on an ABA therapy waitlist](https://ontargetaba.com/2026/03/21/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait/)
+[→ Read: What to do while you're on an ABA therapy waitlist](/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait)
 
-[→ Read: Does insurance cover ABA therapy? A complete guide for Ohio and Utah families](https://ontargetaba.com/2026/04/06/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know/)
+[→ Read: Does insurance cover ABA therapy? A complete guide for Ohio and Utah families](/blog/posts/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know)
 
-[→ Read: ABA therapy myths vs. facts — what every family should know](https://ontargetaba.com/2026/03/25/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths/)
+[→ Read: ABA therapy myths vs. facts — what every family should know](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths)

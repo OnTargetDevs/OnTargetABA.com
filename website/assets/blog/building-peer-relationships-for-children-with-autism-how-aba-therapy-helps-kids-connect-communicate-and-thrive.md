@@ -16,7 +16,7 @@ For many families, one of the biggest hopes is to see their child build friendsh
 
 ### Why Peer Relationships Matter
 
-Friends help shape the way children learn about the world. Being around peers teaches kids how to share, take turns, solve problems, and communicate. When a child with autism practices these skills with supportive peers, they begin to [understand social cues](https://ontargetaba.com/2026/01/12/teaching-kindness-helping-children-understand-and-support-kids-with-special-needs/), express their needs more clearly, and grow their confidence.
+Friends help shape the way children learn about the world. Being around peers teaches kids how to share, take turns, solve problems, and communicate. When a child with autism practices these skills with supportive peers, they begin to [understand social cues](/blog/posts/teaching-kindness-helping-children-understand-and-support-kids-with-special-needs), express their needs more clearly, and grow their confidence.
 
 Even small moments—like sitting next to a friend during an activity or playing side-by-side—can make a big impact on a child's emotional development.
 
@@ -34,7 +34,7 @@ These challenges are not signs that a child doesn't want friends—they simply n
 
 ### How ABA Therapy Supports Peer Interactions
 
-At On Target ABA, we tailor every therapy plan to [help children build social skills](https://ontargetaba.com/2025/10/23/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive/) at a pace that feels comfortable and encouraging. We incorporate peer play and naturalistic teaching throughout the day so children can practice connection in real, meaningful ways.
+At On Target ABA, we tailor every therapy plan to [help children build social skills](/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive) at a pace that feels comfortable and encouraging. We incorporate peer play and naturalistic teaching throughout the day so children can practice connection in real, meaningful ways.
 
 Here's how ABA therapy helps build friendship skills:
 

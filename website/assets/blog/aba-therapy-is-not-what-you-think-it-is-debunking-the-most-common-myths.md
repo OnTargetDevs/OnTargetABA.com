@@ -30,7 +30,7 @@ Before we dive into the myths, let's establish a clear baseline.
 
 Applied Behavior Analysis is a scientific approach to understanding behavior and using that understanding to create meaningful, positive change. ABA therapy involves a combination of evidence-based techniques, positive reinforcement, and experimentation to help children with autism learn, develop, and act in a way that is best for them. By breaking down complex skills into smaller, manageable steps, ABA therapists can teach children new behaviors and help them replace challenging behaviors with more appropriate ones.
 
-The foundation of ABA is the [ABCs of behavior](https://ontargetaba.com/2026/03/14/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained/):
+The foundation of ABA is the [ABCs of behavior](/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained):
 
 - **Antecedent —** What happens before a behavior
 - **Behavior** — The action itself
@@ -220,4 +220,4 @@ At [On Target ABA](https://ontargetaba.com/our-process/), we serve families acro
 
 → [Contact us to check availability in your area](https://ontargetaba.com/contact/)
 → [Learn about our approach to ABA therapy](https://ontargetaba.com/our-process/)
-→ [Read about what to expect in your child's first ABA session](https://ontargetaba.com/2025/08/06/what-to-expect-starting-aba-therapy/)
+→ [Read about what to expect in your child's first ABA session](/blog/posts/what-to-expect-starting-aba-therapy)

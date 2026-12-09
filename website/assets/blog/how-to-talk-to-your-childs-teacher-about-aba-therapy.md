@@ -42,7 +42,7 @@ Come with a clear goal in mind: you want to share what's working in your child's
 
 ### Communication Strategies
 
-Share how your child currently communicates — whether verbally, through a device, through pictures, or through signs. Explain what your [BCBA](https://ontargetaba.com/2026/03/23/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter/) is working on and ask the teacher how they can support the same communication goals in the classroom. Consistency of language matters enormously: if your BCBA uses the phrase "First work, then play," the teacher using the same phrase reinforces the message.
+Share how your child currently communicates — whether verbally, through a device, through pictures, or through signs. Explain what your [BCBA](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter) is working on and ask the teacher how they can support the same communication goals in the classroom. Consistency of language matters enormously: if your BCBA uses the phrase "First work, then play," the teacher using the same phrase reinforces the message.
 
 ### Transitions
 
@@ -62,7 +62,7 @@ One of the most powerful things you can do is invite your child's BCBA to attend
 
 At On Target ABA, our school-based services extend directly into classrooms. If your child's primary therapy is center-based or home-based, ask your BCBA whether occasional school observation visits are possible. Even one consultation can dramatically improve school-therapy alignment.
 
-[→ Learn about our school-based ABA therapy services](https://ontargetaba.com/2026/03/30/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/)
+[→ Learn about our school-based ABA therapy services](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 
 ## What If the Conversation Doesn't Go Well?
 
@@ -79,12 +79,12 @@ A single meeting is a start — not a finish. Make school-therapy alignment an o
 
 The more consistently the adults in your child's life communicate and coordinate, the more consistently your child will grow.
 
-[→ Read about school-based ABA therapy at On Target ABA](https://ontargetaba.com/2025/11/01/homeschooling-or-traditional-school-for-a-child-with-autism-which-is-better/)
+[→ Read about school-based ABA therapy at On Target ABA](/blog/posts/homeschooling-or-traditional-school-for-a-child-with-autism-which-is-better)
 
-[→ Learn about parents as partners in ABA therapy](https://ontargetaba.com/2026/03/02/why-parent-training-in-aba-therapy-makes-all-the-difference/)
+[→ Learn about parents as partners in ABA therapy](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference)
 
 [→ Contact us to discuss how we coordinate with schools](https://ontargetaba.com/contact/)
 
-[→ Read: ABA at home vs. center vs. school](https://ontargetaba.com/2026/03/30/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/)
+[→ Read: ABA at home vs. center vs. school](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 
 > When your child's therapist and teacher work together, your child doesn't have to work twice as hard to show what they know.

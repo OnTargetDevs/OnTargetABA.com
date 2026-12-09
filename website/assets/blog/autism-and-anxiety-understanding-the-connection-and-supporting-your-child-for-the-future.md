@@ -65,7 +65,7 @@ Anxiety doesn't disappear with age — in fact, untreated childhood anxiety ofte
 
 But the flip side is encouraging:
 
-[Children who receive early support](https://ontargetaba.com/2025/12/27/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child/) in emotional regulation and communication are more likely to experience independence, confidence, and improved quality of life as adults.
+[Children who receive early support](/blog/posts/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child) in emotional regulation and communication are more likely to experience independence, confidence, and improved quality of life as adults.
 
 When children learn:
 
@@ -81,7 +81,7 @@ Your investment today builds their emotional foundation for tomorrow.
 
 ## How ABA Therapy Helps Reduce Anxiety
 
-[ABA therapy is not a treatment for anxiety](https://ontargetaba.com/2025/12/03/is-aba-therapy-too-much-for-my-child-understanding-aba-therapy-schedules-preventing-burnout/) — but it is one of the most effective ways to help children reduce the stressors that lead to anxiety.
+[ABA therapy is not a treatment for anxiety](/blog/posts/is-aba-therapy-too-much-for-my-child-understanding-aba-therapy-schedules-preventing-burnout) — but it is one of the most effective ways to help children reduce the stressors that lead to anxiety.
 
 ABA helps children:
 
@@ -144,7 +144,7 @@ That may look like:
 
 Adults with autism consistently report that self-advocacy was one of the most important skills they learned — and one that should be taught much earlier.
 
-[ABA therapy, along with parent collaboration](https://ontargetaba.com/2025/12/20/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team/), helps foster this skill throughout the teen years.
+[ABA therapy, along with parent collaboration](/blog/posts/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team), helps foster this skill throughout the teen years.
 
 ## A Final Word: Anxiety Is Not a Failure — It's a Signal
 

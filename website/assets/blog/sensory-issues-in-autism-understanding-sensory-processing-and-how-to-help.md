@@ -107,7 +107,7 @@ Keeping a simple log of when meltdowns occur can reveal sensory connections.
 
 ## How ABA Therapy Addresses Sensory Issues
 
-Many parents wonder how [ABA therapy](https://ontargetaba.com/2026/02/12/when-aba-therapy-doesnt-look-like-therapy-and-why-thats-a-good-thing/) fits into sensory concerns.
+Many parents wonder how [ABA therapy](/blog/posts/when-aba-therapy-doesnt-look-like-therapy-and-why-thats-a-good-thing) fits into sensory concerns.
 
 While ABA therapy does not "remove" sensory differences, it focuses on building functional skills around them.
 
@@ -133,7 +133,7 @@ Here are practical steps you can take:
 
 Children with sensory differences often feel safer when they know what to expect.
 
-[Visual schedules](https://ontargetaba.com/2026/02/11/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive/), countdowns, and previewing events reduce anxiety.
+[Visual schedules](/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive), countdowns, and previewing events reduce anxiety.
 
 ### Provide Sensory Breaks
 
@@ -176,7 +176,7 @@ Consistency is key. When sensory input is predictable, behavior often improves.
 
 Because sensory input directly affects the nervous system, regulation challenges often follow.
 
-When a child becomes overwhelmed, their "fight or flight" system activates. Therefore, teaching [emotional regulation](https://ontargetaba.com/2026/02/16/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings/) must go hand-in-hand with sensory support.
+When a child becomes overwhelmed, their "fight or flight" system activates. Therefore, teaching [emotional regulation](/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings) must go hand-in-hand with sensory support.
 
 ABA therapy frequently incorporates:
 

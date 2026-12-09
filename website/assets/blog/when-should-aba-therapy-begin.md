@@ -39,7 +39,7 @@ Early ABA therapy uses this window of opportunity to strengthen essential develo
 
 Starting ABA therapy early helps children practice positive behaviors before challenging patterns take root.
 
-Skills like turn-taking, listening, and asking for help become natural through repetition and play. These foundational habits support success [not only in early childhood but throughout school and social life.](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/)
+Skills like turn-taking, listening, and asking for help become natural through repetition and play. These foundational habits support success [not only in early childhood but throughout school and social life.](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life)
 
 **3. Parents Gain Tools and Confidence**
 

@@ -120,7 +120,7 @@ For example:
 
 This model provides flexibility while maintaining social and academic engagement.
 
-At On Target ABA, we often help parents create hybrid plans that [align therapy goals](https://ontargetaba.com/2025/10/28/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child/) with educational ones — ensuring learning happens consistently in every environment.
+At On Target ABA, we often help parents create hybrid plans that [align therapy goals](/blog/posts/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child) with educational ones — ensuring learning happens consistently in every environment.
 
 ## Transition Tips for Parents
 

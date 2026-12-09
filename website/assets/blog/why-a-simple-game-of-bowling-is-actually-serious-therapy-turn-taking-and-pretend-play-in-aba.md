@@ -18,7 +18,7 @@ Picture this: a group of kids on their knees on a carpet, taking turns rolling a
 
 To a passerby, it looks like playtime.
 
-To a [trained behavior analyst](https://ontargetaba.com/2026/02/02/how-to-become-a-certified-rbt/), it's a carefully structured session targeting some of the most important [developmental skills a child with autism can build](https://ontargetaba.com/2025/10/23/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive/): turn-taking, cooperative play, frustration tolerance, joint attention, and social reciprocity.
+To a [trained behavior analyst](/blog/posts/how-to-become-a-certified-rbt), it's a carefully structured session targeting some of the most important [developmental skills a child with autism can build](/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive): turn-taking, cooperative play, frustration tolerance, joint attention, and social reciprocity.
 
 At On Target ABA's center, this is exactly what happened — and it's a perfect window into the philosophy that drives everything we do. The best ABA therapy doesn't always look like therapy. It looks like childhood.
 
@@ -85,11 +85,11 @@ ABA therapists utilize child-led and spontaneous forms of play, like pretend pla
 
 Here's how the ABA framework supports activities like bowling:
 
-**Positive Reinforcement** — Every successful turn, every moment of waiting, every cooperative pin reset is an opportunity for [reinforcement](https://ontargetaba.com/2025/10/22/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change/). When a child waits their turn and then rolls the ball, the natural consequence (the pins falling, the cheers of peers) acts as powerful intrinsic reinforcement — supplemented by verbal praise or other preferred rewards as needed.
+**Positive Reinforcement** — Every successful turn, every moment of waiting, every cooperative pin reset is an opportunity for [reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change). When a child waits their turn and then rolls the ball, the natural consequence (the pins falling, the cheers of peers) acts as powerful intrinsic reinforcement — supplemented by verbal praise or other preferred rewards as needed.
 
 **Prompting and Fading** — Early in the learning process, a therapist may use physical prompts (gentle guidance), gestural cues (pointing), or verbal prompts ("Now it's your turn!") to support the child. Over time, these prompts are systematically faded so the child initiates the behavior independently.
 
-[**Data Collection**](https://ontargetaba.com/2025/11/13/why-data-matters-in-aba-therapy-turning-small-wins-into-big-results/) — Even in the middle of a bowling game, your child's RBT is observing and tracking: Did the child wait without prompting? Did they respond when their turn was cued? Did they initiate a cooperative behavior? This data informs how the program evolves.
+[**Data Collection**](/blog/posts/why-data-matters-in-aba-therapy-turning-small-wins-into-big-results) — Even in the middle of a bowling game, your child's RBT is observing and tracking: Did the child wait without prompting? Did they respond when their turn was cued? Did they initiate a cooperative behavior? This data informs how the program evolves.
 
 **Generalization** — Skills practiced in a bowling game aren't meant to stay on the carpet of the therapy center. The goal is for a child to take turns at a water fountain, in a classroom game, at a birthday party, and on a playground — because that's where life happens.
 

@@ -19,7 +19,7 @@ Many neurodivergent people, especially those with ADHD, report that coffee helps
 
 Scroll through any ADHD or autism community online and you will find the same story again and again: “I drink a coffee and I can finally sit down and work.” Or, “Coffee makes me sleepy, not wired.” For many people, the link between being neurodivergent and coffee is not just a morning habit. It feels like a tool they discovered on their own to help their brain work the way they want it to.
 
-[Neurodivergent is a broad term](https://ontargetaba.com/blog/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence/) for people whose brains process information differently from what is considered typical. It includes autism, ADHD, dyslexia, Tourette syndrome, and other differences. Each person is unique, so caffeine affects everyone a little differently.
+[Neurodivergent is a broad term](/blog/posts/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence) for people whose brains process information differently from what is considered typical. It includes autism, ADHD, dyslexia, Tourette syndrome, and other differences. Each person is unique, so caffeine affects everyone a little differently.
 
 In this guide, we cover:
 
@@ -175,7 +175,7 @@ If you notice heart palpitations, panic, persistent insomnia, or headaches when 
 ## How ABA Therapy Supports Routines and Self-Regulation
 
 
-Coffee often becomes a stand-in for something deeper: a need for focus, energy, structure, or calm. [Applied Behavior Analysis (ABA) therapy helps children build those skills](https://ontargetaba.com/blog/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids/) in ways that last. At OnTarget ABA, our team creates individualized plans that may focus on:
+Coffee often becomes a stand-in for something deeper: a need for focus, energy, structure, or calm. [Applied Behavior Analysis (ABA) therapy helps children build those skills](/blog/posts/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids) in ways that last. At OnTarget ABA, our team creates individualized plans that may focus on:
 
 - Consistent daily routines, including healthy morning and bedtime habits
 

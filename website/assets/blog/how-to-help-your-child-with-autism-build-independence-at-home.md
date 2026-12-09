@@ -93,7 +93,7 @@ Reinforcement is a powerful tool in teaching autism independence skills because 
 
 #### **5. Model First, Then Fade Support**
 
-Many [autistic children learn by watching first](https://ontargetaba.com/2025/10/21/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life/). Showing the task step-by-step provides clarity and reduces anxiety.
+Many [autistic children learn by watching first](/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life). Showing the task step-by-step provides clarity and reduces anxiety.
 
 ABA uses "prompt fading," meaning you gradually reduce help until your child does the task independently.
 
@@ -185,6 +185,6 @@ Independence is always the long-term goal — and every small step counts.
 
 Independence doesn't grow overnight — it grows through patience, repetition, modeling, and lots of love. Your child is capable of growing in ways you may not even realize yet. And you are capable of guiding them.
 
-Remember, independence is a journey filled with celebration, connection, and small victories. [With ABA support](https://ontargetaba.com/2025/10/28/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child/), visual tools, and intentional routines, your child can build skills that empower them for life.
+Remember, independence is a journey filled with celebration, connection, and small victories. [With ABA support](/blog/posts/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child), visual tools, and intentional routines, your child can build skills that empower them for life.
 
 You're doing an amazing job — and we're here to support your family every step of the way.

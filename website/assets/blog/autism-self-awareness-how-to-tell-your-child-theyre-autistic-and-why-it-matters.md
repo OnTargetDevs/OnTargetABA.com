@@ -120,7 +120,7 @@ Knowing they’re autistic is the starting point. The next step is turning that 
 
 ### Build Self-Advocacy Skills
 
-[Self-advocacy](https://ontargetaba.com/blog/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves/) means your child can recognize what they need and ask for it. Start small and practice often:
+[Self-advocacy](/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves) means your child can recognize what they need and ask for it. Start small and practice often:
 
 - Teach phrases like “I need a break,” “It’s too loud,” or “Can you say that another way?”
 

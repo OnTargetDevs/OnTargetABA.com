@@ -22,7 +22,7 @@ This post will walk through what typically drives fecal smearing in toddlers, wh
 
 ## First: You’re Not Failing as a Parent
 
-Before anything else, it’s worth saying plainly: fecal smearing is [not a sign of bad parenting](https://ontargetaba.com/blog/the-caregiver-skills-training-program-a-free-evidence-based-resource/), and it doesn’t mean your child is “acting out” on purpose in the way we usually think of misbehavior. For a three-year-old, this behavior is almost never about defiance. It’s about a need that hasn’t found its words yet.
+Before anything else, it’s worth saying plainly: fecal smearing is [not a sign of bad parenting](/blog/posts/the-caregiver-skills-training-program-a-free-evidence-based-resource), and it doesn’t mean your child is “acting out” on purpose in the way we usually think of misbehavior. For a three-year-old, this behavior is almost never about defiance. It’s about a need that hasn’t found its words yet.
 
 ### Common Reasons Toddlers Play With or Smear Feces
 

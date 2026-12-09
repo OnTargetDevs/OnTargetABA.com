@@ -78,7 +78,7 @@ At On Target ABA, this includes:
 
 This process also serves as your insurance pre-authorization step. Most providers, including Medicaid, require this assessment before approving services.
 
-_💡 You can learn more about this process in our detailed guide on [Medicaid ABA Therapy.](https://ontargetaba.com/2025/11/05/understanding-medicaid-aba-therapy-what-parents-need-to-know/)_
+_💡 You can learn more about this process in our detailed guide on [Medicaid ABA Therapy.](/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know)_
 
 ## Step 5: Understanding Your Insurance Coverage
 
@@ -118,7 +118,7 @@ Once your child is officially diagnosed, you'll have several options for support
 
 You don't need to start everything at once — your BCBA or developmental specialist will help prioritize which services to begin first.
 
-> Learn how ABA helps children transition from diagnosis to growth in our blog, [Does My Child Need ABA Therapy or Something Else?](https://ontargetaba.com/2025/11/06/does-my-child-really-need-aba-therapy-or-something-else/)
+> Learn how ABA helps children transition from diagnosis to growth in our blog, [Does My Child Need ABA Therapy or Something Else?](/blog/posts/does-my-child-really-need-aba-therapy-or-something-else)
 
 ## The Emotional Side of Diagnosis
 

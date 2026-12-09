@@ -24,7 +24,7 @@ This blog breaks down why early autism diagnosis matters and how it can change t
 
 ### Understanding the Early Signs of Autism
 
-Parents often [notice early signs](https://ontargetaba.com/2025/11/06/my-child-might-have-autism-what-should-i-do-next/) long before a doctor brings them up. These early indicators can look like:
+Parents often [notice early signs](/blog/posts/my-child-might-have-autism-what-should-i-do-next) long before a doctor brings them up. These early indicators can look like:
 
 * Delayed or limited speech
 * Avoiding eye contact
@@ -114,7 +114,7 @@ Early ABA therapy teaches children how to learn, how to express their needs, and
 
 Many parents delay evaluation because they fear a "label" or worry about the future. These feelings are completely valid.
 
-But [autism diagnosis](https://ontargetaba.com/2025/11/07/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare/) isn't about defining a child—it's about _understanding_ them.
+But [autism diagnosis](/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare) isn't about defining a child—it's about _understanding_ them.
 
 A diagnosis doesn't change who your child is; it simply explains why they learn the way they do.
 

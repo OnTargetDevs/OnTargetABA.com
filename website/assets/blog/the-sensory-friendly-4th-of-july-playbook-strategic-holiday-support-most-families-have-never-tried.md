@@ -28,7 +28,7 @@ To build an effective intervention plan, we must first analyze exactly why Indep
 
 When your child encounters a barrier—such as a broken toy or a missing item—their immediate response might be intense frustration, a meltdown, or complete task avoidance. This happens because the brain is experiencing executive functioning overload. They cannot see the path forward.
 
-At On Target ABA, we focus on helping families identify these specific environmental triggers ahead of time. Rather than avoiding holidays entirely, we utilize proactive behavioral planning to give children the tools they need to [navigate complex public spaces with complete confidence.](https://ontargetaba.com/2026/02/27/aba-therapy-in-public-settings-teaching-real-world-skills-that-last/)
+At On Target ABA, we focus on helping families identify these specific environmental triggers ahead of time. Rather than avoiding holidays entirely, we utilize proactive behavioral planning to give children the tools they need to [navigate complex public spaces with complete confidence.](/blog/posts/aba-therapy-in-public-settings-teaching-real-world-skills-that-last)
 
 ## 5 Proactive Hacks for a Successful Sensory-Friendly 4th of July
 

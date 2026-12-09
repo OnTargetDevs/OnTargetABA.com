@@ -45,13 +45,13 @@ Down syndrome and autism can occur together, a pairing often called DS-ASD.
 
 Estimates vary by study. A 2025 [analysis](https://link.springer.com/article/10.1007/s10803-025-06834-8) of US national survey data found that about 6% of children with Down syndrome had an autism diagnosis, and studies based on clinic patients tend to report higher rates.
 
-ABA therapy for Down syndrome with autism is where the approach has the most support. The autism research base is much larger, and many [insurance plans cover ABA](https://ontargetaba.com/blog/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know/) only when there is an autism diagnosis. Coverage for ABA therapy for Down syndrome without an autism diagnosis depends on your plan and state, and it is often harder to get.
+ABA therapy for Down syndrome with autism is where the approach has the most support. The autism research base is much larger, and many [insurance plans cover ABA](/blog/posts/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know) only when there is an autism diagnosis. Coverage for ABA therapy for Down syndrome without an autism diagnosis depends on your plan and state, and it is often harder to get.
 
 ### Why DS-ASD Is Often Missed
 
 **DS-ASD is often missed because autism signs can hide behind Down syndrome traits.** Speech delays and limited eye contact are common in both. Doctors may put everything down to Down syndrome, a pattern known as diagnostic overshadowing. Many families wait years for an answer.
 
-Some [signs of autism](https://ontargetaba.com/blog/early-signs-symptoms-of-autism/) that go beyond typical Down syndrome traits include:
+Some [signs of autism](/blog/posts/early-signs-symptoms-of-autism) that go beyond typical Down syndrome traits include:
 
 - Losing skills your child once had, such as words or gestures
 - Strong, repetitive movements or fixed routines
@@ -107,7 +107,7 @@ DTT is the most structured method. The therapist gives a clear instruction. When
 
 ### Natural Environment Teaching
 
-[NET](https://ontargetaba.com/blog/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/) happens in play and daily routines. If your child wants a toy on a shelf, that is a chance to teach the word or sign for it. Learning feels like play, and skills transfer more easily because they were learned in a real setting.
+[NET](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families) happens in play and daily routines. If your child wants a toy on a shelf, that is a chance to teach the word or sign for it. Learning feels like play, and skills transfer more easily because they were learned in a real setting.
 
 ### Task Analysis
 

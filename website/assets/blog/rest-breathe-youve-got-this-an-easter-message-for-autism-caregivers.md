@@ -120,7 +120,7 @@ Incorporate techniques such as deep breathing, meditation, and progressive muscl
 
 This is not the day to introduce new foods, new environments, or new expectations. Lean heavily on what your child already loves and trusts — their favorite snack, their most beloved toy, their comfort blanket, their usual bedtime routine.
 
-Establish a [consistent sleep routine](https://ontargetaba.com/2026/01/08/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges/) for both you and your child, ensuring you prioritize rest for your well-being — and theirs. Maintaining familiar routines during holidays is one of the most effective ways to prevent dysregulation.
+Establish a [consistent sleep routine](/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges) for both you and your child, ensuring you prioritize rest for your well-being — and theirs. Maintaining familiar routines during holidays is one of the most effective ways to prevent dysregulation.
 
 ### 4. Modify Activities to Fit Your Child
 
@@ -132,7 +132,7 @@ All of that is a win. Meet your child where they are, not where you hoped they'd
 
 You know your child better than anyone. You know the early signs that they're approaching their limit — the hand-flapping, the vocal changes, the withdrawal, the way their body language shifts before a meltdown.
 
-When you see those signs, act early. A calm five-minute break in a [quiet space before a meltdown](https://ontargetaba.com/2026/02/16/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings/) is infinitely easier to navigate than the recovery after one.
+When you see those signs, act early. A calm five-minute break in a [quiet space before a meltdown](/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings) is infinitely easier to navigate than the recovery after one.
 
 ### 6. Keep the Day Shorter Than You Think You Need To
 
@@ -175,6 +175,6 @@ Rest a little. Breathe a little. You've got this.
 [→ Learn about our Ohio center locations](https://ontargetaba.com/locations/)
 [→ Read about our center-based ABA therapy](https://ontargetaba.com/center-based-aba-therapy/)
 [→ Contact us to ask about ASP enrollment](https://ontargetaba.com/contact/)
-[→ Read: ABA at home vs. center vs. school — which is right for your child?](https://ontargetaba.com/2026/03/30/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/)
+[→ Read: ABA at home vs. center vs. school — which is right for your child?](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 
 > *The Autism Scholarship Program can fund both your child's therapy and education — at On Target ABA, those two things happen in one place.*

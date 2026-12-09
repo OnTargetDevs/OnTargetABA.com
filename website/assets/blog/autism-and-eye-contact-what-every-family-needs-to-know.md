@@ -162,8 +162,8 @@ At *On Target ABA*, we believe every child deserves therapy that honors how thei
 
 [→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)
 
-[→ Read: What is Natural Environment Teaching?](https://ontargetaba.com/2026/04/13/what-is-natural-environment-teaching-a-complete-guide-for-autism-families/)
+[→ Read: What is Natural Environment Teaching?](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)
 
-[→ Read: From nonverbal to 100 words — communication breakthroughs in ABA](https://ontargetaba.com/2026/04/06/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy/)
+[→ Read: From nonverbal to 100 words — communication breakthroughs in ABA](/blog/posts/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy)
 
-[→ Read: Meltdowns vs. tantrums — what's the difference?](https://ontargetaba.com/2026/04/06/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help/)
+[→ Read: Meltdowns vs. tantrums — what's the difference?](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)
