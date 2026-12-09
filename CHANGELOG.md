@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-09
 
+### Fixed
+
+- Brittany's photo under a new filename so cached browsers fetch it
+
+
+## [Unreleased] &mdash; 2026-12-09
+
 ### Added
 
 - Brittany Baird's own headshot, cropped to the team ring
