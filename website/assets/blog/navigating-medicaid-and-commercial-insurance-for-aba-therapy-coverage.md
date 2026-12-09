@@ -76,4 +76,4 @@ Navigating the financial side of behavioral healthcare can feel overwhelming, bu
 
 - Inquire About Single Case Agreements (SCAs): If there are no qualified, in-network ABA providers near your home, ask your commercial insurer if they will negotiate a Single Case Agreement. This legal arrangement forces the insurer to cover an out-of-network provider at in-network cost tiers due to a local gap in care coverage.
 
-At On Target ABA, our dedicated intake and billing coordinators manage the insurance credentialing process from start to finish. We work directly alongside families to verify [insurance benefits](https://ontargetaba.com/insurance/), coordinate with Medicaid MCOs, and secure medical necessity authorizations so your child can begin therapy without unnecessary delays.
+At On Target ABA, our dedicated intake and billing coordinators manage the insurance credentialing process from start to finish. We work directly alongside families to verify [insurance benefits](/insurance), coordinate with Medicaid MCOs, and secure medical necessity authorizations so your child can begin therapy without unnecessary delays.

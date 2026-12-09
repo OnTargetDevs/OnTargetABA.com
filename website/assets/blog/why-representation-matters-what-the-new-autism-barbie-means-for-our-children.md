@@ -134,6 +134,6 @@ It tells parents, "Your child belongs in every space."
 
 It tells society, "Autism is part of the world. And it makes the world richer."
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe deeply in the power of inclusion. Whether we're teaching communication, building emotional regulation, helping families navigate care, or celebrating every child's strengths, our mission remains the same:
+At [On Target ABA](/our-process), we believe deeply in the power of inclusion. Whether we're teaching communication, building emotional regulation, helping families navigate care, or celebrating every child's strengths, our mission remains the same:
 
 **Every child matters. Every story matters. Every representation matters.**

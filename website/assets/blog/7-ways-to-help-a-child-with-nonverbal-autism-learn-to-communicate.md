@@ -16,7 +16,7 @@ When your child isn't using spoken words yet, it can bring up a lot of questions
 
 You're not alone. Many children on the autism spectrum communicate differently, and spoken language often develops on a unique timeline.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe communication is not just about speech. It's about connection, understanding, and giving your child the tools they need to express themselves confidently — in ways that work for them.
+At [On Target ABA](/our-process), we believe communication is not just about speech. It's about connection, understanding, and giving your child the tools they need to express themselves confidently — in ways that work for them.
 
 Below are seven supportive, research-based ways to help children with nonverbal autism move toward meaningful communication.
 

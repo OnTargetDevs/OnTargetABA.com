@@ -16,7 +16,7 @@ An autism diagnosis often comes with a list of recommended therapies and raises 
 
 The answer begins with your child rather than a therapy label. A child who does not yet have a reliable way to request food needs different support from one who needs instruction in eating a broader range of foods. Understanding what the different types of therapies for autism address gives you a clearer basis for comparing their methods with your child’s goals.
 
-At [On Target ABA](https://ontargetaba.com/), we want parents to understand the full range of alternative therapies for autism available to their children. This guide explains how ABA, speech therapy, occupational therapy, feeding therapy, CBT, and DIR/Floortime differ, as well as where their goals overlap so you can determine what therapy is best for autism and for your child.
+At [On Target ABA](/), we want parents to understand the full range of alternative therapies for autism available to their children. This guide explains how ABA, speech therapy, occupational therapy, feeding therapy, CBT, and DIR/Floortime differ, as well as where their goals overlap so you can determine what therapy is best for autism and for your child.
 
 ## Alternatives to ABA Therapy: Key Takeaways
 
@@ -123,7 +123,7 @@ A child does not need every therapy associated with autism. The services they re
 
 On Target ABA provides ABA in clinics, homes, schools, and daycare settings. Some of its full-day programs also include speech and occupational therapy, combining multiple types of therapy for autism so children who need those services can receive them alongside ABA. The treatment team sets goals based on the child’s current needs and reviews progress as those needs change.
 
-If you are considering ABA or exploring alternatives to ABA therapy, [contact On Target ABA](https://ontargetaba.com/contact/) to discuss the options available at your location.
+If you are considering ABA or exploring alternatives to ABA therapy, [contact On Target ABA](/contact) to discuss the options available at your location.
 
 ## FAQs on Different Types of Therapy for Autism
 

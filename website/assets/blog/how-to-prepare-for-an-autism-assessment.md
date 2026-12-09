@@ -12,7 +12,7 @@ hidden: false
 ---
 Every parent notices things at their own pace. Maybe your child isn’t speaking as much as others their age, avoids eye contact, or becomes upset with certain sounds or changes in routine. These small moments can lead any parent to wonder if their child is on the autism spectrum.
 
-Understanding how autism is diagnosed can help parents and caregivers recognize early signs and seek the right support sooner. At [On Target ABA](https://ontargetaba.com/), we walk families through every step, from screening and testing to beginning therapy once their child’s diagnosis is confirmed.
+Understanding how autism is diagnosed can help parents and caregivers recognize early signs and seek the right support sooner. At [On Target ABA](/), we walk families through every step, from screening and testing to beginning therapy once their child’s diagnosis is confirmed.
 
 ## Key Takeaways: Preparing for an Autism Assessment
 
@@ -74,7 +74,7 @@ After the assessment, you’ll receive a written report. This report may include
 
 It’s completely normal to have mixed emotions at this stage — relief, worry, or even confusion. Just remember, a diagnosis doesn’t define your child. It’s one part of understanding who they are as an individual.
 
-At On Target ABA, we see that when parents receive clarity, they finally feel hopeful. With a clear diagnosis, you can begin accessing the help your child may need, such as [ABA therapy](https://ontargetaba.com/our-services/), speech therapy, or occupational therapy.
+At On Target ABA, we see that when parents receive clarity, they finally feel hopeful. With a clear diagnosis, you can begin accessing the help your child may need, such as [ABA therapy](/our-services), speech therapy, or occupational therapy.
 
 ## Step 4: Starting the ABA Evaluation
 
@@ -122,7 +122,7 @@ You don’t need to start everything at once; your BCBA or developmental special
 
 When your child is newly diagnosed, you shouldn’t have to navigate everything alone. That’s why we’re here. We provide guidance throughout the evaluation process, free insurance verification, comprehensive ABA assessments, parent training to reinforce learning at home, and therapy environments designed for comfort and engagement. Taking the first step toward evaluation is one of the most powerful choices you can make for your child.
 
-No matter where you are in your journey, On Target ABA is here to help you move forward. [Reach out](https://ontargetaba.com/contact/) today to hear how we can help you and your child.
+No matter where you are in your journey, On Target ABA is here to help you move forward. [Reach out](/contact) today to hear how we can help you and your child.
 
 ## FAQs on the Autism Evaluation Process
 

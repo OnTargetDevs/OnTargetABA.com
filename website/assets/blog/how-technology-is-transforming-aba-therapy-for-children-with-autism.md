@@ -22,7 +22,7 @@ Let's explore how innovation is transforming ABA therapy — and how it's shapin
 
 ### The Role of Technology in Modern ABA Therapy
 
-[ABA therapy has always been data-driven](https://ontargetaba.com/about/), but technology takes that precision to new heights. Digital tools now help therapists:
+[ABA therapy has always been data-driven](/about), but technology takes that precision to new heights. Digital tools now help therapists:
 
 * Record progress in real time
 * Visualize trends in skill growth
@@ -57,7 +57,7 @@ This allows therapists and Board Certified Behavior Analysts (BCBAs) to make inf
 
 **3. Telehealth ABA: Breaking Barriers to Access**
 
-Telehealth has opened doors for families who live far from [therapy centers](https://ontargetaba.com/contact/) or have limited mobility.
+Telehealth has opened doors for families who live far from [therapy centers](/contact) or have limited mobility.
 Through secure video sessions, children can:
 
 * Continue therapy from home

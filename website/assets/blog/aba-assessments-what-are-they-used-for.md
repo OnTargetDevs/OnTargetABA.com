@@ -14,7 +14,7 @@ hidden: false
 
 When your child is referred for ABA therapy, one of the first steps is an ABA assessment. But why is an assessment needed before therapy begins, and what information does it provide? Before creating a treatment plan, the BCBA needs to understand your child’s current skills and the areas where improvement is needed. The assessment gathers information about your child’s communication and daily routines, and examines their behavior and learning skills. 
 
-At [On Target ABA](https://ontargetaba.com/), our ABA assessments provide the information used to create your child’s treatment plan. The clinical team uses the results to set treatment goals and monitor progress. This is used as a base that can be adjusted as your child develops. Read on as we explore the different types of assessments in ABA.
+At [On Target ABA](/), our ABA assessments provide the information used to create your child’s treatment plan. The clinical team uses the results to set treatment goals and monitor progress. This is used as a base that can be adjusted as your child develops. Read on as we explore the different types of assessments in ABA.
 
 ## Key Takeaways on ABA Assessments
 
@@ -99,7 +99,7 @@ An ABA assessment also gives you an opportunity to learn how the BCBA reached th
 
 ### Schedule an ABA Assessment at On Target ABA
 
-An ABA assessment is the first step in building a treatment plan based on your child’s individual skills and needs. If you would like to schedule an assessment or learn more about ABA services, [contact On Target ABA](https://ontargetaba.com/contact/). A BCBA will explain the process and discuss the results with you before therapy begins. 
+An ABA assessment is the first step in building a treatment plan based on your child’s individual skills and needs. If you would like to schedule an assessment or learn more about ABA services, [contact On Target ABA](/contact). A BCBA will explain the process and discuss the results with you before therapy begins. 
 
 ## Frequently Asked Questions on Assessments in ABA
 

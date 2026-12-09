@@ -171,7 +171,7 @@ Emotions are healthy and human.
 
 The goal is to help children experience feelings without being overwhelmed by them.
 
-Through structured teaching, repetition, reinforcement, and compassionate support, emotional regulation in [ABA therapy](https://ontargetaba.com/everything-you-need-to-know-aba-therapy/) gives children lifelong tools.
+Through structured teaching, repetition, reinforcement, and compassionate support, emotional regulation in [ABA therapy](/aba-therapy-guide) gives children lifelong tools.
 
 Tools they can use at school.
 
@@ -193,6 +193,6 @@ However, with the right support, children can learn to:
 
 And when emotional regulation strengthens, everything else becomes easier.
 
-At [On Target ABA](https://ontargetaba.com/about/), we believe that teaching emotional regulation is not about control — it's about empowerment.
+At [On Target ABA](/about), we believe that teaching emotional regulation is not about control — it's about empowerment.
 
 Because when children feel capable of handling their emotions, they feel capable of handling the world.

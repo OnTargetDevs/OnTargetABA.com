@@ -135,7 +135,7 @@ Transitions can be challenging, but with planning and support, they lead to grow
 
 ## The On Target ABA Approach
 
-No matter the path your family chooses, [On Target ABA](https://ontargetaba.com/about/) is here to help your child thrive.
+No matter the path your family chooses, [On Target ABA](/about) is here to help your child thrive.
 
 We provide personalized therapy programs focused on:
 ✨ Communication and social interaction

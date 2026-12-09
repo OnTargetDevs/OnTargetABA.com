@@ -74,4 +74,4 @@ Because PANS/PANDAS are medical, neuroimmune conditions rather than purely psych
 
 2. Calm the Brain Inflammation: Doctors utilize anti-inflammatory interventions ranging from high-dose NSAIDs (ibuprofen) or oral steroid bursts to soothe localized swelling in the basal ganglia. In severe or chronic cases, immunomodulatory therapies like Intravenous Immunoglobulin (IVIG) or plasmapheresis (blood plasma exchange) are deployed to reset the immune system.
 
-3. Manage Psychiatric Symptoms: Specialized Cognitive [Behavioral Therapy](https://ontargetaba.com/autism-testing-autism-evaluations-columbus-g-lp/) (CBT) and Exposure and Response Prevention (ERP) are used to give children active coping tools to manage intrusive thoughts while the brain heals from the inflammatory event.
+3. Manage Psychiatric Symptoms: Specialized Cognitive Behavioral Therapy (CBT) and Exposure and Response Prevention (ERP) are used to give children active coping tools to manage intrusive thoughts while the brain heals from the inflammatory event.

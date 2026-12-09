@@ -206,7 +206,7 @@ The photo from the On Target ABA clinic captures this beautifully:
 ✨ A warm, calm, structured environment
 🧩 Smiles, focus, and teamwork
 
-This moment reflects everything we believe in at [On Target ABA](https://ontargetaba.com/about/) — connection, joy, meaningful skill-building, and a supportive community.
+This moment reflects everything we believe in at [On Target ABA](/about) — connection, joy, meaningful skill-building, and a supportive community.
 
 ### Bringing Group Coloring Into Your Home
 

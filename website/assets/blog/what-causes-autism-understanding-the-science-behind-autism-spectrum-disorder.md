@@ -119,7 +119,7 @@ Importantly, research continues. Scientists are still learning more every year.
 
 But while research evolves, one thing remains steady:
 
-[**Early support makes a meaningful difference.**](https://ontargetaba.com/early-intervention-autism-program/)
+[**Early support makes a meaningful difference.**](/early-intervention-autism-program)
 
 ## Shifting the Focus: From Cause to Support
 

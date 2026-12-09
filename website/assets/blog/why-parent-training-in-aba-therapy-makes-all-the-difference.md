@@ -179,7 +179,7 @@ Independence grows when children are given space to try.
 
 ## Strengthening Family Relationships
 
-Parent training in [ABA therapy](https://ontargetaba.com/about/) doesn't just improve skills. It can also reduce stress.
+Parent training in [ABA therapy](/about) doesn't just improve skills. It can also reduce stress.
 
 When parents understand strategies clearly, daily routines become smoother.
 

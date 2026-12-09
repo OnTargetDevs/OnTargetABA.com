@@ -183,4 +183,4 @@ At On Target ABA, our BCBAs and RBTs build sensory supports into each child’s 
 
 ---
 
-*Wondering if fidgets could help your child at home or school? [Contact On Target ABA](https://ontargetaba.com/contact/) to talk with our team about ABA therapy and how we support each child’s unique needs.*
+*Wondering if fidgets could help your child at home or school? [Contact On Target ABA](/contact) to talk with our team about ABA therapy and how we support each child’s unique needs.*

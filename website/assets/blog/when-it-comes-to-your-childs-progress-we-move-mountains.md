@@ -142,7 +142,7 @@ On Target ABA offers on-site autism evaluations, and we accept most major insura
 
 Reach out. The first conversation is free. And the mountains — whatever they look like for your family — are not too big for a team that is genuinely invested in moving them.
 
-[→ Contact us to learn about ABA therapy and autism evaluations in Ohio and Utah](https://ontargetaba.com/contact/)  
+[→ Contact us to learn about ABA therapy and autism evaluations in Ohio and Utah](/contact)  
 [→ Read: From first concern to action — what to do when you suspect autism](/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism)  
 [→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)  
 [→ Read: Natural Environment Teaching — how ABA meets children where they are](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  

@@ -14,7 +14,7 @@ hidden: false
 
 When your child starts Applied Behavior Analysis (ABA) therapy, they’ll be working alongside a Board Certified Behavior Analyst (BCBA). While Registered Behavior Technicians (RBTs) usually provide the day-to-day therapy sessions, the BCBA is the clinical professional responsible for designing, overseeing, and continually refining your child’s treatment plan.
 
-At [On Target ABA](https://ontargetaba.com/), our BCBAs work closely with families to ensure every treatment plan is individualized and focused on helping your child build meaningful skills. In this post, we’ll explain what a BCBA does and why partnering with your child’s BCBA is an important part of successful ABA therapy.
+At [On Target ABA](/), our BCBAs work closely with families to ensure every treatment plan is individualized and focused on helping your child build meaningful skills. In this post, we’ll explain what a BCBA does and why partnering with your child’s BCBA is an important part of successful ABA therapy.
 
 ## Key Takeaways on BCBA Job Responsibilities
 
@@ -62,7 +62,7 @@ One of the most important BCBA job responsibilities is to regularly supervise th
 
 ### Collaborating with Parents and Other Professionals
 
-When parents, therapists, and other professionals work together, children often make greater progress. This team approach helps create consistency across settings to reinforce the skills your child is learning and keeps the entire [ABA process](https://ontargetaba.com/our-process/) running smoothly. 
+When parents, therapists, and other professionals work together, children often make greater progress. This team approach helps create consistency across settings to reinforce the skills your child is learning and keeps the entire [ABA process](/our-process) running smoothly. 
 
 Your child’s BCBA doesn’t only work with your child – they also support you. They can help you understand your child’s behavior, learn ways to encourage skill development, and feel more confident [supporting your child’s progress](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference). 
 
@@ -86,7 +86,7 @@ Our smaller BCBA caseloads are designed to give BCBAs more time to get to know e
 
 At On Target ABA, we deliberately keep our BCBA average caseload small. It’s a clinical decision we’re committed to, because we’ve seen firsthand what happens when a BCBA genuinely knows a child.
 
-Want to learn more about how ABA therapy can help your child’s development? [Reach out](https://ontargetaba.com/contact) to On Target ABA today! 
+Want to learn more about how ABA therapy can help your child’s development? [Reach out](/contact) to On Target ABA today! 
 
 ## Frequently Asked Questions:  What Does a BCBA Do?
 

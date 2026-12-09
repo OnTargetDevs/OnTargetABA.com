@@ -164,8 +164,8 @@ Do not feel pressured to implement all seven behavioral strategies tonight. Sele
 
 Sustainable progress in autism parenting is built on small, intentional modifications that stack up over time. By moving away from reactive punishment and adopting a proactive, teaching-focused mindset, you provide your child with the predictable structure they need to thrive.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), our clinical teams are dedicated to helping families identify customized, high-leverage strategies that respect your child’s unique profile. Whether through center-based care, home therapy, or focused caregiver coaching, we are here to walk this path alongside you.
+At [On Target ABA](/our-process), our clinical teams are dedicated to helping families identify customized, high-leverage strategies that respect your child’s unique profile. Whether through center-based care, home therapy, or focused caregiver coaching, we are here to walk this path alongside you.
 
 ---
 
-*📍 Proudly serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray / Salt Lake City area).👉 [Contact our clinical intake team today](https://ontargetaba.com/contact/) to learn how custom ABA therapy and parent training can restore peace to your household daily routine.*
+*📍 Proudly serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray / Salt Lake City area).👉 [Contact our clinical intake team today](/contact) to learn how custom ABA therapy and parent training can restore peace to your household daily routine.*

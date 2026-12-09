@@ -69,7 +69,7 @@ There's nothing like the pride of creating something from start to finish! Many 
 
 ### Why the Autism Scholarship Program is Special
 
-Our [Autism Scholarship Program (ASP)](https://ontargetaba.com/center-based-aba-therapy/) is designed to provide children with autism access to high-quality ABA therapy in a school-based setting. Through a structured yet nurturing environment, kids receive individualized support for communication, social skills, academics, and behavior management.
+Our [Autism Scholarship Program (ASP)](/center-based-aba-therapy) is designed to provide children with autism access to high-quality ABA therapy in a school-based setting. Through a structured yet nurturing environment, kids receive individualized support for communication, social skills, academics, and behavior management.
 
 What makes ASP unique is the way we blend evidence-based ABA practices with fun, engaging activities. Science experiments, art projects, cooking lessons, and sensory play are all used to help children reach their therapy goals while enjoying their school day.
 
@@ -106,4 +106,4 @@ The energy ball activity was more than just a snack — it was a perfect example
 
 From fine motor practice and social skills to science lessons and sensory play, this project highlighted the power of hands-on learning.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we're proud to create opportunities where children can explore, discover, and succeed in ways that feel natural and joyful. Because when learning is fun, progress happens.
+At [On Target ABA](/our-process), we're proud to create opportunities where children can explore, discover, and succeed in ways that feel natural and joyful. Because when learning is fun, progress happens.

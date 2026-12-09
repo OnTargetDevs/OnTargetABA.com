@@ -126,7 +126,7 @@ Despite the evidence and the recommendations, many children still don’t receiv
 
 On Target ABA: On-Site Evaluations for Ohio and Utah Families
 
-At [On Target ABA](https://ontargetaba.com/about/), we believe that every family deserves answers as quickly as possible. That’s why we offer on-site autism evaluations — eliminating the need for families to navigate multiple referral chains or wait months for an appointment at an overloaded clinic.
+At [On Target ABA](/about), we believe that every family deserves answers as quickly as possible. That’s why we offer on-site autism evaluations — eliminating the need for families to navigate multiple referral chains or wait months for an appointment at an overloaded clinic.
 
 Our evaluation process is thorough, individualized, and conducted by qualified professionals who understand autism across the full spectrum. We work with families from the very first contact to ensure they understand each step of the process, what to expect, and what comes next.
 

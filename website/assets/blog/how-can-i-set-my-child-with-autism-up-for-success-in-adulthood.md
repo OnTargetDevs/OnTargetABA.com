@@ -138,4 +138,4 @@ What matters most is this:
 
 Preparing your child with autism for adulthood isn't a single event—it's a journey filled with victories big and small. Every routine, every communication attempt, every moment of connection moves them closer to independence.
 
-[On Target ABA](https://ontargetaba.com/our-process/) is here to support your family every step of the way.
+[On Target ABA](/our-process) is here to support your family every step of the way.

@@ -96,10 +96,10 @@ The right setting is the one that fits your child's needs, your family's life, a
 
 At On Target ABA, our intake process is designed to answer exactly these questions. From the moment you contact us, we work to understand your child, your family, and your goals — and then we help you find the right setting, or combination of settings, to set your child up for success.
 
-[→ Explore our services: center, home, and school-based therapy](https://ontargetaba.com/our-services/)
+[→ Explore our services: center, home, and school-based therapy](/our-services)
 
 [→ Read about what to expect in your child's first ABA session](/blog/posts/inside-an-aba-session-what-parents-can-expect-from-day-one)
 
-[→ Get in touch to discuss the right setting for your child](https://ontargetaba.com/contact/)
+[→ Get in touch to discuss the right setting for your child](/contact)
 
 > The right setting isn't just about convenience — it's about where your child can grow the most.

@@ -35,7 +35,7 @@ Therapists use different types of play depending on each child's age, abilities,
 
 Each play activity is carefully designed to build real-world skills like language, patience, imitation, and social awareness.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), every session includes joyful interaction — because progress happens fastest when children feel safe, understood, and excited to learn.
+At [On Target ABA](/our-process), every session includes joyful interaction — because progress happens fastest when children feel safe, understood, and excited to learn.
 
 ## The Science Behind Learning Through Play
 

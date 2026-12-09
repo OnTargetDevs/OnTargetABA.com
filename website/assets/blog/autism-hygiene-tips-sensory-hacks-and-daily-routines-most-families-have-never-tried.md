@@ -149,11 +149,11 @@ Before starting a difficult hygiene routine, take five seconds to lower your sho
 
 You do not need to rewrite your entire schedule tonight. Pick just one strategy from this guide—like switching to an unflavored toothpaste or putting a visual schedule by the sink—and practice it consistently for two weeks. Small, deliberate updates build up over time to create smooth, successful routines.
 
-At[On Target ABA](https://ontargetaba.com/about/), our clinical teams work closely with families to design customized, high-leverage strategies tailored to your child’s specific sensory profile and daily life. Whether your child participates in center-based care or in-home therapy, we are here to support your whole family.
+At[On Target ABA](/about), our clinical teams work closely with families to design customized, high-leverage strategies tailored to your child’s specific sensory profile and daily life. Whether your child participates in center-based care or in-home therapy, we are here to support your whole family.
 
 ---
 
-*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 Contact On Target ABA Today to [find out how our personalized ABA services](https://ontargetaba.com/our-process/) and caregiver coaching can bring peace back to your home routines.*
+*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 Contact On Target ABA Today to [find out how our personalized ABA services](/our-process) and caregiver coaching can bring peace back to your home routines.*
 
 ## ❓ Frequently Asked QuestionsWhat should I do if my child completely refuses to brush their teeth?
 

@@ -12,9 +12,9 @@ hidden: false
 ---
 # Antecedent-Behavior-Consequence: The ABCs of Behavior in ABA Therapy
 
-Ever wonder why your child reacts a certain way in certain moments? The ABCs of behavior —Antecedent, Behavior, and Consequence –  can help you understand why your child does what they do. This behavior model is commonly used in [ABA therapy](https://ontargetaba.com/center-based-aba-therapy/) to create therapy plans. By observing what happens before, during, and after a behavior, your child’s ABA team can spot patterns and create effective strategies that can support your child’s growth.
+Ever wonder why your child reacts a certain way in certain moments? The ABCs of behavior —Antecedent, Behavior, and Consequence –  can help you understand why your child does what they do. This behavior model is commonly used in [ABA therapy](/center-based-aba-therapy) to create therapy plans. By observing what happens before, during, and after a behavior, your child’s ABA team can spot patterns and create effective strategies that can support your child’s growth.
 
-At [On Target ABA](https://ontargetaba.com/), the ABCs of behavior form the foundation of every individualized therapy plan our experienced BCBAs create. Let’s delve into the Antecedent-Behavior-Consequence model and how they work to help children with autism succeed. 
+At [On Target ABA](/), the ABCs of behavior form the foundation of every individualized therapy plan our experienced BCBAs create. Let’s delve into the Antecedent-Behavior-Consequence model and how they work to help children with autism succeed. 
 
 ## **Key Facts About the ABCs of Behavior**
 
@@ -234,7 +234,7 @@ This structured approach allows children to develop communication, social, and d
 
 As you navigate autism support services, understanding the ABC model can make it easier to collaborate with therapists and create positive learning experiences both in therapy sessions and at home.
 
-Curious how this approach could help your child? Contact [On Target ABA](https://ontargetaba.com/contact/) today to talk with our team and get started.
+Curious how this approach could help your child? Contact [On Target ABA](/contact) today to talk with our team and get started.
 
 ## **FAQs About Antecedent-Behavior-Consequence**
 

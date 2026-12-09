@@ -141,7 +141,7 @@ Whether or not you share your own diagnosis is entirely your choice. A good prov
 ## How On Target ABA Supports Every Kind of Parent
 
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe parents are partners, not bystanders. Families across our Ohio and Utah locations bring different strengths, communication styles, and needs, and that includes autistic parents.
+At [On Target ABA](/our-process), we believe parents are partners, not bystanders. Families across our Ohio and Utah locations bring different strengths, communication styles, and needs, and that includes autistic parents.
 Our team works alongside you to understand your child and your family’s routines. We are happy to adapt how we communicate, whether that means clear written updates, predictable scheduling, or extra time to process questions. Parent collaboration is a core part of ABA therapy, and we want it to feel supportive, never judgemental.
 If you’re wondering whether ABA therapy or an autism evaluation is the right next step for your child, reach out to On Target ABA to talk with our team.
 

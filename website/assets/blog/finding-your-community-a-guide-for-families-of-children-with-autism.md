@@ -163,7 +163,7 @@ Finding community for families of children with autism isn't just helpful — it
 
 It brings comfort on hard days, joy on good days, and strength for every day in between.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe that families thrive when they feel connected, supported, and understood. We are here not only for your child's growth, but for your well-being too.
+At [On Target ABA](/our-process), we believe that families thrive when they feel connected, supported, and understood. We are here not only for your child's growth, but for your well-being too.
 
 Your journey matters.
 

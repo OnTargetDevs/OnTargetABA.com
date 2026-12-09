@@ -98,7 +98,7 @@ Once you have your autism diagnosis (or even if it's still pending), the next st
 
 At On Target ABA, this includes:
 
-* A meeting with a [Board Certified Behavior Analyst (BCBA)](https://ontargetaba.com/our-process/)
+* A meeting with a [Board Certified Behavior Analyst (BCBA)](/our-process)
 * Direct interaction with your child to identify strengths and challenges
 * Setting short- and long-term goals
 * Creating a personalized treatment plan

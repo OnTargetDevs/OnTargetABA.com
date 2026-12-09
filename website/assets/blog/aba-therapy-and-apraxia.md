@@ -14,7 +14,7 @@ hidden: false
 
 If your child has childhood apraxia of speech (CAS), you may be wondering whether ABA therapy can help. While speech therapy is the primary treatment for apraxia, ABA therapy can play a valuable supporting role, especially for children who also have autism. 
 
-Join [On Target](https://ontargetaba.com/) as we explore how ABA supports speech therapy for apraxia. 
+Join [On Target](/) as we explore how ABA supports speech therapy for apraxia. 
 
 ## 
 
@@ -96,7 +96,7 @@ Ways to support your child at home:
 
 At On Target ABA, our BCBAs build individualized ABA programs to improve the daily living skills of children with autism. Because we believe effective communication is vital to a child’s well-being and progress, we emphasize all aspects of speech and language development and also address apraxia. We work alongside your child’s SLP so everyone shares the same goals and works in tandem towards progress. 
 
-Serving families across Utah and Ohio, we’re here to help. [Contact On Target ABA](https://ontargetaba.com/contact/) today to help your child with autism overcome apraxia and improve communication. 
+Serving families across Utah and Ohio, we’re here to help. [Contact On Target ABA](/contact) today to help your child with autism overcome apraxia and improve communication. 
 
 ## ABA Therapy and Apraxia: FAQs
 

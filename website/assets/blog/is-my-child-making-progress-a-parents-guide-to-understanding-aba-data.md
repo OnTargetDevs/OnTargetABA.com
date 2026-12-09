@@ -215,4 +215,4 @@ But beyond the numbers, the most important measure of progress is this:
 
 Your child's growing confidence, joy, communication, and independence.
 
-And at [On Target ABA](https://ontargetaba.com/our-process/), we are here to celebrate every step with you — big or small.
+And at [On Target ABA](/our-process), we are here to celebrate every step with you — big or small.

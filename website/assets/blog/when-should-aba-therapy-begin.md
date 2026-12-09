@@ -45,7 +45,7 @@ Skills like turn-taking, listening, and asking for help become natural through r
 
 Early intervention doesn't just help children — it empowers parents.
 
-[At On Target ABA](https://ontargetaba.com/about/), parents learn strategies to reinforce learning at home, manage challenging behaviors, and encourage independence.
+[At On Target ABA](/about), parents learn strategies to reinforce learning at home, manage challenging behaviors, and encourage independence.
 
 With hands-on coaching, families build confidence and consistency in every environment — from the kitchen table to the playground.
 

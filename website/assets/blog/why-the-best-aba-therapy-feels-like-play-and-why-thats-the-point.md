@@ -217,7 +217,7 @@ Absolutely — and you should. Parent training is a core component of quality AB
 
 At On Target ABA, we design therapy sessions that your child will actually look forward to — because we know that a child who is engaged, motivated, and joyful is a child who is learning.
 
-[→ Contact us to learn about our play-based approach](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our play-based approach](/contact)
 
 [→ Read: Turn-taking and pretend play in ABA therapy](/blog/posts/why-a-simple-game-of-bowling-is-actually-serious-therapy-turn-taking-and-pretend-play-in-aba)
 
@@ -225,7 +225,7 @@ At On Target ABA, we design therapy sessions that your child will actually look 
 
 [→ Read: How long does ABA therapy take to work?](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
 
-[→ Contact us to learn about our services](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our services](/contact)
 
 [→ Read: Practical daily life tips for autism caregivers](/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism)
 

@@ -158,6 +158,6 @@ Your child is not "too anxious."
 
 They are overwhelmed, sensitive, perceptive, and deeply feeling — and they deserve support that honors all of that.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we walk with families through each stage of this journey.
+At [On Target ABA](/our-process), we walk with families through each stage of this journey.
 
 Your child's path is unique, and with the right support, it can be joyful, confident, and full of possibility.

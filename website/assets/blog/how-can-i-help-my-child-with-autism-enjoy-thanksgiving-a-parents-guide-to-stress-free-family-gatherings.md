@@ -24,7 +24,7 @@ You might be wondering:
 
 *"How can we make the day meaningful without meltdowns?"*
 
-At [On Target ABA](https://ontargetaba.com/about/), we know holidays can feel tricky — but with preparation, compassion, and simple ABA strategies, Thanksgiving can become a time of joy for your child and your whole family.
+At [On Target ABA](/about), we know holidays can feel tricky — but with preparation, compassion, and simple ABA strategies, Thanksgiving can become a time of joy for your child and your whole family.
 
 ### 1. Prepare Early with Predictability
 

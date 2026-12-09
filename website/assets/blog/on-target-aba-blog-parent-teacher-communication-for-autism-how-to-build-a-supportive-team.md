@@ -14,7 +14,7 @@ hidden: false
 
 If your child is in school — or preparing to enter school — you already know how important teamwork is. When parents, [teachers, and ABA therapy providers](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) communicate clearly and consistently, your child receives support that feels predictable, safe, and aligned. And when expectations are clear on both sides? That's when progress really starts to take shape.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we see every day how powerful it is when home, school, and therapy work together. This blog breaks down approachable, parent-friendly strategies to help you build strong communication routines with your child's teacher — without feeling overwhelmed.
+At [On Target ABA](/our-process), we see every day how powerful it is when home, school, and therapy work together. This blog breaks down approachable, parent-friendly strategies to help you build strong communication routines with your child's teacher — without feeling overwhelmed.
 
 ### Why Parent-Teacher Communication Matters So Much (autism support teamwork)
 

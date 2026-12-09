@@ -62,7 +62,7 @@ Here is a summary of the major bodies of evidence:
 
 This is the question that keeps the claim alive — even among families who do not consider themselves anti-vaccine. And it deserves a direct, honest answer.
 
-[Autism signs](https://ontargetaba.com/2026/01/17/early-signs-of-autism-a-parent-friendly-guide-to-understanding-development/) often become more noticeable around 12–18 months of age. This is also when several childhood vaccines are administered. The timing creates what appears to be a connection — but correlation is not causation.
+[Autism signs](/blog/posts/early-signs-of-autism-a-parent-friendly-guide-to-understanding-development) often become more noticeable around 12–18 months of age. This is also when several childhood vaccines are administered. The timing creates what appears to be a connection — but correlation is not causation.
 
 Autism is a neurodevelopmental condition that begins before birth, in the brain's development during pregnancy. The behavioral signs — reduced eye contact, language delays, repetitive behaviors — typically become visible to parents and caregivers around the same period that routine vaccines are administered. The two are coinciding on the same timeline — not because one is causing the other, but because both happen to peak in the same developmental window.
 
@@ -152,8 +152,8 @@ The most evidence-based response to an autism diagnosis is early intervention �
 
 _At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
-[→ Contact us to learn about early intervention ABA therapy services](https://ontargetaba.com/contact/)
+[→ Contact us to learn about early intervention ABA therapy services](/contact)
 [→ Read: Early autism screening — why it matters and how to get started](/blog/posts/early-autism-screening)
-[→ Read: 2025 autism statistics — what the numbers mean for families](https://ontargetaba.com/2026/04/21/2025-autism-by-the-numbers-what-the-latest-data-means-for-families/)
-[→ Read: ABA therapy myths vs. facts — what every family should know](https://ontargetaba.com/2026/03/25/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths/)
-[→ Read: What is ABA therapy? A complete guide for families](https://ontargetaba.com/2025/12/18/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on/)
+[→ Read: 2025 autism statistics — what the numbers mean for families](/blog/posts/2025-autism-by-the-numbers-what-the-latest-data-means-for-families)
+[→ Read: ABA therapy myths vs. facts — what every family should know](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths)
+[→ Read: What is ABA therapy? A complete guide for families](/blog/posts/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on)

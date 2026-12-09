@@ -180,7 +180,7 @@ Yes. The RBT Ethics Code (2.0), updated August 2024, outlines specific ethical r
 
 At *On Target ABA*, we welcome questions about our clinical practices, supervision structure, and ethical standards. Transparency is not just an ethical obligation — it's how we build the trust that makes good therapy possible.
 
-[→ Contact us to learn about our approach to ABA therapy](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our approach to ABA therapy](/contact)
 
 [→ Read: What is a BCBA and why does caseload size matter?](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter)
 

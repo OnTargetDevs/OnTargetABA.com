@@ -10,7 +10,7 @@ source_url: "https://ontargetaba.com/2026/01/17/signs-of-autism-in-kids/"
 draft: false
 hidden: false
 ---
-Because every child grows and develops at their own pace, differences in communication, social interaction, play, and behavior are often a normal part of childhood. This can make it difficult for parents to distinguish between typical developmental variations and potential warning signs of autism in children. At [On Target ABA](https://ontargetaba.com/), we know that early identification plays an important role in a child’s long-term development. That’s why we’re committed to providing parents with accurate, reliable information to help you recognize the signs of autism in young children and understand when it may be beneficial to seek a professional evaluation.
+Because every child grows and develops at their own pace, differences in communication, social interaction, play, and behavior are often a normal part of childhood. This can make it difficult for parents to distinguish between typical developmental variations and potential warning signs of autism in children. At [On Target ABA](/), we know that early identification plays an important role in a child’s long-term development. That’s why we’re committed to providing parents with accurate, reliable information to help you recognize the signs of autism in young children and understand when it may be beneficial to seek a professional evaluation.
 
 ## Key Takeaways: What Are the Signs of Autism in Children?
 
@@ -124,7 +124,7 @@ Many children with language delays, hearing differences, anxiety, or sensory pro
 
 Early identification is critical because it allows children to access support and intervention as soon as possible. At On Target ABA, we guide families through every step of the process, from the initial screening, to an autism evaluation and behavioral assessment to understanding the results and accessing appropriate services.
 
-We’re here to support you every step of the way. [Reach out](https://ontargetaba.com/contact/) to us today to learn more about how we can support you.
+We’re here to support you every step of the way. [Reach out](/contact) to us today to learn more about how we can support you.
 
 ## Frequently Asked Questions About Signs of Autism in Kids
 

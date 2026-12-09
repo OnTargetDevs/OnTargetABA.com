@@ -123,4 +123,4 @@ Most importantly, a break card tells your child:
 
 "You matter. Your feelings matter. And you are allowed to take care of yourself."
 
-If you'd like help introducing break cards at home or want to understand how they're used during sessions, your [On Target ABA team](https://ontargetaba.com/our-process/) is always here to support you — one moment, one break, and one victory at a time.
+If you'd like help introducing break cards at home or want to understand how they're used during sessions, your [On Target ABA team](/our-process) is always here to support you — one moment, one break, and one victory at a time.

@@ -18,7 +18,7 @@ When you first search "ABA agencies near me", it can feel overwhelming. Dozens o
 
 For parents, the decision isn't just about finding therapy — it's about finding a team that feels like family. At On Target ABA, we understand that every child is unique, and the right fit can make all the difference in progress, comfort, and confidence.
 
-This guide breaks down what to look for in a [great ABA provider](https://ontargetaba.com/our-services/) and how to choose one that meets your child's needs — right where you live.
+This guide breaks down what to look for in a [great ABA provider](/our-services) and how to choose one that meets your child's needs — right where you live.
 
 ### What Is ABA Therapy and Why Does It Matter?
 
@@ -60,7 +60,7 @@ Ask how the agency measures success. You deserve to see your child's growth thro
 
 - How soon can my child start services?
 - Are you currently accepting new clients?
-- Do you accept my [insurance or Medicaid](https://ontargetaba.com/insurance/)?
+- Do you accept my [insurance or Medicaid](/insurance)?
 - How do you train and support your therapists?
 - What's your approach to challenging behaviors?
 - How do you make sessions fun and motivating?
@@ -69,7 +69,7 @@ These questions reveal not just expertise — but empathy. The right agency shou
 
 ### Why Families Choose On Target ABA
 
-At [On Target ABA](https://ontargetaba.com/about/), we've built our centers around one promise: every child deserves the best start possible.
+At [On Target ABA](/about), we've built our centers around one promise: every child deserves the best start possible.
 
 * **No waitlist** – families can begin services quickly.
 * **Bright, engaging centers** – designed for play and learning.
@@ -102,7 +102,7 @@ When you're ready to take the first step, gather:
 - Insurance details for verification
 - A doctor's referral (if required)
 
-Then [reach out for an intake consultation](https://ontargetaba.com/contact/). At On Target ABA, our intake team guides you every step of the way — from paperwork to your child's first joyful session.
+Then [reach out for an intake consultation](/contact). At On Target ABA, our intake team guides you every step of the way — from paperwork to your child's first joyful session.
 
 ### Final Thoughts: Finding "The One"
 

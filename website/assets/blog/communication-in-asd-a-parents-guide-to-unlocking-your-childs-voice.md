@@ -77,7 +77,7 @@ The ultimate goal of supporting communication differences is not to force a neur
 
 When you learn to look past the absence of traditional spoken words and begin reading the rich, non-verbal cues your child is already outputting, you alleviate the underlying pressure that causes sensory and behavioral meltdowns.
 
-At [On Target ABA](https://ontargetaba.com/about/), our clinical teams build customized, compassionate care pathways centered on Functional Communication Training (FCT). Our Board Certified Behavior Analysts (BCBAs) work closely with parents to integrate visual supports, speech-generating tablet apps, and naturalistic learning targets directly into your household’s daily lifestyle. We help ensure that your child can express their unique personality, needs, and choices confidently and completely.
+At [On Target ABA](/about), our clinical teams build customized, compassionate care pathways centered on Functional Communication Training (FCT). Our Board Certified Behavior Analysts (BCBAs) work closely with parents to integrate visual supports, speech-generating tablet apps, and naturalistic learning targets directly into your household’s daily lifestyle. We help ensure that your child can express their unique personality, needs, and choices confidently and completely.
 
 ## The Core Challenges and Unique Rewards
 
@@ -97,6 +97,6 @@ The Rewards
 
 ## Kickstart Your Behavioral Health Journey
 
-At [On Target ABA](https://ontargetaba.com/job-application/), we know that our clinical care is only as exceptional as the Registered Behavior Technicians delivering it. That is why we don’t just hire certified staff—we actively recruit passionate individuals and fund their complete 40-hour training, competency assessments, and exam preparation packages.
+At [On Target ABA](/job-application), we know that our clinical care is only as exceptional as the Registered Behavior Technicians delivering it. That is why we don’t just hire certified staff—we actively recruit passionate individuals and fund their complete 40-hour training, competency assessments, and exam preparation packages.
 
 Whether you are a seasoned childcare worker, a psychology student looking for clinical hours, or simply someone eager to make a tangible difference in local communities like Mayfield and Columbus, we provide the mentorship, competitive compensation, and structured support systems you need to launch a thriving career.

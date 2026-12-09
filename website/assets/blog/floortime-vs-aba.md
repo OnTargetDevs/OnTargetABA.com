@@ -14,7 +14,7 @@ hidden: false
 
 ABA and Floortime therapy take different approaches to autism treatment. In ABA, the therapist chooses a skill or behavior to work on and divides it into smaller steps, using positive reinforcement as your child learns. On the other hand, Floortime (officially known as DIR Floortime) follows your child’s interests, with the therapist joining the child in play and building longer, more involved interactions 
 
-These differences shape both therapy sessions and how progress is assessed. Continue reading as [On Target ABA](https://ontargetaba.com/) unpacks the key differences between DIR Floortime vs ABA, and how to choose the best therapy option for your child. 
+These differences shape both therapy sessions and how progress is assessed. Continue reading as [On Target ABA](/) unpacks the key differences between DIR Floortime vs ABA, and how to choose the best therapy option for your child. 
 
 ## Key Takeaways on Floortime Therapy vs ABA
 
@@ -101,7 +101,7 @@ When weighing ABA vs Floortime therapy, a [developmental assessment](/blog/posts
 
 Ask the therapist about their training and experience with children who have needs similar to your child’s. Ask what happens during sessions, including which goals they plan to address and how they record changes.
 
-Additionally, the services available where you live will narrow the options. ABA has more providers and broader insurance coverage, while some areas have few therapists trained in Floortime. Check the [clinic’s location](https://ontargetaba.com/locations/), schedule, cost, and insurance requirements before choosing a provider.
+Additionally, the services available where you live will narrow the options. ABA has more providers and broader insurance coverage, while some areas have few therapists trained in Floortime. Check the [clinic’s location](/locations), schedule, cost, and insurance requirements before choosing a provider.
 
 Your child’s needs can change, so the first choice does not have to determine their therapy throughout childhood. Review treatment goals with the therapist and watch for the changes identified in the plan, both during sessions and at home. If those changes don’t happen, discuss revising the goals or trying another form of therapy.
 
@@ -109,7 +109,7 @@ Your child’s needs can change, so the first choice does not have to determine 
 
 Deciding between Floortime vs ABA (or finding a way to combine them) comes down to what your child needs and how they respond to each approach. At On Target ABA, our team works closely with families to build individualized treatment plans that support meaningful growth. 
 
-If you’re exploring ABA therapy for your child, we’re here to answer your questions and help you take the next step. [Contact On Target ABA](https://ontargetaba.com/contact/) today to learn more about our services and schedule a consultation. 
+If you’re exploring ABA therapy for your child, we’re here to answer your questions and help you take the next step. [Contact On Target ABA](/contact) today to learn more about our services and schedule a consultation. 
 
 ## Frequently Asked Questions on ABA Therapy vs DIR Floortime
 

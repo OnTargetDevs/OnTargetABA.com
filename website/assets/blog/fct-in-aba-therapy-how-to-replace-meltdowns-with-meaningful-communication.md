@@ -127,7 +127,7 @@ Implementing FCT in ABA therapy does more than just lower daily stress levels; i
 
 FCT is not a one-size-fits-all quick fix. It is a highly tailored behavioral intervention that requires consistency, patience, and professional guidance.
 
-[At On Target ABA](https://ontargetaba.com/our-process/), our team of compassionate BCBAs and Registered Behavior Technicians (RBTs) designs individualized FCT protocols that align seamlessly with your child’s unique strengths and needs. We don’t just work with your child in isolation—we prioritize intensive caregiver coaching to ensure you feel entirely confident implementing these tools across home, school, and community environments.
+[At On Target ABA](/our-process), our team of compassionate BCBAs and Registered Behavior Technicians (RBTs) designs individualized FCT protocols that align seamlessly with your child’s unique strengths and needs. We don’t just work with your child in isolation—we prioritize intensive caregiver coaching to ensure you feel entirely confident implementing these tools across home, school, and community environments.
 
 ## Start Building a Communication Playbook Today
 
@@ -135,4 +135,4 @@ You do not have to handle the stress of unpredictable behaviors and communicatio
 
 ---
 
-*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 Contact On Target ABA today to [schedule an intake assessment](https://ontargetaba.com/pre-intake-form/) and learn how our personalized center-based and in-home ABA therapy programs can support your family’s journey toward meaningful communication.*
+*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 Contact On Target ABA today to [schedule an intake assessment](/pre-intake-form) and learn how our personalized center-based and in-home ABA therapy programs can support your family’s journey toward meaningful communication.*

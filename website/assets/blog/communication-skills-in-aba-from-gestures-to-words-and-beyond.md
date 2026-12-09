@@ -40,7 +40,7 @@ ABA therapy helps children move from simple communication forms (like gestures) 
 
 **1. Manding (Requesting Needs and Wants)**
 
-This is often the first step in [ABA communication programs](https://ontargetaba.com/center-based-aba-therapy/). Children learn that when they use a word, gesture, or symbol, they get what they want — building motivation to communicate.
+This is often the first step in [ABA communication programs](/center-based-aba-therapy). Children learn that when they use a word, gesture, or symbol, they get what they want — building motivation to communicate.
 
 **Example:** A child points to a ball → therapist says "Ball!" and hands it to them → child learns that communication works.
 
@@ -134,4 +134,4 @@ Through collaboration, parent training, and compassionate support, we help famil
 
 Communication is more than speech — it's connection, understanding, and belonging. With the support of ABA therapy, children learn to express themselves in ways that bring their world closer.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we celebrate every sound, sign, and smile as a step forward — because finding your voice means finding your freedom.
+At [On Target ABA](/our-process), we celebrate every sound, sign, and smile as a step forward — because finding your voice means finding your freedom.

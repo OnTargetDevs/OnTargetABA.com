@@ -193,4 +193,4 @@ It is one of the most foundational tools in [ABA therapy](/blog/posts/myths-abou
 
 And the progress you see—even the small steps—is worth celebrating.
 
-If you ever have questions about your child's sensory needs or progress, your [On Target ABA](https://ontargetaba.com/contact/) team is always here to guide you, explain the data, and support your child's growth with care and intention.
+If you ever have questions about your child's sensory needs or progress, your [On Target ABA](/contact) team is always here to guide you, explain the data, and support your child's growth with care and intention.

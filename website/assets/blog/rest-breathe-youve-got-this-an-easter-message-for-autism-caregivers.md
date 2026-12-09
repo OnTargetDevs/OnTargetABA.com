@@ -172,9 +172,9 @@ Rest a little. Breathe a little. You've got this.
 
 *At On Target ABA, we walk alongside families every step of the way — not just in the therapy room, but through every season of this journey. If your family is looking for support, we're here.*
 
-[→ Learn about our Ohio center locations](https://ontargetaba.com/locations/)
-[→ Read about our center-based ABA therapy](https://ontargetaba.com/center-based-aba-therapy/)
-[→ Contact us to ask about ASP enrollment](https://ontargetaba.com/contact/)
+[→ Learn about our Ohio center locations](/locations)
+[→ Read about our center-based ABA therapy](/center-based-aba-therapy)
+[→ Contact us to ask about ASP enrollment](/contact)
 [→ Read: ABA at home vs. center vs. school — which is right for your child?](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 
 > *The Autism Scholarship Program can fund both your child's therapy and education — at On Target ABA, those two things happen in one place.*

@@ -149,7 +149,7 @@ From our Autism Scholarship Program (ASP) classrooms to our center-based therapy
 
 ### Conclusion: Celebrating Effort, Not Just Outcomes
 
-Positive reinforcement is [the heartbeat of ABA therapy](https://ontargetaba.com/our-services/) — transforming effort into achievement and challenges into victories.
+Positive reinforcement is [the heartbeat of ABA therapy](/our-services) — transforming effort into achievement and challenges into victories.
 
 When children are encouraged instead of corrected, they learn to try again, explore, and grow.
 

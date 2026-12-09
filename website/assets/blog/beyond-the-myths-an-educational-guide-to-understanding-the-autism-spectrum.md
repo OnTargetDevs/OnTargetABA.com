@@ -95,8 +95,8 @@ For families navigating developmental pathways, you do not have to walk this jou
 
 What is one way you practice inclusion or support neurodiversity in your local community? Let us know in the comments below to keep the conversation going!
 
-If you are looking for personalized, family-focused support designed to help your child achieve their next developmental milestone,[explore our comprehensive ABA therapy programs today.](https://ontargetaba.com/)
+If you are looking for personalized, family-focused support designed to help your child achieve their next developmental milestone,[explore our comprehensive ABA therapy programs today.](/)
 
 ---
 
-*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 [Contact us today](https://ontargetaba.com/contact/) to learn how professional ABA therapy and evidence-based caregiver coaching can support your entire family’s athletic and developmental journey.*
+*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 [Contact us today](/contact) to learn how professional ABA therapy and evidence-based caregiver coaching can support your entire family’s athletic and developmental journey.*

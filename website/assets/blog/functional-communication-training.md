@@ -20,7 +20,7 @@ Trips to the store end with Noah either screaming or running away.
 
 It’s frustrating, it’s exhausting, it can be heartbreaking. It’s also a smart strategy. Nonverbal kids, or kids who find spoken words very difficult, often use behavior to get their needs met. It’s communication too – but a kind of communication that is draining for you and your kiddo alike.
 
-Functional communication training is the ABA approach that teaches your child a smoother way to communicate their needs. At [On Target ABA](https://ontargetaba.com/), we’ve seen it change families’ lives.
+Functional communication training is the ABA approach that teaches your child a smoother way to communicate their needs. At [On Target ABA](/), we’ve seen it change families’ lives.
 
 ## Key Takeaways About Functional Communication Training
 
@@ -129,11 +129,11 @@ Usually, especially if everyone is consistent, the extinction burst doesn’t la
 
 ## How We Use FCT at On Target ABA
 
-At On Target ABA, FCT is taught during play and real routines, with a gym in every center that includes swings, slides, and climbing toys so your kiddo learns through fun and stimulation. We keep our BCBA caseloads low, so the BCBA knows each child’s plan and can adjust FCT closely. We offer [center-based ABA in Ohio](https://ontargetaba.com/locations/aba-therapy-in-ohio/) and [Utah](https://ontargetaba.com/locations/aba-therapy-utah/); in Ohio, skills can also be taught or generalized at home, at school, or at daycare.
+At On Target ABA, FCT is taught during play and real routines, with a gym in every center that includes swings, slides, and climbing toys so your kiddo learns through fun and stimulation. We keep our BCBA caseloads low, so the BCBA knows each child’s plan and can adjust FCT closely. We offer [center-based ABA in Ohio](/locations) and [Utah](/salt-lake-city); in Ohio, skills can also be taught or generalized at home, at school, or at daycare.
 
 ### Getting Started With FCT at On Target ABA
 
-Imagine your kiddo asking for a snack, telling you they need a break, or saying “all done” in a way that works for them, without the frustration and meltdowns. That’s what functional communication training can unlock. [Reach out to our team](https://ontargetaba.com/contact/) and let’s talk about how we can help your child find their voice. We have centers across Ohio and Utah, and we accept most major insurance plans, including many Medicaid plans, and Ohio’s Autism Scholarship, so the first step is just a conversation away.
+Imagine your kiddo asking for a snack, telling you they need a break, or saying “all done” in a way that works for them, without the frustration and meltdowns. That’s what functional communication training can unlock. [Reach out to our team](/contact) and let’s talk about how we can help your child find their voice. We have centers across Ohio and Utah, and we accept most major insurance plans, including many Medicaid plans, and Ohio’s Autism Scholarship, so the first step is just a conversation away.
 
 ## FAQs About Functional Communication Training
 

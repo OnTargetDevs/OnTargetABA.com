@@ -134,4 +134,4 @@ At On Target ABA, our team works closely with each child and family to build rea
 
 ---
 
-*If you’d like to learn more about how ABA therapy can support your child’s literacy development, reach out to our team at [On Target ABA](https://ontargetaba.com/about/) today.*
+*If you’d like to learn more about how ABA therapy can support your child’s literacy development, reach out to our team at [On Target ABA](/about) today.*

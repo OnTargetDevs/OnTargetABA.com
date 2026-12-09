@@ -16,7 +16,7 @@ hidden: false
 
 ## 
 
-## So how do you know which one fits your child’s needs, or whether they could benefit from both? At [On Target ABA](https://ontargetaba.com/), our certified BCBAs provide ABA therapy as part of a child’s broader treatment plan, drawing on hands-on experience working with children across the autism spectrum. Below, we break down ABA vs. CBT, how each therapy works, where they differ, and which age groups or needs each one tends to fit best.
+## So how do you know which one fits your child’s needs, or whether they could benefit from both? At [On Target ABA](/), our certified BCBAs provide ABA therapy as part of a child’s broader treatment plan, drawing on hands-on experience working with children across the autism spectrum. Below, we break down ABA vs. CBT, how each therapy works, where they differ, and which age groups or needs each one tends to fit best.
 
 ## Key Takeaways on ABA Therapy vs CBT
 
@@ -140,7 +140,7 @@ On the other hand, CBT is suitable for all ages from older children through to t
 
 ### ABA Therapy at On Target ABA
 
-On Target ABA provides individualized, evidence-based ABA therapy designed to build communication, social, play, and daily living skills in ways that translate to everyday life. With center-based, in-home, and school-based options, families can find care suited to their child’s needs and routines. Contact [On Target](https://ontargetaba.com/contact/) ABA today to learn more about available therapy programs and take the first step toward a personalized treatment plan.
+On Target ABA provides individualized, evidence-based ABA therapy designed to build communication, social, play, and daily living skills in ways that translate to everyday life. With center-based, in-home, and school-based options, families can find care suited to their child’s needs and routines. Contact [On Target](/contact) ABA today to learn more about available therapy programs and take the first step toward a personalized treatment plan.
 
 ## **FAQs on ABA Therapy vs CBT**
 

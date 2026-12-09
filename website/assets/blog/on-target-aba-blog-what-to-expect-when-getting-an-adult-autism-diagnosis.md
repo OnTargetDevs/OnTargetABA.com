@@ -16,7 +16,7 @@ hidden: false
 
 For many adults, seeking an autism diagnosis is a major step toward understanding themselves better. Some have spent years wondering why certain things feel harder, why social situations feel exhausting, or why they experience the world differently. Others reach out because their child was diagnosed and they start seeing similar patterns in themselves. Regardless of the reason, pursuing an adult autism diagnosis can bring real clarity, relief, and validation.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we support families at every stage of the autism journey — including adults who are exploring evaluation for the first time. While we focus on ABA therapy for children, we know that an accurate diagnosis helps every member of the family thrive. This guide breaks down what adults can expect so the process feels less overwhelming and more empowering.
+At [On Target ABA](/our-process), we support families at every stage of the autism journey — including adults who are exploring evaluation for the first time. While we focus on ABA therapy for children, we know that an accurate diagnosis helps every member of the family thrive. This guide breaks down what adults can expect so the process feels less overwhelming and more empowering.
 
 ### Why Some Adults Seek an Autism Diagnosis Later in Life
 

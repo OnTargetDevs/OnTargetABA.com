@@ -12,7 +12,7 @@ hidden: false
 ---
 # ABA Interventions for Elopement
 
-Your child slips out the door while you’re answering the phone. Or they bolt across a parking lot the second you let go of their hand. If that sounds familiar, you’re not alone, and at [On Target ABA](https://ontargetaba.com/), it’s one of the most common safety concerns families bring to us.
+Your child slips out the door while you’re answering the phone. Or they bolt across a parking lot the second you let go of their hand. If that sounds familiar, you’re not alone, and at [On Target ABA](/), it’s one of the most common safety concerns families bring to us.
 
 Elopement is one of the most common safety concerns for families that include children with autism. It is also one of the most targeted behaviors in ABA therapy because it happens often and the risks are serious. Elopement ABA interventions give parents a structured way to understand why it happens and reduce it. This guide covers how that works.
 
@@ -47,7 +47,7 @@ ABA elopement strategies follow a set process. For families looking into how to 
 3. **Implementation:** Therapists and caregivers use the plan everywhere your child spends time, from home to school to communal spaces like the park down the block.
 4. **Review:** The BCBA tracks data and adjusts the plan as your child’s behavior changes.
 
-No two plans look the same. A child who runs to escape homework needs a different plan than a child who runs toward the pool next door. On Target ABA’s [in-home therapists](https://ontargetaba.com/in-home-aba-therapy/) and [treatment centers](https://ontargetaba.com/our-services/) run this same process for every child who comes to us with elopement concerns, ensuring every child gets the personalized treatment they deserve. 
+No two plans look the same. A child who runs to escape homework needs a different plan than a child who runs toward the pool next door. On Target ABA’s [in-home therapists](/in-home-aba-therapy) and [treatment centers](/our-services) run this same process for every child who comes to us with elopement concerns, ensuring every child gets the personalized treatment they deserve. 
 
 ## Learn the ABA Interventions for Elopement
 
@@ -119,7 +119,7 @@ For children with elopement in high-functioning autism, the same principles appl
 
 Elopement is serious, but it can be treated. ABA looks at why your child runs and builds a plan around that answer. It teaches new skills and adds safety supports, training the adults in your child’s life to respond the same way.
 
-If your child is eloping now, start with the safety steps at home while you look for help. Then reach out to a qualified ABA provider. At On Target ABA, our team can assess your child and build a plan that fits your family. [Contact us](https://ontargetaba.com/contact/) to get started.
+If your child is eloping now, start with the safety steps at home while you look for help. Then reach out to a qualified ABA provider. At On Target ABA, our team can assess your child and build a plan that fits your family. [Contact us](/contact) to get started.
 
 ## Frequently Asked Questions About ABA Interventions for Elopement
 

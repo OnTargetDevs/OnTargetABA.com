@@ -14,7 +14,7 @@ hidden: false
 
 Your child can’t finish a task. They blurt out answers before thinking. They may leave their seat during an activity or lose track halfway through a set of directions. If your child is autistic, those signs can overlap with ADHD. So it’s fair to wonder if ABA therapy for ADHD is a real option.
 
-At [On Target ABA](https://ontargetaba.com/), we hear this question from families across Ohio and Utah. The honest answer is partly. ABA therapy for ADHD can help with certain behaviors linked to ADHD. It is not a standard, stand-alone treatment for the condition.
+At [On Target ABA](/), we hear this question from families across Ohio and Utah. The honest answer is partly. ABA therapy for ADHD can help with certain behaviors linked to ADHD. It is not a standard, stand-alone treatment for the condition.
 
 This post explains what ABA does, where it helps, and where it falls short. That way, you can decide what to bring up with your child’s care team.
 
@@ -27,7 +27,7 @@ This post explains what ABA does, where it helps, and where it falls short. That
 
 ## What is ABA Therapy?
 
-[**Applied Behavior Analysis**](https://ontargetaba.com/everything-you-need-to-know-aba-therapy/) **(ABA) is a therapy built on how behavior is learned and changed.** A therapist looks at what happens before a behavior, what the behavior looks like, and what follows it. Then they adjust those pieces to build useful skills and reduce behaviors that get in the way. 
+[**Applied Behavior Analysis**](/aba-therapy-guide) **(ABA) is a therapy built on how behavior is learned and changed.** A therapist looks at what happens before a behavior, what the behavior looks like, and what follows it. Then they adjust those pieces to build useful skills and reduce behaviors that get in the way. 
 
 ABA is best known as a therapy for autism. At On Target ABA, a Board Certified Behavior Analyst (BCBA) designs each plan, and Registered Behavior Technicians (RBTs) carry it out in one-on-one sessions. Progress is tracked with data. 
 
@@ -94,7 +94,7 @@ ABA has limits when being used to treat ADHD, and it helps to know them up front
 
 - It does not treat the neurology behind ADHD. ABA builds skills and changes how a child responds. It doesn’t change how the brain regulates attention, which is why medication is often part of the plan.
 - Results vary. Progress depends heavily on the child and their goals, and of course on how consistently strategies are used.
-- Insurance coverage can be a barrier. Plans often cover ABA for an autism diagnosis but may not for ADHD alone. Check your plan, or see our [insurance page](https://ontargetaba.com/insurance/).
+- Insurance coverage can be a barrier. Plans often cover ABA for an autism diagnosis but may not for ADHD alone. Check your plan, or see our [insurance page](/insurance).
 - It depends on parents and teachers. Skills stick a lot better when used outside of sessions. Your BCBA can train you and your child’s teachers, but it takes time and steady follow-through.
 - Goals have to fit the child. A plan built only around sitting still and complying misses the point. A good plan teaches skills like asking for a break or using a tool to stay focused, and it accounts for a child’s need to move.
 
@@ -108,7 +108,7 @@ If you’re unsure what’s behind your child’s behaviors, starting with an ev
 
 At On Target ABA, our BCBAs and RBTs build each child’s plan around their needs. We serve families through center-based, in-home, and at-school ABA programs in Ohio and Utah.
 
-Not sure if ABA is the right fit for your child’s attention and behavior? [Get in touch](https://ontargetaba.com/contact/) with On Target ABA and our team will talk through your options with you.
+Not sure if ABA is the right fit for your child’s attention and behavior? [Get in touch](/contact) with On Target ABA and our team will talk through your options with you.
 
 ## FAQs on ABA Therapy for ADHD
 

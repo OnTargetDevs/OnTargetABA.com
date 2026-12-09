@@ -104,7 +104,7 @@ If[anything about your child’s behavior worries you](https://www.rileychildren
 
 Fever days don’t have to be overwhelming days. A calm environment, a familiar routine, attentive hydration, and clear, simple communication go a long way toward keeping your child comfortable while their body fights off illness. Pair those sensory-aware strategies with standard pediatric fever guidelines, and you’ll be equipped to handle almost anything cold and flu season brings — while knowing exactly when it’s time to bring in your child’s doctor.
 
-If you’d like more individualized strategies for supporting your child through everyday transitions, sensory challenges, or routine disruptions, our team at [On Target ABA is here to help.](https://ontargetaba.com/about/)
+If you’d like more individualized strategies for supporting your child through everyday transitions, sensory challenges, or routine disruptions, our team at [On Target ABA is here to help.](/about)
 
 ---
 

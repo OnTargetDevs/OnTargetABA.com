@@ -160,14 +160,14 @@ Remember to take care of yourself too. Long indoor days are [tiring for parents 
 
 Flexibility is a skill, and like any skill, it can be taught. [ABA therapy helps children learn to cope with changes in routine](/blog/posts/your-questions-about-aba-therapy-answered), tolerate new sensory experiences, communicate their needs, and use calming strategies when they feel overwhelmed. Therapists can also help families create visual schedules, social stories, and step-by-step plans for challenges like getting dressed for winter.
 
-At [On Target ABA](https://ontargetaba.com/everything-you-need-to-know-aba-therapy/), we support children ages 2–12 through center-based, home-based, and school-based programs in Ohio and Utah. Our team works with families to build real-life skills for every season, including the rainy and snowy ones.
+At [On Target ABA](/aba-therapy-guide), we support children ages 2–12 through center-based, home-based, and school-based programs in Ohio and Utah. Our team works with families to build real-life skills for every season, including the rainy and snowy ones.
 
 ## Final Thoughts
 
 Rainy and snowy days don’t have to mean ruined days. With some planning, sensory-friendly activities, and patience, gray days can become time to learn, move, and connect. Start small, follow your child’s lead, and celebrate progress along the way.
 
-Want support building your child’s flexibility and coping skills? [Contact On Target ABA](https://ontargetaba.com/contact/) today to learn more about our ABA therapy services in Ohio and Utah. ☔❄️
+Want support building your child’s flexibility and coping skills? [Contact On Target ABA](/contact) today to learn more about our ABA therapy services in Ohio and Utah. ☔❄️
 
 ---
 
-*Ready to learn more? Reach out to [On Target ABA today](https://ontargetaba.com/contact/) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*
+*Ready to learn more? Reach out to [On Target ABA today](/contact) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*

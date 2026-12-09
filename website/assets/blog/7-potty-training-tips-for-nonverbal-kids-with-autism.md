@@ -136,7 +136,7 @@ The moment your child attempts to communicate a toileting need — no matter the
 
 Even with the best strategies, some children need more individualized support — and there is absolutely no shame in asking for it. If toilet training is not progressing despite consistent effort over several weeks or months, consider reaching out to:
 
-- An [autism-trained behavioral therapist](https://ontargetaba.com/our-process/) who can conduct a functional assessment and develop a personalized training plan
+- An [autism-trained behavioral therapist](/our-process) who can conduct a functional assessment and develop a personalized training plan
 - A pediatrician or gastroenterologist who can rule out medical issues like constipation, urinary tract infections, or GI discomfort that may be interfering with training
 - An occupational therapist who can address sensory sensitivities related to the bathroom environment
 

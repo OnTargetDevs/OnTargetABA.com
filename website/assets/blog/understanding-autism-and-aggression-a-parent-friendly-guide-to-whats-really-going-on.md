@@ -191,7 +191,7 @@ Reaching out for help is not a sign of failure. It's a sign of strength—and it
 
 ### How On Target ABA Supports Children and Families
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we take a gentle, individualized approach to supporting children with autism and aggression. We focus on:
+At [On Target ABA](/our-process), we take a gentle, individualized approach to supporting children with autism and aggression. We focus on:
 
 - connecting with your child through play
 - understanding the root cause of challenging behaviors

@@ -22,7 +22,7 @@ It is your child deciding what to do when their favorite blue shirt is in the wa
 
 For neurodivergent children, the intersection of [autism and critical thinking](https://www.healisautism.com/post/cultivating-critical-thinking-skills-children-autism) looks completely different than it does for neurotypical kids. While an autistic child might easily memorize complex patterns or display brilliant logic in a specialized area, they may simultaneously struggle to solve an everyday problem that requires cognitive flexibility.
 
-At [On Target ABA](https://ontargetaba.com/about/), we know that traditional, abstract parenting advice like “just think about your choices” doesn’t work for our kids. To build genuine critical thinking, we have to bridge the gap between clinical insight and daily, actionable home routines.
+At [On Target ABA](/about), we know that traditional, abstract parenting advice like “just think about your choices” doesn’t work for our kids. To build genuine critical thinking, we have to bridge the gap between clinical insight and daily, actionable home routines.
 
 ## 1. Build a Concrete “Problem-Solving Chain”
 
@@ -101,4 +101,4 @@ Be patient with the process. Give your child’s brain the visual supports, expl
 
 Every child’s developmental journey is completely unique, and generic approaches rarely yield long-term progress. If you are looking for highly personalized, compassionate ABA therapy services that focus on building real-world functional skills, communication, and independence, we are here for your family every single step of the way.
 
-Discover how our dedicated team can support your child’s growth. [Contact On Target ABA](https://ontargetaba.com/contact/) today to schedule a consultation and learn more about our individualized programs.
+Discover how our dedicated team can support your child’s growth. [Contact On Target ABA](/contact) today to schedule a consultation and learn more about our individualized programs.

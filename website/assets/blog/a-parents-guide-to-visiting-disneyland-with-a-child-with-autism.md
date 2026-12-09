@@ -139,7 +139,7 @@ Disneyland offers many lesser-known quiet spaces where your child can regulate, 
 
 These spaces can turn an overstimulated moment into a peaceful, successful experience.
 
-At [On Target ABA](https://ontargetaba.com/about/), we often teach children "break card" strategies — giving the child a visual cue to request a break. Bring a simple laminated break card if your child uses one at home or in therapy.
+At [On Target ABA](/about), we often teach children "break card" strategies — giving the child a visual cue to request a break. Bring a simple laminated break card if your child uses one at home or in therapy.
 
 ### Planning Meals and Avoiding Food Stress
 

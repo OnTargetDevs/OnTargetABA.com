@@ -26,7 +26,7 @@ While these challenges do not mean your child definitely needs ABA therapy, when
 
 ## What is ABA Therapy?
 
-ABA therapy, or Applied Behavior Analysis, is a therapy approach that helps children develop skills and reduce behaviors that interfere with daily life. It uses strategies such as modeling and prompting to improve communication, social interaction, learning, and independence. [ABA programs](https://ontargetaba.com/center-based-aba-therapy/) are individualized to each child’s needs and goals, making them a common form of support for children with autism and other developmental challenges.
+ABA therapy, or Applied Behavior Analysis, is a therapy approach that helps children develop skills and reduce behaviors that interfere with daily life. It uses strategies such as modeling and prompting to improve communication, social interaction, learning, and independence. [ABA programs](/center-based-aba-therapy) are individualized to each child’s needs and goals, making them a common form of support for children with autism and other developmental challenges.
 
 ## Common Signs a Child Might Need Behavioral Therapy
 
@@ -122,7 +122,7 @@ These little gestures will encourage your child’s progress and make it easier 
 
 ### Starting ABA Therapy at On Target ABA
 
-If you’re noticing worrying signs in your child, it may be helpful to seek a professional evaluation to better understand their needs and explore whether ABA therapy could provide support. If you would like to learn more about how ABA therapy could help your child, or how to get the ball rolling on evaluations and support, [reach out](https://ontargetaba.com/contact/) to us at On Target ABA. We’d love to help!
+If you’re noticing worrying signs in your child, it may be helpful to seek a professional evaluation to better understand their needs and explore whether ABA therapy could provide support. If you would like to learn more about how ABA therapy could help your child, or how to get the ball rolling on evaluations and support, [reach out](/contact) to us at On Target ABA. We’d love to help!
 
 ## Frequently Asked Questions on the Signs a Child Needs ABA Therapy
 

@@ -14,7 +14,7 @@ hidden: false
 
 A BCBA has recommended forty hours a week of ABA, your kid is struggling in school and the classroom setting seems counterproductive to their growth, or they’ve reached school age, but you don’t think they’re ready for it. In any of these cases, you may be wondering: does ABA therapy replace school, or only complement it? 
 
-The answer is more nuanced than you might think. Join [On Target ABA](https://ontargetaba.com/) to explore the options.
+The answer is more nuanced than you might think. Join [On Target ABA](/) to explore the options.
 
 ## Key Takeaways: Does ABA Therapy Replace School?
 
@@ -66,7 +66,7 @@ They work alongside each other, with each focusing on goals in its own area: ABA
 
 School gives kids lots of time around friends, through recess, group work, lunch, and everything in between. But for many children on the spectrum, being around other kids isn’t enough on its own to build social skills.
 
-That’s where ABA comes in. Your child’s RBT teaches the specific skills, like taking turns, joining a game, and reading other people’s cues. Every [On Target ABA center](https://ontargetaba.com/center-based-aba-therapy/) has a gym with swings, slides, and climbing toys, so kids practice these skills through real-life play.
+That’s where ABA comes in. Your child’s RBT teaches the specific skills, like taking turns, joining a game, and reading other people’s cues. Every [On Target ABA center](/center-based-aba-therapy) has a gym with swings, slides, and climbing toys, so kids practice these skills through real-life play.
 
 For social skills, the two work best together: ABA teaches the skills, and school gives your child the chance to use them every day.
 
@@ -80,7 +80,7 @@ Some kids go to school and then attend ABA therapy afterward at one of our state
 
 ### ABA Therapy At School
 
-On Target’s RBTs can support kids [in their schools](https://ontargetaba.com/school-based-aba-therapy/) in Ohio. That looks like your kiddo’s RBT working with them in the classroom or on the playground to strengthen the skills they use there in real time. This is a great option for kids who could use a boost specifically with school-related skills.
+On Target’s RBTs can support kids [in their schools](/school-based-aba-therapy) in Ohio. That looks like your kiddo’s RBT working with them in the classroom or on the playground to strengthen the skills they use there in real time. This is a great option for kids who could use a boost specifically with school-related skills.
 
 ### ABA Therapy as Part of the School Day: Ohio’s Autism Scholarship
 
@@ -99,7 +99,7 @@ It’s a big choice to make, so here’s a short checklist that can help you for
 
 ### ABA Therapy and School at On Target ABA
 
-Now you know your options, but that doesn’t mean you have to choose on your own. Our team is invested in your kiddo’s success, and that means we want them to get therapy wherever it will help them best. [Reach out to us](https://ontargetaba.com/contact/) to discuss what that looks like for your family. We’d love to talk through the decision with you.
+Now you know your options, but that doesn’t mean you have to choose on your own. Our team is invested in your kiddo’s success, and that means we want them to get therapy wherever it will help them best. [Reach out to us](/contact) to discuss what that looks like for your family. We’d love to talk through the decision with you.
 
 ## FAQs: Does ABA Therapy Replace School?
 

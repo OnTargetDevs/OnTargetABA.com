@@ -76,7 +76,7 @@ Each movement helps strengthen skills needed for everyday tasks such as feeding,
 
 Themed days naturally bring children together. Pajama Day created opportunities for peer encouragement, turn-taking, and shared excitement. Several children watched each other’s trees come to life, laughed together, and celebrated their creations.
 
-[ABA therapy](https://ontargetaba.com/about/) often focuses on strengthening social interactions. A fun, low-demand setting like this allows those skills to happen spontaneously.
+[ABA therapy](/about) often focuses on strengthening social interactions. A fun, low-demand setting like this allows those skills to happen spontaneously.
 
 ## Why Fun Days Matter in ABA Therapy
 

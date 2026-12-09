@@ -149,7 +149,7 @@ You don’t need to implement every strategy above at once. Pick one — whichev
 
 Real progress in autism parenting rarely comes from dramatic overhauls. It comes from small, intentional shifts that compound over time: a lighting change here, a communication tweak there, five minutes of caregiver breathing practice before the chaos of school drop-off.
 
-At [On Target ABA](https://ontargetaba.com/about/), our therapists work with families to identify exactly these kinds of high-leverage strategies — the ones that fit your child’s specific profile and your family’s daily life. Whether your child is in [center-based](https://ontargetaba.com/center-based-aba-therapy/), home-based, or school-based ABA therapy, our team is here to help you build a plan that actually works.
+At [On Target ABA](/about), our therapists work with families to identify exactly these kinds of high-leverage strategies — the ones that fit your child’s specific profile and your family’s daily life. Whether your child is in [center-based](/center-based-aba-therapy), home-based, or school-based ABA therapy, our team is here to help you build a plan that actually works.
 
 
 ---

@@ -141,4 +141,4 @@ Parents are always part of the process, so independence continues at home too.
 
 Encouraging independence in a child with autism means giving them the tools—and the confidence—to shine. With patience, clear routines, visual supports, and ABA strategies, your child can grow into a more confident and capable version of themselves.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we're here to walk with your family every step of the way.
+At [On Target ABA](/our-process), we're here to walk with your family every step of the way.

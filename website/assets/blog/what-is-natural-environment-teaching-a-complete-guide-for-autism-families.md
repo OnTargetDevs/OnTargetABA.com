@@ -211,7 +211,7 @@ Follow your child's lead during play. Embed language into daily routines. Use na
 
 At On Target ABA, Natural Environment Teaching is at the heart of how we work — because we believe that when a child is engaged, motivated, and joyful, that's when real learning happens.
 
-[→ Contact us to learn more about our approach to ABA therapy](https://ontargetaba.com/contact/)
+[→ Contact us to learn more about our approach to ABA therapy](/contact)
 
 [→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)
 

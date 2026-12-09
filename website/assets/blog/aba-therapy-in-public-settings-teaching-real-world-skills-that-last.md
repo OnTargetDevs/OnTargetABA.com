@@ -32,7 +32,7 @@ Because the ultimate goal isn't just learning skills — it's using them in the 
 
 ## Why Generalization Matters
 
-In [ABA therapy](https://ontargetaba.com/about/), we often talk about something called generalization. This simply means taking a learned skill and applying it in different environments.
+In [ABA therapy](/about), we often talk about something called generalization. This simply means taking a learned skill and applying it in different environments.
 
 For example:
 

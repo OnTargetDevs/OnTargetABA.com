@@ -148,7 +148,7 @@ Make sure your child hears as much about what they’re great at as what’s har
 
 Modern, thoughtful ABA therapy isn’t about making a child appear “less autistic.” At its best, it helps children build the skills they need to communicate, regulate, and advocate for themselves, while respecting who they are.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), our team focuses on meaningful goals that make daily life easier and more joyful for each child. That can include:
+At [On Target ABA](/our-process), our team focuses on meaningful goals that make daily life easier and more joyful for each child. That can include:
 
 - Functional communication, so your child can express needs, preferences, and feelings
 
@@ -170,4 +170,4 @@ What if my child gets upset? Stay calm, validate their feelings, and let them kn
 
 ---
 
-*Ready to learn more? Reach out to [On Target ABA today](https://ontargetaba.com/contact/) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*
+*Ready to learn more? Reach out to [On Target ABA today](/contact) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*

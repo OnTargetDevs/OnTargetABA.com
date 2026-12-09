@@ -254,4 +254,4 @@ They are about helping children move from "I can't" to "I can."
 
 And when daily routines become smoother, when transitions feel manageable, when tasks get started independently — confidence follows.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe that strengthening executive function is one of the most powerful ways to build independence for life.
+At [On Target ABA](/our-process), we believe that strengthening executive function is one of the most powerful ways to build independence for life.

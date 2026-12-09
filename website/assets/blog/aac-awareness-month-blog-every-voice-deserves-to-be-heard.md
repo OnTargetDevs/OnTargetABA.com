@@ -143,4 +143,4 @@ This October, take one small step: learn a few signs, model on a device, share t
 
 ---
 
-*Have questions about AAC or your child’s communication? [Contact OnTarget ABA](https://ontargetaba.com/contact/) to connect with our team in Ohio or Utah. We’re here to help your child be heard, in whatever way works best for them.*
+*Have questions about AAC or your child’s communication? [Contact OnTarget ABA](/contact) to connect with our team in Ohio or Utah. We’re here to help your child be heard, in whatever way works best for them.*

@@ -86,7 +86,7 @@ Imitating the movements of different animals is a highly reinforcing, naturalist
 
 ## 3. The Power of Integrated, Whole-Child Behavioral Care
 
-At [On Target ABA](https://ontargetaba.com/about/), we recognize that a child’s physical development is deeply intertwined with their behavioral and emotional success. If a child lacks the gross motor skills to safely play alongside peers during school recess, they face an elevated risk of social isolation, low self-esteem, and peer exclusion [Autism Parenting Magazine].
+At [On Target ABA](/about), we recognize that a child’s physical development is deeply intertwined with their behavioral and emotional success. If a child lacks the gross motor skills to safely play alongside peers during school recess, they face an elevated risk of social isolation, low self-esteem, and peer exclusion [Autism Parenting Magazine].
 
 Our customized Applied Behavior Analysis (ABA) care tracks don’t look at physical milestones in isolation. Our Board Certified Behavior Analysts (BCBAs) and Registered Behavior Technicians (RBTs) actively embed gross motor skill development directly into our naturalistic 1-on-1 therapy play routines [Rethink Behavioral Health, On Target ABA].
 

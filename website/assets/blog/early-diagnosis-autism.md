@@ -28,7 +28,7 @@ If you’re noticing concerns about your kiddo’s development, such as speech d
 
 Most parents who pause before pursuing an early diagnosis of autism are weighing real concerns: worry about putting a label on their child, doubt about how accurate a diagnosis can really be at a young age, or simply not being sure there’s enough to gain to make it worth the bother. These are fair questions, and they deserve honest answers rather than a push in either direction.
 
-This post is for parents on the fence. [On Target ABA](https://ontargetaba.com/) looks at the pros and cons of early autism diagnosis, so that you can reach a decision from a place of clarity.
+This post is for parents on the fence. [On Target ABA](/) looks at the pros and cons of early autism diagnosis, so that you can reach a decision from a place of clarity.
 
 ## Concerns Parents Have About Early Diagnosis of Autism
 
@@ -58,7 +58,7 @@ Does an early autism diagnosis help? The reality from the field is unequivocal: 
 
 ### 1. Early Diagnosis Gives Your Kiddo a Head Start
 
-A child’s brain develops at an incredible pace during the early years of development, widely accepted to be between birth and three years old. This is the period of peak neuroplasticity, when the brain is forming new neural connections at the fastest rate it ever will, and when those connections are most responsive to learning and environmental input. Early detection of autism during this window ensures that [therapy](https://ontargetaba.com/center-based-aba-therapy/) can tap into that rapid growth and help children build crucial communication, social, and daily living skills.
+A child’s brain develops at an incredible pace during the early years of development, widely accepted to be between birth and three years old. This is the period of peak neuroplasticity, when the brain is forming new neural connections at the fastest rate it ever will, and when those connections are most responsive to learning and environmental input. Early detection of autism during this window ensures that [therapy](/center-based-aba-therapy) can tap into that rapid growth and help children build crucial communication, social, and daily living skills.
 
 Many parents tell us they wish they had known sooner, because it would have given them access to the right support at this crucial time.
 
@@ -160,7 +160,7 @@ Our team supports families through every stage:
 
 - A warm, play-based, center-based environment built around early learners
 
-Taking the step toward evaluation is one of the most caring decisions you can make for your child. If you’re ready to move forward,[get in touch with us](https://ontargetaba.com/contact/) at On Target ABA so we can help make the journey easier, faster, and grounded in real expertise.
+Taking the step toward evaluation is one of the most caring decisions you can make for your child. If you’re ready to move forward,[get in touch with us](/contact) at On Target ABA so we can help make the journey easier, faster, and grounded in real expertise.
 
 ## FAQs About Early Diagnosis of Autism
 

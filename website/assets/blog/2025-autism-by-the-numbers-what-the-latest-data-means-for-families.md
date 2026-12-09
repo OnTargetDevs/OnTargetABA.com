@@ -64,7 +64,7 @@ A child diagnosed at 5 has already lost years of potential early intervention. T
 
 The autism can be reliably diagnosed by a specialist by age 2. The tools and expertise exist. What often stands between a timely diagnosis and a delayed one is awareness, access, and urgency — both among parents and among the pediatric and educational systems that interact with young children.
 
-This is why the [2025 report's emphasis on early identification](https://ontargetaba.com/early-intervention-autism-program/) is so important. And it's why at On Target ABA, we offer on-site autism evaluations — because reducing the gap between concern and diagnosis is one of the most direct ways to improve outcomes for children.
+This is why the [2025 report's emphasis on early identification](/early-intervention-autism-program) is so important. And it's why at On Target ABA, we offer on-site autism evaluations — because reducing the gap between concern and diagnosis is one of the most direct ways to improve outcomes for children.
 
 ### Healthcare Gaps: The Co-Occurring Condition Crisis
 
@@ -125,7 +125,7 @@ The 2025 Autism by the Numbers report is not just a summary of where things stan
 
 [→ Read the full 2025 Autism by the Numbers Annual Report at autismspeaks.org/autism-numbers-2025-annual-report](https://www.autismspeaks.org/autism-numbers-2025-annual-report)
 
-[→ Contact On Target ABA to learn about evaluations and therapy in Ohio and Utah](https://ontargetaba.com/contact/)
+[→ Contact On Target ABA to learn about evaluations and therapy in Ohio and Utah](/contact)
 
 [→ Read: What to do while you're on an ABA therapy waitlist](/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait)
 

@@ -20,7 +20,7 @@ Participating in sports is one of the most rewarding ways for a child to build p
 
 The good news? The right athletic outlet can be genuinely therapeutic. Structured physical activity has been clinically shown to reduce repetitive behaviors, lower daily anxiety levels, improve motor coordination, and promote healthy sleep patterns.
 
-At [On Target ABA](https://ontargetaba.com/about/), we work with families every day to bridge the gap between clinical behavioral goals and real-world milestones. Finding the right environment comes down to understanding your child’s unique sensory profile, communication style, and comfort with social dynamics. These practical, field-tested athletic tips and accommodations go far beyond standard advice to help your child thrive on the field, the court, or in the pool.
+At [On Target ABA](/about), we work with families every day to bridge the gap between clinical behavioral goals and real-world milestones. Finding the right environment comes down to understanding your child’s unique sensory profile, communication style, and comfort with social dynamics. These practical, field-tested athletic tips and accommodations go far beyond standard advice to help your child thrive on the field, the court, or in the pool.
 
 ## Individual vs. Team Sports: Which is Right for Your Child?
 
@@ -121,4 +121,4 @@ At On Target ABA, our highly trained therapists work hand-in-hand with families 
 
 ---
 
-*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 [Contact us today](https://ontargetaba.com/contact/) to learn how professional ABA therapy and evidence-based caregiver coaching can support your entire family’s athletic and developmental journey.*
+*📍 Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 [Contact us today](/contact) to learn how professional ABA therapy and evidence-based caregiver coaching can support your entire family’s athletic and developmental journey.*

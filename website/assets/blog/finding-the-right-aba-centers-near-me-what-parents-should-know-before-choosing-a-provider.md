@@ -171,4 +171,4 @@ When you search "ABA centers near me," you're not just looking for convenience �
 
 The right center will welcome your child exactly as they are, celebrate every milestone, and walk alongside your family through every step of growth.
 
-At [On Target ABA](https://ontargetaba.com/about/), we're more than a therapy provider — we're your partners in progress, your cheerleaders in growth, and your safe space for hope. 💙
+At [On Target ABA](/about), we're more than a therapy provider — we're your partners in progress, your cheerleaders in growth, and your safe space for hope. 💙

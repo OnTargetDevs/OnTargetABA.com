@@ -187,7 +187,7 @@ Coffee often becomes a stand-in for something deeper: a need for focus, energy, 
 
 - Parent training so families can carry strategies into everyday life
 
-OnTarget ABA provides ABA therapy and autism evaluations for families in Columbus, Worthington, and the Cleveland area in Ohio, and in Murray across the Salt Lake Valley in Utah. If you have questions about your child’s development, focus, or daily routines, our team is here to help. [*Contact OnTarget ABA*](https://ontargetaba.com/contact/)today to schedule a consultation.
+OnTarget ABA provides ABA therapy and autism evaluations for families in Columbus, Worthington, and the Cleveland area in Ohio, and in Murray across the Salt Lake Valley in Utah. If you have questions about your child’s development, focus, or daily routines, our team is here to help. [*Contact OnTarget ABA*](/contact)today to schedule a consultation.
 
 ## Frequently Asked QuestionsWhy does coffee make some people with ADHD sleepy? Caffeine may boost dopamine activity enough to quiet restlessness, which can feel like calm or even tiredness. Tolerance from regular use can also play a role.
 

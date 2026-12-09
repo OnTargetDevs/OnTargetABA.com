@@ -136,4 +136,4 @@ Learning how to act with people with autism isn’t about following a rigid chec
 
 ---
 
-*At [On Target ABA](https://ontargetaba.com/about/), we believe understanding and inclusion start with everyday actions. Whether you’re a parent navigating a new diagnosis, an educator supporting a student, or simply someone who wants to build more inclusive relationships, these principles create a foundation for meaningful, respectful connection with autistic individuals in every part of life.*
+*At [On Target ABA](/about), we believe understanding and inclusion start with everyday actions. Whether you’re a parent navigating a new diagnosis, an educator supporting a student, or simply someone who wants to build more inclusive relationships, these principles create a foundation for meaningful, respectful connection with autistic individuals in every part of life.*

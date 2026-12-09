@@ -14,7 +14,7 @@ hidden: false
 
 For children receiving ABA therapy, understanding what they respond well to can help therapists create a more personalized approach. A preference assessment in ABA helps your child’s therapist learn which items, activities, and experiences are most meaningful to them.
 
-Every child has their own interests and ways of engaging with the world. One child may enjoy playing with bubbles, while another may respond best to music, a favorite toy, a game, or time with someone they enjoy. Join [On Target](https://ontargetaba.com/) as we explore preference assessments and how they impact the success of therapy. 
+Every child has their own interests and ways of engaging with the world. One child may enjoy playing with bubbles, while another may respond best to music, a favorite toy, a game, or time with someone they enjoy. Join [On Target](/) as we explore preference assessments and how they impact the success of therapy. 
 
 ## **Key Takeaways on Preference Assessments in ABA**
 
@@ -137,7 +137,7 @@ This information can support skill development across areas such as communicatio
 
 Every child has unique strengths and needs, and entirely different ways of engaging with the world. Preference assessments help ABA therapists understand those differences and create more personalized therapy.
 
-At On Target, we’ve used preference assessments and ABA to help hundreds of children improve their language and communication, gain better play and social skills, and enhance their daily living skills. If you would like to learn more about preference assessments or ABA services, [contact On Target](https://ontargetaba.com/contact/) to speak with a member of our team.
+At On Target, we’ve used preference assessments and ABA to help hundreds of children improve their language and communication, gain better play and social skills, and enhance their daily living skills. If you would like to learn more about preference assessments or ABA services, [contact On Target](/contact) to speak with a member of our team.
 
 ## **FAQs on Preference Assessments in ABA**
 

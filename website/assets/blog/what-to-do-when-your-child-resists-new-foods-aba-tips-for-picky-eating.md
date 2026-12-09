@@ -133,7 +133,7 @@ These foundational skills influence how successful mealtimes feel.
 
 ### What Parents Can Do at Home to Support Food Flexibility
 
-[Home routines play a major role](https://ontargetaba.com/in-home-aba-therapy/) in helping picky eaters grow. These strategies are simple, gentle, and rooted in ABA principles.
+[Home routines play a major role](/in-home-aba-therapy) in helping picky eaters grow. These strategies are simple, gentle, and rooted in ABA principles.
 
 #### Start With Exposure Without Expectations
 

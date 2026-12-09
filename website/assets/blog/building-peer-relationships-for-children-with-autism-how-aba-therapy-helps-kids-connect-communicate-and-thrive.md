@@ -72,6 +72,6 @@ The goal is not to force friendship, but to create gentle opportunities for conn
 
 ### Every Child Deserves a Friend—And the Chance to Be Understood
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe every child deserves a community where they feel valued and supported. Friendships don't have to look the same for every child. Some children enjoy quiet play beside a peer, while others thrive in group games. What matters most is that each child feels safe, connected, and confident in their own strengths.
+At [On Target ABA](/our-process), we believe every child deserves a community where they feel valued and supported. Friendships don't have to look the same for every child. Some children enjoy quiet play beside a peer, while others thrive in group games. What matters most is that each child feels safe, connected, and confident in their own strengths.
 
 With compassionate support, individualized ABA therapy, and collaboration between families and providers, children with autism can build meaningful relationships that enrich their lives now and in the future.

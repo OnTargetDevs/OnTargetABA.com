@@ -37,7 +37,7 @@ This information forms your child's personalized Behavior Intervention Plan (BIP
 Your child's therapy team usually includes:
 
 * A BCBA who designs and monitors the program
-* A [Registered Behavior Technician (RBT)](https://ontargetaba.com/our-process/) who works one-on-one with your child
+* A [Registered Behavior Technician (RBT)](/our-process) who works one-on-one with your child
 * The parent(s) — the most important partners in progress
 
 At On Target ABA, we take time to build rapport first. A child who feels comfortable and safe will learn more effectively. The first few sessions often focus on pairing — building trust through play, laughter, and positive interaction.

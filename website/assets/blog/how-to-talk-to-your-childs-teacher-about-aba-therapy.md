@@ -83,7 +83,7 @@ The more consistently the adults in your child's life communicate and coordinate
 
 [→ Learn about parents as partners in ABA therapy](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference)
 
-[→ Contact us to discuss how we coordinate with schools](https://ontargetaba.com/contact/)
+[→ Contact us to discuss how we coordinate with schools](/contact)
 
 [→ Read: ABA at home vs. center vs. school](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 

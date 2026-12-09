@@ -97,4 +97,4 @@ We support families in building these skills early so that when adulthood arrive
 
 College transition programs fill the gap beautifully by giving students the tools, experiences, and confidence they need to thrive long-term. And with families, educators, and ABA teams working together, teens can walk into their future not just prepared — but proud.
 
-If you'd like help understanding your child's strengths, communication style, executive-function needs, or long-term goals, [our team at On Target ABA](https://ontargetaba.com/about/) is here to support your family every step of the way.
+If you'd like help understanding your child's strengths, communication style, executive-function needs, or long-term goals, [our team at On Target ABA](/about) is here to support your family every step of the way.

@@ -135,7 +135,7 @@ ABA therapy helps children learn foundational skills such as:
 *   Following routines
 *   Building independence
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we create individualized programs that meet children where they are and celebrate every step forward. Families are supported, educated, and deeply involved in the process.
+At [On Target ABA](/our-process), we create individualized programs that meet children where they are and celebrate every step forward. Families are supported, educated, and deeply involved in the process.
 
 ### Final Thoughts: You're Not Alone on This Journey
 

@@ -96,10 +96,10 @@ Importantly, ABA therapy also works on building tolerance — helping children g
 
 > "Your child isn't giving you a hard time. They're having a hard time. That's the most important reframe there is."
 
-[→ Learn about how On Target ABA builds individualized behavior support plans](https://ontargetaba.com/our-process/)
+[→ Learn about how On Target ABA builds individualized behavior support plans](/our-process)
 
 [→ Read: What happens in a first ABA session?](/blog/posts/the-first-week-of-aba-therapy-what-parents-can-expect)
 
 [→ Read: How long does ABA therapy take to work?](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
 
-[→ Contact us to get support for your child's behavioral challenges](https://ontargetaba.com/contact/)
+[→ Contact us to get support for your child's behavioral challenges](/contact)

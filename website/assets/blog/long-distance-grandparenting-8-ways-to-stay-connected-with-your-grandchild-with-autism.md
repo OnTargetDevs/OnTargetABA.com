@@ -178,7 +178,7 @@ On Target ABA serves children ages 2–12 across Ohio and Utah with center-based
 
 At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
-[→ Contact us to learn about our family-centered approach to ABA therapy](https://ontargetaba.com/contact/)
+[→ Contact us to learn about our family-centered approach to ABA therapy](/contact)
 
 [→ Read: Autism and siblings — supporting the whole family](/blog/posts/the-autism-response-team-a-free-resource-every-autism-family-should-know-about)
 

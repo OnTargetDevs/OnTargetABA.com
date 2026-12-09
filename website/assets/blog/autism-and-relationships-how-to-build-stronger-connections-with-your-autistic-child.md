@@ -160,4 +160,4 @@ If you’re in Ohio or Utah and want to learn how individualized ABA therapy can
 
 ---
 
-*Ready to learn more? Reach out to [On Target ABA today](https://ontargetaba.com/contact/) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*
+*Ready to learn more? Reach out to [On Target ABA today](/contact) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*

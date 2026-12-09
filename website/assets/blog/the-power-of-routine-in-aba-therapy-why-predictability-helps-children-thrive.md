@@ -152,4 +152,4 @@ When a child knows what to expect, they can finally relax into the rhythm of the
 
 If you're building [routines at home](/blog/posts/how-to-help-your-child-with-autism-build-independence-at-home) or curious how ABA can support your child, our team is here to help you every step of the way.
 
-[Learn more or start intake at OnTargetABA.com.](https://ontargetaba.com/contact/)
+[Learn more or start intake at OnTargetABA.com.](/contact)

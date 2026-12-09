@@ -106,4 +106,4 @@ CDC Autism Overview → [https://www.cdc.gov/autism](https://www.cdc.gov/autism)
 
 Autism and mitochondrial disease can occur together, but it is rare — and every child's experience looks different. What matters most is having a supportive team, a clear plan, and therapies tailored to your child's strengths.
 
-[On Target ABA](https://ontargetaba.com/our-process/) is here to walk this journey with you.
+[On Target ABA](/our-process) is here to walk this journey with you.

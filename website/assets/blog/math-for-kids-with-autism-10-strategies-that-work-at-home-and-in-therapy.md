@@ -200,8 +200,8 @@ Math success isn’t just about getting right answers. It’s about building a p
 
 Every child with autism has a unique way of seeing the world, and that includes the world of numbers. With visual supports, hands-on learning, clear steps, and a little creativity, math can become a place where your child feels capable and confident.
 
-If you’re looking for individualized support for your child’s learning and development, [On Target ABA offers center-based](https://ontargetaba.com/center-based-aba-therapy/), home-based, and school-based ABA therapy in Ohio and Utah. Contact our team today to learn how we can help your child build skills for school and everyday life.
+If you’re looking for individualized support for your child’s learning and development, [On Target ABA offers center-based](/center-based-aba-therapy), home-based, and school-based ABA therapy in Ohio and Utah. Contact our team today to learn how we can help your child build skills for school and everyday life.
 
 ---
 
-*Ready to learn more? Reach out to [On Target ABA today](https://ontargetaba.com/contact/) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*
+*Ready to learn more? Reach out to [On Target ABA today](/contact) to schedule a consultation and take the first step toward giving your child the strongest possible foundation for growth.*

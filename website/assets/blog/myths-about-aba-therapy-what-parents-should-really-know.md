@@ -174,6 +174,6 @@ Most of all, ABA is individualized. No two programs look the same — because no
 
 When parents understand the truth behind the myths, they can make confident decisions that align with their child's needs and values.
 
-At [On Target ABA](https://ontargetaba.com/our-process/), we believe every child has unlimited potential — and every family deserves a therapy experience grounded in compassion, partnership, and joy.
+At [On Target ABA](/our-process), we believe every child has unlimited potential — and every family deserves a therapy experience grounded in compassion, partnership, and joy.
 
 If you have questions about ABA, concerns about misinformation, or want to see what modern ABA looks like, we're here for you.
