@@ -12,6 +12,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-09
+
+### Added
+
+- upgrade BlogPosting JSON-LD image to ImageObject with dims, add wordCount
+
+
 ## [Unreleased] &mdash; 2026-12-08
 
 ### Added
