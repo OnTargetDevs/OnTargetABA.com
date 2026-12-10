@@ -5,68 +5,66 @@ category: Developmental Milestones, Early Intervention, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-ekaterina-bolovtsova-4866887-1024x683.jpg
 excerpt: For many families raising a child with autism, picky eating becomes one of the biggest daily challenges.
-read_time: 8 min read
+read_time: 5 min read
 source_url: "https://ontargetaba.com/2025/11/29/what-to-do-when-your-child-resists-new-foods-aba-tips-for-picky-eating/"
 draft: false
 hidden: false
 ---
 # What to Do When Your Child Resists New Foods: ABA Tips for Picky Eating
 
-### When Mealtime Feels Stressful, You're Not Alone
+## How do you get an autistic child to try new foods?
 
-For many families raising a child with autism, picky eating becomes one of the biggest daily challenges. Some children refuse certain textures. Others eat only one or two specific brands. Some will only eat crunchy food. Others avoid anything "wet." And nearly all parents worry: "Is my child getting enough nutrition? Am I doing something wrong?"
+Go in very small steps. A child might first look at a new food, then touch it, smell it, bring it to the lips, lick it, and only later take a crumb-sized bite, a small bite and a full bite. Pair the new food with foods your child already eats, keep each exposure short and predictable, and reward every bit of progress with praise, a sticker or a favorite toy.
 
-Let's start with the most important truth:
+## Why are some children scared to try new foods?
 
-**You are not doing anything wrong.**
+For autistic children, a food is also its texture, smell, sound, temperature, color and look, and they often feel those things far more intensely. A new food can feel uncomfortable or even frightening. Anxiety, rigid routines, fear of gagging and trouble chewing some textures can add to that fear.
 
-Picky eating in autism is incredibly common — and it often has deep sensory, emotional, and behavioral roots.
+## How can you introduce new foods without pressure?
 
-The good news is that autism picky eating ABA strategies can help your child move toward healthier, more flexible eating habits. ABA breaks food learning into tiny steps, reduces anxiety around meals, and helps families build calmer, more meaningful mealtime experiences.
+Put a new food on the plate with zero expectation that your child eats it, since seeing it again and again builds familiarity. Offer small choices, such as which plate or which fruit. Skip lines like "Just try one bite" and use calm phrases like "You can explore it," because pressure makes anxiety worse.
 
-This blog will guide you through why picky eating happens, how ABA supports change, and what you can try at home.
+## When mealtime feels stressful
 
-### Why Autistic Children May Resist New Foods
+For many families raising a child with autism, picky eating becomes one of the biggest daily challenges. Some children refuse certain textures or eat only one or two specific brands. Some will only eat crunchy food, and others avoid anything "wet." Nearly every parent wonders whether their child is getting enough nutrition and whether they are doing something wrong.
 
-Food isn't just food. It's texture, smell, sound, temperature, color, visual appearance, and sometimes even brand consistency. Autistic children experience these sensations far more intensely, which can make certain foods feel uncomfortable, unpredictable, or even frightening.
+You are not doing anything wrong. Picky eating is very common in autism, and it often has sensory, emotional and behavioral roots. ABA strategies break food learning into tiny steps and lower anxiety around meals, which helps children move toward more flexible eating and gives families calmer mealtimes.
 
-Here are some common reasons autistic children struggle with food variety:
+## Why autistic children resist new foods
 
-**Sensory sensitivities**
+Here are common reasons autistic children struggle with food variety:
 
-Your child might dislike mushy textures, loud crunching, unexpected flavors, or mixed foods.
+### Sensory sensitivities
 
-**Rigid preferences**
+Your child might dislike mushy textures, loud crunching, unexpected flavors or mixed foods.
 
-Routine helps autistic children feel safe — and food routines often become part of that comfort.
+### Rigid preferences
 
-**Anxiety around new experiences**
+Routine helps autistic children feel safe, and food routines often become part of that comfort.
 
-Trying a new food is a big sensory risk. Anxiety makes avoidance stronger.
+### Anxiety around new experiences
 
-**Fear of gagging or past negative experiences**
+Trying a new food is a big sensory risk, and anxiety makes avoidance stronger.
 
-A child who gagged once may deeply fear it happening again.
+### Fear of gagging or past negative experiences
 
-**Difficulty with oral motor skills**
+A child who gagged once may be very afraid of it happening again.
 
-Chewing certain textures may feel tiring, confusing, or uncomfortable.
+### Difficulty with oral motor skills
 
-**Strong emotional association**
+Chewing certain textures may feel tiring, confusing or uncomfortable.
 
-Food-related stress from past experiences can make children avoid certain situations entirely.
+### Strong emotional association
 
-Understanding the "why" helps families support children more compassionately — and more effectively.
+Stress around food in the past can make a child avoid certain situations entirely.
 
-### How Autism Picky Eating ABA Strategies Can Help
+## How ABA helps with picky eating
 
-ABA is not about forcing food. It is about gentle, supportive, step-by-step teaching that helps children feel safe and empowered. The goal is to help the child build trust with food, not to overwhelm them.
+ABA does not force food. It teaches step by step so your child can build trust with food without being overwhelmed.
 
-Here's how ABA supports meaningful change.
+#### 1. Breaking food challenges into tiny steps
 
-#### 1. Breaking Food Challenges Into Tiny, Achievable Steps
-
-Children who struggle with food often need smaller steps than other children. Instead of "Eat this carrot," an ABA approach might introduce:
+Instead of "Eat this carrot," an ABA approach might move through:
 
 * Looking at the food
 * Touching the food
@@ -77,24 +75,18 @@ Children who struggle with food often need smaller steps than other children. In
 * Taking a small bite
 * Taking a full bite
 
-These small steps build confidence, not pressure.
+#### 2. Pairing new foods with comfort and predictability
 
-#### 2. Pairing New Foods With Comfort, Safety, and Predictability
-
-When children feel safe, they explore more. ABA therapists create structured, positive food routines so new foods don't feel threatening.
-
-This might mean:
+Children explore more when they feel safe, so ABA therapists build structured, positive food routines. That might mean:
 
 * Eating in a familiar place
 * Using the same plate
 * Pairing new foods with safe foods
 * Offering short, predictable exposures
 
-Small predictability equals big progress.
+#### 3. Using reinforcement to celebrate bravery
 
-#### 3. Using Reinforcement to Celebrate Bravery
-
-Children learn faster when progress — even tiny progress — is rewarded. For autism picky eating [ABA programs, reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) might include:
+Children learn faster when even tiny progress is rewarded. In picky eating [ABA programs, reinforcement](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) might include:
 
 * Stickers
 * Small praise
@@ -102,25 +94,19 @@ Children learn faster when progress — even tiny progress — is rewarded. For 
 * A short break
 * A favorite video
 
-Reinforcement helps new food experiences feel safe rather than scary.
+#### 4. Creating a calm, low-pressure mealtime
 
-#### 4. Creating a Calm, Low-Pressure Mealtime Environment
-
-A peaceful environment decreases food anxiety. Some tips include:
+A peaceful setting lowers food anxiety. Some ideas:
 
 * Turning off the TV
 * Reducing overwhelming smells
 * Using calm tones
-* Encouraging but not pressuring
+* Encouraging without pressuring
 * Giving a clear time limit for meals
 
-Children thrive when mealtime feels predictable, not stressful.
+#### 5. Teaching the skills that eating depends on
 
-#### 5. Teaching Skills That Support Eating Behavior
-
-Some children struggle not with the food itself — but with the steps needed to eat.
-
-ABA helps children build:
+Some children struggle less with the food itself and more with the steps needed to eat. ABA helps children build:
 
 * Sitting tolerance
 * Following simple mealtime routines
@@ -129,63 +115,45 @@ ABA helps children build:
 * Drinking appropriately
 * Cleaning up after eating
 
-These foundational skills influence how successful mealtimes feel.
+## What parents can do at home
 
-### What Parents Can Do at Home to Support Food Flexibility
+[Home routines play a major role](/in-home-aba-therapy) in helping picky eaters grow. These strategies are simple and based on ABA principles.
 
-[Home routines play a major role](/in-home-aba-therapy) in helping picky eaters grow. These strategies are simple, gentle, and rooted in ABA principles.
+### Start with exposure and no expectations
 
-#### Start With Exposure Without Expectations
+Place a new food on the plate with zero pressure to eat it. Seeing a food regularly builds familiarity, which reduces fear, and sometimes that is the first win.
 
-Place a new food on the plate with zero pressure to eat it. Exposure alone builds familiarity, which reduces fear.
+### Offer choices
 
-Sometimes seeing a food regularly is the first victory.
-
-#### Offer Choices to Increase Control
-
-Many autistic children resist food because they feel out of control. Offering choice increases cooperation.
-
-Try:
+Many autistic children resist food because they feel out of control. Choices increase cooperation. Try:
 
 * "Do you want apples or bananas on your plate?"
 * "Do you want your food cut small or big?"
 * "Do you want blue or green plate?"
 
-Small choices empower your child.
+### Keep introductions short and predictable
 
-#### Keep Introductions Short and Predictable
+Skip the long battles. Keep exposures brief and positive; even one-minute exposures build long-term success.
 
-Instead of long battles, keep exposures brief and positive. Even one-minute exposures build long-term success.
+### Pair new foods with preferred foods
 
-#### Pair New Foods With Preferred Foods
+If your child loves chicken nuggets, place a new food near them. Linking the new food to something familiar helps reduce fear.
 
-If your child loves chicken nuggets, place a new food near them. Associating the new food with something familiar helps reduce fear.
+### Use calm, neutral language
 
-#### Use Calm, Neutral Language
-
-Avoid pressure or statements like "Just try one bite." Pressure increases anxiety.
-
-Try simple, neutral phrases like:
+Avoid pressure or statements like "Just try one bite," since pressure increases anxiety. Try phrases like:
 
 * "You can explore it."
 * "It's okay to look at it."
 * "You're doing great staying calm."
 
-Neutrality builds trust.
+### Keep a simple mealtime routine
 
-#### Keep a Simple Mealtime Routine
+Predictability helps children stay regulated. A typical routine might be: sit, try (or look at) the new food, eat safe foods, clean up, then get a reinforcer. The more predictable meals feel, the less overwhelming new foods seem.
 
-Predictability helps children stay regulated. A typical routine might be:
+## When to involve your ABA team
 
-Sit → Try (or look at) → Eat safe foods → Clean up → Reinforcer
-
-The more predictable meals feel, the less overwhelming new foods seem.
-
-### When to Involve Your ABA Team
-
-Many families need more structured support — and that's absolutely okay. ABA feeding programs are designed to help children progress safely and comfortably.
-
-Your team can help with:
+Many families need more structured support, and that's okay. ABA feeding programs are designed to help children progress safely and comfortably. Your team can help with:
 
 * Sensory food aversions
 * Oral motor challenges
@@ -195,14 +163,8 @@ Your team can help with:
 * Expanding diet variety
 * Reducing stress during meals
 
-Families working with On Target ABA in Cleveland, Columbus, Worthington, and Utah often share that feeding support made the biggest difference in daily life.
+Families working with On Target ABA in Cleveland, Columbus, Worthington, and Utah often say feeding support made the biggest difference in daily life.
 
-### Final Thoughts
+## Final thoughts
 
-Picky eating in autism is not stubbornness. It is not defiance. It is often anxiety, sensory overload, or fear packaged into a very real challenge.
-
-Your child isn't resisting to be difficult — they are trying to feel safe.
-
-With [ABA support, gentle reinforcement, predictable exposure](/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism), and a calm mealtime environment, your child can slowly learn to trust new foods, explore new textures, and eventually expand their diet in a way that feels comfortable.
-
-You never need to tackle this alone. We're here to support your child, your family, and your mealtime journey — every step of the way.
+Picky eating in autism is often anxiety, sensory overload or fear, and your child is trying to feel safe. With [ABA support, gentle reinforcement, predictable exposure](/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism) and a calm mealtime, your child can slowly learn to trust new foods, explore new textures and expand their diet in a way that feels comfortable. You don't have to handle this alone; we're here to support your child and your family.
