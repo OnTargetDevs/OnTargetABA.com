@@ -10,7 +10,7 @@ source_url: "https://ontargetaba.com/blog/stimming-and-autism-what-it-is-what-it
 draft: false
 hidden: false
 ---
-# Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressedby the Numbers: What the Latest Data Means for Families
+# Stimming and Autism: What It Is, What It Means, and Why It Should Never Be Suppressed
 
 ## What is stimming in autism?
 
