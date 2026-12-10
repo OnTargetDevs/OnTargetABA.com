@@ -3,7 +3,7 @@
   "announcementBar": {
     "text": "Opening Monday, Dec 14: our new Ridge Park center in Brooklyn",
     "linkLabel": "See the center",
-    "linkHref": "/ridge-park"
+    "linkHref": "/brooklyn-ohio"
   },
   "logo": {
     "src": "/assets/images/logo-2026.png",
@@ -194,6 +194,20 @@
       ],
       [
         "Mayfield, OH",
+        null
+      ]
+    ],
+    "/brooklyn-ohio": [
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Locations",
+        "/locations"
+      ],
+      [
+        "Ridge Park, Brooklyn, OH",
         null
       ]
     ],
@@ -780,6 +794,7 @@
     "/locations": "Locations",
     "/murray-utah": "Locations",
     "/mayfield-ohio": "Locations",
+    "/brooklyn-ohio": "Locations",
     "/gahanna-ohio": "Locations",
     "/reynoldsburg-ohio": "Locations",
     "/faqs": "FAQs",
@@ -899,6 +914,10 @@
         {
           "label": "Mayfield, OH",
           "href": "/mayfield-ohio"
+        },
+        {
+          "label": "Ridge Park, Brooklyn",
+          "href": "/brooklyn-ohio"
         },
         {
           "label": "Nela Park, East Cleveland",
