@@ -373,9 +373,8 @@ details[open] .pm::after{transform:rotate(0)}
 
     <div class="form-card" id="get-started" role="region" aria-labelledby="form-title">
       <h2 id="form-title">Let's Get Started!</h2>
-      <!-- JOTFORM PENDING: Dovid will supply the Cleveland Autism Testing HIPAA Jotform ID. Do NOT reuse the ABA form (263295263845163).
-           When the ID arrives, paste the same iframe + query-string script used on /cleveland-aba-therapy/ with the new ID (it passes gclid, utm_* and parentURL to the form). -->
-      <div class="jf-wrap" style="margin:16px 0 0;min-height:330px;display:grid;place-items:center"><p class="ph" style="text-align:center">Form placeholder: waiting for the Cleveland Autism Testing Jotform ID</p></div>
+      <!-- HIPAA Jotform 263436353148156 (Cleveland Autism Testing). Non-blocking iframe embed, same pattern as the other ad pages: passes the page's query string (gclid, utm_*) and parentURL to the form. -->
+      <div class="jf-wrap"><iframe id="JotFormIFrame-263436353148156" class="jf-frame" title="Let's Get Started!" allow="geolocation; microphone; camera; fullscreen" data-src="https://form.jotform.com/263436353148156" frameborder="0" style="min-width:100%;max-width:100%;height:420px;border:none;" scrolling="no"></iframe><script>(function(f){var p=location.href,i=p.indexOf("?"),q=i>-1?p.slice(i+1).split("&").map(function(x){var v=x.slice(x.indexOf("=")+1),e;try{e=encodeURIComponent(decodeURIComponent(v))}catch(r){e=v}return x.replace(v,e)}).join("&"):"";f.src=f.getAttribute("data-src")+"?"+(q?q+"&":"")+"parentURL="+encodeURIComponent(p)+"&jsForm=true";})(document.currentScript.previousElementSibling);</script></div>
       <p class="privacy"><svg aria-hidden="true"><use href="#i-lock"/></svg>We respect your privacy.</p>
       <img class="form-badge" src="/lp-assets/cleveland-aba-therapy/hipaa-badge.png" width="262" height="92" alt="HIPAA Compliance">
       <div class="speak">
