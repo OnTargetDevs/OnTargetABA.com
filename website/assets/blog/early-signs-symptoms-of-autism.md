@@ -5,131 +5,139 @@ category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/blog/images/early-signs-symptoms-of-autism/young-girl-holding-sign-that-says-autism.png
 excerpt: As a parent, it can be difficult to know whether certain behaviors are simply part of normal development or possible early signs of autism.
-read_time: 7 min read
+read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/03/26/early-signs-symptoms-of-autism/"
 draft: false
 hidden: false
 ---
-As a parent, it can be difficult to know whether certain behaviors are simply part of normal development or possible early signs of autism. Because of this, understanding how to recognize the early signs of autism is important, especially since earlier diagnosis and support are associated with better developmental outcomes. At [On Target ABA](/), we’ve seen that when parents are vigilant and informed, their children are more likely to receive the support they need.
+## What are the signs of autism in babies?
+
+The earliest signs show up in how a baby connects with you. Watch for limited social smiling and eye contact by six months, no back-and-forth sounds and smiles by 9 months, and no pointing, waving or response to their name by 12 months. One sign alone doesn't mean autism. A pattern that persists is worth raising with your pediatrician.
+
+## What are the signs of autism in newborns?
+
+In newborns and young infants, early signs may include limited eye contact, reduced response to voices, low social smiling, limited facial expressions, weak interest in caregivers, and unusual sensitivity to sounds or touch. Most of these differences become clearer between 6 and 24 months, as communication and social behaviors develop.
+
+## What are the signs of autism in a 1 year old?
+
+By 12 months, many babies babble, point to show you things they find interesting, wave "bye-bye," and respond to their name. A 1 year old who consistently doesn't respond to their name, or who doesn't point or wave by 12 months, is showing signs to mention to your pediatrician. If your child has no single words by 16 months, speak with your pediatrician.
+
+## Is early walking a sign of autism?
+
+Early walking alone is not a recognized sign of autism. Some autistic children reach physical milestones early, while others reach them later. The signs to watch involve communication, social interaction, behavior and sensory responses.
+
+## Knowing What to Watch For
+
+It can be hard to tell whether a behavior is normal development or an early sign of autism. Earlier diagnosis and support are associated with better developmental outcomes, so knowing what to look for matters. At [On Target ABA](/), we've seen that watchful, informed parents are more likely to get their children the support they need.
 
 ## Key Takeaways: Early Signs of Autism
 
-- Early signs of autism can appear as early as 6–18 months, often before a formal diagnosis is possible.
+- Early signs of autism can appear as early as 6 to 18 months, often before a formal diagnosis is possible.
 
-- Repetitive behaviors, strong routines, sensory sensitivities, and narrow interests may be early behavioral indicators.
+- Repetitive behaviors, strong routines, sensory sensitivities and narrow interests may be early behavioral indicators.
 
-- A pattern of behaviors matters more than a single sign, and not every child with these traits has autism.
+- A pattern of behaviors matters more than any single sign, and not every child with these traits has autism.
 
-- If concerns arise, parents should start with a pediatrician and request a developmental screening.
+- If you're concerned, start with your pediatrician and ask for a developmental screening.
 
-- Early intervention is strongly associated with improved communication, social skills, and independence outcomes.
+- Early intervention is strongly associated with better communication, social skills and independence.
 
 ## How Early Can You See Signs of Autism?
 
-Signs of autism can appear as early as 6 to 18 months of age. One of the challenges of recognizing early autism is that development itself is variable. Children hit milestones at different ages, and some variation is completely normal. But there are certain patterns and red flags that consistently signal a need for further evaluation.
+Signs of autism can appear as early as 6 to 18 months of age. Children hit milestones at different ages and some variation is normal, but certain patterns consistently signal a need for evaluation.
 
 ### Developmental Milestones at 6 Months
 
-Most babies are smiling socially and making eye contact by six months. Limited or absent social smiling and minimal eye contact may be early indicators worth noting.
+Most babies smile socially and make eye contact by six months. Limited or absent social smiling and little eye contact may be early signs worth noting.
 
-### Development Milestones at 9 Months
+### Developmental Milestones at 9 Months
 
-Babies typically share sounds, smiles, and facial expressions back and forth – what’s called joint attention. If your baby isn’t doing this, it’s worth mentioning to your pediatrician.
+Babies typically share sounds, smiles and facial expressions back and forth, which is called joint attention. If your baby isn't doing this, mention it to your pediatrician.
 
 ### Developmental Milestones at 12 Months
 
-By twelve months, many babies are babbling and beginning to use gestures such as pointing to show interest, not just to request something. Most also respond to their name when called, and consistent failure to do so can be an early sign worth noting. Simple social gestures like waving “bye-bye” typically start to emerge around this age as well.
+By twelve months, many babies are babbling and starting to use gestures, such as pointing to show interest and not only to ask for something. Most also respond to their name when called, and consistently not responding can be an early sign. Simple social gestures like waving "bye-bye" usually appear around this age too.
 
 At least a handful of words should be present. If your child has no single words by 16 months, speak with your pediatrician.
 
 ### Developmental Milestones at 24 Months
 
-By this stage, most children begin to use simple two-word phrases on their own, such as “more juice,” “daddy go,” or “no nap,” rather than just repeating what they hear. It’s also important to watch for any regression, such as losing words or social skills they previously had, as this can be a significant red flag at any age.
+By this stage, most children use simple two-word phrases on their own, such as "more juice," "daddy go," or "no nap," instead of only repeating what they hear. Also watch for regression, such as losing words or social skills your child used to have. Regression is a significant red flag at any age.
 
-## What Are Early Signs of Autism?
+## What Are the Early Signs of Autism?
 
-Early signs of autism appear in communication, social interaction, behavior, sensory response, and developmental milestones. These signs don’t confirm a diagnosis on their own, they indicate that an evaluation is worth pursuing. Many children display one or two of these characteristics without having autism. It’s the pattern, the persistence, and the combination of signs that matters most.
+Early signs of autism show up in communication, social interaction, behavior, sensory responses and developmental milestones. No single sign confirms a diagnosis, and many children show one or two without having autism. A combination of signs that persists means an evaluation is worth pursuing.
 
 ### Social Communication Signs of Autism in Children
 
-Social communication differences are among the most common and noticeable early signs of autism. Here are some common signs of autism in social communication:
+Social communication differences are among the most common and noticeable early signs:
 
 - Limited or inconsistent eye contact
 
-- Doesn’t respond to their name reliably
+- Doesn't respond to their name reliably
 
-- Doesn’t point or wave by 12 months
+- Doesn't point or wave by 12 months
 
-- Doesn’t show you things they find interesting
+- Doesn't show you things they find interesting
 
 - Seems to prefer being alone over social interaction
 
 - Difficulty understanding or using facial expressions
 
-### Language and Communication Signs of Autism In Infants
+### Language and Communication Signs of Autism in Infants
 
-Language and communication differences are also common early signs of autism. Here are some of the typical ones:
+Language differences are also common early signs:
 
-- Delayed speech development or loss of words previously acquired
+- Delayed speech, or losing words they had already learned
 
-- Echolalia, which is repeating words or phrases without apparent meaning (though some echolalia is typical in early development)
+- Echolalia, which is repeating words or phrases without apparent meaning (some echolalia is typical in early development)
 
-- Doesn’t use gestures to communicate (reaching, pointing, waving)
+- Doesn't use gestures to communicate, such as reaching, pointing or waving
 
-- Seems to use you as a tool rather than a social partner (e.g., places your hand on what they want without looking at you)
+- Seems to use you as a tool more than a social partner, for example placing your hand on what they want without looking at you
 
 ### Early Behavioral Indicators of Autism
 
-It can sometimes be difficult to distinguish these behaviors from typical childhood variation. Here are some things to look out for that may indicate a pattern worth paying attention to:
+These behaviors can be hard to tell apart from ordinary childhood variation. Look for a pattern of:
 
 - Repetitive movements (hand-flapping, rocking, spinning)
 
-- Strong insistence on sameness and routines, and significant distress when routines are disrupted
+- Strong insistence on sameness and routines, and real distress when a routine is disrupted
 
 - Unusual attachments to specific objects
 
 - Highly specific, narrow interests
 
-- Unusual sensory responses, like seeking intense sensory input or avoiding ordinary textures, sounds, or light
+- Unusual sensory responses, like seeking intense sensory input or avoiding ordinary textures, sounds or light
 
-## What Should I Do if I’m Concerned My Child Has Autism?
+## What Should I Do if I'm Concerned My Child Has Autism?
 
-If you’ve noticed the behaviors mentioned above and are concerned your child may have autism, it’s normal to feel overwhelmed. We’ve broken down the steps you can take to move forward with clarity and make the process as easy as possible.
+If you've noticed these behaviors and are worried, it's normal to feel overwhelmed. These steps can make the process clearer and easier.
 
 ### Step 1: Talk to Your Pediatrician
 
-Your first stop is your child’s pediatrician. Describe which signs you’ve noticed in your child, and write down specific behaviors you’ve observed beforehand, as this can help you clearly remember and share important details with the doctor.
+Start with your child's pediatrician. Before the visit, write down the specific behaviors you've noticed so you can remember the details and share them with the doctor.
 
 Ask for a developmental screening using a validated tool like the [M-CHAT-R](https://iacc.hhs.gov/resources/about-autism/toolkits/).
 
 ### Step 2: Request a Formal Evaluation
 
-A developmental pediatrician, child psychologist, or pediatric neurologist can conduct a [comprehensive autism evaluation](/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare). These evaluations assess your child’s developmental history, communication, behavior, and adaptive skills.
+A developmental pediatrician, child psychologist or pediatric neurologist can do a [comprehensive autism evaluation](/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare). It looks at your child's developmental history, communication, behavior and adaptive skills.
 
-### Step 3: Don’t Wait for the Evaluation to Seek Support
+### Step 3: Don't Wait for the Evaluation to Seek Support
 
-In many areas, the wait for a formal evaluation can be months long. Many states allow children to access [early intervention services](/early-intervention-autism-program) (for children under three) or ABA therapy with a suspected diagnosis while awaiting formal evaluation. Ask your pediatrician what’s available in your area.
+In many areas the wait for a formal evaluation can be months long. Many states let children access [early intervention services](/early-intervention-autism-program) (for children under three) or ABA therapy with a suspected diagnosis while they wait. Ask your pediatrician what's available in your area.
 
 ### Early Intervention Makes a Real Difference
 
-If you’re a parent noticing these signs, it’s important to recognize the value of what you’ve observed. Many early indicators can be subtle and easy to miss. You’ve taken an important step by paying attention and seeking clarity. From here, the next step is to connect with professionals who can guide you through the process.
-
-Whether you already have a diagnosis or need help obtaining one, we’re here to support you. We guide families through every step of the process, so you’re never navigating it alone. Early support can make a meaningful difference in your child’s progress and long-term outcomes. [Reach out](/contact) to get started.
+Many early signs are subtle and easy to miss, so noticing them is an important first step. Whether you already have a diagnosis or need help getting one, we'll guide your family through each step. Early support can make a meaningful difference in your child's progress and long-term outcomes. [Reach out](/contact) to get started.
 
 ## FAQs on Early Signs of Autism
 
 ### Is early teething a sign of autism?
 
-Early teething is not a recognized sign of autism. Autism signs mainly affect communication, social interaction, behavior, and sensory responses.
-
-### What are early signs of autism in newborns?
-
-Early signs of autism in newborns and young infants may include limited eye contact, reduced response to voices, low social smiling, limited facial expressions, weak interest in caregivers, and unusual sensitivity to sounds or touch. Most autism-related developmental differences become clearer between 6 and 24 months as communication and social behaviors develop.
+Early teething is not a recognized sign of autism. Autism signs mainly affect communication, social interaction, behavior and sensory responses.
 
 ### How early can signs of autism appear?
 
-Signs of autism can appear as early as 6 months of age in some infants. Most children receive autism evaluations between 18 and 24 months because developmental differences become more consistent during the toddler years.
-
-### Is early walking a sign of autism?
-
-Early walking alone is not a recognized sign of autism. Some autistic children reach physical milestones early, while others reach them later.
+Signs of autism can appear as early as 6 months of age in some infants. Most children receive autism evaluations between 18 and 24 months, because developmental differences become more consistent during the toddler years.
