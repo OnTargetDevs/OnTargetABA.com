@@ -5,158 +5,136 @@ category: ABA Therapy Basics
 author: On Target ABA
 hero_image: /assets/blog/images/preference-assessment-aba/Picture3-2.webp
 excerpt: For children receiving ABA therapy, understanding what they respond well to can help therapists create a more personalized approach.
-read_time: 9 min read
+read_time: 7 min read
 source_url: "https://ontargetaba.com/blog/preference-assessment-aba/"
 draft: false
 hidden: false
 ---
 # Preference Assessments in ABA: What Motivates Your Child?
 
-For children receiving ABA therapy, understanding what they respond well to can help therapists create a more personalized approach. A preference assessment in ABA helps your child’s therapist learn which items, activities, and experiences are most meaningful to them.
+## What is a preference assessment in ABA?
 
-Every child has their own interests and ways of engaging with the world. One child may enjoy playing with bubbles, while another may respond best to music, a favorite toy, a game, or time with someone they enjoy. Join [On Target](/) as we explore preference assessments and how they impact the success of therapy. 
+A preference assessment is a process ABA therapists use to learn which items, activities, and experiences a child responds to most. The therapist may offer toys, games, snacks, sensory items, or social experiences and watch how the child reacts. What they learn helps them choose reinforcers to use during therapy.
 
-## **Key Takeaways on Preference Assessments in ABA**
+## What is the primary purpose of a preference assessment?
 
-- Preference assessments help ABA therapists understand what items, experiences, and activities a child responds positively to.
-- The information gathered can help therapists choose effective reinforcers during therapy.
+The main purpose is to identify potential reinforcers, meaning things that make a child more likely to keep up a behavior or take part in an activity. Knowing what motivates a child lets the therapist build sessions around the child's own interests. That makes therapy more engaging and more effective.
+
+## What are the types of preference assessments in ABA?
+
+The main types are free-operant, single-stimulus, paired-choice, and multiple-stimulus (often called MSWO) assessments. In each one the therapist presents items and watches what the child chooses, so they are known as systematic preference assessments. Therapists can also use an indirect preference assessment, where the information comes from people who know the child.
+
+## What is an indirect preference assessment?
+
+An indirect preference assessment identifies potential reinforcers without presenting items to the child or watching them play. The information comes from a caregiver, a teacher, or the child themselves, through interviews, questionnaires, or checklists. For example, a therapist might interview a parent about what their child likes. It is usually the first step, used to narrow down which items to try in a direct assessment.
+
+## Why your child's preferences matter
+
+Every child has their own interests and ways of engaging with the world. One child loves bubbles, while another responds best to music, a favorite toy, a game, or time with someone they enjoy. When therapists know what a child responds well to, they can make therapy more personal. Join [On Target](/) as we look at how preference assessments work and how they affect the success of therapy.
+
+## Key Takeaways on Preference Assessments in ABA
+
+- Preference assessments show ABA therapists which items, experiences, and activities a child responds to positively.
+- Therapists use that information to choose effective reinforcers during therapy.
 - Preferences can change as children grow and have new experiences, so assessments may be repeated over time.
-- Different types of preference assessments allow therapists to learn about preferences in different ways.
+- Different types of assessments let therapists learn about preferences in different ways.
 
-## **What Is a Preference Assessment?**
+## How a preference assessment works
 
-**A preference assessment is a process ABA therapists use to learn what a child is most interested in or likely to respond positively to.** During an assessment, a therapist may present different options, such as toys, games, snacks, sensory items, or social experiences, and observe how the child responds.
+During an assessment, the therapist presents different options and watches how the child responds. The items or experiences the child picks may become reinforcers. A reinforcer is anything that makes a child more likely to keep up a behavior or join in an activity.
 
-The goal is to understand what can help a child stay involved and what may be useful when teaching new skills.
+If a child enjoys bubbles, for instance, the therapist might bring out bubbles after the child practices a new skill to encourage them to keep going.
 
-The items or experiences identified through a preference assessment may become reinforcers. A reinforcer is something that increases the likelihood that a child will continue a behavior or participate in an activity.
+## Why therapists need to know what motivates your child
 
-For example, if a child enjoys bubbles, a therapist may use bubbles after a child practices a new skill to encourage continued participation.
+Every child learns differently, and something that works well for one child may not work for another. When children work with things that matter to them, they tend to be more willing to take part in learning that builds communication, social, and [everyday life skills](/blog/posts/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age).
 
-## **What is the Purpose of a Preference Assessment?**
-
-**The primary purpose of a preference assessment is to help therapists make informed choices about which items or activities may encourage engagement and motivation.** This information can be used to create therapy sessions that are better matched to the child’s needs and interests and consequently more effective.
-
-Every child learns differently. Something that works well for one child may not work for another, which is why therapists need to understand what is meaningful to the individual child.
-
-When children are working with things that are meaningful to them, they are likely to be more willing to take part in learning opportunities that build communication, social, and [everyday life skills](/blog/posts/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age).
-
-Preference assessments also help therapists adjust their approach. If something that was once effective is no longer working well, the therapist can explore other options.
+Preference assessments also help therapists adjust. If something that used to work stops working well, the therapist can look for other options.
 
 ![An ABA therapist presenting various toys to a child as part of a preference assessment. ](/assets/blog/images/preference-assessment-aba/Picture4-1-300x200.webp)
 
-## **Types of Preference Assessments in ABA**
+## Types of preference assessments in ABA
 
-ABA therapists use different types of preference assessments depending on the child’s communication skills, attention, and ability to make choices.
+Which type a therapist uses depends on the child's communication skills, attention, and ability to make choices. Some methods offer choices directly. Others watch what a child picks or spends time with on their own.
 
-Some methods involve offering choices directly, while others involve observing what a child naturally chooses or spends time with.
+### Free-operant preference assessment
 
-### **Free-Operant Preference Assessment**
+The therapist makes several items or experiences available and lets the child move freely between them, watching what catches their attention. For example, the therapist might set out several toys in a play area and note which ones the child picks and how long they play with each.
 
-During a free-operant preference assessment, a therapist makes several items or experiences available and observes what the child chooses to interact with.
+### Single-stimulus preference assessment
 
-The child can move between options freely, allowing the therapist to see what naturally catches their attention.
+The therapist presents one item at a time and watches whether the child interacts with it. This can help when a child has limited communication skills or when the therapist is just starting to learn what the child likes.
 
-For a free-operant preference assessment in ABA, an example might be placing several toys in a play area and observing which ones the child chooses and how long they engage with them.
+### Paired-choice preference assessment
 
-### **Single-Stimulus Preference Assessment**
+The therapist offers two options at a time, such as bubbles and a puzzle, and notes which one the child picks. Over many rounds, it becomes clear which items the child chooses most often.
 
-In a single-stimulus preference assessment, a therapist presents one item at a time and observes whether the child interacts with it.
+### Multiple-stimulus preference assessment
 
-This approach can be helpful when a child has limited communication skills or when therapists are beginning to learn about their preferences.
+This is often called a multiple-stimulus without replacement (MSWO) assessment. The therapist presents several options at once, and when the child picks one, it is removed before the next choice. This shows which items the child likes most when several are on offer.
 
-### **Paired-Choice Preference Assessment**
+All of these are systematic preference assessments, because the therapist presents items and activities in a set way to find out which would work as reinforcers.
 
-A paired-choice preference assessment involves presenting two options at a time and observing which one the child chooses.
+![The word choice surrounded by colorful arrows, representing the choices presented in a preference assessment.](/assets/blog/images/preference-assessment-aba/Picture5-1-300x200.webp)
 
-For example, a therapist may offer a choice between bubbles and a puzzle. Over multiple choices, the therapist can identify which items the child selects more often.
+## Indirect preference assessments
 
-### **Multiple-Stimulus Preference Assessment**
+An indirect assessment gathers information from someone else, often a caregiver or teacher, or from the individual themselves, through interviews, questionnaires, or checklists. No items are presented.
 
-In this type of assessment, often also referred to as a multiple-stimulus without replacement assessment (MSWO), a therapist presents several options at once. When the child selects an item, it is removed from the group before the next choice.
+Family members and professionals usually believe they know what a learner likes most. According to a [ScienceDirect overview](https://www.sciencedirect.com/topics/psychology/preference-assessment) of preference assessments, though, research has shown that letting the learner show you what they want is a much better sign of what will actually work as a reinforcer.
 
-This helps therapists understand which items are most preferred when several options are available.
+So indirect assessments usually come first. They give a general picture of what the child likes and help narrow down which items to include in a direct assessment.
 
-All of the above assessments are considered systematic preference assessments, since activities and items are presented systematically to the individual to assess which would serve as effective reinforcers. 
+## What types of preferences can be identified?
 
-![The word choice surrounded by colorful arrows, representing the choices presented in a preference assessment.](/assets/blog/images/preference-assessment-aba/Picture5-1-300x200.webp) 
+Preference assessments can look at many kinds of reinforcers:
 
-## **What is an Indirect Preference Assessment?**
+- Tangible items: toys, games, books, or objects a child enjoys using
+- Food items: snacks or drinks a child finds rewarding
+- Sensory experiences: music, movement, textures, or other sensory input
+- Social experiences: praise, attention, conversation, or time with a caregiver
+- Activities: favorite games, hobbies, or play
 
-**An indirect preference assessment is a method for identifying potential reinforcers without directly presenting items or observing the person interact with them.** Instead, information comes from another source, often a caregiver, teacher, or the individual themselves, through interviews, questionnaires, or checklists. 
+Some children enjoy active movement, while others prefer quiet play or social time. Knowing these differences helps therapists work out what suits each child.
 
-According to a [ScienceDirect overview](https://www.sciencedirect.com/topics/psychology/preference-assessment) on Preference Assessments, although family members and professionals usually believe they know what a learner likes most, research has shown that when you allow the learner to show you what they want, that is a much better indication of what will actually work as a reinforcer.  
+## Can preferences change over time?
 
-Indirect assessments are usually the first step to get a general picture of which items and activities the child prefers, serving as a useful starting point to help narrow down which items to include in a more direct assessment. 
+Yes. As children grow, learn new skills, and have new experiences, the things they respond to will likely change. A toy that was exciting a few months ago may lose its appeal, and a new game, activity, or sensory experience may take its place. Therapists may repeat preference assessments over time so they keep using options that fit the child's current interests.
 
-## What Types of Preferences Can Be Identified?
+## How preference assessments help at home
 
-**Preference assessments can look at many different types of reinforcers.** These may include:
+The results can help parents too. Knowing that a child enjoys music, movement, or a certain kind of play gives families more chances to connect during everyday routines. Parents can also tell the ABA team about their child's likes, dislikes, and changing interests, which gives therapists a fuller picture of what works for the child.
 
-- **Tangible items:** toys, games, books, or objects a child enjoys using
-- **Food items:** snacks or drinks that a child finds rewarding
-- **Sensory experiences:** music, movement, textures, or other sensory input
-- **Social experiences:** praise, attention, conversation, or time with a caregiver
-- **Activities:** favorite games, hobbies, or play experiences
+## The difference between a preference and a reinforcer
 
-Not every child responds to the same things. Some children enjoy active movement, while others prefer quiet play or social interaction. Learning these differences helps therapists understand what may work best for each child.
+A preference is something a child likes or chooses. A reinforcer is something used to [reinforce a positive behavior](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) or make it more likely that a child keeps going with an activity.
 
-## **Can Preferences Change Over Time?**
+A child may love a certain toy, and that toy becomes a reinforcer when the therapist uses it after the child practices a skill or finishes a task. Preference assessments point therapists to possible reinforcers, though not everything a child likes will automatically work as one.
 
-**A child’s preferences are not fixed forever and can definitely change over time.** As children grow, develop new skills, and have new experiences, the things they respond to can and likely will change.
+## How preference assessments support therapy goals
 
-A toy that was exciting a few months ago may no longer hold the same appeal. At the same time, a child may discover a new game, activity, or sensory experience they enjoy.
-
-Therapists may repeat preference assessments over time to make sure they continue using options that fit the child’s current interests.
-
-## **How Preference Assessments Are Used in Daily Life**
-
-Beyond the therapy room, the information from preference assessments can also help parents better understand what their child responds well to.
-
-For example, knowing that a child enjoys music, movement, or a certain type of play can help families create more opportunities for connection during everyday routines.
-
-Parents can share observations about their child’s likes, dislikes, and changing interests with the ABA team. These details can help therapists create a more complete picture of what works well for the child.
-
-## **The Difference Between Preference and Reinforcement**
-
-A preference is something a child likes or chooses. A reinforcer is something used to encourage and [reinforce a positive behavior](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change) or increase the likelihood that a child will continue an activity.
-
-For example, a child may enjoy playing with a certain toy. That toy becomes a reinforcer when a therapist uses it after a child practices a skill or completes a task.
-
-Understanding this difference helps explain why preference assessments are useful. They help therapists identify possible reinforcers, but not everything a child likes will automatically work as a reinforcer.
-
-## **How Preference Assessments Support Therapy Goals**
-
-Preference assessments provide therapists with information they can use when planning individualized therapy goals.
-
-By understanding what a child responds positively to, therapists can choose approaches that make learning opportunities more engaging and adjust strategies when needed.
-
-This information can support skill development across areas such as communication, social interaction, and daily living skills.
+Therapists use what they learn when planning individualized therapy goals. Knowing what a child responds to helps them make learning more engaging and change strategies when needed, which supports skills in communication, social interaction, and daily living.
 
 ### Preference Assessments at On Target ABA
 
-Every child has unique strengths and needs, and entirely different ways of engaging with the world. Preference assessments help ABA therapists understand those differences and create more personalized therapy.
+Every child has their own strengths, needs, and ways of engaging with the world, and preference assessments help ABA therapists shape therapy around those differences.
 
-At On Target, we’ve used preference assessments and ABA to help hundreds of children improve their language and communication, gain better play and social skills, and enhance their daily living skills. If you would like to learn more about preference assessments or ABA services, [contact On Target](/contact) to speak with a member of our team.
+At On Target, we've used preference assessments and ABA to help hundreds of children improve their language and communication, build play and social skills, and strengthen their daily living skills. If you'd like to learn more about preference assessments or ABA services, [contact On Target](/contact) to talk with a member of our team.
 
-## **FAQs on Preference Assessments in ABA**
-
-### What is a preference assessment in ABA?
-
-**A preference assessment is a process ABA therapists use to identify items, activities, and experiences that a child responds positively to.** This information can help therapists choose effective reinforcers during therapy.
+## FAQs on Preference Assessments in ABA
 
 ### How often are preference assessments done?
 
-**Preference assessments are typically conducted before starting a new therapy program and then repeated periodically** **since children’s interests can change as they grow, develop new skills, and have new experiences.** How often preference assessments are repeated depends on the individual child, the practitioner, and the progress rate of therapy. 
+They are usually done before a new therapy program starts and then repeated from time to time, since children's interests change as they grow, learn new skills, and have new experiences. How often depends on the child, the practitioner, and how quickly therapy is progressing.
 
 ### What is the difference between a preference and a reinforcer?
 
-**A preference is something a child likes or chooses. A reinforcer is something used to encourage a behavior or increase participation in an activity.** A therapist will usually use a child’s preference as a reinforcer since this is more likely to engage and motivate him. 
+A preference is something a child likes or chooses. A reinforcer is something used to encourage a behavior or increase participation in an activity. Therapists usually use a child's preferences as reinforcers, since those are more likely to engage and motivate the child.
 
 ### What is an example of a preference assessment?
 
-**An example of a preference assessment is a paired-choice assessment, as portrayed in the following scenario.** A therapist presents a child with play dough and a puzzle at the same time, and asks, “Which one do you want?” They will then record which item the child reaches for. The therapist repeats this by pairing the chosen item with other items to see which item the child chooses most often.
+A paired-choice assessment is a good example. The therapist holds out play dough and a puzzle, asks, "Which one do you want?", and records which item the child reaches for. They repeat this, pairing the chosen item with other items, to see which one the child picks most often.
 
 ### Can an RBT conduct a preference assessment?
 
-**Yes, a Registered Behavior Technician (RBT) can conduct a preference assessment under the supervision of a Board Certified Behavior Analyst (BCBA)**. Conducting preference assessments is one of the core competencies listed on the BACB RBT Task List.
+Yes. A Registered Behavior Technician (RBT) can conduct a preference assessment under the supervision of a Board Certified Behavior Analyst (BCBA). Conducting preference assessments is one of the core competencies listed on the BACB RBT Task List.
