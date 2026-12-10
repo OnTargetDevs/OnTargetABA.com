@@ -5,155 +5,169 @@ category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/04/pexels-maksgelatin-5995049-scaled-e1777269030857-1024x546.jpg
 excerpt: The scientific consensus, established through over two decades of rigorous research involving millions of children across dozens of countries...
-read_time: 11 min read
+read_time: 10 min read
 source_url: "https://ontargetaba.com/2026/04/27/do-vaccines-cause-autism-what-the-science-actually-says/"
 draft: false
 hidden: false
 ---
 # Do Vaccines Cause Autism? What the Science Actually Says
 
-### AI Summary
+## Do vaccines cause autism?
 
-Few questions have caused more confusion, anxiety, and harm in the autism community than this one: do vaccines cause autism? The answer — based on more than two decades of rigorous, large-scale research involving millions of children across dozens of countries — is unambiguous: no. This blog traces the history of the vaccine-autism claim, explains where it came from and why it was retracted, reviews the overwhelming body of evidence that has repeatedly failed to find any link, addresses the recent political controversy around this topic, and explains what the research actually shows about the real causes of autism. Because families deserve accurate information — not fear.
+No. More than 20 years of research involving millions of children across dozens of countries has found no causal link between vaccines and autism. The claim started with a 1998 study by Andrew Wakefield that was later shown to be fraudulent, and The Lancet retracted it in full in 2010.
 
-### The Question That Won't Go Away
+## What is the scientific consensus on vaccines and autism?
 
-If you are an autism parent, you have been asked this question. Probably more than once.
+The consensus is that vaccines do not cause autism. The American Academy of Pediatrics, the CDC, the National Institutes of Health, the World Health Organization, the American Medical Association, and every major medical and scientific body in the world hold that position. In November 2025, the WHO Global Advisory Committee on Vaccine Safety reviewed 31 major studies published between 2010 and August 2025 and again found no causal link.
 
-At a family dinner, by a well-meaning friend, in an online forum, in a doctor's waiting room. Someone leans in and says: "Have you looked into whether the vaccines had something to do with it?"
+## Is there any link between vaccines and autism?
 
-The question comes from genuine care, most of the time. From a desire to find an explanation for something that felt sudden, or unexpected, or unexplained. The human mind searches for causes — especially when something important and irreversible has happened. And in the absence of a simple, satisfying answer to why autism happens, the vaccine theory has repeatedly filled that gap for many families.
+Researchers have looked for one in large cohort studies, in studies of the preservative thimerosal, and in international reviews, and none of them found one. What many parents notice is timing: autism signs often become noticeable around 12 to 18 months of age, which is also when several childhood vaccines are given. Studies designed to test that timing found no evidence that when a child is vaccinated is associated with when autism appears.
 
-But the answer to this question is not actually uncertain. It has been studied, systematically and rigorously, by researchers across the world for more than 25 years. The data is extensive. The conclusion is clear.
+## The question that won't go away
 
-**Vaccines do not cause autism.**
+If you are an autism parent, someone has probably asked you this, maybe at a family dinner, in an online forum, or in a doctor's waiting room: "Have you looked into whether the vaccines had something to do with it?"
 
-This blog explains where the claim came from, what the research actually shows, what is happening in the current political environment around this topic, and — most importantly — what the science tells us about what does cause autism. Because families deserve accurate information. And the truth, in this case, is far more useful than the fear.
+Most of the time the question comes from real care. People look for causes, especially when a change in a child felt sudden or unexplained, and with no simple answer to why autism happens, the vaccine theory has filled that gap for many families.
 
-### Where Did This Claim Come From?
+The answer is settled, though. Researchers around the world have studied this question carefully for more than 25 years, and vaccines do not cause autism.
 
-The vaccine-autism claim can be traced to a single source: a now-retracted 1998 study published in The Lancet by British gastroenterologist Andrew Wakefield.
+This post covers where the claim came from, what the research shows, what has been happening in the current political debate, and what science tells us about what does cause autism. Families deserve accurate information, and in this case the truth is far more useful than the fear.
 
-Wakefield's study claimed to find a link between the MMR vaccine (measles, mumps, rubella) and autism in 12 children. The study was small. The methodology was deeply flawed. And as subsequent investigation revealed, the data was manipulated.
+## Where did the claim that vaccines cause autism come from?
 
-In the United Kingdom, confidence in the MMR vaccine dropped sharply after Wakefield held a press conference to promote his hypothesis. The consequences were significant — vaccination rates fell, measles outbreaks followed, and the damage to public health trust lasted years.
+The claim traces back to a single source: a 1998 study published in The Lancet by British gastroenterologist Andrew Wakefield, since retracted.
 
-What came to light in the years after publication was damning. Wakefield faced charges of serious professional misconduct. He had failed to disclose that he was being paid by lawyers seeking to sue vaccine manufacturers. He had allegedly held a pending patent on a rival measles vaccine. Ethical violations in his data collection were documented. The Lancet retracted the paper in full in 2010. Wakefield lost his medical license.
+Wakefield claimed to find a link between the MMR vaccine (measles, mumps, rubella) and autism in 12 children. The study was small, its methods were deeply flawed, and later investigation showed the data had been manipulated.
 
-The study that launched the vaccine-autism panic was, at its foundation, fraudulent.
+After Wakefield held a press conference to promote his idea, confidence in the MMR vaccine dropped sharply in the United Kingdom. Vaccination rates fell, measles outbreaks followed, and public trust took years to recover.
 
-### What Has the Research Actually Found?
+Over the following years, much more came to light. Wakefield faced charges of serious professional misconduct. He had not disclosed that he was being paid by lawyers who wanted to sue vaccine manufacturers, and he had allegedly held a pending patent on a rival measles vaccine. Ethical violations in his data collection were documented. The Lancet retracted the paper in full in 2010, and Wakefield lost his medical license. The study that started the panic was fraudulent from the start.
 
-In the decades since Wakefield's paper, the vaccine-autism hypothesis has been one of the most intensively studied questions in modern medicine. The research is not sparse or preliminary. It is vast, methodologically rigorous, and consistent.
+## What does the research on vaccines and autism show?
 
-More than 20 years of high-quality research involving millions of children has demonstrated no causal link between vaccines and autism. The few studies that have implied otherwise are extremely limited, methodologically flawed, and have not been reproducible — according to Autism Speaks, which has long invested in autism research.
+Since Wakefield's paper, the vaccine-autism question has become one of the most heavily studied questions in modern medicine, and the research is large, careful, and consistent.
 
-Here is a summary of the major bodies of evidence:
+More than 20 years of high-quality research involving millions of children has shown no causal link between vaccines and autism. According to Autism Speaks, which has long funded autism research, the few studies suggesting otherwise are very limited, poorly designed, and could not be reproduced.
 
-**Large-scale cohort studies.** Some of the most definitive research comes from countries with centralized health registries that allow researchers to track entire populations. A large-scale Danish study specifically found that the MMR vaccine does not cause autism. This study followed over 650,000 children — one of the largest vaccine-autism studies ever conducted — and found no increased risk of autism in vaccinated children compared to unvaccinated ones.
+The main bodies of evidence:
 
-**Studies on thimerosal.** A mercury-containing preservative called thimerosal was another focus of concern, particularly in the United States. In 1999, thimerosal was removed from routine childhood vaccines as a precautionary measure — not because evidence suggested harm, but to eliminate any theoretical concern. Studies conducted after thimerosal removal found no change in autism rates, which continued to rise. This is significant: if thimerosal were driving autism rates, removing it should have produced a decline. It did not.
+### Large-scale cohort studies
 
-**International consensus reviews.** The WHO Global Advisory Committee on Vaccine Safety conducted a comprehensive review in November 2025, examining 31 major research studies published between 2010 and August 2025, including data from multiple countries. The committee reaffirmed its previous conclusions, confirming the absence of a causal link with autism spectrum disorders. The review covered both thimerosal-containing vaccines and vaccines in general.
+Some of the strongest research comes from countries with central health registries, where researchers can follow whole populations. A large Danish study looked specifically at the MMR vaccine and followed over 650,000 children, one of the largest vaccine-autism studies ever done. Vaccinated children had no higher risk of autism than unvaccinated children.
 
-**Scientific analyses.** Large-scale analyses have repeatedly confirmed no association between vaccines and autism. The American Academy of Pediatrics, the CDC, the National Institutes of Health, the World Health Organization, the American Medical Association, and every major medical and scientific body in the world hold the same position: the scientific consensus is clear and unambiguous.
+### Studies on thimerosal
 
-### Why Do Autism Signs Often Appear Around Vaccination Time?
+Thimerosal, a preservative that contains mercury, was another worry, particularly in the United States. In 1999 it was removed from routine childhood vaccines as a precaution, to rule out even a theoretical concern, since no evidence had shown harm. Autism rates kept rising after the removal. If thimerosal had been driving autism, rates should have dropped, and they did not.
 
-This is the question that keeps the claim alive — even among families who do not consider themselves anti-vaccine. And it deserves a direct, honest answer.
+### International consensus reviews
 
-[Autism signs](/blog/posts/early-signs-of-autism-a-parent-friendly-guide-to-understanding-development) often become more noticeable around 12–18 months of age. This is also when several childhood vaccines are administered. The timing creates what appears to be a connection — but correlation is not causation.
+The WHO Global Advisory Committee on Vaccine Safety completed a comprehensive review in November 2025 of 31 major studies published between 2010 and August 2025, with data from multiple countries. It covered thimerosal-containing vaccines and vaccines in general, and the committee again confirmed there is no causal link with autism spectrum disorders.
 
-Autism is a neurodevelopmental condition that begins before birth, in the brain's development during pregnancy. The behavioral signs — reduced eye contact, language delays, repetitive behaviors — typically become visible to parents and caregivers around the same period that routine vaccines are administered. The two are coinciding on the same timeline — not because one is causing the other, but because both happen to peak in the same developmental window.
+### Scientific analyses
 
-The human brain is powerfully wired to notice patterns and assign causation. When a child receives a vaccine and then, months later, is diagnosed with autism, the brain creates a causal narrative — even when none exists. This is not a failure of intelligence. It is a feature of human cognition that makes us vulnerable to misleading patterns.
+Large analyses have found no association between vaccines and autism again and again. The American Academy of Pediatrics, the CDC, the National Institutes of Health, the World Health Organization, the American Medical Association, and every major medical and scientific body in the world agree on this.
 
-Researchers have specifically designed studies to look for this effect and have found no evidence that the timing of vaccine administration is associated with autism onset.
+## Why do autism signs often appear around vaccination time?
 
-### What Is Actually Happening at the CDC? (The Current Political Context)
+This question keeps the claim alive, even among families who do not see themselves as anti-vaccine, and it deserves a straight answer.
 
-It is important to address what has been happening in late 2025 and 2026, because families may have encountered confusing or alarming headlines.
+[Autism signs](/blog/posts/early-signs-of-autism-a-parent-friendly-guide-to-understanding-development) often become more noticeable around 12 to 18 months of age, which is also when several childhood vaccines are given. The two happen in the same window, and that overlap looks like a connection even though one does not cause the other.
 
-In November 2025, the CDC rewrote its "Autism and Vaccines" webpage — removing language that had previously stated clearly that vaccines are not associated with autism. This change was made without scientific justification and was immediately condemned by the scientific and autism advocacy communities.
+Autism is a neurodevelopmental condition that begins before birth, while the brain is developing during pregnancy. Signs such as reduced eye contact, language delays, and repetitive behaviors usually become visible to parents and caregivers around the same age that routine vaccines are given.
 
-Autism Speaks responded directly: the change undermines decades of clear scientific consensus. It dismisses robust, established evidence.
+People are wired to notice patterns and assign causes. When a child gets a vaccine and is diagnosed with autism months later, it is easy to build a story connecting the two. That says nothing about anyone's intelligence; everyone's mind works this way.
 
-The scientific and medical community was unequivocal. The conclusion is clear and unambiguous, said [Dr. Susan Kressly, president of the American Academy of Pediatrics](https://news.valleychildrens.org/medical-experts-push-back-after-cdc-webpage-links-autism-and-vaccines/). The Autism Science Foundation stated that the revised CDC page was filled with anti-vaccine rhetoric and outright lies about vaccines and autism.
+Researchers have designed studies specifically to look for this effect and found no evidence that the timing of vaccination is associated with when autism appears.
 
-Importantly, the change to the CDC webpage does not reflect a change in the underlying science. The research has not changed. The evidence has not changed. What changed was a political decision to revise the language on a government website — a decision that drew widespread condemnation from scientists, medical organizations, and autism advocates.
+## What is happening at the CDC?
 
-The WHO's independent Global Advisory Committee on Vaccine Safety, convening in November 2025, reaffirmed the scientific consensus that there is no evidence of a causal relationship between vaccines and autism — based on a comprehensive review of 31 studies conducted across multiple countries since 2010.
+You may have seen confusing or alarming headlines in late 2025 and 2026, so this is worth explaining.
 
-Families deserve to know: the science is not in question. The political communication around it is.
+In November 2025, the CDC rewrote its "Autism and Vaccines" webpage and removed language that had clearly stated vaccines are not associated with autism. The change was made without scientific justification, and scientists and autism advocacy groups condemned it right away.
 
-### What Does Actually Cause Autism?
+Autism Speaks said the change undermines decades of clear scientific consensus and dismisses solid, established evidence. "The conclusion is clear and unambiguous," said [Dr. Susan Kressly, president of the American Academy of Pediatrics](https://news.valleychildrens.org/medical-experts-push-back-after-cdc-webpage-links-autism-and-vaccines/). The Autism Science Foundation said the revised CDC page was filled with anti-vaccine rhetoric and outright lies about vaccines and autism.
 
-If vaccines don't cause autism, what does? This is the question that sits behind the vaccine claim — and it is a legitimate one that deserves a serious answer.
+The research and the evidence are the same as before. What changed was a political decision about the wording on a government website, and scientists, medical organizations, and autism advocates widely condemned it.
 
-The scientific understanding of autism's causes has grown substantially, and while there is not yet a single, simple answer, the research points clearly toward a combination of genetic and environmental factors that influence early brain development — beginning before birth.
+Meeting in November 2025, the WHO's independent Global Advisory Committee on Vaccine Safety reaffirmed that there is no evidence vaccines cause autism, based on its review of 31 studies from multiple countries since 2010. The science is not in question. The political messaging is.
 
-**Genetics.** Autism has a strong genetic component. Research consistently shows that autism runs in families and that identical twins are significantly more likely to both be autistic than fraternal twins. Hundreds of genetic variants have been associated with increased autism risk. While no single "autism gene" exists, the genetic architecture of autism is complex, involving many genes that interact with each other and with environmental factors.
+## What does cause autism?
 
-**Advanced parental age.** Studies have found that children born to older parents — particularly older fathers — have a higher likelihood of autism. This is thought to relate to the increased rate of spontaneous genetic mutations in older reproductive cells.
+If vaccines don't cause autism, what does? It's a fair question, and it sits behind the vaccine claim.
 
-**Prenatal exposures.** Certain prenatal factors — including maternal infection during pregnancy, prenatal exposure to air pollution, and some medications taken during pregnancy — have been associated with increased autism risk in research studies.
+Researchers understand much more about autism's causes than they used to. There is not yet one simple answer, but the research points to a combination of genetic and environmental factors that shape early brain development, starting before birth.
 
-**Expanded diagnosis.** A significant portion of the rise in autism prevalence over recent decades reflects improvements in diagnosis: better screening tools, broader diagnostic criteria, greater awareness, and reduced stigma. Children who would previously have been undiagnosed or misdiagnosed are now being correctly identified.
+### Genetics
 
-**Brain development before birth.** Brain imaging studies have found structural differences in the brains of autistic individuals that appear to originate in prenatal development — well before any postnatal exposure, including vaccines.
+Autism has a strong genetic component. It runs in families, and identical twins are much more likely than fraternal twins to both be autistic. Hundreds of genetic variants have been associated with higher autism risk. There is no single "autism gene"; many genes interact with each other and with environmental factors.
 
-While US autism rates have increased in recent decades, the scientific consensus is that this is likely due to a combination of genetic and environmental factors, along with reduced stigma around an autism diagnosis — not vaccines.
+### Advanced parental age
 
-### Why This Matters for Autism Families
+Children born to older parents, particularly older fathers, are more likely to be autistic. This is thought to relate to the higher rate of spontaneous genetic mutations in older reproductive cells.
 
-The persistence of the vaccine-autism myth causes real harm — to the autism community specifically, and to public health broadly.
+### Prenatal exposures
 
-For autism families, it misdirects the search for understanding. When parents spend years chasing a cause that has been definitively ruled out, they lose time, energy, and peace of mind that could be directed toward understanding their child, accessing evidence-based support, and building the skills and connections that actually improve quality of life.
+Some prenatal factors, including a mother's infection during pregnancy, exposure to air pollution before birth, and some medications taken during pregnancy, have been associated with higher autism risk in research studies.
 
-It also carries a subtle but significant implication: that autism is something that was done to a child. That it is an injury. That it represents a child who was neurotypical until vaccination changed them. This framing is deeply harmful to autistic individuals — it positions their neurology as a mistake, a damage, something that should not have happened.
+### Expanded diagnosis
 
-The autism community, led by autistic advocates and supported by Autism Speaks and other organizations, has worked for years to shift the narrative toward one of acceptance, understanding, and genuine support. The vaccine myth works directly against that shift.
+Much of the rise in autism prevalence over recent decades comes from better diagnosis: better screening tools, broader diagnostic criteria, more awareness, and less stigma. Children who once would have gone undiagnosed or misdiagnosed are now identified correctly.
 
-And for public health broadly, the decline in vaccination rates that follows periods of heightened vaccine-autism concern has real consequences: measles outbreaks, reduced herd immunity, and preventable deaths — particularly among infants and immunocompromised individuals who cannot be vaccinated.
+### Brain development before birth
 
-### What On Target ABA Believes
+Brain imaging studies have found structural differences in the brains of autistic people that appear to start during prenatal development, well before any exposure after birth, vaccines included.
 
-At On Target ABA, we follow the science — always.
+US autism rates have gone up in recent decades, and the scientific consensus is that this is likely due to genetic and environmental factors and less stigma around an autism diagnosis. Vaccines are not the reason.
 
-The scientific consensus on vaccines and autism is unambiguous, has been established over more than two decades of research across dozens of countries, and has been reaffirmed by every major medical and scientific body in the world as recently as December 2025. We align with that consensus.
+## Why this matters for autism families
 
-We also recognize that autism families come to us having navigated a great deal of confusing, contradictory, and often emotionally charged information. We do not judge the questions that families ask. We do understand the search for causes — the deep human need to understand why, especially when a diagnosis feels sudden or unexpected.
+The vaccine-autism myth does real harm, both to the autism community and to public health.
 
-What we can offer is this: the most useful response to an autism diagnosis is not continued searching for a cause that has been ruled out. It is investment in evidence-based support, early intervention, family empowerment, and genuine acceptance of the child in front of you — exactly as they are.
+For families, it sends the search for understanding in the wrong direction. Parents who spend years chasing a cause that has been ruled out lose time, energy, and peace of mind they could have spent getting to know their child, finding evidence-based support, and building skills and connections that improve daily life.
 
-That is what we do, every day, with every family we serve.
+The myth also suggests that autism was done to a child, as if it were an injury that changed a neurotypical child after a vaccine. That framing hurts autistic people because it treats their neurology as damage or a mistake.
 
-### Frequently Asked Questions
+Autistic advocates, with support from Autism Speaks and other organizations, have worked for years to move the conversation toward acceptance, understanding, and real support. The vaccine myth pushes against that work.
 
-**Q: Should I be worried about vaccines and autism for my child?**
+For public health, vaccination rates drop after periods of vaccine-autism fear, and the results include measles outbreaks, weaker herd immunity, and preventable deaths, especially among infants and people with weakened immune systems who cannot be vaccinated.
 
-No. The scientific evidence, accumulated over more than 25 years across millions of children, shows no link between vaccines and autism. Vaccines remain one of the most important and effective public health tools available.
+## What On Target ABA believes
 
-**Q: What about the CDC's website change in 2025?**
+At On Target ABA, we follow the science.
 
-The CDC revised its autism and vaccines webpage in November 2025, removing language that clearly stated no link exists. This change was immediately condemned by Autism Speaks, the American Academy of Pediatrics, the Autism Science Foundation, and the broader scientific community as not reflecting the actual scientific evidence. The WHO reaffirmed the consensus independently in December 2025.
+The scientific consensus on vaccines and autism is clear. It rests on more than two decades of research across dozens of countries, and every major medical and scientific body in the world reaffirmed it as recently as December 2025. We agree with that consensus.
 
-**Q: My child seemed to change after their vaccines. What explains that?**
+We also know that many families reach us after wading through a lot of confusing, contradictory, and emotional information. We don't judge the questions families ask, and we understand the need to know why, especially when a diagnosis feels sudden.
 
-Autism signs typically become visible to parents between 12 and 18 months of age — which coincides with the timing of several routine childhood vaccines. This overlap in timing creates the appearance of a connection that the research has consistently failed to support. Autism begins in prenatal brain development, before any vaccine is administered.
+What we can offer is this: after an autism diagnosis, the most useful thing is evidence-based support, early intervention, help for the whole family, and acceptance of your child exactly as they are. Searching for a cause that has been ruled out won't get you there. That support is what we provide to every family we serve.
 
-**Q: Why do autism rates keep rising if vaccines aren't the cause?**
+## Frequently asked questions
 
-Rising autism prevalence reflects multiple factors: better screening tools, broader diagnostic criteria, greater awareness and reduced stigma, and improved identification of autism in previously underdiagnosed groups — including girls and adults. Genetic and environmental research continues to illuminate the real drivers of autism prevalence.
+### Should I be worried about vaccines and autism for my child?
 
-**Q: What should I actually focus on after an autism diagnosis?**
+No. Evidence gathered over more than 25 years across millions of children shows no link between vaccines and autism. Vaccines remain one of the most important and effective public health tools available.
 
-The most evidence-based response to an autism diagnosis is early intervention — particularly ABA therapy, speech therapy, and occupational therapy, beginning as early as possible. The research on early intervention outcomes is unambiguous: earlier support produces better long-term outcomes. That is where families' energy is best invested.
+### What about the CDC's website change in 2025?
 
-_At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+In November 2025, the CDC revised its autism and vaccines webpage and removed language that clearly stated no link exists. Autism Speaks, the American Academy of Pediatrics, the Autism Science Foundation, and the wider scientific community condemned the change right away, saying it did not reflect the scientific evidence. The WHO independently reaffirmed the consensus in December 2025.
 
-[→ Contact us to learn about early intervention ABA therapy services](/contact)
-[→ Read: Early autism screening — why it matters and how to get started](/blog/posts/early-autism-screening)
-[→ Read: 2025 autism statistics — what the numbers mean for families](/blog/posts/2025-autism-by-the-numbers-what-the-latest-data-means-for-families)
-[→ Read: ABA therapy myths vs. facts — what every family should know](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths)
-[→ Read: What is ABA therapy? A complete guide for families](/blog/posts/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on)
+### My child seemed to change after their vaccines. What explains that?
+
+Autism signs usually become visible to parents between 12 and 18 months of age, the same period when several routine childhood vaccines are given. That overlap looks like a connection, but research has consistently failed to support one. Autism begins in prenatal brain development, before any vaccine is given.
+
+### Why do autism rates keep rising if vaccines aren't the cause?
+
+The rise reflects several factors: better screening tools, broader diagnostic criteria, more awareness and less stigma, and better identification of autism in groups that were underdiagnosed before, including girls and adults. Genetic and environmental research keeps adding to what we know about the real drivers.
+
+### What should I focus on after an autism diagnosis?
+
+The response with the most evidence behind it is early intervention, particularly ABA therapy, speech therapy, and occupational therapy, started as early as possible. The research on early intervention is clear that earlier support leads to better long-term outcomes, so that is where your energy is best spent.
+
+_At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+
+[Contact us to learn about early intervention ABA therapy services](/contact)
+[Read: Early autism screening, why it matters and how to get started](/blog/posts/early-autism-screening)
+[Read: 2025 autism statistics and what the numbers mean for families](/blog/posts/2025-autism-by-the-numbers-what-the-latest-data-means-for-families)
+[Read: ABA therapy myths vs. facts every family should know](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths)
+[Read: What is ABA therapy? A complete guide for families](/blog/posts/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on)
