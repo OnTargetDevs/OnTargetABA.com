@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "post_count": 266,
+  "post_count": 267,
   "categories": [
     {
       "name": "ABA Therapy Basics",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Developmental Milestones",
-      "count": 33
+      "count": 34
     },
     {
       "name": "Getting Started with ABA",
@@ -120,6 +120,16 @@
     }
   ],
   "posts": [
+    {
+      "title": "Signs of Autism in Babies: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/early-signs-symptoms-of-autism/young-girl-holding-sign-that-says-autism.png",
+      "excerpt": "What CDC milestones say babies do from birth to 12 months, which early signs can point to autism, and when to ask your pediatrician about it.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-babies"
+    },
     {
       "title": "When Should My Child Start ABA Therapy, and Do They Qualify?",
       "date": "2026-12-10",
