@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "post_count": 265,
+  "post_count": 266,
   "categories": [
     {
       "name": "ABA Therapy Basics",
@@ -16,7 +16,7 @@
     },
     {
       "name": "Getting Started with ABA",
-      "count": 29
+      "count": 30
     },
     {
       "name": "Community & Events",
@@ -120,6 +120,16 @@
     }
   ],
   "posts": [
+    {
+      "title": "When Should My Child Start ABA Therapy, and Do They Qualify?",
+      "date": "2026-12-10",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/why-early-aba-therapy-matters-the-benefits-of-starting-young/pexels-antonius-ferret-5275817-scaled.jpg",
+      "excerpt": "Start ABA as soon as there's a concern or a diagnosis. Here's who qualifies, what to do without a diagnosis, and how to take the first step.",
+      "read_time": "5 min read",
+      "slug": "when-should-my-child-start-aba-therapy-and-do-they-qualify"
+    },
     {
       "title": "ABA Therapy for Down Syndrome: Is It Effective?",
       "date": "2026-11-17",
