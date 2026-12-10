@@ -33,7 +33,7 @@ BAKED_RE = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
 USES_FOOTER_JS = 'src="/assets/js/footer.js'
 # Paid-traffic landing pages and conversion pages stay byte-identical.
 AD_PAGES_RE = re.compile(
-    r"(^|/)(landing\.html|thank-you[^/]*|cleveland-aba-therapy|aba-therapy-ut-pc[^/]*|[^/]*blanca-test[^/]*"
+    r"(^|/)(landing\.html|thank-you[^/]*|cleveland-aba-therapy|cleveland-autism-testing|aba-therapy-ut-pc[^/]*|[^/]*blanca-test[^/]*"
     r"|autism-testing-autism-evaluations-[^/]*|on-target-aba-autism-testing[^/]*|[^/]*-lp-g(-brand|-new)?)(/|$)"
 )
 
