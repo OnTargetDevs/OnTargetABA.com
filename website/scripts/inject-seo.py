@@ -135,6 +135,7 @@ ORG_LD = {
                 "postalCode": "44144",
                 "addressCountry": "US",
             },
+            "geo": {"@type": "GeoCoordinates", "latitude": 41.4248, "longitude": -81.7400},
             "medicalSpecialty": "Behavioral",
             "areaServed": ["Brooklyn", "Parma", "Old Brooklyn", "Cleveland"],
         },
