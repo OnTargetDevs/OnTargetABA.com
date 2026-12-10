@@ -44,6 +44,7 @@ LP_PATTERNS = [
     "-lp-g-brand",
     "-lp-g-new",
     "cleveland-aba-therapy",
+    "cleveland-autism-testing",
     "autism-testing-autism-evaluations-",
     "on-target-aba-autism-testing-",
     "aba-therapy-ut-pc",
