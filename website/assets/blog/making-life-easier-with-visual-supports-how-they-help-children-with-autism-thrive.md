@@ -5,124 +5,66 @@ category: ABA Therapy Basics, Getting Started with ABA, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/01/pexels-towfiqu-barbhuiya-3440682-11200121-1024x683.jpg
 excerpt: Visual supports—like pictures, symbols, schedules, and 'First-Then' boards—help children with autism understand expectations, reduce anxiety, follow...
-read_time: 3 min read
+read_time: 2 min read
 source_url: "https://ontargetaba.com/2026/01/31/making-life-easier-with-visual-supports-how-they-help-children-with-autism-thrive/"
 draft: false
 hidden: false
 ---
 # Making Life Easier With Visual Supports: How They Help Children With Autism Thrive
 
-### Why Visual Supports Matter in ABA Therapy
+## What are visual supports in ABA therapy?
 
-Many children with autism make sense of the world better when information is visual rather than verbal. According to the guide (pp. 2–3), visual supports help in three essential developmental areas:
+Visual supports are pictures, symbols, schedules and boards that show a child what to expect. Common ones are First-Then boards, visual schedules, and visual rules like a STOP sign or a "wait" card.
 
-#### **1. Social Understanding**
+## How do visual supports help children with autism?
 
-Children with autism may miss unspoken social cues.
+Many children with autism understand what they see better than what they hear. Visual supports make instructions clearer, give a child a reliable way to communicate, show what comes next, and reduce problem behaviors caused by misunderstandings.
 
-Visual supports show them:
+## Three areas where visuals help
 
-- How to start or respond to conversations
-- What behavior is expected in a situation
-- How to navigate social routines
+The guide (pages 2 and 3) describes three of them.
 
-For example: pictures of saying "hi," waiting, or taking turns.
+### 1. Social understanding
 
-#### **2. Receptive & Expressive Communication**
+Children with autism may miss unspoken social cues. Pictures of saying "hi," waiting, or taking turns show how to start or answer a conversation, what behavior a situation calls for, and how social routines go.
 
-Many children struggle with understanding spoken instructions or expressing wants and needs.
+### 2. Receptive and expressive communication
 
-Visual supports:
+Many struggle to follow spoken instructions or express wants and needs. Visuals make instructions clearer, lower frustration, and give the child a dependable way to communicate.
 
-- Make instructions clearer and reduce frustration
-- Provide a reliable way for children to communicate
-- Lower problem behaviors caused by misunderstandings
+### 3. Coping with change
 
-#### **3. Coping With Change**
+Children with ASD often rely on routines. Visual tools help them prepare for transitions and feel safer in unfamiliar situations.
 
-Children with ASD often rely on routines and predictability.
+## Types of visual supports and how to use them
 
-Visual tools help them:
+### 1. First-Then boards
 
-- Understand what comes next
-- Prepare for transitions
-- Feel safer and less anxious in unfamiliar situations
+A First-Then board helps a child see, "First I do ___, then I get ___." It helps with non-preferred tasks, motivation, and the foundation for multi-step directions. Choose a simple "first" task and a motivating "then" reward, show the visuals, use very few words, and always follow through with the reward so your child learns to trust the system.
 
-### Types of Visual Supports (and How to Use Them)
+### 2. Visual schedules
 
-#### **1. First-Then Boards**
+A visual schedule shows the order of activities: a morning routine, bedtime routine, or whole day. It breaks tasks into steps, eases transitions, reduces anxiety and encourages independence. Schedules can use pictures or words and can live on a wall, fridge, clipboard or tablet. Children learn to check it, finish a step, and move on.
 
-A First-Then Board helps a child see, "First I do ___, then I get ___."
+### 3. Visual rules and limits
 
-Helpful for:
+These visuals set limits and expectations, such as a STOP sign on a door, a "wait" card, a symbol showing something is "not available," or a picture showing how many snacks are allowed. They make rules visible that a child with autism might otherwise miss.
 
-- Transitioning to non-preferred tasks
-- Building motivation
-- Teaching the foundation for multi-step directions
+## Handling challenging behaviors
 
-Parents choose a simple "first" task and a motivating "then" reward, present the visuals, use very few words, and always follow through with the reward so the child learns to trust the system.
+The same guidance applies to every tool:
 
-#### **2. Visual Schedules**
-
-A visual schedule shows the order of activities—morning routine, bedtime routine, or an entire day.
-
-**Benefits**
-
-- Breaks tasks into steps
-- Eases transitions
-- Reduces anxiety
-- Encourages independence
-
-Schedules can be:
-
-- Picture-based
-- Written
-- On a wall, fridge, clipboard, or tablet
-
-Children learn to "check the schedule," complete a step, and transition to the next activity.
-
-#### **3. Visual Rules & Parameters**
-
-These are visuals that help set limits, boundaries, and expectations—such as:
-
-- A STOP sign on a door
-- A "wait" card
-- Symbols showing when something is "not available"
-- Pictures showing how many items (ex: snacks) are allowed
-
-These supports clarify rules that may feel invisible to a child with autism.
-
-### Handling Challenging Behaviors
-
-Across all tools, the guidance is consistent:
-
-- Stay focused on the task—not the behavior.
-- Continue prompting the child through the activity.
-- Always provide the reinforcing activity if it was promised.
+- Stay focused on the task, not the behavior.
+- Keep prompting the child through the activity.
+- Always provide the reinforcing activity if you promised it.
 - Start with easy tasks to build success.
 
-If problem behaviors increase, the PDF suggests considering consultation with a behavioral professional—exactly what ABA therapy at On Target ABA provides.
+If problem behaviors increase, the guide suggests talking with a behavioral professional, which is what ABA therapy at On Target ABA provides.
 
-### Why Visual Supports Fit Naturally Into ABA Therapy
+## How visual supports fit into ABA therapy
 
-At On Target ABA, visual supports are part of nearly everything we do because they:
+At On Target ABA, visual supports are part of nearly everything we do. They make a child's day more predictable, build independence and communication, reduce overwhelm, and make learning clearer. We use them when teaching daily living skills, communication, social skills and emotional regulation.
 
-- Create predictability in a child's day
-- Strengthen independence
-- Reduce overwhelm and frustration
-- Build communication skills
-- Make learning clearer and more engaging
+## How parents can start today
 
-Whether we're teaching daily living skills, communication, social skills, or emotional regulation—visual supports give structure, clarity, and confidence.
-
-### How Parents Can Start Today
-
-You don't need complex materials. Try:
-
-- A simple First-Then chart
-- A morning routine checklist
-- A bedtime schedule with pictures
-- A STOP sign for boundaries
-- A "wait" card with a short timer
-
-Start small—and celebrate each success!
+You don't need complex materials. Try a simple First-Then chart, a morning routine checklist, a bedtime schedule with pictures, a STOP sign for boundaries, or a "wait" card with a short timer. Start small, and celebrate each success.
