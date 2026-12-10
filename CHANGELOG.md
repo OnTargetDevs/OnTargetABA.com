@@ -12,6 +12,15 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-10
+
+### Added
+
+- Cleveland Autism Testing page uses the testing ads line and Dovid's process photo
+- wire Cleveland Autism Testing HIPAA Jotform 263436353148156
+- add Cleveland Autism Testing landing page (/cleveland-autism-testing/)
+
+
 ## [Unreleased] &mdash; 2026-12-09
 
 ### Fixed
