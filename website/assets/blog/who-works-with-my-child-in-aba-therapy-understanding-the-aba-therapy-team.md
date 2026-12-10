@@ -5,191 +5,100 @@ category: Getting Started with ABA, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/12/pexels-pavel-danilyuk-8422248-1024x684.jpg
 excerpt: When a child begins ABA therapy, parents often wonder who will be working with their child.
-read_time: 7 min read
+read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/12/04/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team/"
 draft: false
 hidden: false
 ---
 # Who Works With My Child in ABA Therapy? Understanding the ABA Therapy Team
 
-### You're Not Alone—Your Child Has a Whole Team Behind Them
+## Who is on my child's ABA therapy team?
 
-When a child begins ABA therapy, parents often ask:
+Most children in ABA therapy have a small team around them. A Board Certified Behavior Analyst (BCBA) leads the clinical work and writes the treatment plan, and a Registered Behavior Technician (RBT) works with your child day to day. BCBA supervisees, administrative and support staff, and you as a parent make up the rest of the team.
 
-**"Who exactly will be working with my child?"**
+## What does an ABA therapist do?
 
-It's a great question — and one every parent deserves clarity on.
+The RBT is the therapist your child sees most. They work 1:1 with your child, teach new skills through play, prompting, reinforcement and structured lessons, and record every response so the BCBA can track progress. The BCBA assesses your child, designs the treatment plan, trains and supervises the RBTs, and meets with you to go over progress.
 
-ABA isn't a one-person job. It's a coordinated, highly trained team working together to support your child's communication, independence, emotional regulation, and confidence. Each team member plays a vital role, and understanding those roles helps parents feel empowered, informed, and deeply connected to their child's therapy journey.
+## How does an ABA team work together?
 
-Let's walk through the full ABA therapy team — who they are, what they do, and how they support your family every day.
+BCBAs observe sessions, meet with RBTs, model strategies and adjust programs. RBTs and BCBAs share session notes, behavior changes, new skills, concerns and successes every day. Parents take part by reviewing session notes, practicing skills at home, asking questions and attending training sessions.
 
-### The ABA Therapy Team: Who's Involved?
+## What should I expect from a trained ABA clinical team?
 
-Every member of your child's [ABA therapy team](/our-process) contributes to progress in unique and meaningful ways. Whether your child receives therapy in a center, at home, or in both environments, this team works closely to support consistent growth.
+A well-trained team gets ongoing supervision and regular staff training. With your child, they should show patience, respect and consistency, use positive reinforcement, and keep safety first. They should also communicate clearly with you and protect your family's confidentiality.
 
-The main roles include:
+## Your child has a whole team
+
+Parents starting ABA often ask who exactly will be working with their child. ABA is a coordinated effort by trained people who support your child's communication, independence, emotional regulation and confidence. Knowing who does what helps you stay informed and connected.
+
+### The ABA therapy team: who's involved?
+
+Each member of your child's [ABA therapy team](/our-process) helps with progress in a different way. Whether therapy happens in a center, at home, or both, the team works closely together.
+
+The main roles are:
 
 * [BCBAs](https://www.autismspeaks.org/blog/questions-ask-aba-therapist) (Board Certified Behavior Analysts)
 * RBTs (Registered Behavior Technicians)
-* BCBA Supervisees
-* Administrative and Support Staff
-* Parent Collaboration Partners
+* BCBA supervisees
+* Administrative and support staff
+* Parent collaboration partners
 
-Let's explore these one by one.
+### The BCBA, your child's clinical lead
 
-### The BCBA — Your Child's Clinical Lead
+The Board Certified Behavior Analyst (BCBA) is the clinical supervisor who creates your child's individualized treatment plan. They use behavioral science, assessments and data to guide therapy.
 
-The Board Certified Behavior Analyst (BCBA) is the clinical supervisor and the professional who creates your child's individualized treatment plan. They use behavioral science, assessments, and data to guide your child's therapy.
+#### What a BCBA does each week
 
-#### **What a BCBA Does Each Week**
+1. Conducts assessments, using standardized tools and observation to learn your child's strengths, needs and learning style.
+2. Creates the treatment plan from those results, with goals such as communication, self-help skills, social interaction, emotional regulation and reducing challenging behaviors.
+3. Analyzes the daily therapy data to see what's working and what needs adjusting.
+4. Trains and supervises RBTs. Making sure staff deliver therapy safely and effectively is a major part of the job.
+5. Meets with parents to review progress, share updates, answer questions and offer support.
+6. Adjusts the treatment plan as your child grows and goals change.
 
-**1. Conducts Assessments**
+### The RBT, your child's day-to-day therapist
 
-The BCBA uses standardized tools and observations to understand your child's strengths, needs, and learning style.
+The Registered Behavior Technician (RBT) works directly with your child every day and carries out the treatment plan the BCBA created.
 
-**2. Creates the Treatment Plan**
+#### What an RBT does each day
 
-Based on assessment results, the BCBA designs an individualized therapy plan with goals such as:
+1. Works 1:1 with your child. RBTs spend the most time with your child and build a relationship based on trust and rapport.
+2. Runs programs, teaching new skills through play, natural opportunities, prompting, reinforcement and structured lessons.
+3. Collects data on every response so the BCBA can track progress and adjust programs.
+4. Helps your child through frustration, transitions, sensory needs and social challenges.
+5. Celebrates your child's wins. No one cheers louder for them than their RBT.
 
-* communication
-* self-help skills
-* social interaction
-* emotional regulation
-* reducing challenging behaviors
+### BCBA supervisees
 
-**3. Analyzes Data**
+Supervisees are working toward [BCBA certification](https://www.autismspeaks.org/news/autism-certification-center-online-learning-resources). They are highly trained, often hold graduate degrees, and must complete clinical hours under supervision. They run skill programs, carry out treatment goals, help make materials, support BCBAs during assessments and share their own observations.
 
-They monitor daily therapy data to see what's working and what needs adjustment.
+### Administrative and support staff
 
-**4. Trains and Supervises RBTs**
+Administrative staff may not run sessions, but they keep the center safe and running each day. They greet families, manage scheduling, help with insurance questions, comfort children during transitions, and keep the center safe and clean.
+### How the ABA team works together
 
-A major part of their job is ensuring staff deliver therapy safely and effectively.
+ABA works best when the whole team communicates clearly and consistently.
 
-**5. Meets With Parents**
+#### Regular supervision meetings
 
-They review progress, share updates, answer questions, and provide support.
+BCBAs observe sessions, meet with RBTs, model strategies and adjust programs.
 
-**6. Adjusts Treatment Plans**
+#### Daily communication
 
-As your child grows, goals evolve too. The BCBA updates programming as needed.
+RBTs and BCBAs share session notes, behavior changes, new skills, concerns and successes, which keeps therapy on the same track.
 
-BCBAs are the backbone of your child's ABA therapy team.
+#### Parent collaboration
 
-### The RBT — Your Child's Day-to-Day Therapist
+Parents are the most important part of the team. You might review session notes, practice skills at home, ask questions, give feedback and attend training sessions. That work at home helps your child use new skills in everyday settings.
 
-The Registered Behavior Technician (RBT) works directly with your child daily. They're the hands-on therapist implementing the treatment plan created by the BCBA.
+### What makes a strong ABA therapy team?
 
-#### **What an RBT Does Each Day**
+Expect patience, clear communication, respect, consistency, positive reinforcement, confidentiality, safety, and a warm approach centered on your child. Your team should feel like part of your support system: people who enjoy your child's growth as much as you do.
 
-**1. Works 1:1 With Your Child**
+### Questions to ask your child's ABA therapy team
 
-RBTs spend the most time with your child and form meaningful relationships built on trust and rapport.
-
-**2. Runs Programs**
-
-They teach new skills using play, natural opportunities, prompting, reinforcement, and structured lessons.
-
-**3. Collects Data**
-
-Every response is recorded so the BCBA can track progress and adjust programs.
-
-**4. Supports Emotional Regulation**
-
-RBTs help your child navigate:
-
-* frustration
-* transitions
-* sensory needs
-* social challenges
-
-**5. Celebrate Wins**
-
-No one cheers louder for your child's victories than an RBT.
-
-### BCBA Supervisees — The Next Generation of Analysts
-
-Supervisees are professionals working toward [BCBA certification](https://www.autismspeaks.org/news/autism-certification-center-online-learning-resources). They are highly trained, often hold graduate degrees, and must complete clinical hours under supervision.
-
-They support the team by:
-
-* running skill programs
-* implementing treatment goals
-* helping develop materials
-* supporting BCBAs during assessments
-* offering additional observations and insights
-
-Supervisees bring fresh energy and a strong academic foundation to the ABA therapy team.
-
-### Administrative & Support Staff — The Team Behind the Scenes
-
-Although they may not run sessions, administrative staff play an essential role in ABA center safety and daily functioning.
-
-Their responsibilities often include:
-
-* Greeting families
-* Managing scheduling
-* Helping with insurance questions
-* Ensuring the center runs smoothly
-* Providing comfort and support to children during transitions
-* Maintaining safety and cleanliness
-
-A warm, supportive administrative team helps children feel safe and welcomed each day.
-
-### How the ABA Team Works Together
-
-ABA is most effective when the entire team communicates clearly and consistently.
-
-Here's how collaboration typically works:
-
-#### **Regular Supervision Meetings**
-
-BCBAs observe sessions, meet with RBTs, model strategies, and adjust programs.
-
-#### **Daily Communication**
-
-RBTs and BCBAs share:
-
-* session notes
-* behavioral changes
-* new skills
-* concerns
-* successes
-
-This ensures therapy remains aligned and supportive.
-
-#### **Parent Collaboration**
-
-Parents are the most important part of the ABA therapy team.
-
-Your involvement might include:
-
-* reviewing session notes
-* practicing skills at home
-* asking questions
-* giving feedback
-* attending training sessions
-
-This teamwork strengthens your child's progress in real-world settings.
-
-### What Makes a Strong ABA Therapy Team?
-
-Parents should expect the following qualities:
-
-- Patience
-- Clear communication
-- Respect
-- Consistency
-- Positive reinforcement
-- Confidentiality
-- Safety
-- A warm, child-centered approach
-
-Your team should feel like an extension of your support system — people who love celebrating your child's growth just as much as you do.
-
-### Questions Parents Should Ask Their ABA Therapy Team
-
-To better understand who works with your child, consider asking:
+To learn more about who works with your child, you could ask:
 
 * "How often will the BCBA observe sessions?"
 * "What training do RBTs receive?"
@@ -198,11 +107,9 @@ To better understand who works with your child, consider asking:
 * "How do you ensure ABA center safety?"
 * "Who can I contact with questions or concerns?"
 
-These questions help parents feel connected and empowered.
+### How On Target ABA builds its therapy teams
 
-### How On Target ABA Builds Strong Therapy Teams
-
-Every [On Target ABA](/about) location is staffed with trained, compassionate professionals who prioritize your child's growth and safety.
+Every [On Target ABA](/about) location is staffed with trained, caring professionals who put your child's growth and safety first.
 
 Learn more about our centers:
 
@@ -211,28 +118,8 @@ Learn more about our centers:
 * Worthington
 * Utah
 
-We ensure:
+At each one, we provide ongoing supervision, thorough staff training, close teamwork between staff, high professional standards and open communication with parents.
 
-* ongoing supervision
-* robust staff training
-* collaboration between team members
-* high professional standards
-* open communication with parents
+### Final thoughts
 
-Your child benefits from a well-rounded, consistently supported therapy experience.
-
-### Final Thoughts
-
-When you bring your child to ABA therapy, you're not handing them off — you're gaining a team. A team that learns your child's personality, celebrates their growth, supports their challenges, and walks with your family every step of the journey.
-
-A strong ABA therapy team doesn't just teach skills.
-
-They build confidence.
-
-They build safety.
-
-They build connection.
-
-And they build a future full of possibility.
-
-You deserve to know exactly who is supporting your child — and to feel confident, informed, and included in every part of their therapy journey.
+When you bring your child to ABA therapy, you gain a team that gets to know your child's personality, helps with their challenges and celebrates their growth with your family. You deserve to know exactly who is supporting your child and to feel included in every part of their therapy.
