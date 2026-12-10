@@ -12,19 +12,27 @@ hidden: false
 ---
 # What Ohio's Autism Scholarship Program Covers — and How to Use It for ABA Therapy
 
-## AI Summary
+## What is the Ohio Autism Scholarship Program?
 
-Ohio's Autism Scholarship Program (ASP) is one of the most powerful — and most overlooked — resources available to families of children with autism. This guide breaks down exactly what the ASP covers, who qualifies, how the application process works step by step, and how it differs from Medicaid waiver programs. Most importantly, it explains how On Target ABA — an approved ASP provider — delivers both ABA therapy and educational instruction under one roof, so families don't have to juggle multiple providers to access the full benefit of their scholarship.
+The Ohio Autism Scholarship Program (ASP) is a state-funded educational scholarship for children with autism who are eligible for special education under an Individualized Education Program (IEP) in an Ohio public school. Your family can direct the funds to an approved private provider that delivers both educational instruction and ABA therapy.
 
-## What Is the Autism Scholarship Program?
+## How do you apply for the Ohio Autism Scholarship?
 
-The Ohio Autism Scholarship Program (ASP) is a state-funded educational scholarship for children with autism who are eligible for special education services under an Individualized Education Program (IEP) in Ohio public schools.
+You apply through the Ohio Department of Education (ODE), and your child first needs a current IEP that classifies them under autism. ODE accepts applications during set windows each year and processes them for the following school year. Your school district or On Target ABA can tell you when the next window opens.
 
-Here's what makes it powerful: instead of requiring your child to receive their education through the public school system, the ASP allows the scholarship funds to follow your child to an approved private provider — like On Target ABA — who delivers both specialized educational instruction and ABA therapy under one roof.
+## Who are the approved Autism Scholarship providers in Ohio?
 
-In simple terms: the state funds your child's education and ABA therapy together, at a setting built specifically for children with autism.
+A provider has to be on the Ohio Department of Education's approved ASP vendor list. On Target ABA is on that list, and our Ohio centers offer both ABA therapy and educational instruction to children in the program.
 
-## Who Qualifies for the Autism Scholarship?
+## Why families should know about the ASP
+
+The ASP is one of the most useful resources for families of children with autism in Ohio, and many families overlook it. Below is what it pays for, who qualifies, how to apply, how it compares with Medicaid waiver programs, and how we provide therapy and schooling in one place.
+
+## How the scholarship follows your child
+
+Your child does not have to receive their education through the public school system. The scholarship funds can go to an approved private provider like On Target ABA, where specialized instruction and ABA therapy happen under one roof, in a setting built for children with autism.
+
+## Who qualifies for the Autism Scholarship?
 
 To be eligible for the Ohio ASP, a child must:
 
@@ -32,67 +40,65 @@ To be eligible for the Ohio ASP, a child must:
 - Have a current IEP through an Ohio public school district
 - Have a disability classification of autism on that IEP
 
-If your child is under age 5, they may be eligible for early intervention services through the state's Help Me Grow program rather than the ASP. Ask your BCBA or pediatrician about early intervention options in your area.
+A child under age 5 may be eligible for early intervention through the state's Help Me Grow program rather than the ASP. Your BCBA or pediatrician can tell you about early intervention options near you.
 
-## What Does the Scholarship Cover?
+## What does the Ohio Autism Scholarship cover?
 
-The ASP scholarship provides funding based on your child's school district's per-pupil spending amount. This funding can be applied to the cost of:
+The amount is based on your school district's per-pupil spending. You can put it toward:
 
-- ABA therapy services provided by a qualified, approved provider
+- ABA therapy from a qualified, approved provider
 - Educational instruction (academics, adaptive skills, daily living skills)
 - Speech-language therapy
 - Occupational therapy
-- Other educational and therapeutic services included in your child's IEP
+- Other educational and therapeutic services in your child's IEP
 
-At On Target ABA, our approved centers in Ohio provide both ABA therapy and educational instruction for children participating in the ASP — meaning your child gets everything they need in one place, without the need for multiple providers or separate appointments
+Our approved Ohio centers provide ABA therapy and educational instruction together for children in the ASP, so there are no separate providers or appointments to juggle.
 
-## How Does the Application Process Work?
+## How the application process works
 
-The process has several steps, but it's manageable — and we can help guide you through it:
+There are several steps, and we can walk you through them.
 
-### Step 1: Confirm Your Child's IEP
+### Step 1: Confirm your child's IEP
 
-Your child must have a current IEP through an Ohio public school district classifying them under autism. If they don't have an IEP yet, contact your local school district to request an evaluation. This process is free and protected by federal law.
+Your child needs a current IEP through an Ohio public school district that classifies them under autism. If they don't have one yet, ask your local school district for an evaluation. The evaluation is free and protected by federal law.
 
 ### Step 2: Apply to the Ohio Department of Education
 
-Applications for the ASP are submitted to the Ohio Department of Education (ODE). There are application windows each year, so timing matters. Applications submitted during the open window are processed for the following school year. Ask your current school district or contact On Target ABA to find out when the next application window opens.
+Applications go to the Ohio Department of Education (ODE). Each year has application windows, and anything submitted during an open window is processed for the following school year, so timing matters. Ask us or your school district when the next one opens.
 
-### Step 3: Choose an Approved Provider
+### Step 3: Choose an approved provider
 
-Your provider must be on the Ohio Department of Education's approved ASP vendor list. On Target ABA is an approved provider, which means scholarship funds can be directed to us without any additional hoops for your family.
+Your provider must be on ODE's approved ASP vendor list. On Target ABA is an approved provider, so scholarship funds can come to us without extra steps for your family.
 
-### Step 4: Confirm the Scholarship Amount and Begin Services
+### Step 4: Confirm the scholarship amount and begin services
 
-Once approved, you'll be notified of your scholarship amount. Your provider works directly with ODE on billing, so you're not managing the financial administration yourself.
+Once your child is approved, you'll be told the scholarship amount. Your provider handles billing directly with ODE, so you don't manage the money yourself.
 
-## How Is the ASP Different From Medicaid Waiver?
+## How is the ASP different from the Medicaid waiver?
 
-Ohio also offers the DODD (Department of Developmental Disabilities) Medicaid Waiver, which covers ABA therapy among other services for eligible individuals. The key differences:
+Ohio also has the DODD (Department of Developmental Disabilities) Medicaid Waiver, which covers ABA therapy and other services for eligible individuals. The main differences:
 
-- The [ASP is an educational scholarship tied to IEP services](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child). It covers therapy delivered in an educational context.
-- The DODD Waiver is a Medicaid-based program covering a broader range of community and residential supports.
-- Some families use both — ASP for school-age educational therapy, and other funding streams for additional support.
+- The [ASP is an educational scholarship tied to IEP services](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child), and it covers therapy delivered in an educational setting.
+- The DODD Waiver is a Medicaid program that covers a wider range of community and residential supports.
+- Some families use both: the ASP for school-age educational therapy and other funding for additional support.
 
-Our team can help you understand which funding pathways your child may be eligible for and how to coordinate them effectively.
+We can help you work out which funding your child may be eligible for and how to combine it.
 
-## What Happens Over the Summer?
+## Does the Autism Scholarship cover summer?
 
-This is one of the most common questions we hear. The ASP is primarily structured around the school year. However, Extended School Year (ESY) services — summer programming — may be covered for eligible children if their IEP documents the need for year-round services to prevent regression.
+The ASP is built mainly around the school year, but Extended School Year (ESY) services, which is summer programming, may be covered if your child's IEP documents a need for year-round services to prevent regression.
 
-Talk with your BCBA and your school district's IEP team about whether your child qualifies for ESY. For many children with autism, the summer break represents significant regression that takes months to recover — an argument that often supports ESY documentation.
+Talk with your BCBA and your district's IEP team about whether your child qualifies for ESY. Many children with autism lose skills over the summer break that take months to regain, and that often supports the case for ESY.
 
-## Why On Target ABA for the ASP?
+## Why choose On Target ABA for the ASP?
 
-As an approved [ASP provider in Ohio](/our-process), we bring something that most providers don't: the ability to deliver both ABA therapy and educational instruction in the same setting, by professionals who work as a coordinated team.
+As an approved [ASP provider in Ohio](/our-process), we deliver ABA therapy and educational instruction in the same setting, with professionals who work as one team. Most providers can't offer both.
 
-Your child doesn't have to travel to a separate school and a separate therapy center. They come to On Target ABA, where their educational and behavioral goals are designed together, monitored together, and celebrated together.
+Your child doesn't travel between a school and a separate therapy center. They come to On Target ABA, where we plan and track their educational and behavioral goals together.
 
-It's everything they need — in one place that's built for them.
+[Find our Ohio center locations](/locations)  
+[Read about our center-based ABA therapy](/center-based-aba-therapy)  
+[Contact us about ASP enrollment](/contact)  
+[Read: ABA at home vs. center vs. school, which is right for your child?](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 
-[→ Learn about our Ohio center locations](/locations)  
-[→ Read about our center-based ABA therapy](/center-based-aba-therapy)  
-[→ Contact us to ask about ASP enrollment](/contact)  
-[→ Read: ABA at home vs. center vs. school — which is right for your child?](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
-
-> The Autism Scholarship Program can fund both your child's therapy and education — at On Target ABA, those two things happen in one place.
+> The Autism Scholarship Program can pay for both your child's therapy and education, and at On Target ABA both happen in one place.
