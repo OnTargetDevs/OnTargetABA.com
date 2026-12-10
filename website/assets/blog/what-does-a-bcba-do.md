@@ -12,100 +12,108 @@ hidden: false
 ---
 # What Does a BCBA Do With My Child?
 
-When your child starts Applied Behavior Analysis (ABA) therapy, they’ll be working alongside a Board Certified Behavior Analyst (BCBA). While Registered Behavior Technicians (RBTs) usually provide the day-to-day therapy sessions, the BCBA is the clinical professional responsible for designing, overseeing, and continually refining your child’s treatment plan.
+## What does a BCBA do?
 
-At [On Target ABA](/), our BCBAs work closely with families to ensure every treatment plan is individualized and focused on helping your child build meaningful skills. In this post, we’ll explain what a BCBA does and why partnering with your child’s BCBA is an important part of successful ABA therapy.
+A BCBA designs, oversees and keeps refining your child's ABA therapy plan. They assess your child, set measurable goals, supervise the Registered Behavior Technicians (RBTs) who deliver the hands-on sessions, and use your child's data to adjust the program. They also train and coach parents so therapy carries over into the home.
 
-## Key Takeaways on BCBA Job Responsibilities
+## What does BCBA mean?
 
-- The BCBA job responsibilities include designing and overseeing your child’s ABA therapy plan.
-- While RBTs provide hands-on therapy, the BCBA supervises their work and monitors your child’s progress, making adjustments as necessary.
-- A smaller BCBA caseload often means closer supervision and, therefore, more personalized care.
-- Regular communication with your BCBA helps keep you informed and involved in your child’s progress and can give you a better understanding of the level of care your child receives.
+BCBA stands for Board Certified Behavior Analyst. Earning the credential takes graduate-level education, supervised fieldwork that meets Behavior Analyst Certification Board (BACB) requirements, and passing the BCBA certification exam.
 
-## What Is a BCBA?
+## What does a BCBA do on a daily basis?
 
-A BCBA is a Board Certified Behavior Analyst. BCBA’s assess a child and oversee their behavioral treatment by leading their [ABA therapy team](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team). Becoming [BCBA certified](https://www.bacb.com/bcba/) requires graduate-level education, supervised fieldwork that meets Behavior Analyst Certification Board (BACB) requirements, and passing the BCBA certification examination. 
+RBTs deliver most of the hands-on therapy hours. The BCBA supervises sessions, reviews the data the team collects, updates parents and meets with the RBTs to fine-tune programming. How often they see your child depends on your child's needs, treatment plan and clinical recommendations.
 
-BCBAs are the clinical leaders of ABA therapy. They are the professionals who:
+## What is BCBA therapy?
 
-- Conduct or oversee your child’s initial assessment.
-- Design your child’s individualized treatment plan.
+It usually means ABA therapy led by a BCBA. The BCBA builds and oversees the treatment plan, and RBTs carry out the day-to-day sessions under their supervision.
+
+## Your child's BCBA
+
+When your child starts Applied Behavior Analysis (ABA) therapy, they'll be working with a BCBA. RBTs usually run the day-to-day sessions, and the BCBA is the clinical professional responsible for designing, overseeing and refining your child's treatment plan.
+
+At [On Target ABA](/), our BCBAs work closely with families so every treatment plan fits the child and helps them build meaningful skills. Working with your child's BCBA is an important part of successful ABA therapy.
+
+## Key takeaways on BCBA responsibilities
+
+- The BCBA designs and oversees your child's ABA therapy plan.
+- RBTs provide hands-on therapy, and the BCBA supervises their work, monitors your child's progress and adjusts the plan as needed.
+- A smaller BCBA caseload often means closer supervision and more personalized care.
+- Talking regularly with your BCBA keeps you involved in your child's progress and gives you a clearer picture of the care your child gets.
+
+## What is a BCBA?
+
+A BCBA assesses a child and oversees their behavioral treatment by leading their [ABA therapy team](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team). Becoming [BCBA certified](https://www.bacb.com/bcba/) takes the education, fieldwork and exam described above.
+
+As the clinical leaders of ABA therapy, BCBAs:
+
+- Conduct or oversee your child's initial assessment.
+- Design your child's individualized treatment plan.
 - Set measurable behavioral and developmental goals.
-- Supervise the RBTs (Registered Behavior Technicians) who deliver hands-on therapy sessions.
-- Continuously analyze your child’s data to adjust and optimize the program.
+- Supervise the RBTs who deliver hands-on therapy sessions.
+- Analyze your child's data on an ongoing basis to adjust the program.
 - Train and coach parents to extend therapy into the home.
 
-## What Is The Role of a BCBA?
+## What are a BCBA's responsibilities?
 
-**The BCBA provides clinical oversight for your child’s ABA program.** They use their clinical judgment and ongoing data to guide treatment, supervise the therapy team, and make adjustments based on your child’s individual needs and progress. 
+The BCBA provides clinical oversight for your child's ABA program. They use clinical judgment and ongoing data to guide treatment, supervise the therapy team and make changes based on your child's needs and progress.
 
-### Getting to Know Your Child
+### Getting to know your child
 
-Before therapy begins, the BCBA completes a detailed assessment. This allows the BCBA to build a treatment plan that is unique to your child – not a generic program.
+Before therapy begins, the BCBA completes a detailed assessment so the treatment plan is built around your child instead of a generic program. They observe your child's communication, play skills, social interactions, daily living abilities and behavior, and they learn about your family's priorities and routines.
 
-They will observe your child’s communication, play skills, social interactions, daily living abilities, and behavior. They will also spend time learning about your family’s priorities and routines. 
+### Setting individualized goals
 
-### Create Individualized Goals
-
-Every child has different strengths and goals. Your BCBA will develop program goals that are meaningful and appropriate for your child’s developmental level. These goals might include:
+Every child has different strengths and goals, so your BCBA writes goals that are meaningful and suit your child's developmental level. These might include:
 
 - Improving communication
 - Learning daily living skills
 - Building social skills
 - Increasing independence
-- Developing emotional regulations
+- Developing emotional regulation
 
-### Monitor ABA Progress
+### Monitoring progress
 
-One of the most important BCBA job responsibilities is to regularly supervise therapy sessions. They can then review your child’s progress and make evidence-based adjustments to continue improving outcomes.
+One of the BCBA's most important jobs is supervising therapy sessions regularly. That lets them review your child's progress and make evidence-based adjustments.
 
-### Collaborating with Parents and Other Professionals
+### Working with parents and other professionals
 
-When parents, therapists, and other professionals work together, children often make greater progress. This team approach helps create consistency across settings to reinforce the skills your child is learning and keeps the entire [ABA process](/our-process) running smoothly. 
+Children often make more progress when parents, therapists and other professionals work together. The team approach keeps things consistent across settings, which reinforces the skills your child is learning and keeps the whole [ABA process](/our-process) running smoothly.
 
-Your child’s BCBA doesn’t only work with your child – they also support you. They can help you understand your child’s behavior, learn ways to encourage skill development, and feel more confident [supporting your child’s progress](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference). 
+Your child's BCBA supports you, too. They can help you understand your child's behavior, learn ways to encourage new skills, and feel more confident [supporting your child's progress](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference).
 
-## How Often Does a BCBA See My Child?
+## How often does a BCBA see my child?
 
-**Your child’s BCBA will be involved in their treatment on an ongoing basis.** The specific frequency and type of involvement will depend on your child’s needs, treatment plan, and clinical recommendations. While the RBTs will deliver the bulk of hands-on therapy hours, BCBAs provide regular supervision, review collected data, update parents, and meet with the RBT team to fine-tune programming.
+Your child's BCBA stays involved in treatment on an ongoing basis, in the ways described above, with the frequency set by your child's needs, treatment plan and clinical recommendations. That steady involvement keeps your child's goals appropriate and their treatment supporting meaningful progress.
 
-Consistent BCBA involvement helps ensure your child’s goals remain appropriate and that their treatment continues to support meaningful progress. 
+## Why BCBA caseload size matters
 
-## Why BCBA Caseload Size Is Important
+How many clients a BCBA has affects your child's quality of care. Caseload size shapes how much time the BCBA has for supervision, data review, program updates and working with the therapy team. A smaller caseload gives them more time to monitor each child closely and make individualized adjustments. It also affects how much time they have to talk with parents, answer questions and give ongoing guidance.
 
-When discussing BCBA job responsibilities, asking how many clients a BCBA has is an important factor in your child’s quality of care. Here’s why:
+### The On Target ABA approach
 
-- **Supervision:** A BCBA’s caseload can affect how much time they have available for supervision, data review, program updates, and collaboration with the therapy team.
-- **Personalization:** Smaller caseloads can give BCBAs more time to closely monitor each child’s progress and make individualized adjustments to treatment.
-- **Family Communication:** Caseload size can also affect the amount of time a BCBA has available to communicate with parents, answer questions, and provide ongoing guidance.
+At On Target ABA, we deliberately keep our average BCBA caseload small so our BCBAs have more time to get to know each child, monitor their progress closely, communicate with families and adjust treatment promptly when needed. It's a clinical decision we're committed to, because we've seen firsthand what happens when a BCBA really knows a child.
 
-### The On Target ABA Approach
+Want to learn more about how ABA therapy can help your child's development? [Reach out](/contact) to On Target ABA today.
 
-Our smaller BCBA caseloads are designed to give BCBAs more time to get to know each child, closely monitor their progress, communicate with families, and make timely adjustments to treatment when needed. 
-
-At On Target ABA, we deliberately keep our BCBA average caseload small. It’s a clinical decision we’re committed to, because we’ve seen firsthand what happens when a BCBA genuinely knows a child.
-
-Want to learn more about how ABA therapy can help your child’s development? [Reach out](/contact) to On Target ABA today! 
-
-## Frequently Asked Questions:  What Does a BCBA Do?
+## Frequently asked questions about what a BCBA does
 
 ### What does a BCBA do in schools?
 
-**In schools, a BCBA acts as a bridge between therapy and the support your child gets during the school day.** They typically consult with teachers and staff to help implement behavior support plans and train classroom aides to work with your child consistently. 
+In schools, a BCBA links your child's therapy with the support they get during the school day. They typically consult with teachers and staff to help put behavior support plans in place and train classroom aides to work with your child consistently.
 
 ### What does a BCBA consultant do?
 
-**A BCBA consultant provides guidance to families, schools, and other therapy providers.** They don’t deliver therapy directly; instead, they review progress and offer recommendations, along with helping to troubleshoot challenges as they come up.
+A BCBA consultant guides families, schools and other therapy providers. They don't deliver therapy directly. They review progress, make recommendations and help troubleshoot challenges as they come up.
 
 ### How many clients should a BCBA have?
 
-**There is no single caseload size that is appropriate for every BCBA.** An appropriate caseload depends on factors such as each client’s needs, treatment intensity, staffing, supervision requirements, and the BCBA’s other responsibilities. 
+No single caseload size is right for every BCBA. An appropriate caseload depends on each client's needs, treatment intensity, staffing, supervision requirements and the BCBA's other responsibilities.
 
-### How do I find out my child’s BCBA caseload?
+### How do I find out my child's BCBA caseload?
 
-**To find out a child’s BCBA caseload, you need to simply ask.** A provider should be able to tell you exactly how many clients your child’s BCBA manages.
+Ask. A provider should be able to tell you exactly how many clients your child's BCBA manages.
 
-### How does the average BCBA caseload compare across different ABA providers?
+### How does the average BCBA caseload compare across ABA providers?
 
-**Caseload sizes can vary widely depending on the provider, and the easiest way to gauge the level of attention your child will receive is to ask the provider directly.** At On Target ABA, we believe that the smaller the caseload, the more attention they can give each child.
+Caseload sizes can vary widely between providers, and the easiest way to gauge how much attention your child will get is to ask the provider directly. At On Target ABA, we believe that the smaller the caseload, the more attention a BCBA can give each child.
