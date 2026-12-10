@@ -12,72 +12,78 @@ hidden: false
 ---
 # What to Do While You're on an ABA Waitlist (And Why You Don't Have To Wait)
 
-You made the calls. You filled out the forms. And then came the news no parent wants to hear: "We'll add you to our waitlist. It could be six months. It could be longer."
+## How long is the wait for ABA therapy?
 
-You hung up the phone, took a breath, and now you're wondering: What do I do in the meantime? What if my child falls further behind while we're waiting? Is there anything I can actually do right now?
+At many ABA centers, the wait stretches six months to a year or more. Demand has grown as autism diagnosis rates have risen, and many centers took on clients faster than they could hire and train qualified BCBAs and RBTs. At On Target ABA, most families start therapy within weeks of contacting us.
 
-The answer is yes. And we want to give you a real, actionable plan — not just platitudes. We'll also share why you may not have to wait as long as you think.
+## What can I do while my child is on an ABA waitlist?
 
-## Why ABA Waitlists Exist — and Why They're Not Inevitable
+Get on several providers' lists at once and ask each one about a cancellation list. Ask your pediatrician whether speech-language therapy, occupational therapy, or developmental pediatrics could help in the meantime. At home, you can learn the basics of ABA, build predictable routines, keep a log of your child's behaviors, and find out what your insurance covers.
 
-The demand for [qualified ABA providers](/about) has grown dramatically as autism diagnosis rates have risen and awareness has spread. Many therapy centers expanded their client rosters faster than they could hire and train qualified BCBAs and RBTs — creating backlogs that stretch six months to a year or more.
+## How can I get ABA therapy without a long waitlist?
 
-But not every provider operates this way. At [On Target ABA](/our-process), we've built our practice around fast access as a core value. We believe that every week a child spends waiting for evidence-based intervention is a week of developmental potential that can't be returned. That's why most of our families **start therapy in weeks, not months.**
+Look for a provider built around fast access. On Target ABA serves children ages 2 to 12 across Ohio and Utah, accepts Medicaid and most major insurance plans, and offers on-site autism evaluations at our centers. Most of our families begin therapy within weeks.
 
-So before you settle into waitlist mode, keep reading — because there may be a better path available right now.
+## When you've just been told to wait
 
-## If You Are on a Waitlist: 8 Things You Can Do Right Now
+You made the calls and filled out the forms, and then came the news no parent wants to hear: "We'll add you to our waitlist. It could be six months. It could be longer."
 
-### 1. Get on Multiple Lists at Once
+Now you're wondering what to do in the meantime, and whether your child will fall further behind. There is a lot you can do right now, and you may not have to wait as long as you think.
 
-Don't put all your hope in one provider. Call every ABA clinic in your area and get on all of their lists simultaneously. Some may have shorter waits than others. Some may have openings that weren't advertised. It's completely appropriate — and smart — to pursue multiple providers at the same time.
+## Why ABA waitlists exist
 
-### 2. Ask Your Pediatrician for a Bridge Referral
+The demand for [qualified ABA providers](/about) has grown dramatically as autism diagnosis rates have risen and awareness has spread. Many therapy centers expanded their client rosters faster than they could hire and train qualified BCBAs and RBTs, which created backlogs of six months to a year or more.
 
-Your child's pediatrician may be able to refer you to speech-language therapy, occupational therapy, or developmental pediatrics services while you wait for ABA to begin. These disciplines don't replace ABA, but they can address specific skill gaps — especially in communication and sensory processing — and keep your child moving forward.
+Not every provider works this way. At [On Target ABA](/our-process), we built our practice around fast access. Every week a child spends waiting for evidence-based intervention is a week of development that can't be returned, so most of our families start therapy within weeks.
 
-### 3. Learn the Basics of ABA Yourself
+## 8 things you can do while you're on an ABA waitlist
 
-You don't need to be a [BCBA](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) to apply basic behavioral principles at home. There are reputable books and online resources that explain ABA fundamentals in parent-friendly language. Understanding concepts like positive reinforcement, functional communication, and [antecedent-behavior-consequence (ABC)](/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained) chains can help you be a more effective partner when therapy does begin.
+### 1. Get on multiple lists at once
 
-Some titles worth exploring: "Autism Breakthrough" by Raun K. Kaufman, and "The Verbal Behavior Approach" by Mary Barbera are parent favorites. Always cross-reference advice with your eventual BCBA.
+Call every ABA clinic in your area and get on all of their lists. Some will have shorter waits than others, and some may have openings they haven't advertised. Pursuing several at once is completely appropriate.
 
-### 4. Build Routine and Predictability at Home
+### 2. Ask your pediatrician for a bridge referral
 
-Children with autism often thrive in structured, predictable environments. While waiting for therapy, focus on establishing [consistent daily routines](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive) — regular mealtimes, bedtimes, and transition cues. Use visual schedules (simple pictures showing the sequence of the day) to help your child know what to expect. This kind of environmental scaffolding supports the work ABA therapy will build on.
+Your child's pediatrician may be able to refer you to speech-language therapy, occupational therapy, or developmental pediatrics while you wait for ABA to begin. These services don't replace ABA, but they can work on specific skill gaps, especially in communication and sensory processing, and keep your child moving forward.
 
-### 5. Document Your Child's Behaviors
+### 3. Learn the basics of ABA yourself
 
-Start keeping a log. Note the behaviors that concern you most — what triggers them, how long they last, what seems to help. Track any communication attempts, even if they're non-verbal. This documentation is gold when therapy begins: it gives your BCBA a head start in understanding your child, and it saves weeks of formal assessment time.
+You don't need to be a [BCBA](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) to use basic behavioral principles at home. Reputable books and online resources explain ABA fundamentals in parent-friendly language. Knowing concepts like positive reinforcement, functional communication, and [antecedent-behavior-consequence (ABC)](/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained) chains will make you a better partner once therapy begins.
 
-### 6. Connect With Other Parents
+Two parent favorites are "Autism Breakthrough" by Raun K. Kaufman and "The Verbal Behavior Approach" by Mary Barbera. Check any advice against what your BCBA tells you later.
 
-The [autism parenting community](/blog/posts/finding-your-community-a-guide-for-families-of-children-with-autism) is one of the most generous, battle-tested communities you'll ever find. Local Facebook groups, the Autism Society of America, and state-specific support networks connect you with parents who have navigated exactly what you're going through. They know which providers have shorter waits, which ones have stellar reputations, and which strategies have helped their children.
+### 4. Build routine and predictability at home
 
-### 7. Explore Your Insurance Coverage Now
+Children with autism often do well in structured, predictable environments. Set up [consistent daily routines](/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive) with regular mealtimes, bedtimes, and transition cues. A visual schedule (simple pictures showing the order of the day) helps your child know what to expect, and ABA therapy will build on that structure.
 
-Navigating insurance can be one of the most stressful parts of getting ABA therapy started. Use the waiting period to understand exactly what your plan covers — hours, settings, BCBA vs. RBT-delivered services, and prior authorization requirements. At On Target ABA, we handle insurance verification for you, but understanding your policy puts you in a stronger position with any provider.
+### 5. Document your child's behaviors
 
-### 8. Ask About Cancellation Lists
+Keep a log of the behaviors that concern you most: what triggers them, how long they last, and what seems to help. Note any attempt to communicate, including non-verbal ones. When therapy begins, the log gives your BCBA a head start in understanding your child and saves weeks of formal assessment time.
 
-When you call an ABA provider and they tell you the wait is six months, always follow up with: "Do you have a cancellation list?" Many providers have openings that appear unexpectedly when another family has to pause or discontinue. Being on the cancellation list can move your start date up by months.
+### 6. Connect with other parents
 
-## The Emotional Weight of Waiting
+The [autism parenting community](/blog/posts/finding-your-community-a-guide-for-families-of-children-with-autism) is generous and experienced. Local Facebook groups, the Autism Society of America, and state-specific support networks put you in touch with parents who have been where you are. They know which providers have shorter waits and good reputations, and which strategies helped their own children.
 
-We want to acknowledge something that doesn't always get said: waiting is hard. It's not just logistically frustrating — it's emotionally exhausting.
+### 7. Explore your insurance coverage now
 
-You watch your child struggle with something that you believe could be helped. You worry about the developmental windows closing. You grieve the time that's passing. And then you feel guilty for grieving, because you know so many families have it harder.
+Insurance can be one of the most stressful parts of getting ABA therapy started. Use the waiting period to learn exactly what your plan covers: hours, settings, BCBA vs. RBT-delivered services, and prior authorization requirements. On Target ABA handles insurance verification for you, but knowing your policy puts you in a stronger position with any provider.
 
-All of those feelings are valid. Carry them gently. And know that the fact that you're researching, planning, and taking action — even while waiting — is one of the most loving things you can do for your child.
+### 8. Ask about cancellation lists
 
-## You May Not Have to Wait at All
+When a provider tells you the wait is six months, ask: "Do you have a cancellation list?" Openings come up unexpectedly when another family has to pause or stop therapy, and being on that list can move your start date up by months.
 
-At On Target ABA, we exist specifically to close the gap between diagnosis and treatment. We serve children ages 2–12 across Ohio and Utah, in center-based, home-based, and school-based settings. We accept Medicaid and most major insurance plans. And we're genuinely committed to fast access — most families begin therapy within weeks of contacting us.
+## The emotional weight of waiting
 
-We also offer on-site autism evaluations at our centers, so you don't have to wait for a separate facility to assess your child before starting therapy. It's one less obstacle between where you are and where your child needs to be.
+Waiting is hard, on the calendar and on your heart. You watch your child struggle with something you believe could be helped. You worry about developmental windows closing and grieve the time that's passing, then feel guilty for grieving because you know so many families have it harder.
 
-→ [Learn how our intake process works](/pre-intake-form)
-→ [Read about how long ABA therapy takes to work](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
-→ [Contact us to see if we have availability in your area](/contact)
+Those feelings are valid. Researching, planning, and taking action while you wait is one of the most loving things you can do for your child.
 
-> Waiting is hard. But you don't have to wait alone — and you may not have to wait as long as you think.
+## You may not have to wait at all
+
+On Target ABA exists to close the gap between diagnosis and treatment. We serve children ages 2 to 12 across Ohio and Utah in center-based, home-based, and school-based settings, and we accept Medicaid and most major insurance plans. Most families begin therapy within weeks of contacting us.
+
+We also offer on-site autism evaluations at our centers, so you don't have to wait for a separate facility to assess your child before therapy starts.
+
+- [Learn how our intake process works](/pre-intake-form)
+- [Read about how long ABA therapy takes to work](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
+- [Contact us to see if we have availability in your area](/contact)
