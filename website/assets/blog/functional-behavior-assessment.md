@@ -5,160 +5,154 @@ category: ABA Therapy Basics
 author: On Target ABA
 hero_image: /assets/blog/images/functional-behavior-assessment/Functional-Behavior-Assessment.webp
 excerpt: When a child bites, throws objects, refuses instructions, or engages in other behaviors that interfere with daily activities, the first question is often...
-read_time: 10 min read
+read_time: 9 min read
 source_url: "https://ontargetaba.com/blog/functional-behavior-assessment/"
 draft: false
 hidden: false
 ---
 # Functional Behavior Assessment (FBA): A Parent’s Guide
 
-When a child bites, throws objects, refuses instructions, or engages in other behaviors that interfere with daily activities, the first question is often how to stop the behavior. 
+## What is a functional behavior assessment (FBA) in ABA?
 
-However, a Functional Behavior Assessment (FBA) begins with a different question: Why is this behavior happening? Rather than assigning labels such as “defiant” or “attention-seeking,” an FBA examines what happens before the behavior, what the child does, and what happens afterward. From this information, clinicians determine why the behavior continues to occur. 
+A Functional Behavior Assessment (FBA) looks at what happens right before a behavior, what the child does, and what happens right after, to work out why the behavior keeps happening. Clinicians call these the antecedent, behavior, and consequence. In ABA, a [Board Certified Behavior Analyst](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) (BCBA) uses an FBA to find the purpose a behavior serves for the child.
 
-At [On Target ABA](/), Functional Behavior Assessments provide the foundation for treatment planning. The information gathered during an FBA allows our clinical team to develop strategies that teach replacement skills while reducing behaviors that interfere with learning and communication, as well as daily routines.
+## What is the purpose of a functional behavior assessment?
 
-## Key Takeaways on Functional Behavior Assessment
+The purpose of an FBA is to identify the function of a behavior and give the team the information it needs to write a Behavior Intervention Plan (BIP). Once clinicians know what a child gets out of a behavior, they can teach a replacement skill that meets the same need. An FBA is not an academic or medical test. It is built from observation, interviews with parents and teachers, records and data collected during everyday activities.
 
-- A Functional Behavior Assessment (FBA) identifies the purpose a behavior serves by examining what happens around the behavior and why it continues.
-- Behavior analysts use the behavioral assessment findings to develop a Behavior Intervention Plan (BIP) that teaches replacement skills matched to the function of the behavior.
-- Parents contribute to the FBA by sharing information about their child’s behavior across home and community settings.
-- Schools and ABA providers use Functional Behavior Assessments to guide behavior support and monitor progress. They are also used to update intervention plans as the child’s needs change.
+## Who can conduct a functional behavior assessment?
 
-## What Is a Functional Behavior Assessment?
+In ABA settings, a BCBA typically conducts the FBA, reviews the data and develops recommendations from the findings. Schools often assign a school psychologist, behavior specialist, or other qualified professional instead. A functional analysis, the most hands-on method, is typically done by a BCBA or another professional with equivalent training under controlled conditions.
 
-**A Functional Behavior Assessment (FBA) identifies the conditions surrounding a behavior and the purpose it serves for the child.** Instead of focusing only on the behavior itself, a [Board Certified Behavior Analyst](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) (BCBA) uses an FBA to examine the events leading up to the behavior, alongside the behavior itself, and the response immediately afterward. Clinicians refer to these as the antecedent, behavior, and consequence.
+## How long does an FBA take?
 
-Information gathered during an FBA serves as the basis for a behavior support plan. The ABA functional assessment identifies patterns across settings, people, activities, and times of day, allowing clinicians and educators to teach replacement skills and reduce behaviors that interfere with learning, communication, or daily routines.
+It depends on the child's behavior, the settings where it happens, and how much information the clinician needs to collect. Some assessments take several days. Others need observations across multiple weeks before consistent patterns show up.
 
-Schools, ABA providers, psychologists, and other professionals use FBAs to understand many different behaviors, including aggression, biting, hitting, self-injury, elopement, tantrums, property destruction, and task refusal.
+## Starting with why
 
-## When Is a Functional Behavior Assessment Required?
+When a child bites, throws objects, refuses instructions, or does other things that get in the way of daily activities, most people first ask how to stop the behavior. An FBA starts by asking why it is happening. It skips labels like "defiant" or "attention-seeking" and looks at the events around the behavior to see what keeps it going.
 
-**FBA’s are generally recommended when a child displays behaviors that disrupt their ability to function optimally.** Schools use Functional Behavior Assessments in several situations. Under the Individuals with [Disabilities Education Act](https://sites.ed.gov/idea/about-idea/) (IDEA), schools must consider an FBA when a disciplinary removal results in a change of placement for a student with a disability, including certain suspensions lasting more than ten school days.
+At [On Target ABA](/), FBAs are the foundation for treatment planning. What we learn from them lets our clinical team teach replacement skills while reducing behaviors that interfere with learning, communication and daily routines.
 
-A school may also recommend an FBA when a child’s behavior disrupts learning, makes classroom participation difficult, or results in repeated disciplinary action. Parents do not have to wait for the school to suggest an assessment. You may request an FBA through the Individualized Education Program (IEP) process if you believe behavior is affecting your child’s education.
+## The short version
 
-Outside the school setting, BCBAs often conduct an FBA before developing an ABA treatment plan. They may also complete another assessment if new behaviors emerge or existing behaviors become more frequent so that a child’s current behavior plan always aligns with their needs.
+- An FBA identifies the purpose a behavior serves by examining what happens around it and why it continues.
+- Behavior analysts use the findings to write a BIP that teaches replacement skills matched to that purpose.
+- Parents add what they see at home and out in the community.
+- Schools and ABA providers use FBAs to guide behavior support, track progress and update plans as a child's needs change.
+
+## What an FBA looks at
+
+The assessment looks for patterns across settings, people, activities and times of day. Those patterns become the basis for a behavior support plan, so clinicians and educators can teach replacement skills and reduce behaviors that get in the way of learning, communication, or daily routines.
+
+Schools, ABA providers, psychologists and other professionals use FBAs for many kinds of behavior, including aggression, biting, hitting, self-injury, elopement, tantrums, property destruction and task refusal.
+
+## When is a functional behavior assessment required?
+
+An FBA is generally recommended when a child's behavior keeps them from functioning at their best. Under the Individuals with [Disabilities Education Act](https://sites.ed.gov/idea/about-idea/) (IDEA), schools must consider an FBA when a disciplinary removal results in a change of placement for a student with a disability, including certain suspensions lasting more than ten school days.
+
+A school may also recommend one when a child's behavior disrupts learning, makes it hard to take part in class, or leads to repeated discipline. You don't have to wait for the school to bring it up. If you believe behavior is affecting your child's education, you can request an FBA through the Individualized Education Program (IEP) process.
+
+Outside school, BCBAs often do an FBA before writing an ABA treatment plan. They may do another one if new behaviors appear or existing ones become more frequent, so the behavior plan keeps up with the child's needs.
 
 ![BCBA sits with boy at table during his FBA and watches him draw with colored markers.](/assets/blog/images/functional-behavior-assessment/Functional-Behavior-Assessment-1-800x534.webp)
 
-## The Four Functions of Behavior
+## The four functions of behavior
 
-Every behavior serves a purpose. The benefits of a Functional Behavior Assessment (FBA) are that it identifies the outcome a child receives from a behavior. In behavioral science, those outcomes fall into four categories, known as the four functions of behavior. Identifying the function allows clinicians to teach a replacement skill that serves the same purpose in a more appropriate way. The four functions include:
+Every behavior gets the child something. In behavioral science, those outcomes fall into four groups, called the four functions of behavior. Once the FBA identifies the function, clinicians can teach a replacement skill that gets the child the same thing in a more appropriate way.
 
-### Escape or Avoidance
+### Escape or avoidance
 
-A child engages in a behavior to end, delay, or avoid a task, activity, person, or environment.
+The child uses the behavior to end, delay, or avoid a task, activity, person, or place.
 
-***Example:*** *A child throws materials on the floor after receiving a worksheet. The teacher stops the lesson to clean up the materials, delaying the task.*
+*Example: A child throws materials on the floor after getting a worksheet. The teacher stops the lesson to clean up, and the task is delayed.*
 
 ### Attention
 
-A child engages in a behavior because it consistently produces a response from another person. The response may include conversation, eye contact, physical comfort, redirection, or a reprimand.
+The behavior reliably gets a response from another person. That response might be conversation, eye contact, physical comfort, redirection, or a reprimand.
 
-***Example:*** *A child screams while a parent is talking on the phone. The parent immediately ends the call and begins talking to the child.*
+*Example: A child screams while a parent is on the phone. The parent ends the call right away and starts talking to the child.*
 
-### Access to Tangibles
+### Access to tangibles
 
-A child engages in a behavior to obtain an object, activity, or preferred item.
+The child uses the behavior to get an object, activity, or preferred item.
 
-***Example:*** *A child cries after seeing a tablet placed on a shelf. An adult hands the child the tablet to stop the crying.*
+*Example: A child cries after seeing a tablet put up on a shelf. An adult hands over the tablet to stop the crying.*
 
-### Automatic (Sensory) Reinforcement
+### Automatic (sensory) reinforcement
 
-A child engages in a behavior because the behavior itself produces sensory input or another internal consequence. The child does not rely on another person’s response.
+The behavior itself produces sensory input or another internal result, so the child doesn't need anyone else to respond.
 
-***Example:*** *A child rocks back and forth while playing alone because the movement itself provides sensory stimulation.*
+*Example: A child rocks back and forth while playing alone because the movement itself provides sensory stimulation.*
 
-## Functional Behavior Assessment Steps
+## Functional behavior assessment steps
 
-A Functional Behavior Assessment follows a series of steps: 
+An FBA usually moves through these steps:
 
-- Clinicians define the behavior in observable terms
-- They gather information about when and where it occurs
-- What happens immediately before and after the behavior is recorded
-- The behavior’s function is then identified
-- Those findings are used to develop a Behavior Intervention Plan
+- Clinicians define the behavior in observable terms.
+- They gather information about when and where it happens.
+- They record what happens immediately before and after it.
+- They identify the behavior's function.
+- They use those findings to write a Behavior Intervention Plan.
 
-## What are the Types of Functional Behavior Assessment?
+## Types of functional behavior assessment
 
-**Behavior analysts use three primary methods when conducting a Functional Behavior Assessment.** The approach depends on the child’s behavior, the settings where it occurs, and the information needed to complete the assessment. Clinicians often combine more than one method. These could include: 
+Behavior analysts use three main methods, and they often combine more than one. The choice depends on the child's behavior, where it happens, and what information the assessment still needs.
 
-### Indirect Assessment
+### Indirect assessment
 
-An indirect assessment gathers information from people who know the child, including parents, teachers, caregivers, and other professionals. Interviews and questionnaires, such as rating scales, provide information about when the behavior occurs. This identifies what usually happens beforehand and how others tend to respond.
+The clinician gathers information from people who know the child: parents, teachers, caregivers and other professionals. Interviews and questionnaires, such as rating scales, show when the behavior tends to happen, what usually comes before it, and how others usually respond. Common tools include the Motivation Assessment Scale (MAS) and the Functional Analysis Screening Tool (FAST). These questionnaires point to patterns, but they can't determine a behavior's function on their own.
 
-Common tools include standardized questionnaires, such as the Motivation Assessment Scale (MAS) and the Functional Analysis Screening Tool (FAST). These questionnaires identify patterns but do not determine the function of a behavior on their own. 
+### Direct assessment
 
-### Direct Assessment
+In a direct descriptive assessment, an observer watches the child in everyday settings like the classroom or home. They write down what happens just before the behavior, describe the behavior, and record what happens just after. Behavior analysts often use ABC (Antecedent-Behavior-Consequence) data sheets and scatterplots, which show whether a behavior happens more during certain activities or at certain times of day.
 
-During a direct descriptive assessment in ABA, an observer watches the child in everyday settings, such as in the classroom or at home. The observer records what happens immediately before the behavior and describes the behavior itself. They then observe the outcome and record what happens immediately afterward.
+### Functional analysis
 
-Behavior analysts often collect this information using ABC (Antecedent-Behavior-Consequence) data sheets and scatterplots, which show whether behaviors occur more often during particular activities or at certain times of the day.
+A functional analysis tests how different consequences affect a behavior. The behavior analyst sets up a series of carefully planned situations and changes one thing at a time, such as giving attention, removing a task, or allowing access to a preferred item. How the child responds shows which consequence keeps the behavior going. Because these situations are arranged so that challenging behavior may occur, a BCBA or another professional with equivalent training typically runs them under controlled conditions.
 
-### Functional Analysis
+## How parents can take part in the FBA
 
-A functional analysis examines how different consequences affect a behavior. The behavior analyst creates a series of carefully planned situations and changes one factor at a time, such as providing attention, removing a task, or giving access to a preferred item. The child’s responses indicate which consequence maintains the behavior. 
+Parents see their child in situations that school staff and clinicians never do, so they give the assessment a fuller picture of how behavior changes from place to place.
 
-Because a functional analysis deliberately arranges situations in which challenging behaviors may occur, a Board Certified Behavior Analyst (BCBA) or another professional with equivalent training typically conducts this assessment under controlled conditions.
+Clinicians will ask about your child's development, daily life and any past experience with behavior support. They will also ask what usually happens before and after the behavior, looking for patterns that repeat across settings.
 
-## How Parents Can Participate in the FBA Process
+Keeping a behavior log at home helps. Several examples recorded over time tell clinicians more than one observation during an appointment, and they make it easier to compare settings.
 
-Parents play an important role throughout the Functional Behavior Assessment process. They see their child in situations that school staff and clinicians do not, providing the assessment with a broader picture of how behaviors vary across environments.
+When the assessment is done, the school or clinical team goes over the findings with your family. In school, parents have the right to receive and review the FBA report and to take part in behavior intervention planning through the IEP process.
 
-During the assessment, clinicians ask parents general questions about their child’s development and daily life. They may also look deeper into previous experiences with behavior support. Additionally, they ask what typically happens before and after a behavior, looking for patterns that appear across various settings.
+## After the FBA: the Behavior Intervention Plan
 
-It is recommended that parents keep a behavior log at home. Recording several examples over time gives clinicians more information than a single observation during an appointment and makes it easier to compare patterns across different settings.
+The BIP turns the FBA's findings into practical strategies. Along with reducing the problem behavior, a good plan teaches a replacement behavior that meets the same need. If a child leaves the classroom to avoid a hard task, the plan may teach them to ask for a break or for help. If a child throws objects to get attention, the plan may teach them to ask for attention in an appropriate way. The plan also explains how adults should respond to the behavior.
 
-After completing the assessment, the school or clinical team reviews the findings with the family. In the school setting, parents have the right to receive and review the FBA report and participate in decisions about behavior intervention planning through the Individualized Education Program (IEP) process.
+Once the plan starts, teachers, therapists and caregivers keep collecting data on whether the behavior is happening less and whether the child is using the replacement skill. The team reviews that data regularly and updates the plan when needed.
 
-## What is the Purpose of a Functional Behavior Assessment?
-
-**The purpose of a** **Functional Behavior Assessment is to provide the information used to develop a Behavior Intervention Plan (BIP).** The assessment identifies the situations surrounding a behavior and the purpose the behavior serves. The behavior plan then outlines practical strategies based on those findings. 
-
-An effective Behavior Intervention Plan does not focus only on reducing a behavior. It teaches a replacement behavior that meets the same need. For example, if a child leaves the classroom to avoid a difficult task, the plan may teach the child to request a break or ask for help. If a child throws objects to gain attention, the plan may teach the child to request attention in an appropriate way. 
-
-After the plan begins, teachers, therapists, and caregivers continue collecting data. They record whether the behavior is becoming less frequent and whether the child is using the replacement skill. The team reviews this information regularly and updates the plan when needed. 
-
-For children who receive special education services, the Behavior Intervention Plan becomes part of the [Individualized Education Program](/blog/posts/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads) (IEP). The IEP team reviews the plan during regular IEP meetings and revises it as the child’s needs change. 
+For children in special education, the BIP becomes part of the [Individualized Education Program](/blog/posts/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads) (IEP). The IEP team reviews it at regular IEP meetings and revises it as the child's needs change.
 
 ### Functional Behavior Assessments at On Target ABA
 
-At On Target ABA, Board Certified Behavior Analysts (BCBAs) conduct Functional Behavior Assessments to identify the factors influencing a child’s behavior and develop treatment plans based on the assessment findings. The assessment includes interviews with caregivers and various forms of data collection to develop a behavior support plan tailored to the child’s needs. 
+At On Target ABA, BCBAs conduct FBAs to find what is driving a child's behavior and build treatment plans from what they learn. Each assessment includes caregiver interviews and several kinds of data collection, which shape a behavior support plan fitted to the child.
 
-To learn more about Functional Behavior Assessments or schedule an assessment, [contact On Target ABA](/contact). Our team can explain the assessment process, answer questions, and discuss the next steps for your child.
+To learn more or schedule an assessment, [contact On Target ABA](/contact). Our team can walk you through the process, answer your questions and talk through next steps for your child.
 
-## FAQs on Functional Behavior Assessments
-
-### How long does a Functional Behavior Assessment take?
-
-**How long an FBA takes depends on the child’s behavior, the settings in which it occurs, and the amount of information the clinician needs to collect.** Some assessments take several days, while others require observations across multiple weeks to identify consistent patterns.
-
-### Who can conduct a Functional Behavior Assessment?
-
-**In ABA settings, a Board Certified Behavior Analyst (BCBA) typically conducts the assessment. They also** review the data and develop recommendations based on the findings. Schools often assign a school psychologist, behavior specialist, or other qualified professional to complete an FBA. 
+## FAQs on functional behavior assessments
 
 ### Does an FBA involve testing my child?
 
-**An FBA does not resemble an academic or medical test.** The assessment focuses on observing behavior, interviewing parents and teachers, reviewing records, and collecting data across everyday activities. During a functional analysis, the clinician arranges specific situations to determine what is causing the behavior to continue. 
+Not in the usual sense. The assessment is mostly observation, interviews with parents and teachers, record review and data collected during everyday activities. During a functional analysis, the clinician does set up specific situations to see what keeps the behavior going.
 
-### What behaviors require a Functional Behavior Assessment?
+### What behaviors call for a functional behavior assessment?
 
-**Professionals use FBAs to evaluate behaviors that interfere with learning, communication, daily routines, or safety.** Examples include aggression, self-injury, property destruction, task refusal, and behaviors that result in repeated disciplinary action at school.
+Professionals use FBAs for behaviors that interfere with learning, communication, daily routines, or safety. Examples include aggression, self-injury, property destruction, task refusal, and behaviors that lead to repeated discipline at school.
 
-### Can a functional behavior assessment (FBA) help with toileting challenges in autism?
+### Can an FBA help with toileting challenges in autism?
 
-**Yes, FBAs can be used to address toileting challenges at home.** A functional behavior assessment for toileting problems in autism can identify whether a child is avoiding the bathroom due to sensory discomfort, seeking to prolong a preferred activity, or responding to another trigger, so the intervention targets the right cause rather than the behavior alone. 
+Yes, FBAs can be used for toileting challenges at home. An FBA can show whether a child avoids the bathroom because of sensory discomfort, wants to stay longer with a preferred activity, or is reacting to some other trigger. The intervention can then target the actual cause.
 
-### Can parents request a Functional Behavior Assessment?
+### Can parents request a functional behavior assessment?
 
-**Yes. Parents may request an FBA through the Individualized Education Program (IEP) process if they believe behavior interferes with their child’s education.** Parents may also request an assessment from an ABA provider or another qualified clinician outside the school setting.
-
-### What happens after the FBA?
-
-**After the functional behavior assessment, the clinician reviews the assessment findings and develops recommendations.** In many cases, those recommendations form the basis of a Behavior Intervention Plan (BIP), which outlines replacement skills and explains how adults should respond to the behavior. 
+Yes. Parents may request an FBA through the IEP process if they believe behavior interferes with their child's education. They can also ask an ABA provider or another qualified clinician outside of school.
 
 ### Will my child need another FBA in the future?
 
-**A child may receive another FBA if behavior changes or new concerns arise. An additional FBA may also be recommended if the current behavior plan no longer matches the child’s needs.** Clinicians can conduct a new assessment when they need additional information to revise an existing intervention plan.
+Possibly. A child may get another FBA if behavior changes, new concerns come up, or the current behavior plan no longer fits their needs. Clinicians can also run a new assessment when they need more information to revise an existing plan.
