@@ -5,30 +5,30 @@ category: ABA Therapy Basics, Getting Started with ABA, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/12/pexels-karola-g-8910421-scaled-e1766416682138-1024x724.jpg
 excerpt: This guide explains how PECS supports communication for autistic children, breaking down how it works through six phases and how On Target ABA...
-read_time: 7 min read
+read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/12/22/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system/"
 draft: false
 hidden: false
 ---
 # PECS for Autism: A Parent's Guide to the Picture Exchange Communication System
 
-### PECS for Autism: A Parent's Guide to the Picture Exchange Communication System
+## What is PECS in ABA therapy?
 
-For so many families, communication is one of the biggest challenges after an autism diagnosis. When a child struggles to use words, everyday moments—asking for a snack, letting someone know they're hurt, or choosing a favorite toy—can feel stressful for both the child and the parent.
+PECS is a type of alternative communication that teaches children to express their wants and needs with pictures instead of spoken words. Instead of struggling to say "cracker," a child can hand you a picture of a cracker. In ABA therapy at On Target ABA, PECS is taught in six small phases and adjusted to each child's strengths and communication preferences.
 
-That's exactly why the [Picture Exchange Communication System (PECS)](https://www.autismspeaks.org/podcast/conversation-pecs-creators-andy-bondy-and-lori-frost) can be such a powerful tool.
+## What does PECS stand for?
 
-At On Target ABA, we use PECS to help children learn how to communicate confidently, clearly, and in a way that feels natural to them.
+PECS stands for the [Picture Exchange Communication System](https://www.autismspeaks.org/podcast/conversation-pecs-creators-andy-bondy-and-lori-frost). The exchange is the key part. The child gives the picture to someone instead of only pointing at it, and that back-and-forth is what builds social communication.
 
-### What Is PECS? (Picture Exchange Communication System)
+## How do you start using PECS?
 
-PECS is a type of alternative communication that teaches children to express their wants and needs using pictures instead of spoken words. Think of it as giving a child a voice in a different form—one that may feel easier, faster, and less overwhelming than speech.
+PECS starts with Phase 1, where a child learns that handing someone a picture gets them what they want. Begin with high-motivation items like bubbles, a cracker or a toy car. At home, work with your child's BCBA or RBT so you stay consistent with the phase they're on.
 
-Instead of struggling to say "cracker," a child can hand you a picture of a cracker. That simple exchange becomes communication… and communication becomes connection.
+## Why communication can be hard after a diagnosis
 
-What makes PECS unique is that it's not just pointing to a picture. It's an exchange, where the child gives the picture to another person. That back-and-forth is what builds true social communication.
+For many families, communication is one of the biggest challenges after an autism diagnosis. When a child struggles to use words, everyday moments like asking for a snack, saying they're hurt or choosing a favorite toy can be stressful for the child and the parent. At On Target ABA, we use PECS to help children communicate clearly and with confidence, in a way that feels natural to them. Pictures may feel easier, faster and less overwhelming than speech.
 
-### Why PECS Helps Children With Autism Communicate
+### Why PECS helps children with autism communicate
 
 Every child is different, but many autistic children benefit from PECS because:
 
@@ -38,108 +38,72 @@ Every child is different, but many autistic children benefit from PECS because:
 - It builds the foundations for meaningful communication.
 - Many children who start with PECS go on to develop spoken language, gestures, or AAC.
 
-One of the biggest myths is that PECS stops children from talking. The opposite is usually true—PECS encourages communication, and communication often opens the door to speech.
+A common myth is that PECS stops children from talking. Usually the opposite happens: PECS encourages communication, and communication often opens the door to speech.
 
-### The Six PECS Phases (Explained Simply)
+### The six phases of PECS
 
-When parents see PECS binders filled with pictures, it can feel overwhelming. But PECS is taught in small, manageable steps. Here's what each phase looks like inside an ABA therapy session at On Target ABA:
+PECS binders can look overwhelming, but PECS is taught in small, manageable steps. Here's what each phase looks like in a session at On Target ABA.
 
-#### **Phase 1 — Making a Request**
+#### Phase 1: Making a request
 
-Your child learns the most important part:
+Your child learns the most important idea: "If I give someone this picture, I get what I want." The picture might be bubbles, a cracker, a toy car or anything else that motivates your child.
 
-"If I give someone this picture, I get what I want."
+#### Phase 2: Going to the communication partner
 
-This might be a picture of bubbles, a cracker, a toy car—whatever motivates your child.
+Your child practices going over to a person, handing them the picture and making sure the request gets noticed. This builds independence and confidence.
 
-#### **Phase 2 — Going to the Communication Partner**
+#### Phase 3: Choosing between pictures
 
-Your child practices traveling to a person, handing the picture, and making sure their request is noticed.
+We add more options so your child learns to pick what they actually want instead of always choosing the same picture.
 
-It builds independence and confidence.
+#### Phase 4: Building simple sentences
 
-#### **Phase 3 — Choosing Between Pictures**
+Your child might use a sentence strip like "I want ➜ cracker." This is where PECS starts to look like early language.
 
-Now we add more options so your child learns to select what they truly want instead of always picking the same picture.
+#### Phase 5: Answering questions
 
-#### **Phase 4 — Building Simple Sentences**
+Your child begins responding to "What do you want?", which builds receptive and expressive communication skills.
 
-Your child might use a sentence strip like:
+#### Phase 6: Commenting on the world
 
-"I want ➜ cracker."
-
-This is where PECS begins to look like early language.
-
-#### **Phase 5 — Answering Questions**
-
-Your child begins responding to
-
-"What do you want?"
-
-This builds receptive and expressive communication skills.
-
-#### **Phase 6 — Commenting and Talking About the World**
-
-This is the most exciting stage because communication becomes richer.
-
-Children learn to say things like:
+Communication gets richer here. Children learn to say things like:
 
 - "I see a dog."
 - "It's big!"
 - "I hear music."
 
-Communication becomes more natural, social, and spontaneous.
+Their communication becomes more natural, social and spontaneous.
 
-### How PECS Works Inside ABA Therapy at On Target ABA
+### How PECS works in ABA therapy at On Target ABA
 
-At On Target ABA, PECS is never used as a "one-size-fits-all" program. Every child has unique strengths and communication preferences, so we personalize every step.
+We never run PECS as a one-size-fits-all program. Every child has their own strengths and communication preferences, so we personalize each step:
 
-Here's what that looks like:
-
-- We start with high-motivation items to make communication exciting.
-- Therapists model and guide the process until the child builds confidence.
-- We use repetition, fun activities, and natural play to make PECS feel easy.
-- Once the child succeeds in therapy, we generalize PECS into home, school, community settings, or anywhere communication is needed.
+- We start with high-motivation items so communicating is exciting.
+- Therapists model and guide the process until the child feels confident.
+- We use repetition, fun activities and natural play so PECS feels easy.
+- Once the child succeeds in therapy, we generalize PECS to home, school, the community or anywhere else communication is needed.
 - Families get direct coaching so parents feel confident supporting PECS outside the center.
 
-The goal isn't just communication during therapy—it's communication everywhere.
+We want your child communicating everywhere, well beyond therapy sessions.
 
-### Does PECS Lead to Talking?
+### Does PECS lead to talking?
 
-For many children, yes.
+For many children, yes. PECS supports speech and does not replace it. As children learn that communicating gets their needs met, they often try new ways to express themselves: spoken words, gestures, signs, AAC, or a combination of all three. Speech is one possible outcome, and the bigger goal is connection.
 
-PECS doesn't replace speech; it supports it.
+### How parents can support PECS at home
 
-As children learn that communication gets their needs met, they often explore new ways to express themselves—spoken words, gestures, signs, AAC, or a combination of all three.
+Parents play a huge role, and small everyday chances add up without turning everything into a lesson:
 
-The real goal is not speech alone.
-
-The goal is connection.
-
-### How Parents Can Support PECS at Home
-
-Parents play a huge role in helping PECS work. Small, everyday opportunities make a big difference.
-
-Here are ways to help at home—without turning everything into a lesson:
-
-- Keep a few PECS pictures accessible during meals, play, or routines.
-- Pause before giving your child something—you might be surprised what they hand you.
+- Keep a few PECS pictures within reach during meals, play or routines.
+- Pause before giving your child something. You might be surprised what they hand you.
 - [Celebrate every communication moment, big or small.](/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change)
-- Let your child pick pictures for their favorite foods, shows, toys, or places.
+- Let your child pick pictures for their favorite foods, shows, toys or places.
 - Partner with your child's BCBA or RBT to stay consistent with the phase they're working on.
 
 The more natural communication feels, the faster children build skills.
 
-### PECS Gives Children a Voice — and Every Voice Matters
+### PECS gives children a voice
 
-Communication isn't just about words.
+Communication covers more than words. It's about connection, confidence and [the ability to express wants](/blog/posts/parent-led-strategies-to-support-communication-in-children-with-autism), needs and feelings in a way that feels right for each child. Whether a child speaks, uses pictures or mixes several ways of communicating, what matters most is that they are heard.
 
-It's about connection, confidence, and [the ability to express wants](/blog/posts/parent-led-strategies-to-support-communication-in-children-with-autism), needs, and feelings in a way that feels right for each child.
-
-Whether a child speaks verbally, uses pictures, or communicates in a mix of different ways, what matters most is this:
-
-They are being heard.
-
-At On Target ABA, PECS is one of the many tools we use to help children communicate with the world around them—and to help families understand their child in deeper, more meaningful ways.
-
-If you'd like PECS support or an individualized communication plan for your child, we're here to help every step of the way.
+At On Target ABA, PECS is one of many tools we use to help children communicate and help families understand them more deeply. If you'd like PECS support or an individualized communication plan for your child, we're here to help at every step.
