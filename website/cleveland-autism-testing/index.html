@@ -343,7 +343,7 @@ details[open] .pm::after{transform:rotate(0)}
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="On Target ABA"><img src="/lp-assets/cleveland-aba-therapy/logo-dark.png" width="978" height="160" alt="On Target ABA"></a>
-    <a class="top-call" href="tel:+12169104201"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>216-910-4201</span></a>
+    <a class="top-call" href="tel:+14403743856"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>440-374-3856</span></a>
   </div>
 </header>
 
@@ -379,7 +379,7 @@ details[open] .pm::after{transform:rotate(0)}
       <img class="form-badge" src="/lp-assets/cleveland-aba-therapy/hipaa-badge.png" width="262" height="92" alt="HIPAA Compliance">
       <div class="speak">
         <p>Prefer to speak with someone?</p>
-        <a href="tel:+12169104201"><svg aria-hidden="true"><use href="#i-phone"/></svg>216-910-4201</a>
+        <a href="tel:+14403743856"><svg aria-hidden="true"><use href="#i-phone"/></svg>440-374-3856</a>
       </div>
     </div>
   </div>
@@ -510,7 +510,7 @@ details[open] .pm::after{transform:rotate(0)}
       <div class="cta-row"><a class="btn btn-primary js-cta" href="#get-started">Get Started with Autism Testing</a></div>
     </div>
     <div class="svc-photo arch">
-      <img src="/lp-assets/cleveland-aba-therapy/gym-portrait-520.webp" srcset="/lp-assets/cleveland-aba-therapy/gym-portrait-520.webp 520w, /lp-assets/cleveland-aba-therapy/gym-portrait-760.webp 760w" sizes="(max-width:960px) 420px, 380px" width="520" height="638" loading="lazy" alt="A bright therapy room with a climbing wall, soft rainbow arch and colorful rugs">
+      <img src="/lp-assets/cleveland-autism-testing/piggyback-520.webp" srcset="/lp-assets/cleveland-autism-testing/piggyback-520.webp 520w, /lp-assets/cleveland-autism-testing/piggyback-760.webp 760w" sizes="(max-width:960px) 420px, 380px" width="520" height="638" loading="lazy" alt="A smiling On Target ABA clinician giving a happy young boy a piggyback ride">
     </div>
   </div>
 </section>
@@ -579,7 +579,7 @@ details[open] .pm::after{transform:rotate(0)}
     <h2 class="h2" id="final-title">Get Answers Sooner.</h2>
     <p>Take the first step toward understanding your child's needs with convenient autism screenings and virtual diagnostic evaluations.</p>
     <a class="btn btn-sun js-cta" href="#get-started">Get Started with Autism Testing</a><br>
-    <a class="call" href="tel:+12169104201"><svg aria-hidden="true"><use href="#i-phone"/></svg>Or call 216-910-4201</a>
+    <a class="call" href="tel:+14403743856"><svg aria-hidden="true"><use href="#i-phone"/></svg>Or call 440-374-3856</a>
   </div>
 </section>
 </main>
@@ -596,26 +596,10 @@ details[open] .pm::after{transform:rotate(0)}
 </footer>
 
 <div class="mbar" id="mbar" aria-label="Quick contact">
-  <a class="ring-call" href="tel:+12169104201" aria-label="Call 216-910-4201"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+  <a class="ring-call" href="tel:+14403743856" aria-label="Call 440-374-3856"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
   <a class="btn btn-primary js-cta" href="#get-started">Get Started with Autism Testing</a>
 </div>
 
-<script>
-// Brand-ad visitors (utm_campaign=cleveland_brand) see the brand campaign's own tracking line, 440-374-7700, for the whole visit; everyone else keeps 216-910-4201.
-(function(){
-  var brand=/(?:^|[?&])utm_campaign=cleveland_brand(?:&|$)/.test(location.search);
-  try{if(brand){sessionStorage.setItem('ota_cle_line','brand');}else if(sessionStorage.getItem('ota_cle_line')==='brand'){brand=true;}}catch(e){}
-  if(!brand)return;
-  var links=document.querySelectorAll('a[href="tel:+12169104201"]');
-  for(var i=0;i<links.length;i++){
-    var a=links[i];
-    a.setAttribute('href','tel:+14403747700');
-    if(a.hasAttribute('aria-label'))a.setAttribute('aria-label',a.getAttribute('aria-label').replace('216-910-4201','440-374-7700'));
-    var w=document.createTreeWalker(a,NodeFilter.SHOW_TEXT,null),n;
-    while((n=w.nextNode())){if(n.nodeValue.indexOf('216-910-4201')>-1)n.nodeValue=n.nodeValue.replace('216-910-4201','440-374-7700');}
-  }
-})();
-</script>
 
 <script>
 (function(){
