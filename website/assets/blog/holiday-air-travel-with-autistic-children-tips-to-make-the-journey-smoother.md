@@ -5,173 +5,157 @@ category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-xt7core-19479134-scaled-e1778665694240-1024x696.jpg
 excerpt: The holiday season brings airports and airplanes with sensory complexity that requires specific preparation strategies for autistic children.
-read_time: 11 min read
+read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/05/13/holiday-air-travel-with-autistic-children-tips-to-make-the-journey-smoother/"
 draft: false
 hidden: false
 ---
 # Holiday Air Travel with Autistic Children: Tips to Make the Journey Smoother
 
-### The Airport Does Not Have to Be the Hard Part
+## How do you prepare an autistic child for flying?
 
-For most families, the hardest part of holiday travel is traffic and crowded terminals. For autism families, the challenge often begins weeks before departure—in anticipation, routine disruption, and preparing a child for an unpredictable experience.
+Start with a social story: a short, personalized story with pictures and words that walks your child through every step of the trip, from leaving home to landing. Read it with your child again and again in the weeks before you fly. If you can, do a practice run at the airport, through The Arc's Wings for Autism program or a visit arranged with your airport's guest services. When you book, pick a time of day when your child is usually calm, and choose a direct flight if you have the option.
 
-Airports are extraordinarily demanding sensory environments: loud with announcements and jet engines, bright, crowded, and governed by invisible rules. For autistic children whose nervous systems experience sensory input more intensely and whose safety depends on routine and predictability, airports and airplanes present genuine challenges.
+## What should you pack when traveling with an autistic child?
 
-However, with proper preparation, tools, and strategies, families of autistic children travel by air successfully every day. The holiday flight is achievable.
+Noise-cancelling headphones matter most, so keep them in your carry-on. Add comfort items from home, enough preferred snacks to last through delays, and a tablet with shows or games downloaded ahead of time. Gum or hard candy helps with ear pressure during takeoff and landing, and some children do well with a weighted lap pad, a compression vest or a visual schedule for the travel day.
 
-### Start Here: The Social Story
+## What help can you get when flying with a special needs child?
 
-The most impactful preparation tool experienced autism travel families consistently recommend is the social story—a short, personalized narrative with pictures and words that walks your child through the experience step-by-step in advance. It transforms the unknown into the expected.
+Most major airlines have accommodations for passengers with disabilities, including autistic travelers, but many families don't know to ask. Call your airline's accessibility line before the trip about priority boarding and quiet waiting areas. You can also call TSA Cares at 1-855-787-2227 to arrange extra support at the security checkpoint, including alternative screening.
 
-For air travel, a social story should cover every major step:
+## Why airports are hard for autistic children
 
-- **Getting ready and leaving home** — packing the bag, getting in the car, arriving at the airport
-- **Check-in and bag drop** — what the desk looks like, what happens to the big suitcase
-- **Security** — taking off shoes, putting items in a bin, walking through the scanner (or using alternative screening if needed)
-- **The terminal** — what it looks like, the noise level, where you will wait, what you can do while you wait
-- **Boarding** — the gate, the jetway, entering the plane, finding your seat
-- **The flight** — the sounds of takeoff, the feeling of ear pressure, what turbulence feels like, what the seatbelt sign means, how long the flight is
-- **Landing and arrival** — the sounds of landing, deplaning, baggage claim, the car or hotel at the other end
+For autism families, holiday travel often gets hard weeks before departure, with the anticipation, the break in routine and getting a child ready for an unpredictable day.
 
-For visual learners, include actual photos—of airports, security checkpoints, and airplane cabins. Many airports have virtual tours on their websites. Google Street View can show what the terminal exterior looks like. YouTube features first-person airport walkthrough videos.
+Airports are loud with announcements and jet engines, bright, crowded and full of unwritten rules. Autistic children often feel sensory input more intensely and rely on routine to feel safe, so airports and airplanes are a real challenge. With preparation and the right tools, families of autistic children still fly every day, and a holiday flight is within reach.
 
-Begin reading and reviewing the social story weeks before the trip—repeatedly. The familiarity built through repetition is what reduces anxiety in the moment.
+### Start with a social story
 
-### Consider an Airport Rehearsal
+Experienced autism travel families recommend the social story first. Walking through the day ahead of time makes it feel expected. Cover each major step:
 
-Before actual travel, consider visiting the airport for a practice run.
+- Getting ready and leaving home: packing the bag, getting in the car, arriving at the airport
+- Check-in and bag drop: what the desk looks like and what happens to the big suitcase
+- Security: taking off shoes, putting items in a bin, walking through the scanner (or using alternative screening if needed)
+- The terminal: what it looks like, how loud it is, where you will wait and what you can do there
+- Boarding: the gate, the jetway, getting on the plane and finding your seat
+- The flight: the sounds of takeoff, ear pressure, what turbulence feels like, what the seatbelt sign means and how long the flight is
+- Landing and arrival: the sounds of landing, getting off the plane, baggage claim, and the car or hotel at the other end
 
-The Arc's Wings for Autism program provides families of individuals with autism and other disabilities the opportunity for an airport "rehearsal"—a chance to practice going through the airport environment, including security and boarding a plane, in a low-stakes, supportive setting. These events are held periodically at airports across the country and are specifically designed for autism families.
+For visual learners, use real photos of airports, security checkpoints and airplane cabins. Many airports have virtual tours on their websites, Google Street View shows the outside of the terminal, and YouTube has first-person airport walkthrough videos. Start reading the story weeks ahead and keep repeating it, since the familiarity is what lowers anxiety on the day.
 
-Even without a formal Wings for Autism event, many airports accommodate pre-trip familiarization visits. Call your airport's guest services or accessibility office and explain your situation. Many will allow families to walk through the terminal, see the security process, and visit the gate area—reducing unknowns your child faces on the actual day.
+### Try an airport rehearsal
 
-Some airlines have developed their own programs for autistic travelers. "It's Cool to Fly American" is a collaboration between American Airlines and Clearbrook at O'Hare Airport providing trip simulations for children and adults with developmental disabilities. Check with your airline for similar programs.
+The Arc's Wings for Autism program gives families of people with autism and other disabilities an airport "rehearsal": a chance to practice the airport, including security and boarding a plane, in a low-pressure, supportive setting. These events happen from time to time at airports around the country and are designed for autism families.
 
-### Choose Your Flight Time Strategically
+Without a Wings for Autism event, call your airport's guest services or accessibility office. Many airports let families walk through the terminal, see security and visit the gate area ahead of time.
 
-Not all flight times are equal—and for autistic children, flight timing significantly affects the experience.
+Some airlines run their own programs. "It's Cool to Fly American" is a collaboration between American Airlines and Clearbrook at O'Hare Airport that offers trip simulations for children and adults with developmental disabilities. Ask your airline whether it has something similar.
 
-Consider your child's natural daily rhythm when booking:
+### Pick your flight time with your child in mind
 
-- **When is your child most regulated?** Many children have windows of the day when they are calmer, more flexible, and more capable of managing new experiences. Schedule your flight during that window if possible.
-- **Avoid late nights and early mornings** unless your child travels well when tired. For many autistic children, sleep deprivation amplifies sensory sensitivity and reduces emotional regulation capacity.
-- **Shorter flights are generally easier** for children who struggle with confinement or waiting. If you have the option of a direct flight versus a connection, the direct flight is almost always worth the extra cost for an autism family.
-- **Give yourself extra time.** Rushing through an airport raises stress for everyone. Build in buffer time so the experience doesn't become a sprint.
+When you book, think about your child's daily rhythm:
 
-### Pack a Sensory Survival Kit
+- When is your child most regulated? Many children have times of day when they are calmer and more flexible. Fly during that window if you can.
+- Avoid late nights and early mornings unless your child travels well when tired. For many autistic children, lack of sleep makes sensory sensitivity worse and emotional regulation harder.
+- Shorter flights are usually easier for children who struggle with sitting still or waiting. If you can choose between a direct flight and a connection, the direct flight is almost always worth the extra cost.
+- Leave extra time. Rushing through an airport stresses everyone, so build in a buffer.
 
-What you bring into the airport and onto the plane matters enormously. A thoughtful sensory packing list can be the difference between a manageable flight and a very difficult one.
+### What to pack: a sensory kit
 
-**Noise-cancelling headphones** are arguably the single most impactful item you can bring. Airport noise—the announcements, jet engines, the general din of thousands of people—can be genuinely overwhelming for children with auditory sensitivity. A good pair of noise-cancelling headphones transforms the sensory environment dramatically. Pack them in your carry-on, not your checked bag, and have them accessible before you even enter the terminal.
+Noise-cancelling headphones are probably the most helpful thing you can bring, since airport noise can overwhelm a child with auditory sensitivity. Keep them in your carry-on and have them ready before you walk into the terminal.
 
-**Comfort items from home.** Familiarity is regulating. Your child's preferred stuffed animal, blanket, or sensory toy provides a piece of home in the overwhelming newness of the airport. A specific note: avoid washing comfort items immediately before travel. The familiar scent of home is genuinely soothing for many children with sensory sensitivities.
+Bring a favorite stuffed animal, blanket or sensory toy from home. Try not to wash it right before the trip, since the familiar smell of home soothes many children with sensory sensitivities.
 
-**Preferred snacks and foods.** Airport and airline food options are unpredictable. For children with significant food selectivity, the absence of preferred foods can add significant stress. Pack enough preferred snacks to cover the entire travel period—including delays. TSA rules allow solid foods through security.
+Airport and airline food is unpredictable, so pack enough preferred snacks for the whole trip, delays included. TSA rules allow solid foods through security.
 
-**A tablet or device loaded with preferred content.** A familiar show, game, or app is a powerful regulation tool during waiting and during the flight. Download content before you travel—in-flight WiFi is unreliable.
+Load a tablet with a favorite show, game or app for the waiting and the flight, and download it before you leave, because in-flight WiFi is unreliable.
 
-**Chewing gum or hard candy.** The ear pressure during takeoff and landing is a genuine physical sensation many children find uncomfortable. Chewing or swallowing helps equalize pressure. Having preferred gum or candy ready can significantly reduce distress.
+Chewing gum or hard candy helps with ear pressure during takeoff and landing. A small weighted lap pad or compression vest can calm a child who likes deep pressure, and a visual schedule of your actual itinerary lets your child see their progress through the day.
 
-**Compression items or weighted lap pad.** For children who find proprioceptive input regulating, a small weighted lap pad or compression vest can provide a sense of calm and physical grounding during the flight.
+### Call your airline before you fly
 
-**Visual schedule for the travel day.** Even if your child uses a social story, a simple visual checklist tailored to your specific itinerary can help them see progress and reduce anxiety.
+Call the airline's accessibility or special assistance line before your travel date and ask about these:
 
-### Contact Your Airline Before You Fly
+Priority boarding. Many airlines let passengers with disabilities, including autistic passengers and their families, board first, so your child can settle in before the crowd arrives.
 
-Most major airlines have accommodations available for passengers with disabilities—including autistic travelers—but many families don't know to ask for them.
+Quiet waiting areas. Some airports and airlines have quiet spaces or sensory rooms. Ask what is available at your departure airport and at any airport where you connect.
 
-Contact your airline's accessibility or special assistance line before your travel date. Things to ask about include:
+TSA support. Call TSA Cares at 1-855-787-2227 before you travel to arrange extra help at the checkpoint, including alternative screening.
 
-**Priority boarding.** Many airlines will allow passengers with disabilities—including autistic passengers and their families—to board before general boarding begins. This gives your child time to settle into their seat, become familiar with the aircraft environment, and get organized before general boarding chaos. It is one of the simplest and most impactful accommodations available.
+Medical documentation. If you have documentation of your child's autism diagnosis, bring a copy. It can help when you ask for accommodations or explain your child's needs to airline staff.
 
-**Quiet waiting areas.** Some airports and airlines have designated quiet spaces or sensory rooms for passengers with sensory sensitivities. Ask about what is available at your departure airport and any connecting airports.
+### The day of travel
 
-**TSA accommodations.** The TSA has a TSA Cares program specifically designed to support passengers with disabilities and medical conditions. You can call TSA Cares at 1-855-787-2227 ahead of your travel to arrange additional support at the checkpoint. Officers can be briefed on your child's specific needs—including the option of alternative screening methods that don't require the standard process.
+Even good preparation can't promise a smooth day, so here is what helps once you're at the airport.
 
-**Medical documentation.** If your child has documentation of their autism diagnosis, bringing a copy can be helpful in accessing accommodations and in explaining your child's needs to airline staff.
+Arrive early, but not too early. Extra time absorbs delays, but every extra hour is another hour in a hard sensory environment.
 
-### The Day of Travel: What to Expect and How to Respond
+Keep the sensory kit within reach from the moment you enter the terminal, never in the overhead bin.
 
-Even the best preparation does not guarantee a seamless travel day. Here is how to navigate the day with confidence.
+Tell the flight crew. Once you're seated, a quiet word to a flight attendant helps: "Our child has autism and may have some sensory challenges. We've prepared well and should be fine, but I wanted you to know." Most flight attendants are glad to help.
 
-**Arrive early—but not too early.** Arriving early reduces time pressure and allows for unexpected delays. However, arriving excessively early means more time in a demanding sensory environment than necessary. Find the balance that gives you buffer without maximizing exposure.
+Plan movement breaks. Even on a short flight, standing up, walking the aisle and stretching help a child regulate. On longer flights, a walk to the restroom and back doubles as a bathroom break and a chance to move.
 
-**Use the priority boarding** you arranged. Board early. Get settled. Let your child orient to the aircraft before it fills with people.
+Stay calm when plans change. Your child takes cues from you, and a matter-of-fact response helps them settle.
 
-**Have the sensory kit immediately accessible.** Not in the overhead bin, not at the bottom of the bag. Headphones, comfort items, snacks, and device—all within reach from the moment you enter the terminal.
+Ask to get off the plane last. If your child is overwhelmed at landing, staying seated while other passengers leave gives them time to calm down before facing the crowd. Ask a flight attendant during the flight if you think you'll need this.
 
-**Brief the flight crew.** Once you are on board and settled, a brief, quiet word to a flight attendant—"Our child has autism and may have some sensory challenges. We've prepared well and should be fine, but I wanted you to know"—establishes goodwill and opens a channel for support if you need it. Most flight attendants respond with genuine helpfulness.
+### Flying with a layover
 
-**Build in movement breaks.** Even on a short flight, standing, walking the aisle, and stretching are regulating. On longer flights, plan for movement breaks at intervals—a quick walk to the restroom and back serves the dual purpose of bathroom break and proprioceptive reset.
+A layover means another terminal, more waiting and more transitions, but a few habits make it manageable:
 
-**Stay flexible and stay calm.** Your child's nervous system takes significant cues from yours. When things don't go exactly as planned, a calm, matter-of-fact response from you is the most regulating thing available to your child. You have prepared. You have the tools. You can handle whatever comes.
+- Learn the connecting airport before you go: its layout, terminal map and any autism-friendly or quiet spaces.
+- Keep the layover as short as you safely can, with enough time that a small delay on the first flight won't make you miss the connection.
+- Plan what your child will do during the layover, such as a set activity, a snack or a favorite show, so the wait has some structure.
+- Walk with purpose. Heading straight to the next gate instead of wandering keeps the day predictable.
 
-**Request to deplane last.** If your child is dysregulated or overwhelmed at landing, asking to remain seated while other passengers deplane gives them time to regulate before navigating the crowd. Ask the flight attendant during the flight if needed.
+### How ABA therapy helps with travel
 
-### When the Trip Includes a Layover
+Many of the skills that make air travel manageable are skills ABA therapy builds directly.
 
-Layovers add complexity—another terminal to navigate, more waiting, more transitions—but they are manageable with specific strategies.
+Flexibility with unexpected changes is a core target of good ABA therapy, built step by step in low-pressure settings until it carries over to situations like travel. Emotional regulation is another, and the coping strategies a child practices in the clinic work in a busy airport too.
 
-- Know your connecting airport before you travel. Look up its layout, its terminal map, and any autism-friendly or quiet spaces it offers.
-- Keep your layover as short as you can safely manage, but not so short that a slightly delayed first flight creates a missed connection.
-- Plan what your child will do during the layover—a specific activity, snack, or preferred content keeps the waiting period structured.
-- Walk with purpose. Moving through the airport purposefully—rather than wandering—maintains a sense of predictability and forward momentum.
+ABA programs also use social stories, visual schedules and communication supports all the time, and those are the same tools that help with flying. Parent training, the part of ABA therapy that gives families strategies, words and confidence for hard moments, is what lets parents walk through an airport knowing what to do if things get difficult.
 
-### How ABA Therapy Supports Travel Readiness
+At On Target ABA, we help children build skills for life outside therapy sessions too: the holidays, the travel, the visit to the grandparents' house and the rest of family life, which can be wonderful and overwhelming at once.
 
-For many families, the skills that make air travel manageable are skills that ABA therapy directly builds.
+### A final word for families flying this holiday season
 
-Flexibility—the ability to tolerate unexpected changes and adapt to new environments—is one of the core areas that quality ABA therapy targets, particularly for autistic children whose rigidity around routine creates significant daily challenges. The graduated, systematic work of ABA therapy builds this flexibility incrementally, in low-stakes settings, until the flexibility generalizes to real-world challenges like travel.
+You've packed the headphones, the comfort toys and the favorite snacks. You've read the social story twelve times and called the airline, and you're still a little nervous. That's normal.
 
-Emotional regulation—the ability to manage overwhelming sensory and emotional experiences without crisis—is another core ABA target. The coping strategies that ABA therapy builds in the clinic are the same strategies available to a child in an overwhelming airport.
-
-Social stories, visual schedules, and communication supports—all tools that ABA programs use routinely—are exactly the preparation tools that make air travel more manageable.
-
-And parent training—the component of ABA therapy that equips families with the strategies, language, and confidence to handle difficult situations—is what allows parents to walk through an airport knowing what to do if things get hard.
-
-At On Target ABA, we help children build the skills they need not just for therapy sessions, but for life. That includes the holidays, the travel, the grandparents' house, and all the beautiful, complicated, sometimes overwhelming experiences that family life brings.
-
-### A Final Word for Autism Families Traveling This Holiday Season
-
-You have prepared. You have packed the headphones and the comfort toys and the preferred snacks. You have read the social story twelve times. You have called the airline.
-
-And you are still a little nervous. That is completely normal.
-
-The holidays are worth it. The trip is worth it. The look on your child's face when they see the family they have been waiting to see—that is worth every ounce of preparation.
-
-Travel with confidence. You have what you need. And if you need more—we are here.
+The trip is worth it when your child sees the family they've been waiting to see. If you need more support, we are here.
 
 Happy holidays from all of us at On Target ABA.
 
-### Frequently Asked Questions
+### Frequently asked questions
 
-**Q: Does my autistic child need a letter from their doctor to access airline accommodations?**
+**Does my autistic child need a letter from their doctor to get airline accommodations?**
 
-Not always, but having documentation of your child's autism diagnosis can be helpful in accessing accommodations and navigating TSA. Keep a copy in your carry-on.
+Not always, but documentation of your child's autism diagnosis can help when you ask for accommodations and go through TSA. Keep a copy in your carry-on.
 
-**Q: What is TSA Cares and how do I use it?**
+**What is TSA Cares and how do I use it?**
 
-TSA Cares is a dedicated helpline (1-855-787-2227) that travelers with disabilities can call before their trip to arrange additional support at the security checkpoint. They can brief staff on your child's needs and arrange alternative screening methods.
+TSA Cares is a helpline (1-855-787-2227) that travelers with disabilities can call before their trip to arrange extra support at the security checkpoint. They can let staff know about your child's needs and arrange alternative screening.
 
-**Q: My child is nonverbal. How do I prepare airline staff for communication differences?**
+**My child is nonverbal. How do I prepare airline staff for communication differences?**
 
-Consider creating a brief communication card—a small card that explains your child's communication style, preferred responses to distress, and what support looks like. Showing this to flight attendants at boarding establishes clear expectations and gives staff something concrete to reference.
+Make a small communication card that explains how your child communicates, how to respond when they are distressed and what helpful support looks like. Show it to flight attendants when you board so staff know what to expect and have something concrete to refer to.
 
-**Q: How do I handle a meltdown on a plane?**
+**How do I handle a meltdown on a plane?**
 
-Stay calm. Activate the regulation strategies you have prepared. Use your child's preferred sensory items. If possible, move to a slightly less crowded area of the aircraft (the back galley, if the flight attendant permits). Brief the crew early—a flight attendant who knows your situation in advance is an ally, not a stranger. Most people on the plane are more understanding than you fear.
+Stay calm and use the regulation strategies and sensory items you prepared. If possible, move to a less crowded part of the plane (the back galley, if the flight attendant allows it). Brief the crew early, because a flight attendant who already knows your situation is on your side. Most people on the plane are more understanding than you fear.
 
-**Q: Are there airlines that are better for autistic travelers?**
+**Are there airlines that are better for autistic travelers?**
 
-Many major airlines have developed programs and policies for passengers with disabilities. American Airlines, Delta, United, and Southwest all have dedicated accessibility support. Check each airline's accessibility page before booking and call their accessibility line to ask specific questions about accommodations for autistic passengers.
+Many major airlines have programs and policies for passengers with disabilities. American Airlines, Delta, United and Southwest all have dedicated accessibility support. Check each airline's accessibility page before booking, and call its accessibility line with specific questions about accommodations for autistic passengers.
 
 ---
 
-At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
 - [Contact us to learn about our approach to ABA therapy](/contact)
-- [Read: Autism and transitions — why change is hard and how to make it easier](/blog/posts/if-my-child-can-talk-they-dont-need-aba-why-this-myth-is-holding-families-back)
-- [Read: Autism and sensory processing — what families need to know](/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help)
+- [Read: Autism and transitions, why change is hard and how to make it easier](/blog/posts/if-my-child-can-talk-they-dont-need-aba-why-this-myth-is-holding-families-back)
+- [Read: Autism and sensory processing, what families need to know](/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help)
 - [Read: Practical daily life tips for autism caregivers](/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers)
-- [Read: From first concern to action — what to do when you suspect autism](/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism)
+- [Read: From first concern to action, what to do when you suspect autism](/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism)
