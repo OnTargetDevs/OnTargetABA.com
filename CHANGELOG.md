@@ -12,7 +12,6 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
-- Old links that Google still shows but that had no redirect (3 location addresses, 7 blog addresses, old blog page numbers) now open the matching page instead of a 404.
 ## [Unreleased] &mdash; 2026-12-11
 
 ### Fixed
