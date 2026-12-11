@@ -4,7 +4,7 @@ date: 2026-07-08
 category: Insurance & Funding
 author: On Target ABA Team
 hero_image: /assets/blog/images/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage/pexels-silverkblack-36767117-scaled.jpg
-excerpt: Securing insurance funding for Applied Behavior Analysis (ABA) therapy can feel incredibly complex for families navigating an autism diagnosis. This comprehensive guide breaks down the core differences between Medicaid and commercial insurance coverage, defines critical concepts like “medical.
+excerpt: Securing insurance funding for ABA therapy can feel complex. This guide explains the core differences between Medicaid and commercial insurance coverage.
 read_time: 4 min read
 source_url: "https://ontargetaba.com/2026/07/08/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage/"
 draft: false
