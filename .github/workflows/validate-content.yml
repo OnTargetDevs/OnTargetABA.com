@@ -91,6 +91,15 @@ jobs:
                   except json.JSONDecodeError as e:
                       errors.append(f"{jf}: {e}")
 
+          bs = pathlib.Path("website/assets/data/blog-settings.json")
+          if bs.exists():
+              try:
+                  enabled = json.loads(bs.read_text(encoding="utf-8")).get("keyTakeaways", {}).get("enabled")
+              except (json.JSONDecodeError, AttributeError):
+                  enabled = None
+              if not isinstance(enabled, bool):
+                  errors.append(f"{bs}: keyTakeaways.enabled must be true or false")
+
           if errors:
               for e in errors:
                   print(f"::error::{e}")

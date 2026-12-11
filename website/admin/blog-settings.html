@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Blog Settings &mdash; Admin</title>
+<meta name="robots" content="noindex, nofollow" />
+<script src="/assets/vendor/tailwind.js"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink:   { DEFAULT: '#163243', soft: '#34495E' },
+        teal:  { DEFAULT: '#00B7EA', deep: '#0E5E6E', soft: '#D6F0F8' },
+        coral: { DEFAULT: '#E84F3B', soft: '#FCE0DA' },
+        sun:   { DEFAULT: '#F4C842', soft: '#FFF1C2' },
+        sage:  { DEFAULT: '#C5E0D5', soft: '#E6F1EB' },
+        cream: '#FAF5E6',
+        mute:  '#6B7E8F',
+        line:  '#E8DFD0'
+      },
+      fontFamily: {
+        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        display: ['Fraunces', 'Georgia', 'serif']
+      }
+    }
+  }
+}
+</script>
+<link rel="stylesheet" href="/assets/css/app.css" />
+<link rel="stylesheet" href="/admin/admin.css" />
+<link rel="icon" type="image/svg+xml" href="/assets/images/favicon-2026.svg">
+<link rel="icon" type="image/png" href="/assets/images/favicon-2026-32x32.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/plus-jakarta-sans-600.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/plus-jakarta-sans-400.woff2">
+<style>
+.setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid var(--c-line, #E8DFD0);
+  border-radius: 16px;
+  padding: 1.1rem 1.25rem;
+  background: #fff;
+  cursor: pointer;
+  min-height: 44px;
+}
+.setting__text { display: flex; flex-direction: column; gap: .25rem; min-width: 0; }
+.setting__title { font-weight: 600; color: #163243; }
+.setting__desc { font-size: .85rem; color: #6B7E8F; }
+.switch { position: relative; flex: none; width: 52px; height: 30px; }
+.switch input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.switch__track {
+  position: absolute; inset: 0; border-radius: 999px; background: #C9D3DB;
+  transition: background .15s;
+}
+.switch__track::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px;
+  border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(22, 50, 67, .25);
+  transition: transform .15s;
+}
+.switch input:checked + .switch__track { background: #0E5E6E; }
+.switch input:checked + .switch__track::after { transform: translateX(22px); }
+.switch input:focus-visible + .switch__track { outline: 2px solid #00B7EA; outline-offset: 2px; }
+</style>
+</head>
+<body class="admin font-sans">
+  <header class="admin-topbar">
+    <a class="admin-topbar__brand" href="/admin/">
+      <span class="dot" aria-hidden="true"></span>
+      <span>On Target Admin</span>
+    </a>
+    <nav class="admin-topbar__nav" aria-label="Admin">
+      <a href="/admin/">Dashboard</a>
+      <a href="/admin/posts">Posts</a>
+      <a href="/admin/pages">Pages</a>
+      <a href="/admin/header">Header</a>
+      <a href="/admin/footer">Footer</a>
+      <a href="/admin/widget">Chat Widget</a>
+      <a href="/admin/head-scripts">Head Scripts</a>
+      <a href="/admin/blog-settings" aria-current="page">Blog Settings</a>
+    </nav>
+    <div class="admin-topbar__right">
+      <span data-user-email class="admin-muted"></span>
+      <button class="btn btn-ghost btn-sm" type="button" data-action="logout">Log out</button>
+    </div>
+  </header>
+
+  <main class="admin-page" style="max-width:780px;">
+    <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
+      <div>
+        <p class="admin-eyebrow mb-1">Blog</p>
+        <h1 class="admin-h1">Blog settings</h1>
+        <p class="admin-muted">Site-wide options for every blog post.</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <span data-saving class="admin-muted" style="font-size:0.85rem;"></span>
+        <button class="btn btn-ghost" type="button" id="reload-btn">Discard</button>
+        <button class="btn btn-primary" type="button" id="save-btn">Save &amp; open PR</button>
+      </div>
+    </div>
+
+    <div id="loading" class="empty">Loading blog settings&hellip;</div>
+
+    <form id="settings-form" class="grid gap-3" hidden>
+      <label class="setting" for="kt-enabled">
+        <span class="setting__text">
+          <span class="setting__title">Show Key takeaways on blog posts</span>
+          <span class="setting__desc">Shows a short summary box beside each post. Changes go live on the next site update.</span>
+        </span>
+        <span class="switch">
+          <input type="checkbox" id="kt-enabled" role="switch" />
+          <span class="switch__track" aria-hidden="true"></span>
+        </span>
+      </label>
+    </form>
+  </main>
+
+  <script src="/admin/admin.js"></script>
+  <script>
+  (async function () {
+    await Admin.requireAuth();
+    const form     = document.getElementById('settings-form');
+    const loading  = document.getElementById('loading');
+    const toggle   = document.getElementById('kt-enabled');
+    const saveBtn  = document.getElementById('save-btn');
+    const reloadBt = document.getElementById('reload-btn');
+    const slotSave = document.querySelector('[data-saving]');
+    const dirty    = Admin.dirtyGuard();
+    let sha = null;
+
+    async function load() {
+      loading.hidden = false;
+      form.hidden = true;
+      const res = await Admin.api.get('/api/blog-settings');
+      sha = res.sha || null;
+      toggle.checked = !(res.keyTakeaways && res.keyTakeaways.enabled === false);
+      loading.hidden = true;
+      form.hidden = false;
+      dirty.set(false);
+    }
+
+    toggle.addEventListener('change', function () { dirty.set(true); });
+
+    saveBtn.addEventListener('click', async function () {
+      saveBtn.disabled = true;
+      const done = Admin.saving(slotSave, 'Submitting PR&hellip;');
+      try {
+        const res = await Admin.api.put('/api/blog-settings',
+          { keyTakeaways: { enabled: toggle.checked }, sha: sha });
+        done('Saved');
+        dirty.set(false);
+        if (res && res.pr) {
+          Admin.showPrSubmittedModal(res.pr, {
+            title: 'Blog settings update — PR #' + res.pr.number,
+            secondaryLabel: 'Back to dashboard'
+          });
+        } else {
+          Admin.toast('Saved', 'success');
+        }
+      } catch (err) {
+        Admin.toast(err.message || 'Save failed', 'error');
+        done();
+      } finally {
+        saveBtn.disabled = false;
+      }
+    });
+
+    reloadBt.addEventListener('click', function () {
+      if (dirty.get() && !confirm('Discard unsaved changes?')) return;
+      load();
+    });
+
+    await load();
+  })();
+  </script>
+</body>
+</html>

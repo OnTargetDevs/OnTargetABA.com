@@ -104,6 +104,9 @@ Concrete example: `https://ontargetaba.com/blog/posts/aba-therapy-explained`.
    tab, gives h2/h3 ids and builds the TOC (3+ h2s), and links the first
    mention of key phrases to service pages. The header excerpt is trimmed to
    its last full sentence and left out when the summary callout repeats it.
+   With no AI Summary, the opening `## ...?` Q&A headings become the right-rail
+   Key takeaways bullets. `assets/data/blog-settings.json`
+   (`keyTakeaways.enabled`, admin `/admin/blog-settings`) turns both off.
 3. **Behaviour only.** On a pre-rendered page (`#post-content[data-prerendered]`)
    the inline script never re-renders: it wires the TOC highlight, the
    phone TOC, the reading progress bar and broken-image handling. marked,
