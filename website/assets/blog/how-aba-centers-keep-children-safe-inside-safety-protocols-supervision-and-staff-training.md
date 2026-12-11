@@ -4,7 +4,7 @@ date: 2025-12-04
 category: Getting Started with ABA, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/12/pexels-ian-panelo-19875876-scaled-e1764860248984-1024x762.jpg
-excerpt: When parents tour an ABA center, their primary concern is safety.
+excerpt: "When parents tour an ABA center, safety comes first. How 1:1 supervision, safety-skills teaching and staff training keep children safe."
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2025/12/04/how-aba-centers-keep-children-safe-inside-safety-protocols-supervision-and-staff-training/"
 draft: false

@@ -4,7 +4,7 @@ date: 2026-01-06
 category: ABA Therapy Basics, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/01/pexels-goumbik-296301-1-1024x678.jpg
-excerpt: For families raising children with autism, routine is essential.
+excerpt: "Why routine helps children with autism thrive: a predictable day lowers anxiety, frees energy for learning, and lets them practice skills to mastery."
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/01/06/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive/"
 draft: false

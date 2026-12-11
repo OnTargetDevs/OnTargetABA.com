@@ -4,7 +4,7 @@ date: 2026-10-07
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/aac-awareness-month-blog-every-voice-deserves-to-be-heard/pexels-julia-m-cameron-4145154-scaled.jpg
-excerpt: October is AAC Awareness Month.
+excerpt: October is AAC Awareness Month. Learn what AAC is, who uses it, the myths that hold families back, and practical ways to support every voice.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/10/07/aac-awareness-month-blog-every-voice-deserves-to-be-heard/"
 draft: false
