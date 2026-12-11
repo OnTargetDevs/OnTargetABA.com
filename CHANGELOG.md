@@ -14,6 +14,18 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-11
 
+### Added
+
+- Q&A Key takeaways also open the article below 1440px
+- Key takeaways box from each post's opening Q&A, with an admin on/off switch
+
+### Fixed
+
+- Key takeaways switch is a role=switch button so it never shows the wrong state
+
+
+## [Unreleased] &mdash; 2026-12-11
+
 ### Fixed
 
 - blog list cards show each post's current read time and summary
