@@ -5,41 +5,40 @@ category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/07/pexels-alexander-dummer-37646-1912868-1024x683.jpg
 excerpt: When children receive autism diagnoses, families often hear 'Start ABA therapy' as a recommendation.
-read_time: 6 min read
+read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/08/06/what-to-expect-starting-aba-therapy/"
 draft: false
 hidden: false
 ---
 # What to Expect When Starting ABA Therapy: A Parent's Step-by-Step Guide
 
-### AI Summary:
+## How do I start ABA therapy for my child?
 
-Starting ABA therapy for your child can feel overwhelming, especially if you're new to the autism diagnosis journey. This step-by-step guide walks parents through what to expect from the intake process to the start of therapy, offering clarity, peace of mind, and encouragement—especially when you choose a provider like On Target ABA that gets you started ASAP.
+Call us or send an online inquiry. After a short intake, we verify your insurance, schedule an assessment with a Board Certified Behavior Analyst (BCBA), and build your child's treatment plan. Most families begin services within a few days after the assessment.
 
----
+## What happens during the ABA intake process?
 
-When your child receives an autism diagnosis, it's natural to feel a mix of emotions—uncertainty, fear, hope, and determination. One of the first recommendations many families hear is "Start ABA therapy." But what does that mean? What does the process look like?
+The intake coordinator asks about your child's age and diagnosis, your insurance information, your location and preferred therapy setting (home, clinic, or both), and any immediate concerns or goals you have. Our team then verifies your insurance benefits. We explain what your insurance covers, what you would pay out of pocket (if anything), and your payment options.
 
-At [On Target ABA](/), we understand how overwhelming this journey can feel—and we're here to walk with you every step of the way. That's why we've created this simple, transparent guide for what to expect as you begin Applied Behavior Analysis (ABA) therapy for your child.
+## What happens at an ABA evaluation?
 
-Even better? With us, you won't be waiting months to start. You can get started usually within days, not weeks.
+A BCBA observes your child, asks you about routines, triggers, and goals, and assesses communication, social, and adaptive skills, then recommends goals and therapy hours. The session is play-based and non-invasive, and most children enjoy it.
 
-### Step 1: The First Contact – Intake & Information Gathering
+## What should I expect when ABA therapy begins?
 
-Your journey begins with a phone call or online inquiry. During this initial contact, you'll speak with a friendly intake coordinator who will ask a few basic questions:
+A Registered Behavior Technician (RBT), supervised by your BCBA, works with your child in our clinic, at home, at school, at daycare, or a mix of these. You stay involved through check-ins with your BCBA, parent coaching, and progress reports.
 
-* Your child's age and diagnosis
-* Insurance information
-* Your location and preferred therapy setting (home, clinic, or both)
-* Any immediate concerns or goals you have
+## Where to begin after an autism diagnosis
 
-Visit our [Contact Us page](/contact) to start the process today.
+After an autism diagnosis, many families feel uncertainty, fear, hope, and determination all at once, and one of the first things they hear is "Start ABA therapy." At [On Target ABA](/), we know how overwhelming that can feel. Here is what each step of starting Applied Behavior Analysis (ABA) therapy looks like with us. You won't wait months: you can usually get started within days.
 
-### Step 2: Insurance Verification
+### Step 1: First contact and intake
 
-After gathering your basic info, our team will verify your insurance benefits—fast.
+After your phone call or online inquiry, a friendly intake coordinator asks the basic questions listed above. You can start today from our [Contact Us page](/contact).
 
-We work with most major providers, including:
+### Step 2: Insurance verification
+
+Next, our team verifies your insurance benefits quickly. We work with most major providers, including:
 
 * Aetna
 * Humana
@@ -49,74 +48,53 @@ We work with most major providers, including:
 * Molina
 * Medical Mutual
 
-We are also Jon Peterson and Autism Scholarship providers.
+We are also Jon Peterson and Autism Scholarship providers. We'll explain exactly what's covered, so nothing comes as a surprise.
 
-We'll explain exactly what your insurance covers, what's out-of-pocket (if anything), and go over payment options.
+### Step 3: Initial assessment with a BCBA
 
-No surprises. Just clarity.
+Once insurance is confirmed, we schedule the assessment with a BCBA described above. It shows us your child's strengths, challenges, and needs, and the insights can help you feel more confident about next steps.
 
-### Step 3: Initial Assessment with a BCBA
+For our Cleveland locations, we provide ABA therapy assessments in our clinic, in your home, or at your child's daycare. For our Columbus locations, we currently provide assessments in our clinic only.
 
-Once insurance is confirmed, we'll schedule an assessment with a Board Certified Behavior Analyst (BCBA). This is a crucial step in understanding your child's strengths, challenges, and needs.
+### Step 4: Your child's personalized ABA treatment plan
 
-The BCBA will:
-
-* Observe your child's behavior
-* Interview you about routines, triggers, and goals
-* Assess communication, social, and adaptive skills
-* Recommend goals and therapy hours
-
-This session is play-based and non-invasive. Most children enjoy it—and you'll feel empowered by the insights it provides.
-
-For our Cleveland locations, we provide ABA therapy assessments in our clinic, in home or in your child's daycare. For our Columbus locations, we currently provide ABA therapy assessments in our clinic only.
-
-### Step 4: Developing a Personalized ABA Therapy Plan
-
-Using the assessment data, your BCBA will design an individualized treatment plan tailored to your child's development, learning style, and family dynamics.
-
-Common focus areas include:
+Your BCBA uses the assessment data to design an individualized treatment plan that fits your child's development, learning style, and family. Common focus areas include:
 
 * Functional communication
 * Social interaction skills
 * Reducing challenging behaviors
 * Self-help routines like dressing, brushing teeth, and toileting
 
-You can learn more about how we build goals around real-life needs on our [Services page](/our-services).
+Our [Services page](/our-services) explains how we build goals around real-life needs.
 
-### Step 5: Meet Your Behavior Technician
+### Step 5: Meet your behavior technician
 
-Your child's therapy will be carried out by a Registered Behavior Technician (RBT)—a trained professional who is matched with your family based on personality, experience, and logistics.
+A Registered Behavior Technician (RBT) carries out your child's therapy. RBTs are trained professionals, and we match each one with a family based on personality, experience, and logistics. Your RBT becomes a familiar, supportive person in your child's life, and your BCBA supervises them regularly.
 
-This person becomes a familiar, supportive presence in your child's life. All RBTs are supervised regularly by your BCBA to ensure high-quality care.
+### Step 6: Therapy begins
 
-### Step 6: Therapy Begins!
+Most families begin services within a few days after their assessment, with no long waitlist. Sessions typically happen:
 
-Here's where On Target ABA shines: Most families begin services within a few days after their assessment is completed. No long waitlists. No delays.
+* In our clinic, in a structured environment
+* At home, where your child is most comfortable
+* At school, as part of your child's daily academic routine
+* At daycare, in a familiar childcare setting
+* In a combination of these, depending on your child's needs
 
-Sessions typically happen:
+You can read more about [our flexible therapy formats](/our-services).
 
-* In-clinic, in a structured environment
-* In-home, where your child is most comfortable
-* School-based, integrated into your child's daily academic routine
-* Daycare-based, providing ABA support in a familiar childcare setting
-* Or a combination, depending on your child's needs
+### Step 7: Ongoing support, parent coaching, and progress updates
 
-You can explore [our flexible therapy formats](/our-services).
-
-### Step 7: Ongoing Support, Parent Coaching & Progress Updates
-
-ABA therapy isn't just for your child—it's for your whole family. You'll be part of the process through:
+ABA therapy involves your whole family. You'll be part of the process through:
 
 * Regular check-ins with your BCBA
-* Parent coaching to help extend skills into daily life
-* Progress reports so you can celebrate wins and track growth
+* Parent coaching to help carry skills into daily life
+* Progress reports so you can track growth and celebrate wins
 * Support during IEP meetings, school transitions, and beyond
 
-If you're wondering how we support parents directly, please [reach out to us](/contact) or ask about parent training during your intake call.
+To learn how we support parents directly, [reach out to us](/contact) or ask about parent training during your intake call.
 
-### Real Impact, Real Results
-
-Parents often ask, "How soon will I see results?"
+### How soon will I see results?
 
 Every child is unique, but many families report improvements in:
 
@@ -126,23 +104,19 @@ Every child is unique, but many families report improvements in:
 * Reduction in aggressive or unsafe behaviors
 * Emotional self-regulation
 
-The earlier you start, the greater the opportunity for growth. And at On Target ABA, you start sooner.
+Starting earlier gives your child more opportunity for growth, and at On Target ABA you can start sooner.
 
-### Why Choose On Target ABA?
+### Why families choose On Target ABA
 
-Here's what sets us apart:
-
-* Get started in days, not weeks
+* You can usually get started within days
 * In-home, in-school, in-daycare, or clinic-based ABA
 * Individualized, evidence-based treatment plans
 * Supportive, experienced staff
-* Parent coaching & training
+* Parent coaching and training
 * Most insurances accepted
 
-We serve families across Ohio with compassion, urgency, and a commitment to quality care.
+We serve families across Ohio.
 
-### Ready to Get Started?
+### Ready to get started?
 
-You don't have to wait. You don't have to feel stuck. Help is just a phone call—or click—away.
-
-[Contact us today](/contact) to start ABA therapy.
+You don't have to wait. Call us, or [contact us today](/contact) to start ABA therapy.
