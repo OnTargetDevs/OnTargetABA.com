@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-11
 
+### Fixed
+
+- blog list cards show each post's current read time and summary
+
+
+## [Unreleased] &mdash; 2026-12-11
+
 ### Added
 
 - color-connection-confidence-how-group-coloring-activities-support-growth-in-aba-therapy: top searches answered first, rewritten for plain reading
