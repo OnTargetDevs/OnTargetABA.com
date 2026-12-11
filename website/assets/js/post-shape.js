@@ -294,8 +294,11 @@
     // Q&A takeaways also open the article (post.html shows this copy below
     // 1440px, the rail copy at 1440px+). Added after internalLinks so the
     // body's first-mention links stay in the body.
-    if (qa) html = '<aside class="post-summary" aria-label="Key takeaways">' +
-      '<p class="post-summary-label">Key takeaways</p>\n' + qa + '\n</aside>\n' + html;
+    // An opening emergency note (a quote that names 911) stays above that callout.
+    const first = /^\s*<blockquote[^>]*>[\s\S]*?<\/blockquote>\s*/.exec(html);
+    const alert = qa && first && /\b911\b/.test(first[0]) ? first[0] : '';
+    if (qa) html = alert + '<aside class="post-summary" aria-label="Key takeaways">' +
+      '<p class="post-summary-label">Key takeaways</p>\n' + qa + '\n</aside>\n' + html.slice(alert.length);
     // The callout's body again, for the wide-screen right rail.
     const box = /<aside class="post-summary"[^>]*><p class="post-summary-label">Key takeaways<\/p>\n([\s\S]*?)\n<\/aside>/.exec(html);
     return { html, toc: ids.toc, summary: sum.text, summaryHtml: box ? box[1] : qa,
