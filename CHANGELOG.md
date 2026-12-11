@@ -16,6 +16,217 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- color-connection-confidence-how-group-coloring-activities-support-growth-in-aba-therapy: top searches answered first, rewritten for plain reading
+- autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges: top searches answered first, rewritten for plain reading
+- signs-of-autism-in-kids: top searches answered first, rewritten for plain reading
+- what-most-people-dont-know-about-kids-who-do-aba-therapy: top searches answered first, rewritten for plain reading
+- why-parent-training-in-aba-therapy-makes-all-the-difference: top searches answered first, rewritten for plain reading
+- how-to-talk-to-your-childs-teacher-about-aba-therapy: top searches answered first, rewritten for plain reading
+- bcbs-aba-copay-question-double-copays-for-split-rbt-shifts: top searches answered first, rewritten for plain reading
+- autism-parenting-hacks-practical-tips-most-families-have-never-tried: top searches answered first, rewritten for plain reading
+- parent-led-strategies-to-support-communication-in-children-with-autism: top searches answered first, rewritten for plain reading
+- why-physical-fitness-matters-for-autistic-children: top searches answered first, rewritten for plain reading
+- aba-therapy-supports-whole-family: top searches answered first, rewritten for plain reading
+- mitochondrial-disease-autism-what-parents-should-know: top searches answered first, rewritten for plain reading
+- why-data-matters-in-aba-therapy-turning-small-wins-into-big-results: top searches answered first, rewritten for plain reading
+- navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage: top searches answered first, rewritten for plain reading
+- parent-training-in-aba-therapy-building-success-beyond-the-session: top searches answered first, rewritten for plain reading
+- how-to-encourage-independence-in-a-child-with-autism-a-parent-friendly-guide: top searches answered first, rewritten for plain reading
+- being-an-autistic-parent-strengths-challenges-and-support: top searches answered first, rewritten for plain reading
+- autism-self-awareness-how-to-tell-your-child-theyre-autistic-and-why-it-matters: top searches answered first, rewritten for plain reading
+- autism-and-sleep-why-children-struggle-and-what-actually-helps: top searches answered first, rewritten for plain reading
+- autism-and-friendships-how-to-help-your-child-build-real-connections: top searches answered first, rewritten for plain reading
+- when-it-comes-to-your-childs-progress-we-move-mountains: top searches answered first, rewritten for plain reading
+- what-progress-actually-looks-like-in-aba-beyond-big-milestones: top searches answered first, rewritten for plain reading
+- is-my-child-making-progress-a-parents-guide-to-understanding-aba-data: top searches answered first, rewritten for plain reading
+- autism-and-relationships-how-to-build-stronger-connections-with-your-autistic-child: top searches answered first, rewritten for plain reading
+- aba-therapy-for-anxiety: top searches answered first, rewritten for plain reading
+- aba-therapy-in-public-settings-teaching-real-world-skills-that-last: top searches answered first, rewritten for plain reading
+- how-aba-therapy-supports-reading-skills-in-children-with-autism: top searches answered first, rewritten for plain reading
+- 10-ways-to-build-your-autistic-childs-independence-starting-today: top searches answered first, rewritten for plain reading
+- how-play-based-aba-supports-real-world-learning: top searches answered first, rewritten for plain reading
+- 8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism: top searches answered first, rewritten for plain reading
+- finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider: top searches answered first, rewritten for plain reading
+- on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team: top searches answered first, rewritten for plain reading
+- autism-accommodations-in-school-support-without-stigma: top searches answered first, rewritten for plain reading
+- holiday-air-travel-with-autistic-children-tips-to-make-the-journey-smoother: top searches answered first, rewritten for plain reading
+- what-does-a-typical-day-in-aba-therapy-look-like: top searches answered first, rewritten for plain reading
+- autism-and-nutrition-understanding-feeding-challenges-and-how-to-help-your-child-thrive: top searches answered first, rewritten for plain reading
+- aba-therapy-for-down-syndrome: top searches answered first, rewritten for plain reading
+- what-is-extended-school-year-esy-a-complete-guide-for-families-of-children-with-autism: top searches answered first, rewritten for plain reading
+- traveling-with-a-child-who-has-autism-how-aba-therapy-helps-families-prepare-adapt-enjoy-the-journey: top searches answered first, rewritten for plain reading
+- rainy-and-snowy-day-activities-for-neurodivergent-kids-a-parents-guide: top searches answered first, rewritten for plain reading
+- sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help: top searches answered first, rewritten for plain reading
+- how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know: top searches answered first, rewritten for plain reading
+- common-behaviors-in-kids-with-autism-what-they-mean-why: top searches answered first, rewritten for plain reading
+- aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths: top searches answered first, rewritten for plain reading
+- aba-therapy-sensory-play-how-it-works-and-how-to-tell-your-child-is-making-progress: top searches answered first, rewritten for plain reading
+- autism-religion-how-faith-communities-can-welcome-and-support-autistic-children: top searches answered first, rewritten for plain reading
+- early-diagnosis-autism: top searches answered first, rewritten for plain reading
+- planning-and-ongoing-assessment-in-aba-therapy: top searches answered first, rewritten for plain reading
+- executive-functioning-and-autism-what-it-is-why-it-matters-and-how-aba-therapy-helps: top searches answered first, rewritten for plain reading
+- sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism: top searches answered first, rewritten for plain reading
+- the-first-week-of-aba-therapy-what-parents-can-expect: top searches answered first, rewritten for plain reading
+- teaching-kindness-helping-children-understand-and-support-kids-with-special-needs: top searches answered first, rewritten for plain reading
+- visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive: top searches answered first, rewritten for plain reading
+- college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success: top searches answered first, rewritten for plain reading
+- early-autism-screening: top searches answered first, rewritten for plain reading
+- from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy: top searches answered first, rewritten for plain reading
+- what-happens-at-an-aba-assessment-and-how-long-does-it-take (draft for later, BCBA review before merge)
+- the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive: top searches answered first, rewritten for plain reading
+- can-aba-therapy-help-with-potty-training (draft for later, BCBA review before merge)
+- center-based-aba-for-toddlers-in-columbus-what-a-day-looks-like (draft for later, BCBA review before merge)
+- where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing: top searches answered first, rewritten for plain reading
+- how to start using PECS at home (draft, BCBA review before merge)
+- what-to-expect-starting-aba-therapy: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-an-8-year-old (draft, BCBA review before merge)
+- how-to-become-an-rbt-a-complete-guide-to-working-as-a-registered-behavior-technician: top searches answered first, rewritten for plain reading
+- building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-a-7-year-old (draft, BCBA review before merge)
+- emotion-cards-in-aba-therapy-how-parents-can-introduce-them-at-home: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-a-6-year-old (draft, BCBA review before merge)
+- from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-a-5-year-old (draft, BCBA review before merge)
+- caring-without-burning-out-a-parents-guide-to-supporting-a-child-with-autism-and-yourself: top searches answered first, rewritten for plain reading
+- special-needs-school-placement-navigating-autism-and-epilepsy-in-education: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-a-4-year-old (draft, BCBA review before merge)
+- how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-a-3-year-old (draft, BCBA review before merge)
+- autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support: top searches answered first, rewritten for plain reading
+- does-aba-therapy-replace-school: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-a-2-year-old (draft, BCBA review before merge)
+- what-is-aba-therapy: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-a-1-year-old (draft, BCBA review before merge)
+- how-aba-therapy-helps-children-build-communication-skills: top searches answered first, rewritten for plain reading
+- signs of autism series, signs-of-autism-in-babies (draft, BCBA review before merge)
+- 7-ways-to-help-a-child-with-nonverbal-autism-learn-to-communicate: top searches answered first, rewritten for plain reading
+- when to start ABA and who qualifies (draft, BCBA review before merge)
+- autism-and-pets-how-animals-support-emotional-social-sensory-growth: top searches answered first, rewritten for plain reading
+- real-world-autism-interventions-how-aba-therapy-meets-children-where-they-actually-live: top searches answered first, rewritten for plain reading
+- inside-an-aba-session-what-parents-can-expect-from-day-one: top searches answered first, rewritten for plain reading
+- does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know: top searches answered first, rewritten for plain reading
+- gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck: top searches answered first, rewritten for plain reading
+- doctor-visits-for-children-with-autism-a-reassuring-guide-for-parents: top searches answered first, rewritten for plain reading
+- 2025-autism-by-the-numbers-what-the-latest-data-means-for-families: top searches answered first, rewritten for plain reading
+- homeschooling-or-traditional-school-for-a-child-with-autism-which-is-better: top searches answered first, rewritten for plain reading
+- adult-autism-diagnosis-in-utah-selecthealth-medicaid-resource-guide: top searches answered first, rewritten for plain reading
+- how-aba-therapy-builds-executive-function-skills-in-children-with-autism: top searches answered first, rewritten for plain reading
+- why-a-simple-game-of-bowling-is-actually-serious-therapy-turn-taking-and-pretend-play-in-aba: top searches answered first, rewritten for plain reading
+- what-does-a-bcba-do: top searches answered first, rewritten for plain reading
+- can-parents-be-involved-in-aba-therapy-sessions-the-collaborative-care-guide: top searches answered first, rewritten for plain reading
+- autism-and-siblings-how-to-support-the-whole-family: top searches answered first, rewritten for plain reading
+- where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing-in-utah: top searches answered first, rewritten for plain reading
+- the-role-of-play-in-aba-therapy-how-fun-builds-real-progress: top searches answered first, rewritten for plain reading
+- navigating-family-gatherings-how-to-handle-relatives-reactions-when-your-child-has-autism: top searches answered first, rewritten for plain reading
+- how-aba-centers-keep-children-safe-inside-safety-protocols-supervision-and-staff-training: top searches answered first, rewritten for plain reading
+- self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids: top searches answered first, rewritten for plain reading
+- floortime-vs-aba: top searches answered first, rewritten for plain reading
+- is-aba-therapy-too-much-for-my-child-understanding-aba-therapy-schedules-preventing-burnout: top searches answered first, rewritten for plain reading
+- aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child: top searches answered first, rewritten for plain reading
+- making-life-easier-with-visual-supports-how-they-help-children-with-autism-thrive: top searches answered first, rewritten for plain reading
+- functional-communication-training: top searches answered first, rewritten for plain reading
+- vaccines-and-autism-regression-navigating-wellness-checkups-with-peace-of-mind: top searches answered first, rewritten for plain reading
+- teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves: top searches answered first, rewritten for plain reading
+- autism-nutrition-support-when-to-seek-a-dietitian-how-to-help-your-child-thrive: top searches answered first, rewritten for plain reading
+- emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings: top searches answered first, rewritten for plain reading
+- who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team: top searches answered first, rewritten for plain reading
+- pets-and-autism-crucial-tips-for-choosing-the-right-animal-companion: top searches answered first, rewritten for plain reading
+- autism-grants-for-families-financial-help-and-support-options-explained: top searches answered first, rewritten for plain reading
+- violent-autistic-behavior-in-teenagers-crisis-resources-and-parenting-strategies: top searches answered first, rewritten for plain reading
+- virtual-activities-for-kids-with-autism-the-complete-guide-for-families: top searches answered first, rewritten for plain reading
+- the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change: top searches answered first, rewritten for plain reading
+- how-to-create-a-calm-home-environment-for-a-child-with-autism: top searches answered first, rewritten for plain reading
+- aba-therapy-and-potty-training-what-parents-should-expect: top searches answered first, rewritten for plain reading
+- aba-interventions-for-elopement: top searches answered first, rewritten for plain reading
+- what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait: top searches answered first, rewritten for plain reading
+- estimated-expenses-for-aba-therapy-in-ohio-a-parents-guide: top searches answered first, rewritten for plain reading
+- how-to-prepare-for-an-autism-assessment: top searches answered first, rewritten for plain reading
+- on-target-aba-blog-what-to-expect-when-getting-an-adult-autism-diagnosis: top searches answered first, rewritten for plain reading
+- do-vaccines-cause-autism-what-the-science-actually-says: top searches answered first, rewritten for plain reading
+- meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help: top searches answered first, rewritten for plain reading
+- break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most: top searches answered first, rewritten for plain reading
+- long-distance-grandparenting-8-ways-to-stay-connected-with-your-grandchild-with-autism: top searches answered first, rewritten for plain reading
+- how-to-help-your-child-with-autism-build-independence-at-home: top searches answered first, rewritten for plain reading
+- aba-therapy-vs-cbt: top searches answered first, rewritten for plain reading
+- the-hidden-barriers-to-aba-therapy-what-families-are-really-up-against: top searches answered first, rewritten for plain reading
+- understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy: top searches answered first, rewritten for plain reading
+- your-questions-about-aba-therapy-answered: top searches answered first, rewritten for plain reading
+- what-ohios-autism-scholarship-program-covers-and-how-to-use-it-for-aba-therapy: top searches answered first, rewritten for plain reading
+- grief-and-autism-supporting-autistic-children-and-adults-through-loss: top searches answered first, rewritten for plain reading
+- helping-children-with-autism-get-ready-for-the-school-bus: top searches answered first, rewritten for plain reading
+- does-my-child-really-need-aba-therapy-or-something-else: top searches answered first, rewritten for plain reading
+- is-cocomelon-overstimulating-low-stimulation-shows-for-kids: top searches answered first, rewritten for plain reading
+- aba-for-adhd: top searches answered first, rewritten for plain reading
+- can-i-cancel-aba-therapy-what-parents-need-to-know-before-making-a-decision: top searches answered first, rewritten for plain reading
+- autism-hygiene-tips-sensory-hacks-and-daily-routines-most-families-have-never-tried: top searches answered first, rewritten for plain reading
+- autism-and-trains-why-so-many-autistic-children-love-them-and-how-to-use-that-love: top searches answered first, rewritten for plain reading
+- autism-and-art-6-practical-creative-hacks-for-sensory-regulation-communication: top searches answered first, rewritten for plain reading
+- what-is-a-bcba-and-why-does-their-caseload-size-actually-matter: top searches answered first, rewritten for plain reading
+- unlocking-autism-and-critical-thinking-5-powerful-problem-solving-strategies-for-autistic-kids: top searches answered first, rewritten for plain reading
+- home-meets-therapy-simple-aba-strategies-parents-can-use-every-day: top searches answered first, rewritten for plain reading
+- how-long-does-it-take-for-aba-therapy-to-work: top searches answered first, rewritten for plain reading
+- why-more-women-are-being-diagnosed-with-autism-later-in-life: top searches answered first, rewritten for plain reading
+- how-to-act-around-someone-with-autism-a-practical-guide-for-families-communities: top searches answered first, rewritten for plain reading
+- math-for-kids-with-autism-10-strategies-that-work-at-home-and-in-therapy: top searches answered first, rewritten for plain reading
+- occupational-therapy-vs-aba: top searches answered first, rewritten for plain reading
+- the-caregiver-skills-training-program-a-free-evidence-based-resource: top searches answered first, rewritten for plain reading
+- autism-and-heart-health-what-new-research-means-for-your-childs-long-term-wellbeing: top searches answered first, rewritten for plain reading
+- what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child: top searches answered first, rewritten for plain reading
+- functional-behavior-assessment: top searches answered first, rewritten for plain reading
+- caring-for-a-child-with-autism-during-a-fever-a-parents-guide: top searches answered first, rewritten for plain reading
+- what-to-do-when-your-child-resists-new-foods-aba-tips-for-picky-eating: top searches answered first, rewritten for plain reading
+- pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system: top searches answered first, rewritten for plain reading
+- a-parents-guide-to-visiting-disneyland-with-a-child-with-autism: top searches answered first, rewritten for plain reading
+- aba-assessments-what-are-they-used-for: top searches answered first, rewritten for plain reading
+- how-much-does-aba-therapy-cost-in-2026-a-parents-financial-guide: top searches answered first, rewritten for plain reading
+- early-signs-symptoms-of-autism: top searches answered first, rewritten for plain reading
+- neurodivergence-and-coffee-what-caffeine-really-does-for-adhd-and-autistic-brains: top searches answered first, rewritten for plain reading
+- what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares: top searches answered first, rewritten for plain reading
+- signs-of-autism-in-women-and-girls-what-to-know-and-why-it-matters: top searches answered first, rewritten for plain reading
+- aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider: top searches answered first, rewritten for plain reading
+- types-of-therapy-for-autism: top searches answered first, rewritten for plain reading
+- what-causes-autism-understanding-the-science-behind-autism-spectrum-disorder: top searches answered first, rewritten for plain reading
+- how-to-talk-to-an-autistic-teenager-a-guide-for-parents-educators-and-caregivers: top searches answered first, rewritten for plain reading
+- autism-and-music-5-therapeutic-sound-hacks-every-parent-should-try: top searches answered first, rewritten for plain reading
+- idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights: top searches answered first, rewritten for plain reading
+- what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families: top searches answered first, rewritten for plain reading
+- signs-a-child-needs-aba-therapy: top searches answered first, rewritten for plain reading
+- stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed: top searches answered first, rewritten for plain reading
+- life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age: top searches answered first, rewritten for plain reading
+- autism-and-eye-contact-what-every-family-needs-to-know: top searches answered first, rewritten for plain reading
+- aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it: top searches answered first, rewritten for plain reading
+- aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together: top searches answered first, rewritten for plain reading
+- autism-and-school-your-childs-rights-a-complete-guide-for-families: top searches answered first, rewritten for plain reading
+- reframe-the-discipline-7-practical-autism-redirection-hacks-most-families-overlook: top searches answered first, rewritten for plain reading
+- autism-and-driving-what-families-need-to-know: top searches answered first, rewritten for plain reading
+- what-is-the-best-medicine-for-autism-aggression: top searches answered first, rewritten for plain reading
+- preference-assessment-aba: top searches answered first, rewritten for plain reading
+- how-general-education-teachers-can-support-students-with-autism-a-complete-guide: top searches answered first, rewritten for plain reading
+- why-does-my-child-with-autism-throw-things: top searches answered first, rewritten for plain reading
+- 7-potty-training-tips-for-nonverbal-kids-with-autism: top searches answered first, rewritten for plain reading
+- why-does-my-child-with-autism-throw-things-understanding-and-addressing-throwing-behavior: top searches answered first, rewritten for plain reading
+- how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress: top searches answered first, rewritten for plain reading
+- what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families: top searches answered first, rewritten for plain reading
+- antecedent-behavior-consequence: top searches answered first, rewritten for plain reading
+- BCBA post answers 'what does BCBA stand for' in its first sentence and in the search snippet
+- understanding-medicaid-aba-therapy-what-parents-need-to-know: top searches answered first, rewritten for plain reading
+- what-is-natural-environment-teaching-a-complete-guide-for-autism-families: top searches answered first, rewritten for plain reading
+- best-sports-for-autistic-children-adaptive-athletics-and-sensory-tips: top searches answered first, rewritten for plain reading
+- fecal-smearing-in-toddlers-causes-aba-based-solutions: top searches answered first, rewritten for plain reading
+- understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained: top searches answered first, rewritten for plain reading
+- FCT in ABA, top searches answered first
+- why autistic children scream, top searches answered first
+- What is a BCBA? answers the top searches first, rewritten for plain reading
+
+### Fixed
+
+- stimming post H1 had another post's title run into it
+
+
+## [Unreleased] &mdash; 2026-12-11
+
+### Added
+
 - new post, how many hours of ABA a child needs (draft, BCBA review before merge)
 
 
