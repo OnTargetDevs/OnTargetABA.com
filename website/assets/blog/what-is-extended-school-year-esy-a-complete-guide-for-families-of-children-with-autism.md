@@ -5,32 +5,38 @@ category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/06/pexels-rdne-8500353-1024x683.jpg
 excerpt: Extended School Year (ESY) services provide eligible students with disabilities — including children with autism — continued educational support beyond...
-read_time: 11 min read
+read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/06/05/what-is-extended-school-year-esy-a-complete-guide-for-families-of-children-with-autism/"
 draft: false
 hidden: false
 ---
 # What Is Extended School Year (ESY)? A Complete Guide for Families of Children with Autism
 
-### AI Summary
+## What does ESY stand for in special education?
 
-Extended School Year (ESY) services provide eligible students with disabilities — including children with autism — continued educational support beyond the traditional 180-day school year. This guide breaks down what ESY is, how eligibility is determined, what services are included, and how ABA therapy through providers like On Target ABA complements ESY to help children maintain and build critical skills year-round.
+ESY stands for Extended School Year. It covers the educational and related services that eligible students with disabilities, including children with autism, receive beyond the traditional 180-day school calendar. Under the Individuals with Disabilities Education Act (IDEA), school districts must make ESY available when a student's IEP team decides it is needed to provide a Free Appropriate Public Education (FAPE). Because ESY is part of FAPE, families pay nothing for it.
 
-## Summer Break Can Mean More Than Rest — It Can Mean Regression
+## Who qualifies for extended school year?
 
-For most families, the end of the school year brings a collective exhale. But for parents of children with autism, summer often comes with different concerns — worry that skills their child worked hard to build during school may slip away before fall arrives.
+Every student with an IEP must be considered for ESY each year, but having an IEP does not make a child eligible on its own. The IEP team asks whether the gains a student made during the school year would be significantly jeopardized if services stopped over the break. The two main factors are regression and recoupment (how much a child loses and how long it takes to relearn it) and whether the child is at a critical stage of development. Only a minority of special education students end up eligible, and each decision is made case by case.
 
-This concern is well-founded. Many clinicians and families observe that children with Autism Spectrum Disorder are particularly vulnerable to skill regression during extended breaks from structured learning environments. Routines disappear. Therapies pause. The predictable rhythms that help autistic children feel safe are suddenly replaced with unstructured days.
+## How can you prevent autism regression over the summer?
 
-Extended School Year services exist because of this reality. They represent one of the most powerful, yet frequently underutilized, tools available to families navigating special education.
+ESY keeps a child working on IEP goals at school during the break, while ABA therapy with a provider like On Target ABA continues regardless of the school calendar. When the ABA provider and the school team agree on goals and strategies, your child gets the same reinforcement in every setting, which makes regression less likely.
 
-## What Is Extended School Year (ESY)?
+## What should you bring to an IEP meeting about ESY?
 
-Extended School Year describes educational and related services provided to eligible students with disabilities beyond the traditional 180-day school calendar. Under the Individuals with Disabilities Education Act (IDEA), school districts must make ESY services available to students with disabilities when deemed necessary to provide a Free Appropriate Public Education (FAPE).
+Bring whatever shows what breaks look like for your child: your own notes on skills that declined, behaviors that increased and how long recovery took, plus therapist observations and communication logs. Data from your ABA provider tracking your child before and after previous breaks is especially strong evidence. You can also ask your child's ABA therapist, speech pathologist and occupational therapist whether they would support an ESY recommendation in writing.
 
-ESY is not the same as summer school. Traditional summer school is a general program for students needing academic catch-up. ESY is entirely individualized — designed around a specific student's IEP goals, documented areas of vulnerability, and particular skills at risk of regression.
+## Why summer worries parents of autistic children
 
-Because ESY is a component of FAPE, it is provided at no cost to families. The school district funds and delivers services outlined in the student's IEP.
+Most families are relieved when the school year ends. Parents of children with autism often feel something else too: worry that skills their child worked hard for will slip before fall.
+
+That worry has a basis. Many clinicians and families see that children with Autism Spectrum Disorder are especially prone to losing skills during long breaks from structured learning. Routines disappear, therapies pause, and the predictable days that help autistic children feel safe turn into unstructured ones. ESY exists for this reason, and many families who could use it never ask.
+
+## What is Extended School Year (ESY)?
+
+ESY is not summer school. Summer school is a general program for students who need academic catch-up. ESY is individualized, built around one student's IEP goals, documented areas of vulnerability and the particular skills at risk of regression. The school district funds and delivers the services written into the student's IEP.
 
 ESY services can include:
 
@@ -42,49 +48,45 @@ ESY services can include:
 - Academic instruction targeting IEP goals
 - Life skills and daily living skill development
 
-The intensity, frequency, duration, and location of ESY services are determined by the student's IEP team — not by a general school-wide program.
+The student's IEP team decides how intense and frequent the services are, how long they last and where they happen. No school-wide program sets those terms.
 
-## The Legal Foundation: What IDEA Requires
+## What IDEA requires
 
-The right to ESY services is grounded in federal law. Under IDEA, every public school district must ensure ESY services are available to students with disabilities when the IEP team determines that those services are necessary for FAPE provision.
+The right to ESY comes from federal law, and three points matter most for families.
 
-Important points for families:
+ESY must be considered every year for every student with a disability. Having an IEP obliges the district to evaluate whether ESY is needed, though eligibility still depends on the child's specific circumstances and needs.
 
-**ESY must be considered annually for every student with a disability.** Having an IEP automatically triggers an obligation for the school district to evaluate whether ESY is needed each year. However, having an IEP does not automatically make a child eligible — eligibility must be determined based on specific circumstances and needs.
+Parents are full members of the IEP team. You have a seat at the table when ESY eligibility comes up, and what you have seen and written down about your child during past breaks counts.
 
-**Parents are full members of the IEP team.** As with all IEP decisions, parents have a seat at the table when ESY eligibility is discussed. Your observations and documentation of your child's behavior during previous breaks are valid contributions.
+You can appeal a denial. If the district decides your child is not eligible and you disagree, you have the right to challenge that decision.
 
-**Denial can be appealed.** If the school district determines your child is not eligible for ESY and you disagree, you have the right to appeal that decision.
+## How is ESY eligibility determined?
 
-## How Is ESY Eligibility Determined?
+There is no single factor or simple checklist. The IEP team looks at each student individually and asks whether the benefits gained during the regular school year will be significantly jeopardized without services during breaks. Courts and IEP teams rely mainly on two factors.
 
-ESY eligibility is not based on a single factor or simple checklist. The IEP team evaluates each student individually, with the central question: will educational benefits gained during the regular school year be significantly jeopardized if services are not continued during school breaks?
+### 1. Regression and recoupment
 
-The two primary factors courts and IEP teams use are:
+Regression is the loss of skills a child already had. Recoupment is how long it takes to relearn them after services resume.
 
-### 1. Regression and Recoupment
+Regression during unstructured breaks is well documented in children with autism. A student who learned to communicate a basic need, tolerate transitions or follow instructions can lose a lot of ground over the summer without support and then spend weeks or months getting it back. When recoupment takes much longer than it would for typical students, ESY is often warranted.
 
-Regression refers to loss of previously acquired skills. Recoupment refers to how long it takes to relearn those skills after a break in services.
+### 2. Critical stage of development
 
-For children with autism, regression during unstructured breaks is well-documented. A student who learned to communicate a basic need, tolerate transitions, or follow instructions may lose significant ground during summer without support — and require weeks or months recovering that progress. When recoupment time significantly exceeds expectations for typical students, ESY is often warranted.
+Some students are at a point in development where a break in services could do outsized harm. A child close to a communication breakthrough, building early literacy skills that need steady reinforcement, or working on functional life skills that affect independence may qualify under this factor even without documented significant regression.
 
-### 2. Critical Stage of Development
+IEP teams may also consider:
 
-This factor recognizes that some students are at pivotal developmental points where service disruption could have outsized consequences. For example, a child on the verge of a communication breakthrough, developing early literacy skills requiring consistent reinforcement, or working toward functional life skills affecting independence may qualify under this criterion even without documented significant regression.
-
-Additional factors IEP teams may consider:
-
-- The degree to which the student's disability affects their ability to maintain skills
+- How much the student's disability affects their ability to maintain skills
 - The nature and severity of the student's disability
 - Whether the student is in a critical learning period
-- Whether specific IEP goals involve skills necessary for self-sufficiency or independence
-- The student's rate of progress and sensitivity to interruption
+- Whether specific IEP goals involve skills needed for self-sufficiency or independence
+- The student's rate of progress and how sensitive it is to interruption
 
-In practice, only a minority of students receiving special education services are ultimately determined eligible for ESY — eligibility decisions are made case-by-case, not by formula. This makes it important for parents to come prepared to IEP meetings with specific observations, data, and documentation.
+Since so few students qualify, come to IEP meetings with specific observations, data and documentation.
 
-## ESY vs. Summer School: Understanding the Difference
+## ESY vs. summer school
 
-Understanding this distinction is important, because confusion between the two can lead parents to accept summer school placement when their child actually needs and is entitled to ESY.
+Parents who confuse the two sometimes accept a summer school placement when their child needs, and is entitled to, ESY.
 
 | Aspect | Extended School Year (ESY) | Summer School |
 |--------|---------------------------|---------------|
@@ -95,59 +97,51 @@ Understanding this distinction is important, because confusion between the two c
 | Legal basis | Required under IDEA when necessary | Optional school program |
 | Related services | May include OT, speech, ABA, behavior support | Typically not included |
 
-If your child's school district offers a summer program and suggests it fulfills the ESY requirement, ask specifically how that program addresses your child's individualized IEP goals. A general summer program does not automatically satisfy a school district's ESY obligation.
+If your district says its summer program covers ESY, ask exactly how that program addresses your child's IEP goals. A general summer program does not automatically meet the district's ESY obligation.
 
-## Signs Your Child May Benefit From ESY
+## Signs your child may need ESY
 
-Not every parent of an autistic child will have had a formal conversation about ESY. If unsure whether your child might benefit, consider these signs:
+If no one has talked with you about ESY yet, these patterns suggest it is worth asking:
 
-- Your child shows noticeable skill loss after weekends, holidays, or winter and spring breaks
-- It takes your child significantly longer than expected to "get back on track" after a break
-- Your child's IEP team has noted that progress is fragile or highly dependent on consistent support
-- Your child is working toward a skill requiring daily repetition and structured reinforcement to maintain
-- Your child struggles significantly with transitions back to the school environment after extended time away
-- Your child's therapists (speech, OT, ABA) have noted regression during previous breaks
+- Your child loses skills noticeably after weekends, holidays, or winter and spring breaks
+- It takes your child much longer than expected to "get back on track" after a break
+- The IEP team has noted that progress is fragile or depends heavily on consistent support
+- Your child is working on a skill that needs daily repetition and structured reinforcement to hold
+- Going back to school after time away is very hard for your child
+- Your child's speech, OT or ABA therapists have seen regression during earlier breaks
 
-If any of these patterns sound familiar, request a conversation with your child's IEP team specifically about ESY. Come to that meeting with whatever documentation you have — your own notes, therapist observations, communication logs — to paint as clear a picture as possible of what breaks look like for your child.
+If any of these sound familiar, ask the IEP team for a conversation about ESY and bring whatever documentation you have.
 
-## How ABA Therapy Supports and Complements ESY
+## How ABA therapy works alongside ESY
 
-ABA therapy and ESY services are not mutually exclusive — in fact, they are most powerful when working together. For many children with autism, ESY services provide the school-based structure and goal maintenance during breaks, while ABA therapy through a provider like On Target ABA offers intensive, individualized behavioral support continuing regardless of the school calendar.
+Families do not have to choose between ABA therapy and ESY, and the two work best together. ESY gives school-based structure and goal maintenance during breaks. ABA therapy through a provider like On Target ABA gives intensive, individualized behavior support that continues regardless of the school calendar.
 
-How ABA therapy specifically supports ESY goals:
+ABA therapists use evidence-based strategies to reinforce the skills a child is working on at school, which lowers the chance of regression over a break. When the ABA provider and the school team agree on goals and strategies, the child gets the same approach in every setting.
 
-**Skill maintenance through consistent reinforcement.** ABA therapists use evidence-based strategies to reinforce skills a child is working on in school, reducing regression likelihood during breaks. When ABA providers and school teams are aligned on goals and strategies, children experience seamless consistency across environments.
+If your ABA provider has tracked your child before and after earlier school breaks, that record shows regression and recoupment in concrete terms and strengthens your case at IEP meetings.
 
-**Data-driven progress tracking.** ABA therapy generates detailed behavioral data serving as powerful documentation for ESY eligibility discussions. If your ABA provider has tracked your child's performance before and after previous school breaks, that data tells a concrete regression and recoupment story that strengthens your case at IEP meetings.
+A core goal of ABA is helping children use a skill learned in one setting across many others. ESY keeps school skills going over the summer, and ABA helps carry them into home, the community and therapy. Long breaks can raise anxiety, sensory dysregulation and behavior challenges for autistic children who rely on routine. ABA therapy gives ongoing support so children stay regulated and engaged without the school day's structure.
 
-**Generalization of skills across settings.** One core goal of ABA is helping children apply skills learned in one environment across multiple settings. ESY keeps school-based skills alive during summer; ABA therapy ensures those skills generalize to the home, community, and therapeutic setting.
+On Target ABA works with families and school teams all year, because skill development does not stop for summer.
 
-**Behavior support and emotional regulation.** Extended breaks can increase anxiety, sensory dysregulation, and behavioral challenges for autistic children thriving on routine. ABA therapy provides ongoing behavioral support helping children stay regulated and engaged even when school structure is absent.
+## How to advocate for ESY for your child
 
-At On Target ABA, our team works closely with families and school teams throughout the year — not just during the school calendar. We understand that skill development doesn't pause for summer.
+If you think your child could benefit from ESY, here is how to make the case:
 
-## How to Advocate for ESY for Your Child
+1. Review your child's current IEP and find the goals that are most fragile or most dependent on consistent reinforcement. Start there.
 
-If you believe your child may benefit from ESY services, here is a practical roadmap for advocating effectively:
+2. Write down what you saw during past breaks: specific skills that declined, behaviors that increased, and how long it took to recover. Concrete examples carry the most weight.
 
-1. **Review your child's current IEP** and identify the goals that are most fragile or most dependent on consistent reinforcement. These are your starting point.
+3. Talk to your child's service providers. Ask the ABA therapist, speech pathologist and occupational therapist whether they have seen regression during earlier breaks and whether they would support an ESY recommendation in writing.
 
-2. **Document your observations** from previous school breaks. Write down specific examples of skills that declined, behaviors that increased, or how long it took to recover progress. The more specific and concrete, the better.
+4. Request an IEP meeting to discuss ESY before the school year ends. The decision ideally happens at the annual IEP meeting, but you can ask for a meeting at any time.
 
-3. **Communicate with your child's service providers.** Ask your child's ABA therapist, speech pathologist, and occupational therapist if they have observed regression during previous breaks and whether they would support an ESY recommendation in writing.
+5. Know your rights. If ESY is denied and you disagree, you can request mediation, file a state complaint or request a due process hearing. Autism Speaks, Wrightslaw and your state's Parent Training and Information Center (PTI) can offer guidance and support.
 
-4. **Request an IEP meeting** to specifically discuss ESY eligibility before the end of the school year. ESY decisions should ideally be made during the annual IEP meeting, but you can request a meeting at any time.
+6. Work with On Target ABA. Our team can help you gather documentation, line up therapy goals with your child's IEP goals, and keep support consistent all year, whether or not ESY is approved.
 
-5. **Know your rights.** If ESY is denied and you disagree, you can request mediation, file a state complaint, or request a due process hearing. Organizations like Autism Speaks, Wrightslaw, and your state's Parent Training and Information Center (PTI) can provide guidance and support.
+## Protecting the school year's progress
 
-6. **Partner with On Target ABA.** Our team can help you gather documentation, align therapeutic goals with school IEP goals, and provide the kind of consistent year-round support that gives your child the best possible foundation — whether ESY is approved or not.
+The progress your child makes during the school year takes real work from your child, your family and the people who teach them, and ESY exists to protect it. If your child has an IEP and you are worried about summer regression, ask the IEP team about ESY and bring your notes. You are your child's most important advocate.
 
-## The Bottom Line: Don't Let Summer Undo the Work
-
-The progress your child makes during the school year is hard-won. Every skill gained, every behavior shaped, every communication milestone reached — these represent hours of effort from your child, your family, and the educators and therapists who support them. ESY exists to protect that investment.
-
-If your child with autism has an IEP and you have concerns about summer regression, ask the question. Request the conversation. Bring your documentation and your observations. You are your child's most important advocate — and understanding how ESY works is one of the most powerful tools you have.
-
-At On Target ABA, we support your child every season of the year. Our team is experienced in collaborating with school teams, supporting ESY goals, and providing consistent, evidence-based ABA therapy helping children with autism thrive regardless of the calendar.
-
-Contact us today to learn more about how we can support your child this summer and beyond.
+On Target ABA supports children in every season. Our team has experience working with school teams, supporting ESY goals and providing consistent, evidence-based ABA therapy for children with autism all year long. Contact us to learn how we can support your child this summer and beyond.
