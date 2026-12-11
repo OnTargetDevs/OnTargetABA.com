@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "post_count": 266,
+  "post_count": 280,
   "categories": [
     {
       "name": "ABA Therapy Basics",
@@ -8,15 +8,15 @@
     },
     {
       "name": "Parent Resources",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Developmental Milestones",
-      "count": 33
+      "count": 42
     },
     {
       "name": "Getting Started with ABA",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Community & Events",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Developmental Milestones, Parent Resources",
-      "count": 11
+      "count": 12
     },
     {
       "name": "ABA Therapy Basics, Parent Resources",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Getting Started with ABA, Parent Resources",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Specialized Programs",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Early Intervention, Parent Resources",
-      "count": 3
+      "count": 4
     },
     {
       "name": "ABA Therapy Basics, Early Intervention, Parent Resources",
@@ -120,6 +120,146 @@
     }
   ],
   "posts": [
+    {
+      "title": "Signs of Autism in Babies: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/early-signs-symptoms-of-autism/young-girl-holding-sign-that-says-autism.png",
+      "excerpt": "What CDC milestones say babies do from birth to 12 months, which early signs can point to autism, and when to ask your pediatrician about it.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-babies"
+    },
+    {
+      "title": "Signs of Autism in a 1-Year-Old: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/signs-of-autism-in-kids/kids-holding-up-their-hands-and-smiling.png",
+      "excerpt": "What CDC milestones say children do from 12 to 23 months, which signs can point to autism, and how the 18-month autism screening works.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-a-1-year-old"
+    },
+    {
+      "title": "Signs of Autism in a 2-Year-Old: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/images/wp/2026/03/pexels-shvetsa-3771648-1024x683.jpg",
+      "excerpt": "What CDC milestones say most 2-year-olds do, which signs can point to autism at this age, and how the 24-month autism screening works.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-a-2-year-old"
+    },
+    {
+      "title": "Signs of Autism in a 3-Year-Old: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/signs-of-autism-in-kids/kids-holding-up-their-hands-and-smiling.png",
+      "excerpt": "What CDC milestones say most 3-year-olds do, which signs can point to autism at this age, and how to ask for an evaluation if you're worried.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-a-3-year-old"
+    },
+    {
+      "title": "Signs of Autism in a 4-Year-Old: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/early-signs-symptoms-of-autism/young-girl-holding-sign-that-says-autism.png",
+      "excerpt": "What CDC milestones say most 4-year-olds do, which signs can point to autism at this age, including in girls, and how to ask for an evaluation.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-a-4-year-old"
+    },
+    {
+      "title": "Signs of Autism in a 5-Year-Old: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/why-early-aba-therapy-matters-the-benefits-of-starting-young/pexels-antonius-ferret-5275817-scaled.jpg",
+      "excerpt": "What CDC milestones say most 5-year-olds do, how autism signs can look in kindergarten and with friends, and how to ask for an evaluation.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-a-5-year-old"
+    },
+    {
+      "title": "Signs of Autism in a 6-Year-Old: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/images/wp/2026/03/pexels-shvetsa-3771648-1024x683.jpg",
+      "excerpt": "How autism signs can look in a 6-year-old at school and with friends, why some kids are noticed later, and how to ask for an evaluation.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-a-6-year-old"
+    },
+    {
+      "title": "Signs of Autism in a 7-Year-Old: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/images/wp/2026/05/pexels-karola-g-8107703-1024x683.jpg",
+      "excerpt": "How autism signs can show up in a 7-year-old in class and with friends, why some kids are noticed late, and how to ask for an evaluation.",
+      "read_time": "6 min read",
+      "slug": "signs-of-autism-in-a-7-year-old"
+    },
+    {
+      "title": "Signs of Autism in an 8-Year-Old: What Parents Should Watch For",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/images/wp/2026/03/pexels-shvetsa-3771648-1024x683.jpg",
+      "excerpt": "How autism signs can look in an 8-year-old at school and with friends, why girls are often noticed later, and how to ask for an evaluation.",
+      "read_time": "7 min read",
+      "slug": "signs-of-autism-in-an-8-year-old"
+    },
+    {
+      "title": "How to Start Using PECS at Home: A Step-by-Step Guide for Parents",
+      "date": "2026-12-10",
+      "category": "Parent Resources",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/images/wp/2025/12/pexels-karola-g-8910421-scaled-e1766416682138-1024x724.jpg",
+      "excerpt": "A practical guide to starting PECS at home, from supplies and first pictures to the first exchange, daily practice and working with your child's team.",
+      "read_time": "6 min read",
+      "slug": "how-to-start-using-pecs-at-home"
+    },
+    {
+      "title": "Center-Based ABA for Toddlers in Columbus: What a Day Looks Like",
+      "date": "2026-12-10",
+      "category": "Early Intervention, Parent Resources",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/images/wp/2026/04/pexels-yankrukov-8612893-1024x683.jpg",
+      "excerpt": "A walk through a toddler's day at our Columbus-area ABA centers, from drop-off and play with an RBT to group time, pickup and how to get started.",
+      "read_time": "5 min read",
+      "slug": "center-based-aba-for-toddlers-in-columbus-what-a-day-looks-like"
+    },
+    {
+      "title": "Can ABA Therapy Help With Potty Training?",
+      "date": "2026-12-10",
+      "category": "Developmental Milestones, Parent Resources",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/aba-therapy-and-potty-training-what-parents-should-expect/pexels-fotios-photos-5247758-1024x683.jpg",
+      "excerpt": "How ABA therapy approaches toilet training for autistic children, from readiness and routines to visual supports, rewards and practice at home.",
+      "read_time": "5 min read",
+      "slug": "can-aba-therapy-help-with-potty-training"
+    },
+    {
+      "title": "What Happens at an ABA Assessment, and How Long Does It Take?",
+      "date": "2026-12-10",
+      "category": "Getting Started with ABA, Parent Resources",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/how-to-prepare-for-an-autism-assessment/woman-observing-a-child-while-drawing.png",
+      "excerpt": "What happens at the ABA assessment a BCBA does after an autism diagnosis, what to bring, and how long it usually takes.",
+      "read_time": "5 min read",
+      "slug": "what-happens-at-an-aba-assessment-and-how-long-does-it-take"
+    },
+    {
+      "title": "When Should My Child Start ABA Therapy, and Do They Qualify?",
+      "date": "2026-12-10",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/why-early-aba-therapy-matters-the-benefits-of-starting-young/pexels-antonius-ferret-5275817-scaled.jpg",
+      "excerpt": "Start ABA as soon as there's a concern or a diagnosis. Here's who qualifies, what to do without a diagnosis, and how to take the first step.",
+      "read_time": "5 min read",
+      "slug": "when-should-my-child-start-aba-therapy-and-do-they-qualify"
+    },
     {
       "title": "How Many Hours of ABA Therapy Does a Child Need?",
       "date": "2026-12-10",
