@@ -12,79 +12,79 @@ hidden: false
 ---
 # How to Talk to Your Child's Teacher About ABA Therapy
 
-Your child has started ABA therapy — or they're about to. And now you're wondering: how do I bring this into the school conversation? How do I make sure the teacher knows what's working at home and in therapy? How do I get everyone on the same page?
+## How do I talk to my child's school about ABA therapy?
 
-These are exactly the right questions to be asking. When a child's school environment and their ABA therapy program are aligned, the results can be extraordinary. When they're not, progress that happens in one setting often fails to transfer to the other.
+Ask the teacher for a meeting in person or by video, and include the special education coordinator or school psychologist if you can. Bring a short summary of your child's ABA goals, your BCBA's strategies and any visual supports that work. Offer a joint call with your BCBA, and keep checking in after that first meeting.
 
-In this guide, we'll walk you through how to start the conversation, what to share, and how to build a real partnership between your child's educational team and their BCBA.
+## How can a teacher support a child's ABA therapy in the classroom?
 
-## Why Holidays Are Hard for Autism Caregivers
+A teacher helps most by using the same strategies, words and expectations as the BCBA. If the BCBA says "First work, then play," the teacher can say it too. The same goes for transition cues, sensory adjustments and how the adults respond to the behaviors being worked on.
 
-Children with autism often struggle with generalization — the ability to apply a skill learned in one setting (like therapy) to a different setting (like school). A child might learn to wait their turn beautifully in a therapy session but fall apart during circle time at school. That's not failure. It's a common feature of how autism affects learning.
+## Getting started
 
-The solution is consistency. When your child's teacher and their BCBA are using similar strategies, similar language, and similar expectations, the brain starts to generalize. The skill stops being "something I do in therapy" and becomes "something I do."
+Your child has started ABA therapy, or is about to, and you're wondering how to bring it up at school and get the teacher on the same page. When a child's school and ABA program line up, the results can be extraordinary. When they don't, progress made in one setting often fails to carry over to the other.
 
-## Step 1: Request a Meeting — Don't Just Send a Note
+## Why school and therapy need to match
 
-A written note or an email is a start, but it's not enough for this conversation. Request a face-to-face meeting (or a video call) with your child's teacher and, if possible, the school's special education coordinator or school psychologist.
+Children with autism often struggle with generalization, which means using a skill learned in one place (like therapy) somewhere else (like school). A child might wait their turn beautifully in a therapy session and then fall apart during circle time. This is a common part of how autism affects learning.
 
-Come with a clear goal in mind: you want to share what's working in your child's ABA therapy, learn what's challenging in the classroom, and explore how to connect the two.
+When the teacher and the BCBA use similar strategies, language and expectations, your child starts to generalize, and a skill used only in therapy becomes something they do everywhere.
 
-## What to Bring to the Meeting
+## Step 1: Ask for a meeting instead of sending a note
 
-- A brief summary of your child's current ABA goals (your BCBA can prepare this for you).
-- A list of the specific strategies your BCBA is using — particularly around communication, transitions, and challenging behaviors.
-- Any visual supports (schedules, choice boards, first-then boards) that are working at home or in therapy.
-- A description of what triggers your child's most challenging behaviors and what helps de-escalate them.
-- Your BCBA's contact information — offer to arrange a joint call or meeting.
+A note or an email is a start, but this conversation needs more. Ask for a face-to-face meeting or a video call with the teacher and, if possible, the school's special education coordinator or school psychologist. Go in ready to share what's working in ABA therapy, hear what's hard in the classroom, and figure out how to connect the two.
 
-## Key Topics to Cover
+## What to bring to the meeting
 
-### Communication Strategies
+- A short summary of your child's current ABA goals (your BCBA can put this together for you).
+- The specific strategies your BCBA uses, especially for communication, transitions and challenging behaviors.
+- Any visual supports (schedules, choice boards, first-then boards) that work at home or in therapy.
+- What sets off your child's hardest behaviors and what helps calm them down.
+- Your BCBA's contact information, with an offer to set up a joint call or meeting.
 
-Share how your child currently communicates — whether verbally, through a device, through pictures, or through signs. Explain what your [BCBA](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter) is working on and ask the teacher how they can support the same communication goals in the classroom. Consistency of language matters enormously: if your BCBA uses the phrase "First work, then play," the teacher using the same phrase reinforces the message.
+## What to talk about with the teacher
+
+### Communication
+
+Explain how your child communicates now, whether that's speech, a device, pictures or signs. Tell the teacher what your [BCBA](/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter) is working on and ask how the classroom can support the same goals. Shared wording matters a lot: if your BCBA says "First work, then play," the teacher saying it too reinforces the message.
 
 ### Transitions
 
-Transitions — moving from one activity to another — are one of the most common sources of meltdowns for children with autism. Share what helps your child transition successfully (warnings ahead of time, visual timers, consistent verbal cues) and ask whether similar strategies can be implemented in the classroom.
+Moving from one activity to another is one of the most common causes of meltdowns for children with autism. Share what helps your child switch (warnings ahead of time, visual timers, consistent verbal cues) and ask whether the classroom can do the same.
 
-### Sensory Needs
+### Sensory needs
 
-Many children with autism have sensory sensitivities or sensory-seeking behaviors that directly impact their ability to learn in a classroom. Share what you know about your child's sensory profile and ask whether the classroom environment can be adjusted — a quieter workspace, noise-canceling headphones, movement breaks.
+Many children with autism have sensory sensitivities or sensory-seeking behaviors that affect how well they can learn in a classroom. Tell the teacher what you know about your child's sensory profile and ask whether the room can be adjusted with a quieter workspace, noise-canceling headphones or movement breaks.
 
-### Behavioral Supports
+### Behavior supports
 
-Be specific about what your child's behavioral intervention plan looks like in therapy. Which behaviors are being worked on? What does the BCBA do when those behaviors occur? Sharing this — in plain, non-clinical language — gives the teacher a blueprint for consistent responses.
+Be specific about your child's behavior plan in therapy. Which behaviors are being worked on, and what does the BCBA do when they happen? Explaining this in plain, everyday language gives the teacher a guide for responding the same way.
 
-## Invite Your BCBA to Join the Conversation
+## Invite your BCBA into the conversation
 
-One of the most powerful things you can do is invite your child's BCBA to attend an IEP meeting or to connect directly with the classroom teacher. BCBAs can translate therapeutic strategies into classroom-friendly language, help develop behavior support plans that work at school, and observe your child in their classroom environment to identify specific barriers to learning.
+Invite your child's BCBA to an IEP meeting or ask them to talk with the teacher directly. A BCBA can put therapy strategies into classroom terms, help write behavior support plans that work at school, and watch your child in class to spot what's getting in the way of learning.
 
-At On Target ABA, our school-based services extend directly into classrooms. If your child's primary therapy is center-based or home-based, ask your BCBA whether occasional school observation visits are possible. Even one consultation can dramatically improve school-therapy alignment.
+At On Target ABA, our school-based services go right into classrooms. If your child's main therapy is center-based or home-based, ask your BCBA whether an occasional school observation visit is possible. Even one consultation can make a big difference in how well school and therapy line up.
 
-[→ Learn about our school-based ABA therapy services](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
+[Learn about our school-based ABA therapy services](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
 
-## What If the Conversation Doesn't Go Well?
+## What if the conversation doesn't go well?
 
-Sometimes teachers are receptive and collaborative. Sometimes they're skeptical, overwhelmed, or simply unfamiliar with ABA. If your first conversation doesn't go the way you hoped, here's what to remember:
+Some teachers are glad to work together. Others are skeptical, stretched thin or unfamiliar with ABA. If the first talk goes badly, keep these in mind:
 
-- Teachers are often managing 20+ students with a wide range of needs. Lead with empathy before leading with requests.
-- Ask what would make implementation easier for them — then bring those solutions to your BCBA.
-- Put key requests in writing so there's a record. Frame them around your child's IEP goals when possible, since legally required accommodations carry more weight.
-- If significant challenges persist, involve the school's special education coordinator or request a formal IEP meeting.
+- Teachers are often managing 20+ students with a wide range of needs, so start with empathy before you make requests.
+- Ask what would make it easier for them, then take those ideas to your BCBA.
+- Put key requests in writing so there's a record. Tie them to your child's IEP goals when you can, since legally required accommodations carry more weight.
+- If big problems continue, bring in the school's special education coordinator or ask for a formal IEP meeting.
 
-## Build the Relationship Over Time
+## Keep the relationship going
 
-A single meeting is a start — not a finish. Make school-therapy alignment an ongoing conversation. Check in with the teacher monthly. Share wins from therapy. Ask about wins at school. When your child reaches a milestone in one environment, celebrate it in both.
+One meeting is only the beginning. Check in with the teacher monthly, share wins from therapy and ask about wins at school. When your child reaches a milestone in one place, celebrate it in both. The more the adults in your child's life talk and coordinate, the more steadily your child will grow.
 
-The more consistently the adults in your child's life communicate and coordinate, the more consistently your child will grow.
+[Read about school-based ABA therapy at On Target ABA](/blog/posts/homeschooling-or-traditional-school-for-a-child-with-autism-which-is-better)
 
-[→ Read about school-based ABA therapy at On Target ABA](/blog/posts/homeschooling-or-traditional-school-for-a-child-with-autism-which-is-better)
+[Learn about parents as partners in ABA therapy](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference)
 
-[→ Learn about parents as partners in ABA therapy](/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference)
+[Contact us to talk about how we coordinate with schools](/contact)
 
-[→ Contact us to discuss how we coordinate with schools](/contact)
-
-[→ Read: ABA at home vs. center vs. school](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
-
-> When your child's therapist and teacher work together, your child doesn't have to work twice as hard to show what they know.
+[Read: ABA at home vs. center vs. school](/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child)
