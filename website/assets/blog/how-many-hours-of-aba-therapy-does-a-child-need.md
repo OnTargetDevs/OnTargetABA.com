@@ -4,7 +4,7 @@ date: 2026-12-10
 category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/blog/images/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/pexels-anastasia-shuraeva-8465500-1024x684.jpg
-excerpt: There is no general set number of ABA hours for a child. Your child's BCBA works out the right amount after the assessment, and the common ranges you see online are only a general guide.
+excerpt: There is no set number of ABA hours for a child. Your child's BCBA works out the right amount after the assessment.
 read_time: 6 min read
 draft: false
 hidden: false
