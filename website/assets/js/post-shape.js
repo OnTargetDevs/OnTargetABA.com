@@ -274,7 +274,8 @@
   // own host for the external-link test.
   // opts.keyTakeaways === false turns every Key takeaways box off
   // (assets/data/blog-settings.json keyTakeaways.enabled, set in the admin).
-  // Q&A takeaways go to the right rail only; the questions stay in the article.
+  // Q&A takeaways become a callout at the top of the article plus the rail
+  // card; the questions themselves stay in the article.
   function shape(html, meta, host, opts) {
     meta = meta || {};
     const takeaways = !(opts && opts.keyTakeaways === false);
@@ -290,6 +291,11 @@
     html = externalLinks(html, host || 'ontargetaba.com');
     const ids = headingIds(html);
     html = internalLinks(ids.html);
+    // Q&A takeaways also open the article (post.html shows this copy below
+    // 1440px, the rail copy at 1440px+). Added after internalLinks so the
+    // body's first-mention links stay in the body.
+    if (qa) html = '<aside class="post-summary" aria-label="Key takeaways">' +
+      '<p class="post-summary-label">Key takeaways</p>\n' + qa + '\n</aside>\n' + html;
     // The callout's body again, for the wide-screen right rail.
     const box = /<aside class="post-summary"[^>]*><p class="post-summary-label">Key takeaways<\/p>\n([\s\S]*?)\n<\/aside>/.exec(html);
     return { html, toc: ids.toc, summary: sum.text, summaryHtml: box ? box[1] : qa,

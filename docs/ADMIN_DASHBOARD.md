@@ -243,13 +243,14 @@ passes); the build reads the file, so the change is live after the next
 deploy. API: `GET /api/blog-settings` (JSON + sha), `PUT /api/blog-settings`
 with `{"keyTakeaways":{"enabled":true|false}}` (anything else is a 400).
 
-- **On** (default, also when the file is missing): each post gets a Key
-  takeaways card in the right rail (1440 px and wider). A post with an
-  "AI Summary" section uses it, as before (in-article callout below 1440 px).
-  Otherwise the card is built from the post's opening Q&A: one bullet per
+- **On** (default, also when the file is missing): each post gets one Key
+  takeaways box: a callout at the top of the article below 1440 px, the
+  right-rail card at 1440 px and wider (both copies are in the built HTML;
+  CSS shows one). A post with an "AI Summary" section uses it, as before.
+  Otherwise the box is built from the post's opening Q&A: one bullet per
   `## ...?` heading at the top (bold question + first sentence of its
   answer; a lead under six words like "Yes." keeps the next sentence), up to
-  4, at least 2. The Q&A itself stays in the article; nothing is added there.
+  4, at least 2. The Q&A questions stay in the article as written.
 - **Off**: no post shows a Key takeaways card or callout; an "AI Summary"
   section renders as a normal section.
 
