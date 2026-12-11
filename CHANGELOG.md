@@ -16,6 +16,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- keep an opening 911 note above the Key takeaways box
+- put emergency notes on the fever and teen crisis posts
+
+
+## [Unreleased] &mdash; 2026-12-11
+
+### Fixed
+
 - Cleveland autism testing page swaps in Google's call-tracking number for ad visitors
 
 
