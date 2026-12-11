@@ -77,6 +77,47 @@
     return { html: html.slice(0, start) + box + html.slice(end), text: textOf(inner).trim() };
   }
 
+  const ABBREV = /(?:^|\s)(?:e\.g|i\.e|etc|vs|dr|mr|mrs|ms|st|u\.s|[a-z])\.$/i;
+
+  // First sentence of an answer; a short lead ("Yes.", "It depends.") keeps the next one too.
+  function firstSentence(text) {
+    const t = String(text || '').replace(/\s+/g, ' ').trim();
+    const re = /[.!?]["'”’)]?(?=\s+["'“‘(]?[A-Z0-9])/g;
+    let m;
+    while ((m = re.exec(t))) {
+      if (m[0][0] === '.' && ABBREV.test(t.slice(0, m.index + 1))) continue;
+      const s = t.slice(0, m.index + m[0].length);
+      if (s.split(' ').length >= 6) return s;
+    }
+    return t;
+  }
+
+  // Key takeaways from a post's opening Q&A: each "## ...?" heading in the run
+  // of question headings at the top, in bold, then its answer's first sentence.
+  function qaTakeaways(html, title) {
+    HEADING_RE.lastIndex = 0;
+    const heads = [];
+    let h;
+    while ((h = HEADING_RE.exec(html))) {
+      heads.push({ lvl: h[1], text: textOf(h[3]).trim(), start: h.index, end: h.index + h[0].length });
+    }
+    const items = [];
+    for (let i = 0; i < heads.length && items.length < 4; i++) {
+      const hd = heads[i];
+      const stop = i + 1 < heads.length ? heads[i + 1].start : html.length;
+      // Before the first question: skip the title and any empty heading
+      // (a "## Post title" or "## Key takeaways" line with nothing under it).
+      if (!items.length && (hd.lvl === '1' || norm(hd.text) === norm(title) ||
+          !textOf(html.slice(hd.end, stop)).trim())) continue;
+      if (hd.lvl !== '2' || !/\?$/.test(hd.text)) break;
+      const p = /<p[\s>][\s\S]*?<\/p>/i.exec(html.slice(hd.end, stop));
+      const answer = p ? firstSentence(textOf(p[0])) : '';
+      if (!answer) break;
+      items.push('<li><strong>' + escapeHtml(hd.text) + '</strong> ' + escapeHtml(answer) + '</li>');
+    }
+    return items.length >= 2 ? '<ul class="post-takeaways">' + items.join('') + '</ul>' : '';
+  }
+
   function retag(open, level) {
     return '<h' + level + (open || '');
   }
@@ -231,12 +272,18 @@
 
   // html: marked's output (sanitised). meta: frontmatter. host: the page's
   // own host for the external-link test.
-  function shape(html, meta, host) {
+  // opts.keyTakeaways === false turns every Key takeaways box off
+  // (assets/data/blog-settings.json keyTakeaways.enabled, set in the admin).
+  // Q&A takeaways become a callout at the top of the article plus the rail
+  // card; the questions themselves stay in the article.
+  function shape(html, meta, host, opts) {
     meta = meta || {};
+    const takeaways = !(opts && opts.keyTakeaways === false);
     html = String(html || '');
     const lead = /^\s*<h1(\s[^>]*)?>([\s\S]*?)<\/h1>\s*/.exec(html);
     if (lead && norm(textOf(lead[2])) === norm(meta.title)) html = html.slice(lead[0].length);
-    const sum = summaryCallout(html);
+    const sum = takeaways ? summaryCallout(html) : { html, text: '' };
+    const qa = takeaways && !sum.text ? qaTakeaways(html, meta.title) : '';
     html = fixHeadings(sum.html);
     html = wrapTables(html);
     html = shapeImages(html);
@@ -244,9 +291,14 @@
     html = externalLinks(html, host || 'ontargetaba.com');
     const ids = headingIds(html);
     html = internalLinks(ids.html);
+    // Q&A takeaways also open the article (post.html shows this copy below
+    // 1440px, the rail copy at 1440px+). Added after internalLinks so the
+    // body's first-mention links stay in the body.
+    if (qa) html = '<aside class="post-summary" aria-label="Key takeaways">' +
+      '<p class="post-summary-label">Key takeaways</p>\n' + qa + '\n</aside>\n' + html;
     // The callout's body again, for the wide-screen right rail.
     const box = /<aside class="post-summary"[^>]*><p class="post-summary-label">Key takeaways<\/p>\n([\s\S]*?)\n<\/aside>/.exec(html);
-    return { html, toc: ids.toc, summary: sum.text, summaryHtml: box ? box[1] : '',
+    return { html, toc: ids.toc, summary: sum.text, summaryHtml: box ? box[1] : qa,
              excerpt: displayExcerpt(meta.excerpt, sum.text) };
   }
 

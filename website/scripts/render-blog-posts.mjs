@@ -31,10 +31,17 @@ marked.use({
   },
 });
 
+// Key takeaways switch (admin: /admin/blog-settings). Missing or unreadable = on.
+let keyTakeaways = true;
+try {
+  const settings = JSON.parse(readFileSync(new URL('../assets/data/blog-settings.json', import.meta.url), 'utf8'));
+  keyTakeaways = !(settings && settings.keyTakeaways && settings.keyTakeaways.enabled === false);
+} catch (_) { /* default on */ }
+
 const posts = JSON.parse(readFileSync(0, 'utf8'));
 const out = {};
 for (const p of posts) {
-  const r = shape.shape(marked.parse(p.body || ''), p.meta || {}, 'ontargetaba.com');
+  const r = shape.shape(marked.parse(p.body || ''), p.meta || {}, 'ontargetaba.com', { keyTakeaways });
   out[p.slug] = { html: r.html, toc: r.toc, toc_html: shape.tocHtml(r.toc), excerpt: r.excerpt, summary: r.summary, summary_html: r.summaryHtml };
 }
 process.stdout.write(JSON.stringify({ posts: out, raw_html_escaped: rawHtml }));
