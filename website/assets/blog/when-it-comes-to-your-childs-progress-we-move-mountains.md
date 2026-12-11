@@ -5,145 +5,129 @@ category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-artempodrez-8088089-scaled-e1777621399854-1024x808.jpg
 excerpt: At On Target ABA, therapy represents genuine investment in each child's future through personalized, evidence-based care.
-read_time: 11 min read
+read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/05/01/when-it-comes-to-your-childs-progress-we-move-mountains/"
 draft: false
 hidden: false
 ---
 # When It Comes to Your Child's Progress, We Move Mountains
 
-### More Than a Program. A Partnership.
+## Does On Target ABA offer ABA therapy in Utah?
 
-When There is a moment every autism parent knows.
+Yes. On Target ABA serves children ages 2 to 12 across Ohio and Utah. Therapy can happen at one of our centers, at home or at school, depending on what fits your child and your family.
 
-It might be the first time your child says their name. The first time they reach for your hand without being prompted. The first time they walk into a room full of other children and — instead of retreating to the corner — move toward the group, curious and open.
+## What is On Target ABA?
 
-These moments do not happen by accident. They happen because someone believed they were possible before anyone else did. Because a team showed up, day after day, with a plan and a purpose and the kind of stubborn, joyful faith in a child that refuses to give up.
+On Target ABA provides personalized, evidence-based ABA therapy for autistic children. We offer on-site autism evaluations, and we accept most major insurance plans and Medicaid. Each child's program is built around four skill areas: communication, social and play skills, emotional regulation, and positive behavior support.
 
-Understanding At On Target ABA, that is who we are.
+## How does ABA therapy handle challenging behavior like property destruction?
 
-When it comes to your child's progress, we move mountains. Not because it is easy — it rarely is. But because your child deserves a team that is genuinely invested in their success. A team that roots for them the way you do. A team that celebrates their milestones the way families do — with real emotion, real pride, and the deep satisfaction of watching someone become more fully themselves.
+It starts with a Functional Behavior Assessment (FBA), which looks at why the behavior happens before anyone designs an intervention. Behaviors such as aggression, self-injury, property destruction and elopement are usually a child's best available way to meet a need, like escaping something overwhelming or asking for something they cannot say in words. The support plan then teaches the child a better way to meet that same need and reinforces it until it becomes their first choice.
 
-This blog is about what that commitment actually looks like — in practice, in the therapy room, and in the daily life of the families we serve.
+## More than a program, a partnership
 
-### What "Genuinely Invested" Actually Means
+There is a moment every autism parent knows. It might be the first time your child says their name, or reaches for your hand without being prompted, or walks into a room full of children and moves toward the group, curious, instead of retreating to the corner.
 
-The phrase gets used a lot in healthcare: we care about our patients. It can start to sound like language — like something that goes on a brochure.
+Moments like these happen because someone believed they were possible and a team kept showing up with a plan. That is the kind of team we try to be at On Target ABA. The work is rarely easy, and your child deserves people who root for them the way you do and feel real pride when they reach a milestone.
 
-So let us be specific about what genuine investment looks like at On Target ABA.
+This post describes what that commitment looks like in practice: in the therapy room and in the daily life of the families we serve.
 
-It looks like a BCBA who reviews data every week — not because it is required, but because they want to know if what they are doing is working. Who adjusts a program when progress plateaus, not at the next quarterly review, but now. Who thinks about a child on the drive home, turning over a session in their mind, wondering what small shift might open a new door.
+### What "genuinely invested" means day to day
 
-It looks like an RBT who knows exactly which reinforcer makes a particular child's face light up — and who uses that knowledge not as a clinical tool but as an expression of a relationship. Who notices when a child is having an off day before the session starts, and who adjusts their approach in real time, not from a manual.
+Every healthcare company says it cares about its patients, and the phrase can start to sound like brochure copy. So here is what it looks like for us.
 
-It looks like a front desk team that remembers a family's situation — that knows the brother's name, that follows up after a hard week. That treats every family as the whole, complicated, beautiful human system they are.
+It is a BCBA who reviews data every week because they want to know whether the program is working, and who adjusts it as soon as progress plateaus instead of waiting for the next quarterly review. Sometimes they are still turning a session over on the drive home, wondering what small change might help.
 
-It looks like a clinical culture where the question what is best for this child? is always the first question asked — not what is easiest? or what is quickest? or what does the protocol say? But what does this specific child, in this specific moment, in this specific stage of their development, actually need?
+It is an RBT who knows which reinforcer makes a particular child's face light up and uses it as part of a real relationship. They notice when a child is having an off day before the session starts and adjust on the spot.
 
-That is what genuine investment looks like. Not a feeling. A practice. A choice, made every day, in every session, by every person on our team.
+It is a front desk team that remembers a family's situation, knows the brother's name, and follows up after a hard week.
 
-### The Four Pillars of Progress: What We Build Together
+And it is a clinical culture where the first question is always what this specific child needs right now, at this stage of their development. What is easiest, what is quickest and what the protocol says all come after that. Every person on our team makes that choice in every session.
 
-At On Target ABA, our personalized, evidence-based ABA therapy programs are built around four core skill areas — each one chosen because it unlocks something essential in a child's ability to navigate and thrive in their world.
+### The four skill areas we build together
 
-#### **Communication Skills: Finding the Words — and the Ways**
+Our personalized, evidence-based ABA therapy programs focus on four core skill areas. Each one helps a child handle and enjoy more of their world.
 
-Communication is the foundation of everything.
+### Communication skills
 
-When a child can express their needs, they can get what they need without frustration. When they can tell someone what is wrong, the meltdown that would have been unavoidable becomes manageable. When they can ask a question, they can learn from the world around them. When they can say I love you — in words, in a gesture, in a sign, in a sound — the relationship between parent and child transforms.
+Communication underlies everything else. A child who can express a need gets it met without frustration. A child who can say what is wrong can often avoid a meltdown. A child who can ask questions learns from the people around them, and when a child can say "I love you," in words, a gesture, a sign or a sound, the relationship with their parent changes.
 
-At On Target ABA, communication skill-building looks different for every child. For a nonverbal child, it might mean introducing a high-tech AAC device and building the vocabulary to make it useful. For a child with emerging language, it might mean expanding from single words to two-word combinations — and then to phrases, and then to sentences. For a more verbally fluent child, it might mean building the conversational reciprocity that makes social connection possible: learning to listen, to take turns, to ask questions that invite rather than interrogate.
+Communication goals look different for every child. A nonverbal child might start with a high-tech AAC device and build enough vocabulary to make it useful. A child with emerging language might move from single words to two-word combinations, then phrases, then sentences. A more fluent child might work on conversation: listening, taking turns, and asking questions that invite a reply.
 
-We use every evidence-based communication strategy in our toolkit — from Functional Communication Training (FCT) to Natural Environment Teaching (NET) to Discrete Trial Training (DTT) — and we select the approach that matches how this specific child learns best. We do not have a one-size-fits-all program. We have one program, individualized endlessly.
+We draw on evidence-based strategies including Functional Communication Training (FCT), Natural Environment Teaching (NET) and Discrete Trial Training (DTT), and we pick the approach that matches how your child learns best. There is one program, individualized for each child.
 
-And we celebrate every step. The first approximation of a word. The first successful PECS exchange. The first sentence. The first time a child says a parent's name. These moments are not small. They are everything.
+We celebrate every step along the way: the first approximation of a word, the first successful PECS exchange, the first sentence, the first time a child says a parent's name. Those moments are huge for a family.
 
-#### **Social and Play Skills: Learning to Connect**
+### Social and play skills
 
-Human beings are wired for connection. Autistic children are no different — the desire to connect, to belong, to be part of something, is as present for many autistic children as it is for their neurotypical peers. What differs is often the pathway to that connection.
+Many autistic children want connection and belonging as much as their neurotypical peers do. The path to it is often different.
 
-Social and play skills in ABA therapy are not about teaching children to perform neurotypicality. They are about building the genuine, functional skills that make real social connection possible — for this child, in their natural environments, with the people who matter to them.
+Social skills work in ABA is about real, functional skills that help a child connect with the people who matter to them. It is never about teaching a child to act neurotypical. It starts with foundations that often develop earlier in neurotypical children. Joint attention, the ability to share focus on an object or experience with another person, is one of the most important building blocks for social learning and language. Imitation drives much of the informal learning in childhood. Turn-taking, sharing and waiting let children play together instead of side by side.
 
-That includes the foundational skills that often develop earlier in neurotypical children: joint attention — the ability to share focus on an object or experience with another person — which is one of the most important precursors to social learning and language. Imitation — learning by watching others — which underlies so much of the informal social learning that happens in childhood. Turn-taking, sharing, waiting — the skills that make play collaborative rather than parallel.
+Then come the harder skills of real social life: joining a group that is already playing, reading facial expressions and body language, repairing a conversation that has gone off track, showing interest in another person in a way they can receive, and being a friend.
 
-And it includes the more complex skills that matter in the real social world: how to enter a group already at play. How to read facial expressions and body language. How to repair a conversation that has broken down. How to express interest in another person in a way they can receive. How to be a friend.
+We teach these skills in natural settings with real peers, because a skill learned at a table only matters if it carries over to the playground, the classroom and the birthday party. Supports are faded gradually until the child can use the skill on their own. Our aim is a child who truly connects with others, which is different from a child who only looks social.
 
-At On Target ABA, social and play skill instruction happens in natural settings, with real peers, in real contexts — because a social skill learned at a table only matters if it generalize to the playground, the classroom, the birthday party. We build skills where they will be used, with the supports gradually faded until the child can access them independently.
+### Emotional regulation
 
-The goal is not a child who passes as social. The goal is a child who genuinely connects. Those are very different things — and we keep that distinction at the center of everything we do.
+Every child runs into frustration, disappointment, overwhelm and transitions they did not choose. For many autistic children those feelings hit harder, amplified by sensory sensitivity, communication challenges and a nervous system that experiences the world more intensely, and they may not yet have strategies to manage them.
 
-#### **Emotional Regulation: Navigating the Storm From the Inside**
+Emotional regulation lets a child feel frustration without a meltdown, notice overwhelm before it becomes a crisis, and use a word, movement or signal to communicate distress and start to move through it. We do not teach children to hide their feelings or put on a calm they do not feel. We build real internal skills so they can get through daily life with more stability, independence and confidence.
 
-Every child experiences difficult emotions. Every child encounters frustration, disappointment, overwhelm, uncertainty, and transitions they did not choose and do not want. The difference for many autistic children is the intensity of those experiences — amplified by sensory sensitivity, communication challenges, and a nervous system that is wired to experience the world more intensely — and the lack of internal strategies to manage them.
+[Emotional regulation](/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings) work at On Target ABA includes:
 
-Emotional regulation is the skill set that allows a child to experience difficult emotions without being overtaken by them. To feel the frustration without the meltdown. To notice the overwhelm before it reaches crisis. To use a strategy — a word, a movement, a signal — to communicate distress and begin to move through it.
+* Helping children notice what they feel and where they feel it in their body
+* Giving them words to name their emotions
+* Teaching replacement behaviors that serve the same purpose as the challenging behaviors they replace
+* Making the environment more predictable, since regulation is easier when the world is predictable
+* Teaching transition strategies, because transitions are one of the most common regulation challenges for autistic children
+* Involving families, since strategies only carry over when they are practiced everywhere the child spends time
 
-This is not about suppression. We are not teaching children to hide their feelings, to mask their distress, to perform calm they do not feel. We are building real regulatory capacity — the genuine internal skills that allow a child to navigate the storms of daily life with more stability, more independence, and more confidence.
+When a child gets through a hard transition by reaching for a strategy instead of melting down, daily life changes for the child and the whole family.
 
-[Emotional regulation](/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings) skill-building at On Target ABA includes:
+### Positive behavior support for challenging behavior
 
-* Building awareness of emotional states — helping children identify what they feel and where they feel it in their body
-* Building a vocabulary for emotions — giving children the language to name their experience
-* Teaching replacement behaviors — functional strategies that serve the same regulatory purpose as the challenging behaviors they replace
-* Building environmental predictability — because regulation is easier when the world is more predictable
-* Teaching transition strategies — because transitions are one of the most common regulation challenges for autistic children
-* Involving families — because regulation strategies only generalize if they are practiced across all the environments a child inhabits
+One of the core principles of applied behavior analysis is that every behavior serves a function, and it is one of the most useful things a family can understand about their child.
 
-When a child can navigate a difficult transition without a meltdown — when they can feel the frustration and reach for a strategy instead of a crisis — that is not a small milestone. That is a transformation in daily life for the child and for the whole family.
+[Challenging behaviors](/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained) such as aggression, self-injury, property destruction and elopement are not random, and they are not defiance for its own sake. They are a child's best available attempt to meet a need: to escape something overwhelming, to get something they want, or to communicate something they cannot say in words. Positive behavior support looks for a better way for the child to send that message.
 
-#### **Positive Behavior Strategies: Reducing What Holds Children Back, Building What Moves Them Forward**
+At On Target ABA, this always begins with a thorough Functional Behavior Assessment (FBA), a systematic look at why a behavior is happening. We identify the antecedents that predict it, the function it serves and the consequences that have kept it going. Only then do we design a behavior support plan, which typically includes:
 
-Every behavior serves a function. This is one of the most fundamental principles of applied behavior analysis — and one of the most important things a family can understand about their child.
+* Antecedent changes to the environment that make the behavior less likely in the first place
+* Replacement behaviors that give the child a better way to meet the same need
+* Reinforcement of positive behaviors until the alternatives become the child's first choice
+* Crisis safety planning, when a behavior poses a risk to the child or others, with a clear and compassionate plan that protects everyone
 
-[Challenging behaviors](/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained) — aggression, self-injury, property destruction, elopement — are not random. They are not defiance for its own sake. They are a child's best available attempt to meet a need: to escape something overwhelming, to access something desired, to communicate something they cannot say in words. The behavior is the message. The goal of positive behavior support is not to silence the message, but to find a better way for it to be sent.
+Our goal is always independence. We want a child with the skills to handle their world, who no longer needs challenging behavior because they have better tools, and we never aim for a child who obeys out of fear of consequences. Some past approaches to autism treatment pursued compliance through methods that caused harm. We work toward independence through relationship, skill-building and deep respect for the child in front of us.
 
-At On Target ABA, positive behavior support always begins with a thorough Functional Behavior Assessment (FBA) — a systematic process of understanding why a behavior is occurring before designing any intervention. We identify the antecedents that predict the behavior, the function the behavior serves, and the consequences that have been maintaining it. Only then do we design a behavior support plan.
+### What a personalized ABA program looks like
 
-That plan will typically include:
+Every child at On Target ABA gets a program built for them alone.
 
-* Antecedent modifications — changes to the environment that reduce the likelihood of the behavior occurring in the first place
-* Teaching replacement behaviors — giving the child a better way to meet the same need that the challenging behavior was meeting
-* Reinforcement of positive behaviors — systematically building a history of success with alternative behaviors until they become the child's first choice
-* Crisis safety planning — for situations where behaviors pose a risk to the child or others, a clear, compassionate safety plan that protects everyone involved
+We begin with a comprehensive assessment: standardized measures of adaptive behavior, language, social skills and daily living skills; direct observation of the child across several settings and activities; a parent interview about the child's history, strengths, challenges and the family's priorities; and a review of any existing records, evaluations or reports.
 
-The goal is always independence. Not compliance. Not a child who does what they are told because they are afraid of consequences. A child who has the skills to navigate their world effectively — who does not need to engage in challenging behavior because they have better tools.
+From there, our BCBAs write individualized goals that are specific, measurable, meaningful and achievable. They meet clinical standards and also reflect what matters to your family, so the focus is on the changes that will make the biggest difference in your child's daily life.
 
-This distinction matters more than we can say. The history of autism treatment includes approaches that pursued compliance through methods that caused harm. At On Target ABA, we pursue independence through relationship, skill-building, and the deepest possible respect for the child in front of us.
+We review data every week and change programs that are not working. We celebrate progress loudly and take plateaus seriously. Families are involved at every step, because you are a partner in your child's therapy. Your observations matter, your priorities shape the program, and your relationship with your child is the most important one in their life. We are here to support it.
 
-### What Personalized Actually Means
+Treatment for anxiety in autistic individuals often includes Cognitive Behavioral Therapy (CBT) adapted for autism, changes to the environment that reduce anxiety triggers, and in some cases medication. ABA therapy helps with anxiety indirectly by building communication skills so a child can signal distress, setting up predictable routines, and gradually exposing children to situations that make them anxious, with support.
 
-Every child who walks through the doors of On Target ABA receives a program that was built for them — and only for them.
+### The milestones we root for
 
-We begin with a comprehensive assessment: standardized measures of adaptive behavior, language, social skills, and daily living skills; direct observation of the child across multiple settings and activities; parent interview about the child's history, strengths, challenges, and the family's priorities; and review of any existing records, evaluations, or reports.
+Ask anyone at On Target ABA what they love most about this work, and the answer usually comes down to a moment: a child's first word, a transition handled calmly for the first time in months, a real friend who calls on the weekend, or a parent realizing they are less afraid of the future than they used to be.
 
-From that foundation, our BCBAs develop individualized goals — specific, measurable, meaningful, and achievable — that reflect not just clinical standards but what actually matters to this family. Not the goals we think every child should work on. The goals that will make the greatest difference in this child's daily life.
+Families remember moments like these for decades, and they are why we do this work. Every session, data point and program change is effort toward that child's future. We would be honored to be part of your child's journey.
 
-We review data every week. We adjust programs when they are not working. We celebrate progress loudly and take plateaus seriously. And we involve families in every step — because you are not a recipient of your child's therapy. You are a partner in it. Your observations matter. Your priorities shape the program. Your relationship with your child is the most important therapeutic relationship in their life, and we are here to support it.
+### How to get started with On Target ABA
 
-Treatment for anxiety in autistic individuals often includes Cognitive Behavioral Therapy (CBT) adapted for autism, environmental modifications that reduce anxiety triggers, and in some cases medication. ABA therapy supports anxiety indirectly by building communication skills (so the child can better signal distress), establishing predictable routines, and gradually and systematically exposing children to anxiety-provoking situations in a supported way.
+If you want to learn more about ABA therapy, or you have concerns about your child's development and are not sure what to do next, we are here to help.
 
-### The Milestones We Root For
+On Target ABA offers on-site autism evaluations, and we accept most major insurance plans and Medicaid. We serve children ages 2 to 12 across Ohio and Utah through center-based, home-based and school-based therapy.
 
-Ask anyone at On Target ABA what they love most about this work, and the answer almost always comes down to a moment.
+Reach out. The first conversation is free.
 
-The moment a child says their first word. The moment a child navigates a transition without melting down, for the first time in months. The moment a child makes a friend — a real friend, a child who calls them on the weekend. The moment a parent realizes they are not as afraid of the future as they used to be.
-
-These are not just clinical outcomes. They are life. They are the stuff of what families remember decades later. They are why we do this.
-
-We move mountains because the mountains are real — and because the child on the other side of them is worth every effort. Every session. Every data point. Every adjustment. Every moment of genuine, stubborn, joyful investment in a child's possible future.
-
-That is who we are at On Target ABA. And we would be honored to be part of your child's journey.
-
-### How to Get Started
-
-If you are ready to learn more about ABA therapy for your child — or if you have concerns about your child's development and are not sure what to do next — we are here.
-
-On Target ABA offers on-site autism evaluations, and we accept most major insurance plans and Medicaid. We serve children ages 2–12 across Ohio and Utah through center-based, home-based, and school-based therapy.
-
-Reach out. The first conversation is free. And the mountains — whatever they look like for your family — are not too big for a team that is genuinely invested in moving them.
-
-[→ Contact us to learn about ABA therapy and autism evaluations in Ohio and Utah](/contact)  
-[→ Read: From first concern to action — what to do when you suspect autism](/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism)  
-[→ Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)  
-[→ Read: Natural Environment Teaching — how ABA meets children where they are](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  
-[→ Read: What is Discrete Trial Training? A complete guide for families](/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families)
+[Contact us to learn about ABA therapy and autism evaluations in Ohio and Utah](/contact)  
+[Read: From first concern to action, what to do when you suspect autism](/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism)  
+[Read: Why the best ABA therapy feels like play](/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point)  
+[Read: Natural Environment Teaching, how ABA meets children where they are](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  
+[Read: What is Discrete Trial Training? A complete guide for families](/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families)
