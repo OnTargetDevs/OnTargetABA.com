@@ -10,11 +10,13 @@ source_url: "https://ontargetaba.com/2026/08/24/violent-autistic-behavior-in-tee
 draft: false
 hidden: false
 ---
+> **If anyone is in danger right now, call 911.** For a mental health crisis, call or text 988, any time of day. This page is general information and is being reviewed.
+
 ## Violent Autistic Behavior in Teenagers: Crisis Resources and Parenting Strategies
 
 ## What do you do with a violent autistic teenager?
 
-Make the house safe first and save the teaching for later. While he is escalating, say as little as possible, keep your voice low and your face neutral, step back, and stay between him and an exit [Autism 360]. If he keeps destroying things or the danger is rising, you can have the Utah Mobile Crisis Outreach Team (MCOT) send crisis counselors to your home [Weber County MCOT]. Once things calm down, work through the problem with him instead of handing out punishments [ADDitude].
+Make the house safe first and save the teaching for later. While he is escalating, say as little as possible, keep your voice low and your face neutral, and step back [Autism 360]. If he keeps destroying things or the danger is rising, you can have the Utah Mobile Crisis Outreach Team (MCOT) send crisis counselors to your home [Weber County MCOT]. Once things calm down, work through the problem with him instead of handing out punishments [ADDitude].
 
 ## Why is my autistic teenager so aggressive?
 
@@ -38,7 +40,7 @@ When escalations lead to property destruction or threats to physical safety, you
 
 During a violent spike, the rational part of your teen's brain is offline. Lecturing, yelling back, arguing, or enforcing a consequence right then only feeds the outburst [ADDitude].
 
-Keep your words to a minimum [Blue Sprig] and [drop your voice to a quiet, monotone whisper](https://www.autismparentingmagazine.com/autism-aggression-treatment/?srsltid=AfmBOoqydOXGX2EiXqU7gXNOMld8tqAn2hfM5WO44uOpvApf8lv859jF) [Autism Speaks]. Keep your face neutral and avoid intense, direct eye contact, because a teen with an explosive ODD profile reads it as an aggressive challenge [Autism 360]. Step back to give him space, and stay between him and an exit so you are never trapped in a room [Autism 360].
+Keep your words to a minimum [Blue Sprig] and [drop your voice to a quiet, monotone whisper](https://www.autismparentingmagazine.com/autism-aggression-treatment/?srsltid=AfmBOoqydOXGX2EiXqU7gXNOMld8tqAn2hfM5WO44uOpvApf8lv859jF) [Autism Speaks]. Keep your face neutral and avoid intense, direct eye contact, because a teen with an explosive ODD profile reads it as an aggressive challenge [Autism 360]. Step back to give him space [Autism 360].
 
 ### Harden the house against damage
 
