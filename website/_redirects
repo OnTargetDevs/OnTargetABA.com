@@ -37,6 +37,27 @@
 /potty-training-program                            /our-services               301
 /locations_/                                       /locations                  301
 /locations_                                        /locations                  301
+# Old links Google still shows that had no rule (Search Console, 90 days to 2026-12-09)
+/locations/ohio/aba-therapy-cleveland-oh/   /cleveland   301
+/locations/ohio/aba-therapy-cleveland-oh   /cleveland   301
+/locations/utah/   /salt-lake-city   301
+/locations/utah   /salt-lake-city   301
+/locations/ohio/   /locations/aba-therapy-in-ohio/   301
+/locations/ohio   /locations/aba-therapy-in-ohio/   301
+/blog/how-to-become-a-certified-rbt-2/   /blog/posts/how-to-become-a-certified-rbt   301
+/blog/how-to-become-a-certified-rbt-2   /blog/posts/how-to-become-a-certified-rbt   301
+/blog/how-to-support-reading-comprehension-for-children-with-autism/   /blog/posts/how-aba-therapy-supports-reading-skills-in-children-with-autism   301
+/blog/how-to-support-reading-comprehension-for-children-with-autism   /blog/posts/how-aba-therapy-supports-reading-skills-in-children-with-autism   301
+/blog/understanding-the-abcs-of-behavior-in-antecedent-behavior-and-consequence-explained/   /blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained   301
+/blog/understanding-the-abcs-of-behavior-in-antecedent-behavior-and-consequence-explained   /blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained   301
+/blog/understanding-the-abcs-of-behavior-antecedent-behavior-and-consequence-explained/   /blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained   301
+/blog/understanding-the-abcs-of-behavior-antecedent-behavior-and-consequence-explained   /blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained   301
+/blog/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-consequence-explained/   /blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained   301
+/blog/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-consequence-explained   /blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained   301
+/blog/7-potty-training-tips-help-nonverbal-kids-with-autism/   /blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism   301
+/blog/7-potty-training-tips-help-nonverbal-kids-with-autism   /blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism   301
+/blog/7-potty-training-tips-for-non-verbal-kids-with-autism/   /blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism   301
+/blog/7-potty-training-tips-for-non-verbal-kids-with-autism   /blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism   301
 # Worthington center moved to Reynoldsburg (2026-10) -> Reynoldsburg page
 /worthington-ohio/                                 /reynoldsburg-ohio          301
 /worthington-ohio                                  /reynoldsburg-ohio          301
@@ -204,6 +225,7 @@
 # ===== Dynamic rules (placeholders / splats) - keep below every static rule =====
 /:year/:month/:day/:slug/   /blog/posts/:slug   301
 /:year/:month/:day/:slug    /blog/posts/:slug   301
+/blogs/page/*   /blog   301
 /category/*                                        /blog                       301
 /author/*                                          /blog                       301
 /tag/*                                             /blog                       301
