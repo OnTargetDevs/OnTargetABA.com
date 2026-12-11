@@ -5,176 +5,160 @@ category: Getting Started with ABA
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-pavel-danilyuk-8441839-1024x684.jpg
 excerpt: Families often feel uncertain about beginning ABA therapy, struggling with where to start and what the process entails.
-read_time: 14 min read
+read_time: 10 min read
 source_url: "https://ontargetaba.com/2026/05/07/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide/"
 draft: false
 hidden: false
 ---
 # How to Get Started with ABA Therapy at On Target ABA: A Step-by-Step Guide
 
-### AI Summary
+## How do I get started with ABA therapy for my child?
 
-One of the most common things families tell us when they first reach out is that they had no idea how to begin — that the path from "my child might need ABA therapy" to "my child is sitting in their first session" felt long, complicated, and full of unknowns. This guide exists to remove all of that uncertainty. Whether you just received an autism diagnosis, you're still waiting for one, or you've known for a while and are finally ready to take the next step — this is your complete, clear, step-by-step guide to getting started with ABA therapy at On Target ABA.
+Contact On Target ABA by phone, through the contact form at ontargetaba.com, or by email. Tell us your child's age, a little about your concerns, and where you live. You don't need a referral, an evaluation or a diagnosis first. Our intake team will call you back to set up a first conversation, and we take it from there.
 
-### The First Step Is the Hardest
+## What happens during the ABA intake and assessment process?
 
-You've been thinking about it for a while. Maybe it started with a conversation with your pediatrician. Maybe it was something you read, a concern you've been carrying, or a recommendation from another parent who has been where you are.
+Your child's assigned BCBA (Board Certified Behavior Analyst) runs the intake assessment once the diagnosis is confirmed and insurance has authorized services. It includes a standardized skills assessment, direct observation of your child, an interview with you, and a review of any existing records. The BCBA uses the results to design your child's individualized treatment program, with measurable goals, the methods for each goal, a schedule, and family training.
 
-You know ABA therapy might help your child. But you're not sure where to begin.
+## Does On Target ABA serve families in Utah?
 
-What do you do first? Who do you call? What does the process look like? How long will it take? Will insurance cover it? What actually happens in a session?
+Yes. We serve families across Ohio and Utah and accept most major insurance plans and Medicaid in both states. We work with children ages 2 through 12.
 
-These are the questions every family asks — and they are exactly the questions this guide is designed to answer.
+## Does On Target ABA offer center-based ABA therapy?
 
-At On Target ABA, we believe that getting your child the support they need should be as clear and straightforward as possible. So here it is: the complete, step-by-step guide to getting started with ABA therapy at On Target ABA, from your very first contact all the way through your child's first session.
+Yes. We offer center-based, home-based and school-based services, and some families use a combination. Our centers are sensory-friendly and full of materials and activities children enjoy and feel like a place to play and learn.
 
-### Step 1: Reach Out to Us
+## Where to begin
 
-The very first step is the simplest one: contact us.
+Maybe it started with a talk with your pediatrician, something you read, or a recommendation from another parent. You think ABA therapy might help your child, and now you're wondering who to call, how long it takes, whether insurance covers it, and what a session actually looks like.
 
-You don't need a formal referral. You don't need to have completed an evaluation first. You don't need to have all the answers. You just need to reach out — and our team will help you navigate everything from there.
+Families tell us the path from "my child might need ABA therapy" to the first session felt long and full of unknowns. This guide walks through every step at On Target ABA, from your first call to your child's first session, whether you just got an autism diagnosis, are still waiting for one, or have known for a while.
 
-You can contact On Target ABA by:
+### Step 1: Reach out to us
 
-* **Phone** — call us directly during business hours
-* **Website** — fill out our contact form at ontargetaba.com
-* **Email** — send us a message and someone will respond promptly
+You don't need a formal referral, a completed evaluation, or all the answers. You can reach On Target ABA by:
 
-When you reach out, simply let us know that you're interested in ABA therapy services for your child. Tell us their age, a little about your concerns, and your location (we serve families across Ohio and Utah). That's enough to get started.
+* **Phone:** call us during business hours
+* **Website:** fill out the contact form at ontargetaba.com
+* **Email:** send a message and someone will get back to you promptly
 
-What happens next: Our intake team will reach out to you to schedule an initial conversation. This is not a commitment — it's simply a chance for us to learn more about your child and your family, and for you to ask us anything you want to know about our services and approach.
+Tell us you're interested in ABA therapy for your child, along with their age, your concerns, and your location (we serve families across Ohio and Utah). That's enough to start. Our intake team will then reach out to schedule a first conversation. There's no commitment at this stage. It's a chance for us to learn about your family and for you to ask anything about our services.
 
-### Step 2: The Initial Conversation
+### Step 2: The initial conversation
 
-In your first conversation with our intake team, we want to understand your family's situation — and help you understand what On Target ABA can offer.
+In this first call, we want to understand your family's situation and explain what we can offer. We'll talk about:
 
-Here's what we'll cover:
+**Your child.** Their age, current diagnosis if there is one, developmental history, and the challenges or goals bringing you to ABA therapy. There are no wrong answers; we're getting a picture of where your child is right now.
 
-**About your child.** We'll ask about your child's age, current diagnosis (if one exists), developmental history, and the specific challenges or goals that are bringing you to ABA therapy. There are no wrong answers here — we're simply trying to understand where your child is right now.
+**Your family.** Your schedule, your location, and whether you want center-based, home-based, school-based services or a mix. We'll also ask what matters most to you and what you hope therapy will help your child do.
 
-**About your family.** We'll ask about your schedule, your location, and whether you're interested in center-based, home-based, school-based, or a combination of services. We'll also ask about your family's priorities — what matters most to you, what you're hoping ABA therapy will help your child achieve.
+**Insurance and funding.** We'll ask about your coverage so we can verify your benefits and tell you what to expect for coverage and out-of-pocket costs. We accept most major insurance plans and Medicaid, and our team handles verification for you.
 
-**About insurance and funding.** We'll ask about your insurance coverage so we can verify your benefits and let you know exactly what to expect in terms of coverage and any out-of-pocket costs. We accept most major insurance plans and Medicaid, and our team handles the insurance verification process on your behalf.
+**Your questions.** Ask about our approach, our team, our locations, or what ABA therapy looks like day to day. We want you fully informed before you decide anything.
 
-**About your questions.** This is your chance to ask us anything. About our approach, our team, our locations, what ABA therapy actually looks like — anything you want to know. We want you to feel fully informed before you make any decisions.
+If we're a good fit, we'll move on to scheduling your child's evaluation.
 
-**What happens next:** If our services are a good fit for your family, we'll move forward with scheduling your child's evaluation.
+### Step 3: Insurance verification
 
-### Step 3: Insurance Verification
+Before the evaluation is scheduled, our intake team verifies your insurance benefits. We accept most major insurance plans and Medicaid in both Ohio and Utah. Insurance law in most states, including Ohio and Utah, requires insurers to cover evidence-based autism therapy for children with an autism diagnosis.
 
-Before the evaluation is scheduled, our intake team will verify your insurance benefits.
+During verification, we:
 
-We accept most major insurance plans and Medicaid in both Ohio and Utah. ABA therapy is covered by insurance law in most states — including Ohio and Utah — meaning that insurers are required to cover evidence-based autism therapy for children with an autism diagnosis.
+* Contact your insurance provider directly to confirm ABA coverage
+* Identify any co-pays, deductibles, or prior authorization requirements
+* Explain your benefits in plain language
+* Handle prior authorization for you if it's required, which is common
 
-Here's what our insurance verification process involves:
+You'll need to give us your insurance card information and your child's autism diagnosis documentation, if you have it. If your child doesn't have a formal diagnosis yet, keep going to Step 4.
 
-* We contact your insurance provider directly to confirm your coverage for ABA therapy
-* We identify any co-pays, deductibles, or prior authorization requirements
-* We explain your benefits to you clearly — in plain language, not insurance jargon
-* If prior authorization is required (which is common), we handle the authorization process on your behalf
+If you don't have insurance, or your plan doesn't cover ABA, our intake team can talk through other options, including Medicaid (which covers ABA therapy for eligible children) and self-pay arrangements. Where we can, we help families get services regardless of financial barriers.
 
-**What you'll need to provide:** Your insurance card information and your child's autism diagnosis documentation (if one exists). If your child does not yet have a formal diagnosis, don't stop here — read Step 4.
+Once benefits are verified and any prior authorization comes through, we schedule your child's evaluation.
 
-If you do not have insurance or your insurance doesn't cover ABA: Our intake team can discuss alternative funding options, including Medicaid (which covers ABA therapy for eligible children) and self-pay arrangements. We are committed to helping families access services regardless of financial barriers where possible.
+### Step 4: The autism evaluation (if needed)
 
-What happens next: Once benefits are verified and any necessary prior authorization is obtained, we'll schedule your child's evaluation.
+Most insurance companies require a formal autism diagnosis before they authorize ABA therapy. If your child doesn't have one yet, On Target ABA offers on-site autism evaluations. You can contact us directly and we schedule it through our team, so you skip the months-long wait lists at hospital-based developmental clinics and the referral chain.
 
-### Step 4: The Autism Evaluation (If Needed)
+Our evaluation includes:
 
-Most insurance companies require a formal autism diagnosis before authorizing ABA therapy services. If your child does not yet have a diagnosis, this step is where On Target ABA can make a significant difference.
+* A full review of your child's developmental history
+* Direct observation and interaction using standardized autism assessment tools
+* A parent interview about your child's strengths, challenges, and developmental timeline
+* A review of any existing records, reports, or evaluations
+* A feedback session with the evaluating professional to go over the findings
+* A written report documenting the findings and, if applicable, the autism diagnosis
 
-**On Target ABA offers on-site autism evaluations.** This means you don't need to wait months on a list at a hospital-based developmental clinic. You don't need a referral chain. You can contact us directly, and we can schedule your child's evaluation through our team.
+If the evaluation confirms a diagnosis, the report is the documentation your insurance needs to authorize ABA therapy, and we move straight to the next steps.
 
-Our evaluation process includes:
+If your child already has a diagnosis, send us the existing evaluation report and we'll use it for authorization. You can skip to Step 5.
 
-* A comprehensive review of your child's developmental history
-* Direct observation and interaction with your child using standardized autism assessment tools
-* Parent interview about your child's strengths, challenges, and developmental timeline
-* Review of any existing records, reports, or evaluations
-* A feedback session with the evaluating professional to discuss the findings
-* A written evaluation report that documents the findings and, if applicable, the autism diagnosis
+If you're worried and don't have a diagnosis, you don't need to wait to call us. We can start the evaluation process right away, and your child can begin therapy as soon as authorization comes through. Because we handle everything in-house, many families find the time from first contact to first session is much shorter with us than through hospital-based evaluation.
 
-If an autism diagnosis is confirmed through our evaluation, the report serves as the documentation your insurance requires to authorize ABA therapy services — and we move directly to the next steps without delay.
+### Step 5: The intake assessment
 
-If your child already has a diagnosis: Simply provide the existing evaluation report and we'll use that for insurance authorization. You can skip directly to Step 5.
+With the diagnosis confirmed and insurance authorization in place, your child's assigned BCBA does the intake assessment. This is separate from the autism diagnostic evaluation. Its purpose is to design your child's individualized treatment program. It usually includes:
 
-**A note for families without a diagnosis who are concerned:** You do not need to wait for a diagnosis to contact us. We can begin the evaluation process immediately, and your child can begin therapy as soon as authorization is obtained. Many families find that the path from first contact to first session is significantly shorter at On Target ABA than through hospital-based evaluation pathways — because we handle everything in-house.
+**A standardized skills assessment.** Using validated tools, the BCBA measures your child's current skills in communication and language, social interaction, play, daily living, cognitive skills, and motor skills. That gives a measurable baseline for every area we'll work on.
 
-### Step 5: The Intake Assessment
+**Direct observation.** The BCBA watches your child in structured and unstructured settings to learn how they learn, what motivates them, their sensory profile, and how they engage with the world.
 
-Once your child's diagnosis is confirmed and insurance authorization is obtained, the next step is the intake assessment — the comprehensive evaluation of your child's current skills, strengths, and learning profile that forms the foundation of their ABA therapy program.
+**A parent interview.** This part is often undervalued, and it's one of the most important. You know your child better than anyone. What they love, what frustrates them, what their hard days and best days look like, and your family's priorities all shape the program.
 
-This is different from the autism diagnostic evaluation. The intake assessment is conducted by your child's assigned BCBA (Board Certified Behavior Analyst) and is specifically focused on designing your child's individualized treatment program.
+**A review of existing records.** Evaluations, IEPs, school reports, speech therapy progress notes, and other records help fill in the picture.
 
-The intake assessment typically includes:
+From there, the BCBA designs the program: specific, measurable goals, the strategies for each goal, the intensity and schedule of services, and family training.
 
-**Standardized skills assessment.** Using validated assessment tools, your child's BCBA evaluates their current level of skills across domains including communication and language, social interaction, play skills, daily living skills, cognitive skills, and motor skills. This gives us a precise, measurable baseline for every area we'll be working on.
+### Step 6: Your child's individualized treatment program
 
-**Direct observation.** Your child's BCBA observes your child directly — in structured and unstructured contexts — to understand their learning style, their motivators, their sensory profile, and the way they naturally engage with the world.
+Before the first session, you'll meet with your child's BCBA to go over the program together. You'll cover:
 
-**Parent interview.** This is one of the most important parts of the intake assessment — and one that is often undervalued. You know your child better than anyone. Your observations about what your child loves, what frustrates them, what their hard days look like, what their best days look like, and what your family's priorities are for therapy are essential inputs into program design.
+**Your child's goals.** The BCBA explains each goal by skill area, why it was chosen, what success looks like, and how progress will be measured. You can ask questions, share your priorities, and request changes.
 
-**Review of existing records.** Any existing evaluations, IEPs, school reports, speech therapy progress notes, or other records are reviewed to build the fullest possible picture of your child.
+**The methods.** The BCBA explains the ABA techniques they'll use, such as Natural Environment Teaching, Discrete Trial Training, or Functional Communication Training, and how they'll be put into practice.
 
-**What happens next:** Based on the intake assessment, your child's BCBA designs their individualized treatment program — including specific, measurable goals; the strategies and methods that will be used to address each goal; the intensity and schedule of services; and the family training component of the program.
+**The schedule.** We finalize how often sessions happen, where (center, home, or school), and which therapist or therapists will work with your child.
 
-### Step 6: Your Child's Individualized Treatment Program
+**Family training.** ABA therapy works best when families are full partners. The BCBA explains how we'll teach you the strategies your child's team uses, so you can use them at mealtimes, bath time, on car rides, and in all the moments sessions can't reach.
 
-Before your child's first session begins, you'll meet with your child's BCBA to review and discuss their individualized treatment program.
+**Your questions.** This is your program as much as your child's, so ask anything.
 
-This is an important meeting. Here's what we'll cover:
+When you're ready, we schedule the first session.
 
-Your child's goals. Your BCBA will walk you through the specific goals that have been identified for your child — organized by skill domain — and explain why each goal was chosen, what it will look like when it's been achieved, and how progress will be measured. You'll have the opportunity to ask questions, share your perspective on priorities, and request changes.
+### Step 7: Your child's first session
 
-The methods we'll use. Your BCBA will explain the specific ABA techniques and strategies that will be used to address your child's goals — whether that's Natural Environment Teaching, Discrete Trial Training, Functional Communication Training, or other approaches — and how they'll be implemented.
+**The setting.** On Target ABA's centers are welcoming and sensory-friendly, with materials and activities children love. They're designed to feel safe and fun.
 
-Your child's schedule. We'll finalize the schedule of services — the frequency of sessions, the location (center, home, or school), and the therapist(s) who will be working with your child.
+**Who's there.** Your child's RBT (Registered Behavior Technician) works directly with your child. Every child at On Target ABA has their own dedicated RBT who isn't shared between multiple children. The BCBA oversees the program, reviews data regularly, and adjusts it as your child grows.
 
-Family training. ABA therapy is most effective when families are full partners in the process. Your BCBA will explain what family training looks like in your child's program — how we'll teach you the strategies and approaches your child's team is using, so you can apply them at home, at mealtimes, during bath time, on car rides, and in all the moments that therapy sessions can't reach.
+**What happens.** The first session is about building a relationship. The RBT gets to know your child: what they love, how they play, what motivates them, and how they react to a new person and a new place. Trust comes first in ABA therapy, because a child who trusts their therapist is ready to learn.
 
-Your questions. As always — ask us anything. This is your program as much as it is your child's.
+**What it looks like.** For most children, especially early on, ABA therapy looks like play. The RBT follows your child's lead and builds learning into activities they enjoy, so it looks like two people playing together with a purpose.
 
-Once the program is reviewed and you're ready to begin, we'll schedule your child's first session.
+**Your role.** You may watch or step back, and the RBT will guide you. Some children settle in faster with a parent in the room, while others do better without the pull of a familiar face. We'll help you work out what suits your child.
 
-### Step 7: Your Child's First Session
+**Afterward.** The RBT and BCBA will tell you how the session went, what they saw, what your child engaged with, and what comes next. That's the start of regular communication that keeps you informed and involved.
 
-The first session has arrived. Here's what to expect.
+### What happens after the first session
 
-**What the environment looks like.** On Target ABA's centers are designed to be welcoming, sensory-friendly, and full of materials and activities that children love. They are not clinical or sterile — they are designed to feel like a place where learning is fun and where children feel safe.
+**Weekly sessions.** Your child attends sessions on the schedule set in their treatment program. How often depends on your child's needs and the intensity their BCBA recommends.
 
-**Who will be there.** Your child's primary therapist — their RBT (Registered Behavior Technician) — will be the person working directly with your child. At On Target ABA, every child has their own dedicated RBT — not shared between multiple children. Your child's BCBA oversees the program, reviews data regularly, and adjusts the program as your child grows.
+**Data every session.** Your child's RBT records how your child does on their program goals at each session. The BCBA reviews that data regularly, typically weekly, and uses it to decide when to adjust goals, add new targets, or change strategies.
 
-**What will happen.** The first session is focused on relationship-building. Your child's RBT will spend time getting to know your child — learning what they love, how they play, what motivates them, and how they naturally engage with a new person and a new environment. Building trust and rapport is the foundation of everything else in ABA therapy. A child who trusts their therapist is a child who is ready to learn.
+**Regular BCBA meetings.** The BCBA meets with you to review progress, hear what you're seeing, and update the program. We want to hear from you as much as we report to you.
 
-**What it will look like.** For most children — especially in the early sessions — ABA therapy looks like play. It looks like following the child's lead, engaging with their interests, and embedding learning opportunities into activities that feel enjoyable and natural. It does not look like sitting at a table doing drills. It looks like two people playing together, with purpose.
+**Family training.** Your BCBA and RBT keep teaching you the strategies they use so you can reinforce and generalize your child's skills in the hundreds of daily moments outside sessions. You won't be expected to act as your child's therapist at home.
 
-Your role. During the first session, you may observe or you may step back — your child's RBT will guide you on what works best for your child's transition into the new environment. Some children settle in quickly when a parent is present; others do better when they have the space to engage with their new therapist without the pull of a familiar face. We'll help you figure out what's right for your child.
+**Milestones.** We celebrate progress loudly and often: first words, first independent tasks, first successful social interactions. Those moments belong to your child and your family, and we share the joy with you.
 
-**After the first session.** Your child's RBT and BCBA will share feedback with you about how the session went — what they observed, what your child engaged with, and what the next steps look like. This is the beginning of an ongoing communication rhythm that will keep you fully informed and actively involved in your child's progress.
-
-### What Happens After the First Session: The Ongoing Partnership
-
-Getting started is just the beginning. Here's what your family can expect from On Target ABA on an ongoing basis.
-
-**Weekly sessions.** Your child will attend sessions according to the schedule established in their treatment program. The frequency of sessions is based on your child's individual needs and the intensity of services recommended by their BCBA.
-
-**Ongoing data collection.** Every session, your child's RBT collects data on their performance across their program goals. This data is reviewed by your BCBA regularly — typically weekly — and used to make decisions about when to adjust goals, introduce new targets, or change strategies.
-
-**Regular BCBA meetings.** Your child's BCBA will meet with you regularly to review progress, discuss your observations, and update the program as your child grows. These meetings are an important part of the partnership — we want to hear from you, not just report to you.
-
-**Family training.** Throughout your child's program, your BCBA and RBT will teach you the strategies they are using — not so that you become a therapist at home, but so that you can naturally reinforce and generalize your child's skills in the hundreds of daily moments that happen outside of sessions.
-
-**Celebration of milestones.** At On Target ABA, we celebrate progress loudly and often. First words, first independent tasks, first successful social interactions — these moments belong to your child and your family, and we feel that joy right alongside you.
-
-### Frequently Asked Questions About Getting Started
+### Frequently asked questions about getting started
 
 **Q: How long does it take to get started from my first call?**
 
-The timeline varies depending on your insurance, whether your child needs an evaluation, and the scheduling availability in your area. Many families begin therapy within a few weeks of their first contact. We work as efficiently as possible to minimize the time between first contact and first session — because we know that every week matters.
+It depends on your insurance, whether your child needs an evaluation, and scheduling availability in your area. Many families start therapy within a few weeks of first contacting us. We keep that time as short as we can, because every week matters.
 
 **Q: My child doesn't have a diagnosis yet. Can I still contact you?**
 
-Absolutely. We can discuss your concerns, explain the evaluation process, and schedule an on-site autism evaluation. You do not need a prior diagnosis to reach out.
+Yes. We can talk through your concerns, explain the evaluation process, and schedule an on-site autism evaluation. You don't need a prior diagnosis to reach out.
 
 **Q: What ages do you serve?**
 
@@ -182,28 +166,24 @@ On Target ABA serves children ages 2 through 12.
 
 **Q: What locations do you serve?**
 
-We serve families across Ohio and Utah through center-based, home-based, and school-based services.
+We serve families across Ohio and Utah with center-based, home-based, and school-based services.
 
 **Q: How many hours of therapy will my child receive?**
 
-This depends entirely on your child's individual needs and what your BCBA recommends based on the intake assessment. ABA therapy intensity is individualized — some children receive 10 hours per week, others receive 25 or more. Your BCBA will discuss the recommended intensity with you and explain the reasoning.
+That depends on your child's needs and what the BCBA recommends after the intake assessment. Some children receive 10 hours per week and others receive 25 or more. Your BCBA will go over the recommended intensity with you and explain why.
 
 **Q: What if I don't like how things are going after we start?**
 
-Talk to us. Communication is the foundation of a successful ABA partnership. If you have concerns about the program, the therapist, the goals, or anything else — bring them to your BCBA. We are here to listen, adjust, and make sure your child is getting what they need.
+Tell us. If you have concerns about the program, the therapist, the goals, or anything else, bring them to your BCBA. We'll listen and adjust so your child gets what they need.
 
 **Q: Can my child receive ABA therapy alongside speech therapy or occupational therapy?**
 
-Yes. ABA therapy is most effective as part of a comprehensive support plan. Many of the children we serve also receive speech therapy, occupational therapy, and school-based services. We coordinate with your child's other providers to ensure that all services are aligned and working toward consistent goals.
+Yes. ABA therapy works best as part of a broader support plan, and many of the children we serve also get speech therapy, occupational therapy, and school-based services. We coordinate with your child's other providers so everyone is working toward the same goals.
 
-### You Are Not Alone in This
+### You don't have to figure this out alone
 
-One of the most important things we want every family to know is this: you do not have to figure this out alone.
+From the moment you reach out, you have a team that knows your child's name and story, reviews their data every week asking what we can do better, and celebrates their wins with you. The children we serve become part of our lives too.
 
-From the moment you reach out to us, you have a team. A team that knows your child's name and their story. A team that reviews their data every week and asks what can we do better? A team that celebrates their wins with the same joy you feel — because the children we serve become part of our lives too.
+The road from first concern to first session can feel long and uncertain, and we hope this guide made it clearer. We'll walk it with you. Reach out; the first conversation is always free.
 
-The journey from first concern to first session can feel long and uncertain. We have tried, in this guide, to make it feel shorter and clearer. And we are here, every step of the way, to walk it with you.
-
-Reach out. The first conversation is always free. And the mountains — whatever they look like for your family — are not too big for a team that is genuinely invested in moving them.
-
-_On Target ABA serves children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid and offer on-site autism evaluations._
+_On Target ABA serves children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid and offer on-site autism evaluations._
