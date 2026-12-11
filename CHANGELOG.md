@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-11
 
+### Fixed
+
+- Cleveland autism testing page swaps in Google's call-tracking number for ad visitors
+
+
+## [Unreleased] &mdash; 2026-12-11
+
 ### Added
 
 - Q&A Key takeaways also open the article below 1440px
