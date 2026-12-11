@@ -10,6 +10,8 @@ source_url: "https://ontargetaba.com/2026/09/16/caring-for-a-child-with-autism-d
 draft: false
 hidden: false
 ---
+> **In an emergency, call 911.** Call 911 right away if your child is having a seizure, is struggling to breathe, or can't be woken. This page is general information and is being reviewed. For any other worry about a fever, call your child's doctor.
+
 ## Caring for a Child with Autism During a Fever: A Parent’s Guide
 
 ## How can you tell if an autistic child has a fever?
