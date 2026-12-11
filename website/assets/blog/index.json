@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "post_count": 267,
+  "post_count": 280,
   "categories": [
     {
       "name": "ABA Therapy Basics",
@@ -8,15 +8,15 @@
     },
     {
       "name": "Parent Resources",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Developmental Milestones",
-      "count": 34
+      "count": 42
     },
     {
       "name": "Getting Started with ABA",
-      "count": 30
+      "count": 31
     },
     {
       "name": "Community & Events",
@@ -28,7 +28,7 @@
     },
     {
       "name": "Developmental Milestones, Parent Resources",
-      "count": 11
+      "count": 12
     },
     {
       "name": "ABA Therapy Basics, Parent Resources",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Getting Started with ABA, Parent Resources",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Specialized Programs",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Early Intervention, Parent Resources",
-      "count": 3
+      "count": 4
     },
     {
       "name": "ABA Therapy Basics, Early Intervention, Parent Resources",
@@ -259,6 +259,17 @@
       "excerpt": "Start ABA as soon as there's a concern or a diagnosis. Here's who qualifies, what to do without a diagnosis, and how to take the first step.",
       "read_time": "5 min read",
       "slug": "when-should-my-child-start-aba-therapy-and-do-they-qualify"
+    },
+    {
+      "title": "How Many Hours of ABA Therapy Does a Child Need?",
+      "date": "2026-12-10",
+      "category": "Getting Started with ABA",
+      "author": "On Target ABA Team",
+      "hero_image": "/assets/blog/images/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/pexels-anastasia-shuraeva-8465500-1024x684.jpg",
+      "excerpt": "There is no general set number of ABA hours for a child. Your child's BCBA works out the right amount after the assessment, and the common ranges you see online are only a general guide.",
+      "read_time": "6 min read",
+      "source_url": "",
+      "slug": "how-many-hours-of-aba-therapy-does-a-child-need"
     },
     {
       "title": "ABA Therapy for Down Syndrome: Is It Effective?",

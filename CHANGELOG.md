@@ -12,6 +12,17 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-11
+
+### Added
+
+- Brooklyn page hero photo, the play gym with the foam pit (Nate's pick 12/10)
+- Brooklyn hours are 9 AM to 5 PM for now (Nate 12/10)
+- Brooklyn first, Ridge Park as landmark, serve Parma and the surrounding Cleveland area (Nate 12/10)
+- Ridge Park center in Brooklyn opens Mon Dec 14 (Nate 12/10)
+- announce the Ridge Park (Brooklyn) center opening Monday Dec 14 (Nate 12/10)
+
+
 ## [Unreleased] &mdash; 2026-12-10
 
 ### Added
