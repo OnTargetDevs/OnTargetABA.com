@@ -136,8 +136,24 @@ def is_noindex(page: Path) -> bool:
     return bool(NOINDEX_RE.search(page.read_text(encoding="utf-8", errors="ignore")))
 
 
+def _git_has_history() -> bool:
+    """False on a shallow clone (Cloudflare Pages builds), where every file's
+    last commit is the branch head and the date would be the build day."""
+    try:
+        out = subprocess.run(["git", "rev-parse", "--is-shallow-repository"],
+                             cwd=ROOT, capture_output=True, text=True, timeout=20)
+        return out.returncode == 0 and out.stdout.strip() == "false"
+    except Exception:
+        return False
+
+
+GIT_HAS_HISTORY = _git_has_history()
+
+
 def git_lastmod(page: Path) -> str | None:
-    """Last commit date of the page's file; None (lastmod omitted) if git has no answer."""
+    """Last commit date of the page's file; None (lastmod omitted) without full git history."""
+    if not GIT_HAS_HISTORY:
+        return None
     try:
         out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", str(page)],
                              cwd=ROOT, capture_output=True, text=True, timeout=20)
