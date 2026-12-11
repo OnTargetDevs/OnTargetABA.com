@@ -4,7 +4,7 @@ date: 2026-05-11
 category: Life at On Target ABA
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-barbara-chickenz-10935456-scaled-e1778483745154-1024x691.jpg
-excerpt: Mother's Day looks different in autism families.
+excerpt: Mother's Day looks different in autism families. A letter from On Target ABA to the moms who manage the schedules, the therapies and everything else.
 read_time: 8 min read
 source_url: "https://ontargetaba.com/2026/05/11/to-the-mothers-who-move-mountains-a-mothers-day-letter-from-on-target-aba/"
 draft: false

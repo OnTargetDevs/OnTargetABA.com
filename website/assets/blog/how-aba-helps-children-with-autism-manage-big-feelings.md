@@ -4,7 +4,7 @@ date: 2026-02-09
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/02/pexels-mikhail-nilov-7929420-1024x683.jpg
-excerpt: Children with autism often struggle with overwhelming emotions.
+excerpt: Children with autism often struggle with big feelings after a small transition or a broken routine. How ABA helps them manage overwhelming emotions.
 read_time: 7 min read
 source_url: "https://ontargetaba.com/2026/02/09/how-aba-helps-children-with-autism-manage-big-feelings/"
 draft: false
