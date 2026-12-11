@@ -5,189 +5,185 @@ category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-karola-g-8107703-1024x683.jpg
 excerpt: Autism in women and girls has been systematically missed for decades due to male-biased diagnostic criteria, the female tendency to mask autistic traits...
-read_time: 12 min read
+read_time: 11 min read
 source_url: "https://ontargetaba.com/2026/05/26/signs-of-autism-in-women-and-girls-what-to-know-and-why-it-matters/"
 draft: false
 hidden: false
 ---
 # Signs of Autism in Women and Girls: What to Know and Why It Matters
 
-## The Diagnosis That Never Came
+## What are the signs of autism in women?
 
-She was the girl who worked harder than anyone else just to seem ordinary.
+Common signs in women include exhaustion after social time that seemed to go well, trouble keeping close two-way friendships, intense interests in ordinary topics, sensitivity to clothing, noise, light, sounds or smells, and meltdowns that happen in private. Because so many women hide these traits, they are often first diagnosed with anxiety, depression, ADHD, borderline personality disorder or an eating disorder instead.
 
-She studied the way other girls laughed, the way they held their hands, the exact phrasing they used when they said hello. She practiced conversations in her head before they happened. She memorized social scripts the way other students memorized equations — not because it came naturally, but because she had figured out that it needed to look like it did.
+## What are the signs of autism in girls?
 
-She was described as shy, or sensitive, or gifted, or anxious. She was told she was too intense about her interests. She was told she cared too much about things that didn't matter and not enough about things that did. She was misdiagnosed with anxiety, then depression, then ADHD, then borderline personality disorder.
+An autistic girl may seem social at school and then fall apart at home, to the point that her parents describe "two completely different personalities." She may copy how other girls talk and act without understanding the rules behind it, get deeply attached to one or two friends, and know everything about a favorite animal, show or fictional world. Sensory sensitivities are common too, though adults often read them as pickiness or anxiety.
 
-Nobody told her she was autistic.
+## How does autism look different in girls and women?
 
-Not because the signs weren't there — they were. But because the signs in women and girls look different from the signs that shaped how autism was defined, researched, and taught. Because the systems built to find autism were calibrated to find it in males. And because she was very, very good at hiding.
+The condition is the same, but the behavior often differs. Girls and women are more likely to mask their traits, to have special interests in topics that seem typical for girls, and to keep distress and rigid thinking inside rather than act it out. This is called the female autism phenotype. Because the diagnostic criteria and screening tools were built mostly around boys and men, clinicians often miss it.
 
-This is the story of countless autistic women. And it is a story that is finally beginning to change.
+## The diagnosis that never came
 
-## Why Autism Is So Frequently Missed in Women and Girls
+She was the girl who worked harder than anyone else just to seem ordinary. She studied the way other girls laughed, held their hands and said hello. She practiced conversations in her head before they happened, and memorized social scripts the way other students memorized equations, because she had figured out that being social needed to look natural even though it wasn't.
 
-The underdiagnosis of autism in females is not a mystery. It has multiple, well-documented causes that compound each other.
+People called her shy, sensitive, gifted or anxious. She was told she was too intense about her interests, that she cared too much about things that didn't matter and not enough about things that did. She was misdiagnosed with anxiety, then depression, then ADHD, then borderline personality disorder.
 
-### **The Male Bias in Autism Research**
+Nobody told her she was autistic. The signs were there, but they looked different from the ones that shaped how autism was defined, researched and taught. The systems built to find autism were calibrated to find it in males, and she was very good at hiding.
 
-Autism was first described and studied primarily in males. The diagnostic criteria in the DSM-5 — the manual clinicians use to diagnose autism — were developed largely from research populations that skewed heavily male. The behavioral examples used to illustrate autistic traits reflect male-typical presentations. The screening tools validated to identify autism were validated on predominantly male samples.
+This is the story of countless autistic women, and it is finally beginning to change.
 
-Males are diagnosed with autism four to five times more often than females. But this ratio increasingly reflects a detection gap rather than a true prevalence gap. Women are less likely to be diagnosed as autistic than men — they are often misdiagnosed or not noticed to be neurodivergent by doctors. Women are also more likely to be diagnosed as autistic at a later age than men.
+## Why autism is so often missed in women and girls
 
-The female autism phenotype — the way autism actually presents in women and girls — is less noticeable, especially when they present as "higher functioning" than other autistic people. Clinicians trained on male-typical presentations often don't recognize it.
+Several well-documented causes add up and make each other worse.
 
-### **Masking and Camouflaging**
+### The male bias in autism research
 
-Perhaps the most significant reason autism is missed in women and girls is camouflaging — the set of strategies, often unconscious, that autistic individuals use to hide or compensate for their autistic traits in social settings.
+Autism was first described and studied mostly in males. The diagnostic criteria in the DSM-5, the manual clinicians use to diagnose autism, came largely from research groups that skewed heavily male. The examples used to illustrate autistic traits describe how autism tends to look in boys, and the screening tools were validated on mostly male samples.
 
-Autistic people with conversational difficulties may use complex strategies to converse more successfully, such as scripting a conversation outline, developing conscious "rules" for conversations, and carefully monitoring if these are being followed. Many autistic people learn conversational rules and social behaviors by watching television shows and other media and by observing and mimicking a character's behavior.
+Males are diagnosed with autism four to five times more often than females, and that ratio increasingly reflects a gap in detection more than a gap in how many people are autistic. Women are less likely to be diagnosed as autistic than men. Doctors often misdiagnose them or don't notice they are neurodivergent, and when women are diagnosed, it tends to happen at a later age.
 
-Compared with males, females with autism are more likely to mask their special interests, which could decrease the chances of diagnosis.
+The female autism phenotype, meaning the way autism actually shows up in women and girls, is less noticeable, especially in those who seem "higher functioning" than other autistic people. Clinicians trained on male presentations often don't recognize it.
 
-The result is autistic women and girls who appear socially engaged, articulate, and relationally capable — because they have worked extraordinarily hard to produce exactly that appearance. The work behind the performance is invisible. The autistic traits are hidden. And the clinician who evaluates the performance rather than the person behind it misses the diagnosis entirely.
+### Masking and camouflaging
 
-### **Diagnostic Overshadowing**
+The biggest reason autism is missed in women and girls may be camouflaging: the strategies, often unconscious, that autistic people use to hide or make up for their autistic traits in social settings.
 
-Autistic women and people of color are more likely to receive alternative diagnoses or be viewed through gendered/racial stereotypes. Late-diagnosed adults often report a long history of misdiagnoses before receiving an accurate autism diagnosis.
+An autistic person who finds conversation hard may script an outline ahead of time, build conscious "rules" for how conversations go, and keep checking that she is following them. Many autistic people learn social behavior by watching TV shows and other media and copying how the characters act. Compared with males, autistic females are also more likely to hide their special interests, which can lower the chance of a diagnosis.
 
-The most common misdiagnoses that autistic women receive before an accurate autism diagnosis include anxiety disorders, depression, borderline personality disorder, ADHD, and eating disorders. All of these are real co-occurring conditions that many autistic women do experience — but they are often diagnosed as the primary issue when autism is the underlying context that explains why those conditions developed.
+The result is autistic women and girls who seem socially engaged and articulate because they have worked very hard to look that way. A clinician who evaluates the performance instead of the person behind it misses the diagnosis.
 
-## Signs of Autism in Women and Girls
+### Diagnostic overshadowing
 
-The signs of autism in women and girls overlap significantly with the general autism diagnostic criteria — but their expression often differs in ways that matter for identification.
+Autistic women and people of color are more likely to receive other diagnoses or be seen through gender and racial stereotypes. Adults diagnosed late often describe a long history of misdiagnoses first.
 
-### **Social Differences That Are Less Visible**
+The most common misdiagnoses autistic women receive before an accurate autism diagnosis are anxiety disorders, depression, borderline personality disorder, ADHD and eating disorders. Many autistic women do have these conditions alongside autism. The problem is that they get treated as the main issue when autism is the underlying context that explains why they developed.
 
-Autistic girls often have a stronger drive for social connection than autistic boys — and work harder to achieve it. Their social difficulties may not look like disinterest in people. They may look instead like:
+## Signs of autism in women and girls
 
-- **Exhaustion after social interactions** that appeared, to others, to go well
-- **Difficulty maintaining reciprocal friendships** — managing the complexity and mutuality of deep friendship — even when surface-level social contact seems adequate
-- **An intense ability to imitate social behavior** without an intuitive understanding of the underlying social rules
-- **Social anxiety** that is understood as shyness or introversion rather than as a sign of the cognitive and emotional effort social interaction requires
-- **A tendency toward one-sided intensity** in friendships — investing heavily in relationships that may not be reciprocated in kind
+The signs overlap a lot with the general diagnostic criteria for autism, but they often show up in ways that make them harder to spot.
 
-The girl who appears social but comes home and collapses from the effort — who has friends but doesn't quite feel like she belongs — who can perform the social script but doesn't understand why the script works — may be autistic in ways that a brief social observation will not reveal.
+### Social differences that are less visible
 
-### **Special Interests With a Different Flavor**
+Autistic girls often want social connection more than autistic boys do, and work harder for it. Their social difficulties may not look like a lack of interest in people. Instead you may see:
 
-Special interests are a core feature of autism — but in women and girls, they often look different from the classic male-typical presentation.
+- Exhaustion after social time that looked, to everyone else, like it went well
+- Trouble keeping close, two-way friendships going, even when casual social contact seems fine
+- A strong ability to imitate social behavior without an intuitive sense of the rules behind it
+- Social anxiety that gets written off as shyness or introversion, when it reflects how much mental and emotional effort social contact takes
+- One-sided intensity in friendships, putting a lot into relationships that aren't returned in the same way
 
-Some studies suggest that autistic females' interests are in areas that aren't considered unusual. Where autistic boys' special interests in trains, dinosaurs, or video game mechanics may be immediately recognizable as atypical in their intensity, autistic girls may develop intense, encyclopedic interests in animals, fictional characters, specific TV shows, psychology, history, or other topics that are not unusual for girls to be interested in — just not usually at this depth and intensity.
+A girl who seems social but comes home and collapses, or has friends but doesn't feel she belongs, may be autistic in ways a short social observation won't show.
 
-The girl who has memorized every detail of a fictional universe, who can talk about her favorite author's complete bibliography in exhaustive detail, who pursues her interest with a focus and intensity that seems to exceed typical enthusiasm — may be expressing a special interest that goes unrecognized because the topic itself is socially acceptable.
+### Special interests in ordinary topics
 
-### **Sensory Sensitivities**
+Special interests are a core feature of autism, but in women and girls they often look different from the classic picture.
 
-Sensory processing differences are a core feature of autism that affect women and girls as much as males — but they may be expressed differently or attributed to other causes.
+Some studies suggest autistic females' interests tend to be in areas that aren't considered unusual. An autistic boy's intense interest in trains, dinosaurs or video game mechanics may stand out right away. An autistic girl may instead build encyclopedic knowledge of animals, fictional characters, certain TV shows, psychology or history. Plenty of girls like those things, just not usually at this depth and intensity.
 
-Autistic women and girls may experience:
+A girl who has memorized every detail of a fictional universe may have a special interest nobody recognizes because the topic itself is socially acceptable.
 
-- Extreme sensitivity to clothing textures, seams, or fabrics — described as a strong preference or sensitivity rather than recognized as a sensory processing difference
-- Difficulty in crowded, noisy, or brightly lit environments — attributed to introversion or anxiety
-- Strong reactions to specific sounds, smells, or tastes — attributed to pickiness or sensitivity
+### Sensory sensitivities
 
-Because sensory sensitivities in women are frequently framed as personality traits or preferences rather than neurological differences, they rarely trigger an autism referral on their own.
+Sensory processing differences are a core feature of autism and affect women and girls as much as males, but they may be expressed differently or blamed on something else. Autistic women and girls may have:
 
-### **Emotional Regulation Challenges**
+- Extreme sensitivity to clothing textures, seams or fabrics, described as a strong preference
+- Trouble in crowded, noisy or brightly lit places, blamed on introversion or anxiety
+- Strong reactions to particular sounds, smells or tastes, written off as pickiness
 
-Many autistic women describe significant emotional regulation difficulties — particularly intense emotional reactions, difficulty recovering from upsets, and what some describe as emotional flooding. These may manifest as:
+When these get framed as personality traits or preferences instead of neurological differences, they rarely lead to an autism referral on their own.
 
-- Meltdowns that occur in private, after the social performance is over, when the effort of the day is finally released
-- Extreme reactions to disappointment, perceived rejection, or unexpected changes
-- Difficulty identifying emotions in real time — being able to describe them retrospectively but not in the moment
-- A pattern of emotional exhaustion that others find confusing given the apparent success of the social performance
+### Emotional regulation challenges
 
-The autistic girl who holds it together at school and falls apart at home — who her parents describe as having "two completely different personalities" depending on the setting — may be demonstrating the cost of prolonged masking in a way that looks, from the outside, like emotional dysregulation without obvious cause.
+Many autistic women describe intense emotional reactions, trouble recovering from upsets, and what some call emotional flooding. This can look like:
 
-### **Rigid Thinking and Difficulty With Change**
+- Meltdowns in private, after the social performance is over and the effort of the day finally comes out
+- Extreme reactions to disappointment, perceived rejection or unexpected changes
+- Trouble naming emotions in the moment, while being able to describe them afterward
+- Emotional exhaustion that confuses people who saw her handle the day fine
 
-While the rigidity associated with autism in males is often expressed in behavioral patterns that are externally visible — insistence on specific routines, meltdowns during transitions — in autistic women and girls it may present more internally:
+The girl who holds it together at school and falls apart at home may be showing the cost of masking for hours at a time. From the outside it can look like emotional dysregulation with no obvious cause.
 
-- Intense distress about changes in plan that is suppressed or managed rather than expressed behaviorally
-- Strong attachment to specific routines or rituals that provide a sense of safety — often rationalized as preferences rather than recognized as regulatory strategies
-- Black-and-white thinking in relationships and moral reasoning — difficulty tolerating ambiguity
-- Extreme perfectionism — driven not by achievement motivation but by the need to control outcomes and avoid the distress of unexpected results
+### Rigid thinking and difficulty with change
 
-### **Communication Differences**
+In autistic males, rigidity often shows in behavior others can see, like insisting on certain routines or melting down during transitions. In autistic women and girls it may stay more internal:
 
-The communication differences in autistic women often appear more subtle than in autistic males — but they are present:
+- Intense distress about a change in plans that she holds in instead of showing
+- Strong attachment to routines or rituals that make her feel safe, often explained away as preferences when they actually help her regulate
+- Black-and-white thinking about relationships and right and wrong, and difficulty tolerating ambiguity
+- Extreme perfectionism driven by the need to control outcomes and avoid the distress of a surprise
 
-- Very literal interpretation of language — taking idioms and figures of speech at face value
-- Difficulty with the implicit social content of language — understanding what is said but not what is meant
-- A tendency toward verbose, detailed, or overly formal communication — described as "mature" in childhood and "odd" in adulthood
-- Difficulty with small talk — the kind of conversation that has no informational content and exists purely for social bonding
-- A tendency to say too much or too little in conversations, without always being able to calibrate the appropriate level
+### Communication differences
 
-### **Co-occurring Mental Health Conditions**
+Communication differences in autistic women often seem more subtle than in autistic males, but they are there:
 
-Autistic women are diagnosed with anxiety, depression, eating disorders, and other mental health conditions at significantly higher rates than the general population — and often receive these diagnoses before autism is identified.
+- Very literal reading of language, taking idioms and figures of speech at face value
+- Understanding what is said without catching what is meant
+- Long, detailed or overly formal speech, called "mature" in childhood and "odd" in adulthood
+- Difficulty with small talk, the kind of conversation that carries no information and exists for bonding
+- Saying too much or too little, without always being able to judge the right amount
 
-This is not coincidental. Many of these conditions develop, at least in part, as a direct consequence of unrecognized autism — of spending years trying to perform neurotypicality in a world not designed for the autistic nervous system, without the language, the community, or the support to understand why everything feels so hard.
+### Co-occurring mental health conditions
 
-An autism diagnosis does not replace these other diagnoses — autistic women often have genuine co-occurring mental health conditions that need their own treatment. But it provides the context that explains why those conditions arose and what approaches to treatment will be most effective.
+Autistic women are diagnosed with anxiety, depression, eating disorders and other mental health conditions at much higher rates than the general population, and often get these diagnoses before anyone identifies autism.
 
-## The Cost of Missed and Late Diagnosis
+Many of these conditions develop at least partly from years of trying to pass as neurotypical in a world not designed for the autistic nervous system, without the words or support to understand why everything feels so hard.
 
-For many autistic women, a late autism diagnosis arrives as a profound relief — a moment when a lifetime of confusion, self-blame, and unanswered questions resolves into understanding.
+An autism diagnosis doesn't replace these other diagnoses. Autistic women often have real co-occurring conditions that need their own treatment. What the autism diagnosis adds is the context for why those conditions arose and which treatment approaches will work best.
 
-For many autistic women, the lack of diagnosis or a late diagnosis results in them missing out on supports and interventions that are most valuable when implemented at a younger age.
+## The cost of a missed or late diagnosis
 
-The costs of missed diagnosis accumulate across childhood, adolescence, and adulthood:
+For many autistic women, a late diagnosis is a huge relief, the moment when a lifetime of confusion, self-blame and unanswered questions finally makes sense. It also often means they missed out on supports and interventions that help most when they start at a younger age.
 
-- Years of self-blame for difficulties that have a neurological basis — being told (or telling yourself) that you are too sensitive, too intense, too much, not enough
-- Mental health conditions that develop in the absence of appropriate support and self-understanding
+The costs of a missed diagnosis build up across childhood, adolescence and adulthood:
+
+- Years of self-blame for difficulties that have a neurological basis, being told (or telling yourself) that you are too sensitive, too intense, too much or not enough
+- Mental health conditions that develop without the right support and self-understanding
 - Relationships that fail because the autistic partner's needs were never named or accommodated
-- Educational and career paths shaped by the effort of masking rather than by genuine strengths and interests
-- The exhaustion of autistic burnout — the point at which years of sustained masking become unsustainable
+- School and career paths shaped by the effort of masking more than by her real strengths and interests
+- Autistic burnout, the point where years of constant masking can't be kept up any longer
 
-An autism diagnosis at any age opens doors that the absence of diagnosis keeps closed: access to appropriate support, connection with community, genuine self-understanding, and the possibility of building a life that works with the autistic nervous system rather than against it.
+A diagnosis at any age opens doors that stay closed without one: the right support, connection with community, real self-understanding, and the chance to build a life that works with the autistic nervous system.
 
-## What to Do If You Suspect Autism in Yourself or Your Daughter
+## What to do if you suspect autism in yourself or your daughter
 
-For parents of girls: If you recognize the patterns described in this blog in your daughter — the intense social effort, the collapse at home, the special interests, the sensory sensitivities, the emotional regulation challenges — a conversation with her pediatrician is the appropriate first step. Request a referral to a clinician who has specific experience evaluating autism in girls and women.
+If you're a parent and you see these patterns in your daughter (the intense social effort, the collapse at home, the special interests, the sensory sensitivities, the emotional ups and downs), start with a conversation with her pediatrician. Ask for a referral to a clinician with specific experience evaluating autism in girls and women. A clinician who looks at autism mainly through a male lens may not recognize it in your daughter, so ask directly about their experience with the female autism phenotype.
 
-The most important thing to know is that a clinician who evaluates autism primarily through a male-typical lens may not recognize it in your daughter. Ask specifically about a clinician's experience with the female autism phenotype.
+If you're a woman who recognizes yourself here, seeking an adult autism evaluation is an appropriate and increasingly common step. Many clinicians specialize in adult autism diagnosis, including the particular challenge of diagnosing women who have masked well for decades. A diagnosis won't change who you are. It explains who you have always been.
 
-For women who recognize themselves: Seeking an adult autism evaluation is a completely appropriate and increasingly common step. Many clinicians specialize in adult autism diagnosis — including the particular challenge of diagnosing women who have masked effectively for decades.
+For both, Autism Speaks has resources including the free First Concern to Action Tool Kit and information about autism evaluations at [autismspeaks.org](https://www.autismspeaks.org). On Target ABA offers on-site autism evaluations in Ohio and Utah for children ages 2 to 12.
 
-A diagnosis does not change who you are. It explains who you have always been.
+## How ABA therapy supports autistic girls
 
-For both: Resources from Autism Speaks — including the free First Concern to Action Tool Kit and information about autism evaluations — are available at [autismspeaks.org](https://www.autismspeaks.org). On Target ABA offers on-site autism evaluations in Ohio and Utah for children ages 2–12.
+For girls who receive an autism diagnosis, especially in childhood or early adolescence, ABA therapy offers individually tailored support that accounts for the female autism phenotype.
 
-## How ABA Therapy Supports Autistic Girls
+Good ABA therapy for autistic girls doesn't ask them to act neurotypical more convincingly. It builds real communication skills, social understanding, emotional regulation and independence in daily living, so they can engage with the world as themselves instead of through a mask. It also gives many autistic girls something they badly need: a safe place to stop masking, where their strengths are recognized and celebrated and their challenges are met with compassion instead of correction.
 
-For girls who receive an autism diagnosis — particularly those who are identified in childhood or early adolescence — ABA therapy provides individually tailored support that honors the female autism phenotype.
+At On Target ABA, we know autism presents differently in girls, and we design programs that meet each girl where she actually is instead of where the textbook says autistic children should be.
 
-Quality ABA therapy for autistic girls does not ask girls to perform neurotypicality more convincingly. It builds genuine communication skills, social understanding, emotional regulation capacity, and daily living independence — in ways that support authentic engagement with the world, not masked performance.
+## Frequently asked questions
 
-It also provides something that many autistic girls deeply need: a safe space where the effort of masking can be released, where genuine strengths are recognized and celebrated, and where challenges are addressed with compassion rather than correction.
+### Can girls be autistic if they seem social and have friends?
 
-At On Target ABA, we understand that autism presents differently in girls — and we design programs that meet girls where they actually are, rather than where the textbook says autistic children should be.
+Yes. Many autistic girls make friends and seem socially engaged while putting enormous effort into it. Seeming social does not rule out autism, and it may reflect the masking that makes autism so easy to miss in girls.
 
-## Frequently Asked Questions
+### My daughter has been diagnosed with anxiety. Could she also be autistic?
 
-**Q: Can girls be autistic if they seem social and have friends?**
+Possibly. Anxiety is one of the most common misdiagnoses autistic girls receive before autism is identified. Both diagnoses can be accurate at the same time, and autism gives the context for why the anxiety developed. Look for a clinician with specific experience in autism in girls and women.
 
-Yes. Many autistic girls develop friendships and appear socially engaged while expending enormous effort to do so. Social appearance does not rule out autism. It may actually reflect the masking that makes autism so frequently missed in girls.
+### How is autism in girls different from autism in boys?
 
-**Q: My daughter has been diagnosed with anxiety. Could she also be autistic?**
+The neurological condition is the same, but the behavior often differs a lot. Girls are more likely to mask, to have social interests that look typical, to have special interests in socially acceptable topics, and to handle emotional regulation challenges internally instead of through visible behavior. Diagnostic tools calibrated for boys often miss how autism looks in girls.
 
-Possibly. Anxiety is one of the most common misdiagnoses that autistic girls receive before autism is identified. Both diagnoses can be accurate simultaneously — but autism provides the context that explains why the anxiety developed. Seek a clinician with specific experience in autism in girls and women.
+### My daughter was just diagnosed with autism at age 12. Is it too late to benefit from ABA therapy?
 
-**Q: How is autism in girls different from autism in boys?**
+It is never too late. ABA therapy is effective across the age range and can bring meaningful progress in communication, social skills, emotional regulation and daily living skills for girls and adolescents of any age. A late diagnosis opens the door to support that should have been there sooner.
 
-The neurological condition is the same, but the behavioral presentation often differs significantly. Girls are more likely to mask, to have social interests that appear typical, to have special interests in socially acceptable topics, and to present emotional regulation challenges internally rather than behaviorally. Diagnostic tools calibrated for male presentations often miss female presentations.
+### Where can I learn more about autism in women and girls?
 
-**Q: My daughter was just diagnosed with autism at age 12. Is it too late to benefit from ABA therapy?**
-
-It is never too late. ABA therapy is effective across the age range and can produce meaningful progress in communication, social skills, emotional regulation, and daily living skills for girls and adolescents of any age. A late diagnosis opens the door to support that should have been available sooner — and that support is worth pursuing.
-
-**Q: Where can I learn more about autism in women and girls?**
-
-Autism Speaks has specific resources on autism in women and girls, including information about signs, evaluation, and support, at [autismspeaks.org/signs-autism-women](https://www.autismspeaks.org/signs-autism-women).
+Autism Speaks has resources on autism in women and girls, including signs, evaluation and support, at [autismspeaks.org/signs-autism-women](https://www.autismspeaks.org/signs-autism-women).
 
 ---
 
-_At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid. We offer on-site autism evaluations._
+_At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid. We offer on-site autism evaluations._

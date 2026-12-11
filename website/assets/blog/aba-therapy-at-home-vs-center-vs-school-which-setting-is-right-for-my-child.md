@@ -5,101 +5,107 @@ category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/pexels-anastasia-shuraeva-8465500-1024x684.jpg
 excerpt: The choice of ABA therapy setting—home, center, or school—significantly impacts a child's progress.
-read_time: 5 min read
+read_time: 4 min read
 source_url: "https://ontargetaba.com/2026/03/30/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child/"
 draft: false
 hidden: false
 ---
 # ABA Therapy at Home vs. Center vs. School: Which Setting Is Right for My Child?
 
-When families first learn that ABA therapy can be delivered in different settings, it often comes as a welcome surprise. You mean my child doesn't have to go somewhere unfamiliar every single day? Or: You mean a therapist can come to us?
+## What is center-based ABA therapy?
 
-Yes — and the setting you choose matters more than many families realize. The right environment can accelerate your child's progress. The wrong one can create unnecessary barriers. In this post, we'll walk you through the three primary ABA settings — center-based, home-based, and school-based — so you can make an informed decision alongside your BCBA.
+Your child comes to a dedicated therapy center with sensory rooms, learning materials and 1:1 therapy spaces set up to keep distractions down. Trained RBTs run the sessions under the direct supervision of a BCBA. Centers often allow longer, uninterrupted sessions and suit children who are newer to therapy.
 
-## The Three Settings: An Overview
+## Is in-home or center-based ABA better for my child?
 
-At On Target ABA, we deliver therapy in all three environments across Ohio and Utah. Here's what each one looks like in practice — and who tends to benefit most.
+It depends on your child. A center offers structure, specialized equipment and supervised time with peers. Home therapy builds skills where your child lives, which often suits younger children and daily routines like toileting or mealtimes. Your BCBA will recommend a setting based on your child's assessment.
 
-### Center-Based ABA Therapy
+## Can ABA therapy be done at school?
 
-#### What It Looks Like
+Yes. Your child's RBT, supervised by a BCBA, can work in the classroom or daycare during real learning activities, alongside peers. It suits school-age children who struggle with transitions, instructions or group work, and children who can't get to a center during school hours.
 
-Your child comes to a dedicated therapy center — a purpose-built space equipped with sensory rooms, learning materials, and 1:1 therapy spaces designed to minimize distractions and maximize focus. Sessions are delivered by trained RBTs under the direct supervision of a BCBA.
+## Can my child get ABA at home, at school and at a center?
 
-Our centers are designed with children in mind: structured but warm, clinical but not cold. They're places where breakthroughs happen because everything about the environment is calibrated for learning.
+Yes, and for many children a combination works best. On Target ABA delivers therapy in all three settings across Ohio and Utah, and your BCBA will help you plan the mix.
 
-#### Who Benefits Most
+## Why the setting matters
 
-- Children who are newer to therapy and need a structured, distraction-free environment to build foundational skills.
-- Children working on skills that benefit from specialized equipment (e.g., sensory integration, fine motor development).
-- Families who want more intensive, focused sessions — center-based therapy often allows for longer uninterrupted session blocks.
-- Children who benefit from peer interaction in a supervised setting.
+Many families are pleasantly surprised that their child doesn't have to go somewhere unfamiliar every day, and that a therapist can come to them. The setting matters more than many families realize: the right one can speed up your child's progress, and the wrong one can put barriers in the way. Here is what each looks like and who tends to benefit most.
 
-#### The Ohio Autism Scholarship Advantage
+## The three ABA settings
 
-For Ohio families, our centers offer something especially valuable: the Autism Scholarship Program (ASP). This state-funded program allows eligible children to receive both expert ABA therapy and full educational instruction at our centers — combining specialized learning and evidence-based therapy under one roof.
+### Center-based ABA therapy
 
-[→ Learn more about the Ohio Autism Scholarship Program](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child)
+#### What it looks like
 
-### Home-Based ABA Therapy
+The center is purpose-built: sensory rooms, learning materials and 1:1 therapy spaces, with sessions delivered by trained RBTs under a BCBA's direct supervision. We design our centers for children, structured and warm, clinical without feeling cold, and set up for learning.
 
-#### What It Looks Like
+#### Who benefits most
 
-Expert RBTs — supervised by your child's BCBA — come directly to your home to deliver therapy in the environment where your child spends most of their life. Sessions happen in the living room, the kitchen, the backyard — wherever learning naturally occurs.
+- Children who are newer to therapy and need a structured, distraction-free place to build foundational skills.
+- Children working on skills that need specialized equipment, such as sensory integration or fine motor development.
+- Families who want more intensive sessions, since centers often allow longer uninterrupted blocks.
+- Children who benefit from supervised time with peers.
 
-#### Who Benefits Most
+#### The Ohio Autism Scholarship
 
-- Younger children who may feel more comfortable and regulated in their home environment.
-- Children working on daily living skills (like toileting, mealtime behavior, or morning routines) that are best addressed in context.
+Ohio families can also use the Autism Scholarship Program (ASP) at our centers. This state-funded program lets eligible children receive both ABA therapy and full educational instruction in one place.
+
+[Learn more about the Ohio Autism Scholarship Program](/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child)
+
+### Home-based ABA therapy
+
+#### What it looks like
+
+RBTs, supervised by your child's BCBA, come to your home. Sessions happen in the living room, the kitchen, the backyard, or wherever learning comes up naturally.
+
+#### Who benefits most
+
+- Younger children who may feel more comfortable and regulated at home.
+- Children working on daily living skills, like toileting, mealtime behavior or morning routines, that are best taught in context.
 - Families with transportation challenges or siblings who need to be home.
-- Children who have already built strong foundational skills and are ready to generalize them in natural settings.
+- Children with strong foundational skills who are ready to use them in everyday settings.
 
-#### The Real-Life Advantage
+#### Learning in real life
 
-One of the most powerful things about home-based ABA is that skills are built right where life happens. When your child learns to ask for what they want during dinner, that's not a clinical exercise — it's real communication in a real moment. Generalization happens faster because the learning environment and the living environment are the same.
+When your child learns to ask for what they want during dinner, they are communicating in a real moment. Skills carry over faster because the place they learn and the place they live are the same. You also get to watch up close, and your BCBA and RBT will coach you as it happens so you can take an active part in your child's progress.
 
-Home-based therapy also gives parents a front-row seat to the process. Your BCBA and RBT will coach you in real time, turning you into an active partner in your child's progress — not just a bystander.
+### School and daycare-based ABA therapy
 
-### School and Daycare-Based ABA Therapy
+#### What it looks like
 
-#### What It Looks Like
+Your child's RBT, under BCBA supervision, works in the classroom or daycare, alongside peers and during actual learning activities.
 
-Your child's RBT, under BCBA supervision, works directly in your child's classroom or daycare setting. This means therapy happens alongside peers, during actual learning activities, in the environment where your child needs to succeed most.
+#### Who benefits most
 
-#### Who Benefits Most
+- School-age children who need support using social and behavioral skills around peers.
+- Children who struggle with school behaviors such as transitions, following instructions and group activities.
+- Families whose children are in an educational setting most of the day and can't attend a center during school hours.
 
-- School-age children who need support applying social and behavioral skills in a peer environment.
-- Children who are struggling specifically with school-based behaviors — transitions, following instructions, group activities.
-- Families whose children are already in an educational setting for most of the day and can't attend a center during school hours.
+#### Learning with peers
 
-#### The Peer Learning Advantage
+Progress at school looks different from progress in a clinic, and it often means more. When your child learns to raise their hand before speaking, or asks a classmate to play at recess, their social world changes right away.
 
-Progress in a school setting looks different than progress in a clinic — and often means more. When your child learns to raise their hand before speaking in class, or ask a peer to play at recess, those are skills that change their social world in real time. School-based ABA therapy means growth happens alongside the very children your child needs to connect with.
+## Can ABA settings be combined?
 
-## Can Settings Be Combined?
+Yes. A child might have intensive center-based therapy in the morning and home sessions a few afternoons each week, or school-based RBT support during the day and center visits on weekends. Your BCBA will work out the right mix with you based on your child's goals, schedule and developmental needs.
 
-Absolutely — and for many children, a combination of settings is the most powerful approach. A child might receive intensive center-based therapy in the morning and have home-based sessions a few afternoons each week. Or school-based RBT support during the school day combined with center visits on weekends.
+## How to choose: questions to ask yourself
 
-Your child's BCBA will work with you to design the right mix of settings based on your child's goals, schedule, and developmental needs. The plan is never one-size-fits-all.
-
-## How to Decide: Questions to Ask Yourself
-
-- What are my child's biggest challenges right now — and where do those challenges show up most?
-- What does my child's daily schedule look like, and how much flexibility do we have?
-- Is my child more comfortable in familiar environments (home) or do they respond well to structured new settings?
-- Are transportation or logistics a factor in what we can sustain?
+- What are my child's biggest challenges right now, and where do they show up most?
+- What does our daily schedule look like, and how flexible is it?
+- Is my child more comfortable at home, or do they respond well to structured new settings?
+- Do transportation or logistics limit what we can keep up?
 - What does our BCBA recommend based on my child's assessment?
 
-The right setting is the one that fits your child's needs, your family's life, and your BCBA's clinical recommendations — in that order.
+Put your child's needs first, then your family's life, then your BCBA's clinical recommendations.
 
-## Starting the Conversation
+## Starting the conversation
 
-At On Target ABA, our intake process is designed to answer exactly these questions. From the moment you contact us, we work to understand your child, your family, and your goals — and then we help you find the right setting, or combination of settings, to set your child up for success.
+Our intake process is built to answer these questions. From your first contact, we get to know your child, your family and your goals, then help you find the right setting or combination of settings.
 
-[→ Explore our services: center, home, and school-based therapy](/our-services)
+[Explore our services: center, home, and school-based therapy](/our-services)
 
-[→ Read about what to expect in your child's first ABA session](/blog/posts/inside-an-aba-session-what-parents-can-expect-from-day-one)
+[Read about what to expect in your child's first ABA session](/blog/posts/inside-an-aba-session-what-parents-can-expect-from-day-one)
 
-[→ Get in touch to discuss the right setting for your child](/contact)
-
-> The right setting isn't just about convenience — it's about where your child can grow the most.
+[Get in touch to discuss the right setting for your child](/contact)

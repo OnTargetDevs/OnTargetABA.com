@@ -5,67 +5,65 @@ category: Community & Events
 author: On Target ABA Team
 hero_image: /assets/blog/images/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism/pexels-kampus-8954894-scaled.jpg
 excerpt: Sharing your child’s autism diagnosis with the world is a deeply personal decision that balances privacy with the need for a strong support system.
-read_time: 6 min read
+read_time: 4 min read
 source_url: "https://ontargetaba.com/2026/08/06/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism/"
 draft: false
 hidden: false
 ---
-## 🧠 AI Summary:
+## How do you share your child's autism diagnosis?
 
-Sharing your child’s autism diagnosis with the world is a deeply personal decision that balances privacy with the need for a strong support system. This guide provides actionable, parent-friendly strategies to handle disclosure across three key social circles: immediate family, school systems, and casual community friends. Learn how to reframe the conversation around strengths and clear accommodations rather than limitations.
+There is no single right way to do it, and each group of people in your child's life needs something different. With close family, present the diagnosis as an explanation for behaviors they have already seen, and give them one specific thing they can do to help. With teachers and coaches, hand over a one-page summary of your child's strengths, triggers and calming signals instead of the full evaluation. With friends and strangers, keep it short and matter-of-fact.
 
 ## Sharing a Diagnosis: How to Let People Know About Your Child’s Autism
 
-Receiving an [official Autism Spectrum Disorder (ASD) diagnosis](https://childmind.org/article/how-to-tell-your-child-about-their-autism-diagnosis/) brings a wash of different emotions for a family. For many parents, it provides a sense of relief and clarity—finally, there is a blueprint that explains your child’s unique sensory, communication, and emotional patterns.
+Receiving an [official Autism Spectrum Disorder (ASD) diagnosis](https://childmind.org/article/how-to-tell-your-child-about-their-autism-diagnosis/) stirs up a lot of feelings for a family. Many parents feel relief, because at last there is an explanation for their child's sensory, communication and emotional patterns.
 
-However, right behind that initial clarity comes a brand-new wave of social anxiety: *How, when, and to whom do I disclose this information? How do I let people know about my child’s autism without them treating my child differently or looking at them through a lens of limitation?*
+Right behind that relief comes a new worry. How, when and to whom do you tell this? And how do you tell people without them treating your child differently or seeing only what your child can't do?
 
-Deciding to share a diagnosis is a deeply personal, ongoing process. There is no single “right” way to do it.
+Sharing a diagnosis is a personal decision, and you will keep making it as your child grows. The point of telling people is to build a village that understands your child, and to give the people who spend time with them the scripts and information they need to help your child succeed. You can do that without asking for pity or giving up more of your child's privacy than you want to.
 
-The goal of disclosure is never to ask for pity or to overexpose your child’s privacy. Instead, sharing the diagnosis is about building a competent, empathetic village—equipping the people who interact with your child with the exact tools, scripts, and insights they need to support their success.
+## 1. Telling close family about the diagnosis
 
-## 1. Sharing with Close Family: Navigating Grief and Misconceptions
+Grandparents, aunts, uncles and close extended family can be the hardest people to tell. Relatives who mean well may deny it ("They look completely normal to me!"), brush it off ("They'll just grow out of it!") or offer outdated parenting advice ("They just need stricter discipline").
 
-Telling grandparents, aunts, uncles, and close extended family can occasionally be the most emotionally taxing circle to navigate. Well-meaning relatives may respond with denial *(“They look completely normal to me!”)*, toxic positivity *(“They’ll just grow out of it!”),* or outdated parenting advice *(“They just need stricter discipline”).*
+### Present it as an explanation
 
-### The Strategy: Frame it as an Explanatory Blueprint
+Don't deliver the news like a tragic medical update. [Frame the diagnosis as a helpful tool](https://wapave.org/wp-content/uploads/2024/03/Where-to-Begin-Toolkit.pdf) that explains behaviors they have already seen.
 
-Don’t deliver the news like a tragic medical update. Instead, [frame the diagnosis as a helpful tool](https://wapave.org/wp-content/uploads/2024/03/Where-to-Begin-Toolkit.pdf) that clarifies behaviors they have already witnessed.
+- What to say: "We recently completed a developmental assessment for [Child's Name], and it confirmed they are on the autism spectrum. It actually helps, because it explains why they get so overwhelmed by loud noises and why they do so well with strict routines. Now we have a plan to help them build their communication skills."
 
-- What to say: “We recently completed a developmental assessment for [Child’s Name], and it confirmed they are on the autism spectrum. This is actually great news because it explains exactly why they get so overwhelmed by loud noises and why they thrive on such strict routines. It gives us a great game plan to help them build their communication tools.”
+- What to ask for: give family members one specific way to help. For example: "Next time we visit, it would really help us if we could skip the big family hugs at the front door and let them wave hello from a distance instead."
 
-- Action Step: Give family members one explicit thing they can do to help. For example: “Next time we visit, it would help us immensely if we could skip the big family hugs at the front door and let them wave hello from a distance instead.”
+## 2. Telling your child's school or daycare
 
-## 2. Sharing with the School Team: Creating an Actionable Profile
+Teachers, daycare workers and coaches need something more structured than a casual explanation. They manage busy classrooms, so a short, practical summary works better than a thick, 30-page medical evaluation packet.
 
-When disclosing to educators, daycare workers, or extracurricular coaches, your approach should shift from casual explanation to structural collaboration. Teachers manage busy classrooms, so they need concise, actionable data rather than a thick, 30-page medical evaluation packet.
+### The "About Me" one-pager
 
-### The Strategy: The “About Me” Sensory One-Pager
+Before the school year or camp starts, write a single page of bullet points that introduces [your child's specific behavioral baseline](https://reframingautism.org.au/about-me-a-customisable-resource-for-your-childs-new-teacher/). Include:
 
-Before the school year or activity camp begins, draft a single, scannable bulleted page introducing [your child’s specific behavioral baseline](https://reframingautism.org.au/about-me-a-customisable-resource-for-your-childs-new-teacher/).
+- Strengths and passions: what completely absorbs their attention? (For example, "Loves dinosaurs, space facts and puzzles.")
 
-  - What to include:Strengths & Passions: What completely absorbs their attention? (e.g., “Deeply loves dinosaurs, space facts, and puzzles.”)
+- Known triggers: what causes a sudden spike of stress? (For example, "Sudden transitions, hand dryers in public restrooms, or high-pitched school bells.")
 
-  - Known Triggers: What causes a sudden nervous system spike? (e.g., “Sudden transitions, hand dryers in public restrooms, or high-pitched school bells.”)
+- Signs they need a reset: what does it look like before a meltdown, and what helps them calm down? (For example, "When overwhelmed, they will start pacing or humming. Please offer them their noise-canceling headphones or allow them 5 minutes in the quiet corner.")
 
-  - De-escalation Signals: What does it look like before a meltdown happens, and what helps them reset? (e.g., “When overwhelmed, they will start pacing or humming. Please offer them their noise-canceling headphones or allow them 5 minutes in the quiet corner.”)
+## 3. Telling friends and strangers
 
-## 3. Sharing with Friends and the Public: Keeping it Casual
+At the playground, a birthday party or a playdate, your child may stim (repeat self-soothing movements), have a sensory meltdown or communicate without words. You don't owe strangers an explanation, but a quick, casual one can clear up an awkward moment.
 
-When you are at a local playground, hosting a birthday party, or setting up a playdate, you may encounter moments where your child engages in repetitive self-soothing behaviors (stimming), experiences a sensory meltdown, or interacts non-verbally. You don’t owe strangers an explanation, but casually sharing information can instantly dissolve social awkwardness.
+### Keep it matter-of-fact
 
-### The Strategy: Normalize and De-Stigmatize
+Keep it short and factual. If you treat the information like a sensitive secret, other people will pick up on your discomfort. If you mention it like any other trait, they will follow your lead.
 
-Keep your explanation short, factual, and matter-of-fact. If you act like the information is a sensitive secret, others will mirror that discomfort. If you treat it like a casual trait, they will follow your lead.
+- On the playground: "He is flapping his hands right now because he is incredibly excited about that slide. He has autism, and that's how his body handles big, happy feelings!"
 
-- On the playground: “He is flapping his hands right now because he is incredibly excited about that slide. He has autism, and that’s just how his body processes big, happy emotions!”
+- Setting up a playdate: "[Child's Name] has an autism diagnosis and communicates mostly through their iPad app. They love playing side by side with blocks, but they get pretty anxious if someone grabs a toy out of their hand without warning. I'll stay close by to help them share!"
 
-- Setting up a playdate: “[Child’s Name] has an autism diagnosis and communicates mostly through their iPad app. They absolutely love playing side-by-side with blocks, but they get pretty anxious if someone grabs a toy out of their hand without warning. I’ll stay close by to help them share!”
+## Helping your child tell their own story
 
-## Empowering Your Child to Own Their Story
+As your child grows into a teenager and an adult, the goal shifts from you telling people to your child speaking up for themselves.
 
-As your child grows into a teenager and an adult, the ultimate goal of disclosure shifts from you telling people to your child practicing self-advocating.
+[Talk openly about autism](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond) at home. Make sure your child knows their brain works differently and is not broken. A child who understands their own sensory profile early can later tell a college professor or an employer something like: "I process information best when I have visual instructions instead of verbal lists. Here is how we can set this up so it works."
 
-[Talk openly about autism](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond) inside your home. Ensure your child knows that their neurodivergent brain is not broken—it simply processes world frequencies differently. When a child understands their own sensory profile early on, they learn how to confidently tell a college professor or a future employer: “My brain processes information best when I have visual instructions rather than verbal lists. Here is how we can set this up for success.”
-
-At [On Target ABA](/our-process), we believe that advocacy is a vital extension of clinical care. Our Board Certified Behavior Analysts (BCBAs) don’t just focus on desk tasks; we design functional communication paths that help your child voice their choices, boundaries, and needs clearly. We work side-by-side with parents to build the tools, vocabulary, and confidence required to educate your local community, ensuring your child is met everywhere with dignity, understanding, and respect.
+At [On Target ABA](/our-process), we see advocacy as part of clinical care. Our Board Certified Behavior Analysts (BCBAs) design functional communication paths that help your child voice their choices, boundaries and needs clearly. We work alongside parents to build the tools, vocabulary and confidence to explain autism to your local community, so your child is treated with understanding and respect wherever they go.

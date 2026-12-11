@@ -5,73 +5,79 @@ category: Specialized Programs
 author: On Target ABA Team
 hero_image: /assets/blog/images/what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares/pexels-shvetsa-3771638-scaled.jpg
 excerpt: PANS and PANDAS are complex, post-infectious neuroimmune disorders that cause a sudden, severe onset of neuropsychiatric symptoms—such as intense...
-read_time: 5 min read
+read_time: 3 min read
 source_url: "https://ontargetaba.com/2026/08/03/what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares/"
 draft: false
 hidden: false
 ---
-## 🧠 AI Summary:
-
-PANS and PANDAS are complex, post-infectious neuroimmune disorders that cause a sudden, severe onset of neuropsychiatric symptoms—such as intense obsessive-compulsive behaviors, motor tics, and emotional regression—in children. This overview breaks down the biological mechanisms behind these conditions, lists the critical diagnostic criteria, and outlines the standard medical treatments used to calm brain inflammation.
-
 ## What is PANS/PANDAS? A Caregiver’s Guide to Inflammatory Brain Flares
 
-Few experiences are as terrifying for a parent as watching a child’s personality change completely overnight. In a matter of 24 to 48 hours, a typically developing child may suddenly experience debilitating obsessive-compulsive behaviors, extreme separation anxiety, severe motor tics, or intense rage attacks without any obvious psychological trigger.
+## What do PANS and PANDAS stand for?
 
-When these severe psychiatric symptoms spike out of nowhere, it is often[not a standard mental health diagnosis](https://www.nimh.nih.gov/health/publications/pandas). Instead, it may be a medical emergency known as PANS or PANDAS.
+PANS stands for Pediatric Acute-onset Neuropsychiatric Syndrome. PANDAS stands for Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections. PANDAS is the subset of PANS set off by a Group A Streptococcal infection such as strep throat, while PANS covers the same sudden symptoms triggered by other infections or stressors.
 
-Historically, [children exhibiting sudden behavioral regressions](https://www.bannerhealth.com/services/pediatrics/child-development-behavior/pans-pandas) were misdiagnosed with classic psychiatric conditions or Tourette syndrome. Today, advancements in neuroimmunology demonstrate that these changes can be caused by a misdirected immune system attacking the brain.
+## What is a PANS or PANDAS flare?
 
-Understanding the differences between these two conditions is the key to securing the correct medical intervention.
+A flare is a sudden, severe onset of neuropsychiatric symptoms in a child, sometimes within 24 to 48 hours. Its hallmark is abrupt obsessive-compulsive behavior or severely restricted eating. Other symptoms can include intense separation anxiety, rage attacks, motor tics, regression and sudden bedwetting.
 
-## Defining the Acronyms: PANS vs. PANDAS
+## Does PANS/PANDAS cause brain inflammation?
 
-While PANS and PANDAS share identical behavioral presentations, they are differentiated by the specific biological infection that triggers them:
+Yes. After an infection, antibodies meant for the germ can cross the blood-brain barrier and attack healthy cells in the basal ganglia, the part of the brain that controls movement, habit formation and emotional regulation. The inflammation there causes the sudden symptoms.
 
-- PANDAS stands for Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections. It is a specific subset of PANS discovered in the late 1990s. It occurs when a standard Group A Streptococcal infection (such as strep throat or scarlet fever) triggers a misdirected immune response.
+## When a child changes overnight
 
-- PANS stands for Pediatric Acute-onset Neuropsychiatric Syndrome. This is a broader, overarching classification. PANS can be triggered by a wide array of environmental stressors or infections other than strep, including Mycoplasma (walking pneumonia), the flu, Lyme disease, Epstein-Barr virus, COVID-19, or severe metabolic disturbances.
+Few things frighten a parent more than a child whose personality changes overnight. In 24 to 48 hours, a typically developing child may develop debilitating obsessive-compulsive behaviors, extreme separation anxiety, severe motor tics or intense rage attacks with no obvious psychological trigger.
 
-## The Biological Mechanism: Misdirected Antibodies
+When symptoms like these appear out of nowhere, the cause is often [something other than a standard mental health diagnosis](https://www.nimh.nih.gov/health/publications/pandas). It may be a medical emergency called PANS or PANDAS.
 
-Under standard medical conditions, when a child contracts an infection, their immune system creates specific antibodies to target and destroy the invading bacteria or virus.
+[Children with sudden behavioral regressions](https://www.bannerhealth.com/services/pediatrics/child-development-behavior/pans-pandas) were once misdiagnosed with classic psychiatric conditions or Tourette syndrome. Advances in neuroimmunology now show that these changes can come from a misdirected immune system attacking the brain.
 
-However, in cases of [PANS/PANDAS](https://www.youtube.com/watch?v=zuSRZ5LGX7c), a phenomenon called molecular mimicry occurs. The proteins on the cell walls of the invading pathogen mimic the structure of healthy tissues inside the child’s body.
+## PANS vs. PANDAS: what the acronyms mean
 
-Because the immune system becomes confused, the antibodies cross the blood-brain barrier and mistakenly target healthy cells in a structural hub of the brain called the basal ganglia. The basal ganglia controls movement, habit formation, and emotional regulation. When this region faces acute autoimmune inflammation, it causes immediate neurological disruptions.
+The two look the same in behavior and differ in the infection that triggers them:
 
-## Recognizing the Diagnostic Criteria
+- PANDAS (Pediatric Autoimmune Neuropsychiatric Disorders Associated with Streptococcal Infections) is a specific subset of PANS discovered in the late 1990s. A standard Group A Streptococcal infection, such as strep throat or scarlet fever, triggers a misdirected immune response.
 
-PANS/PANDAS are entirely clinical diagnoses, meaning there is no single blood test or brain scan that can definitively confirm the condition. Instead, a specialist evaluates the child using clear, strict diagnostic frameworks:
+- PANS (Pediatric Acute-onset Neuropsychiatric Syndrome) is the broader category. It can be triggered by environmental stressors or by infections other than strep, including Mycoplasma (walking pneumonia), the flu, Lyme disease, Epstein-Barr virus, COVID-19 or severe metabolic disturbances.
 
-### 1. The Core Universal Tracker
+## How misdirected antibodies inflame the brain
 
-The defining hallmark of both conditions is the abrupt, dramatic, “out-of-the-blue” onset of Obsessive-Compulsive Disorder (OCD) or severely restricted food intake (often driven by a sudden fear of contamination, poisoning, or choking).
+Normally, antibodies target and destroy the bacteria or virus behind an infection.
 
-### 2. Accompanying Neuropsychiatric Symptoms
+In [PANS/PANDAS](https://www.youtube.com/watch?v=zuSRZ5LGX7c), something called molecular mimicry happens. Proteins on the cell walls of the invading germ resemble healthy tissue in the child's body. The confused immune system sends antibodies across the blood-brain barrier, and they attack healthy cells in the basal ganglia, which controls movement, habit formation and emotional regulation. The inflammation there disrupts the nervous system right away.
 
-To meet the diagnostic threshold, a child must also suddenly exhibit at least two of the following secondary symptoms:
+## How PANS and PANDAS are diagnosed
 
-- Severe Anxiety: Intense separation anxiety where a child suddenly cannot leave a parent’s side.
+PANS/PANDAS are clinical diagnoses. No single blood test or brain scan can confirm them, so a specialist evaluates the child against strict diagnostic criteria.
 
-- Emotional Lability: Extreme mood swings, unprovoked crying spells, or severe depression.
+### 1. The core sign
 
-- Behavioral Regression: Relapsing into toddler-like behaviors, baby talk, or losing fine motor skills like handwriting.
+The hallmark of both conditions is an abrupt, dramatic, "out-of-the-blue" onset of Obsessive-Compulsive Disorder (OCD) or severely restricted food intake, often driven by a sudden fear of contamination, poisoning or choking.
 
-- Aggression & Irritability: Violent rage attacks or oppositional behaviors entirely uncharacteristic of their baseline personality.
+### 2. Other sudden symptoms
 
-- Deterioration in School Performance: A sudden loss of math skills, short attention spans, or memory issues.
+A child must also suddenly show at least two of these:
 
-- Somatic Signs: Frequent daytime urination, sudden bedwetting, or severe insomnia.
+- Severe anxiety, such as separation anxiety so intense the child cannot leave a parent's side.
 
-- Motor/Sensory Abnormalities: The sudden development of physical tics, chorea (jerking movements), or extreme sensitivities to textures, lights, and sounds.
+- Emotional lability: extreme mood swings, unprovoked crying spells or severe depression.
 
-## Standard Medical Treatment Frameworks
+- Behavioral regression, such as toddler-like behavior, baby talk or losing fine motor skills like handwriting.
 
-Because PANS/PANDAS are medical, neuroimmune conditions rather than purely psychiatric disorders, standard psychological therapies alone are rarely sufficient during an acute flare. Clinicians utilize a highly collaborative, three-pronged treatment approach:
+- Aggression and irritability, including violent rage attacks or oppositional behavior far outside the child's usual personality.
 
-1. Uproot the Triggering Infection: Long-term courses of targeted antibiotics (like penicillin or azithromycin) or antivirals are prescribed to completely eliminate the underlying infection that is driving the immune system’s overreaction.
+- A drop in school performance: sudden loss of math skills, a short attention span or memory problems.
 
-2. Calm the Brain Inflammation: Doctors utilize anti-inflammatory interventions ranging from high-dose NSAIDs (ibuprofen) or oral steroid bursts to soothe localized swelling in the basal ganglia. In severe or chronic cases, immunomodulatory therapies like Intravenous Immunoglobulin (IVIG) or plasmapheresis (blood plasma exchange) are deployed to reset the immune system.
+- Somatic signs: frequent daytime urination, sudden bedwetting or severe insomnia.
 
-3. Manage Psychiatric Symptoms: Specialized Cognitive Behavioral Therapy (CBT) and Exposure and Response Prevention (ERP) are used to give children active coping tools to manage intrusive thoughts while the brain heals from the inflammatory event.
+- Motor and sensory changes: new physical tics, chorea (jerking movements) or extreme sensitivity to textures, lights and sounds.
+
+## How PANS and PANDAS flares are treated
+
+Because PANS/PANDAS are medical, neuroimmune conditions, psychological therapy alone is rarely enough during an acute flare. Clinicians work together on three fronts:
+
+1. Clear the triggering infection. Doctors prescribe long courses of targeted antibiotics (like penicillin or azithromycin) or antivirals to eliminate the infection behind the immune overreaction.
+
+2. Calm the brain inflammation. Doctors use anti-inflammatory treatments, from high-dose NSAIDs (ibuprofen) to oral steroid bursts, to reduce swelling in the basal ganglia. In severe or chronic cases, immunomodulatory therapies such as Intravenous Immunoglobulin (IVIG) or plasmapheresis (blood plasma exchange) are used to reset the immune system.
+
+3. Manage psychiatric symptoms. Specialized Cognitive Behavioral Therapy (CBT) and Exposure and Response Prevention (ERP) give children coping tools for intrusive thoughts while the brain heals.

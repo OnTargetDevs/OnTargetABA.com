@@ -5,125 +5,104 @@ category: Developmental Milestones, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/12/pexels-pavel-danilyuk-7221016-1024x684.jpg
 excerpt: Effective parent–teacher communication can make a huge difference in a child's progress, especially for children with autism who thrive on consistency.
-read_time: 6 min read
+read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/12/20/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team/"
 draft: false
 hidden: false
 ---
 # Parent-Teacher Communication for Autism — How to Build a Supportive Team
 
-If your child is in school — or preparing to enter school — you already know how important teamwork is. When parents, [teachers, and ABA therapy providers](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) communicate clearly and consistently, your child receives support that feels predictable, safe, and aligned. And when expectations are clear on both sides? That's when progress really starts to take shape.
+## How should parents and teachers communicate about a child with autism?
 
-At [On Target ABA](/our-process), we see every day how powerful it is when home, school, and therapy work together. This blog breaks down approachable, parent-friendly strategies to help you build strong communication routines with your child's teacher — without feeling overwhelmed.
+Pick a simple routine and keep it. You don't need daily updates, just predictable ones, such as a communication notebook, weekly emails, a quick check-in at drop-off or pick-up, or a shared digital log. Share what you see at home, ask what the teacher sees at school, and pass along good news too.
 
-### Why Parent-Teacher Communication Matters So Much (autism support teamwork)
+## What support is there for teachers who work with children with autism?
 
-[Children with autism often rely on structure](/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy), predictability, and shared expectations to feel secure. When the adults in their world are communicating well, your child benefits emotionally and behaviorally.
+Parents can help by telling the teacher early what motivates their child, which strategies already work at home or in therapy, and any sensory preferences or sensitivities. If your child is in ABA therapy, your BCBA can explain strategies that have worked in therapy and help the teacher understand your child's behavior.
 
-Open communication also helps:
+## Can someone help me communicate with my child's school team?
 
-* Teachers understand your child's strengths, triggers, and learning style
-* Parents stay informed about progress, challenges, and classroom routines
-* ABA therapists and school teams collaborate using shared goals
+Yes. At On Target ABA, our BCBAs and RBTs help families prepare for school meetings, understand behavior at school and communicate with teachers.
 
-The goal isn't perfection — it's connection. When you and the teacher communicate often, even small insights can help your child succeed across home and school environments.
+## Why home, school and therapy should work together
 
-### Start the Relationship Early and Positive (communication strategies for autism)
+When parents, [teachers, and ABA therapy providers](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) communicate clearly and consistently, your child gets support that feels predictable and safe, and progress comes easier once expectations are clear on both sides.
 
-A strong [parent-teacher partnership](https://www.autismspeaks.org/blog/tips-effective-parent-teacher-communication) begins long before there's a challenge. Starting early builds trust and sets a positive tone.
+At [On Target ABA](/our-process), we see every day what happens when home, school and therapy work together. Here are practical ways to build a steady routine with your child's teacher without feeling overwhelmed.
 
-At the beginning of the year or before your child starts, try sharing:
+### Why parent-teacher communication matters for children with autism
+
+[Children with autism often rely on structure](/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy), predictability and shared expectations to feel secure. When the adults around them communicate well, your child benefits emotionally and behaviorally.
+
+Good communication helps teachers understand your child's strengths, triggers and learning style. It keeps you informed about progress, challenges and classroom routines, and it lets ABA therapists and school teams work from shared goals. When you and the teacher talk often, even small details can help your child at home and at school.
+
+### Start early and on a positive note
+
+A strong [parent-teacher partnership](https://www.autismspeaks.org/blog/tips-effective-parent-teacher-communication) begins before there's a problem, and starting early builds trust. At the beginning of the year, or before your child starts, tell the teacher about:
 
 * Your child's interests (favorite toys, shows, activities)
 * What motivates them
 * Strategies that already work at home or in therapy
 * Any sensory preferences or sensitivities
 
-Teachers appreciate transparency. You're not "telling them what to do" — you're inviting them into a deeper understanding of your child.
+Teachers appreciate knowing this from the start.
 
-### Keep Your Communication Clear and Consistent (positive parent-school collaboration)
+### Keep updates clear and predictable
 
-You don't need daily updates. You just need predictable updates.
-
-Think about what works best for you and your child's teacher:
+Choose a routine that works for you and the teacher:
 
 * A communication notebook
 * Weekly emails
 * A quick check-in at drop-off or pick-up
 * A shared digital log (many schools use apps)
 
-A simple, steady routine helps everyone feel aligned. Consistent communication also reduces stress because you know what to expect and when.
+A steady routine keeps everyone on the same page and lowers stress, because you know what to expect and when.
 
-### Share Behavior Changes Across Settings (ABA therapy and school communication)
+### Share behavior changes between home and school
 
-Children with autism may show different behaviors at school versus home — and that's normal. What matters is that everyone shares what they see.
+Children with autism may act differently at school than at home, and that's normal. Let the teacher know about anything new at home, like sleep changes, appetite shifts or new behaviors, and ask them to tell you when they notice something new at school, such as frustration with transitions or changes in peer interactions.
 
-If there's a new challenge at home (sleep changes, appetite shifts, new behaviors), let the teacher know.
+Sharing quickly lets both sides respond instead of hoping a behavior goes away. Your ABA team can help make sense of changes and work out strategies that carry across settings.
 
-If the teacher notices something new at school (frustration with transitions, changes in peer interactions), ask them to share it.
+### Work with your child's teacher
 
-This back-and-forth helps both teams respond quickly rather than hoping the behavior "goes away."
+It's easy to feel stressed when your child is struggling at school, but teachers and parents want the same thing: a successful, happy child. Bring curiosity ("What have you noticed during transitions?"), a spirit of working together ("Here's what we're trying at home…") and respect ("You see my child in a different light, and I value your insights.") to these conversations. Solutions come easier when both sides feel respected.
 
-Your ABA team can also help interpret changes and collaborate on strategies that work across settings.
+### How your ABA team can help with school
 
-### Collaborate With Teachers — Not Against Them (autism support teamwork)
+Your BCBA can help with school communication too. They can:
 
-It's easy to feel stressed when your child is experiencing challenges at school. But remember: teachers and parents want the same thing — a successful, happy child.
+* Explain strategies that have worked in therapy
+* Help teachers understand your child's behavior
+* Line up goals between ABA and school
+* Offer suggestions in an IEP meeting
+* Help track data across settings
 
-Try approaching conversations with:
+When the ABA team, the school team and parents work together, your child gets one connected system of support.
 
-* Curiosity ("What have you noticed during transitions?")
-* Collaboration ("Here's what we're trying at home…")
-* Respect ("You see my child in a different light — I value your insights.")
+### Ask questions when something isn't clear
 
-When both sides feel respected, solutions become easier to build.
+School meetings, paperwork and educational jargon can pile up fast. It's okay to ask:
 
-### Bring Your ABA Team Into the Conversation When Needed (ABA therapy and school communication)
+* "What does that term mean?"
+* "Can you show me an example?"
+* "How will this support look in the classroom?"
+* "What data will you use to track progress?"
 
-Many families don't realize this — your ABA team can be an incredible support in school communication.
+Asking questions is part of advocating for your child.
 
-Your BCBA can help by:
+### Celebrate the wins, even small ones
 
-* Explaining strategies that have worked in therapy
-* Helping teachers understand your child's behavior
-* Aligning goals between ABA and school
-* Offering suggestions in an IEP meeting
-* Helping track data across settings
+If every message is about a problem, the relationship starts to feel heavy. Teachers love hearing about the good moments too:
 
-When the ABA team, school team, and parents work together, your child experiences a seamless support system.
+* "Thank you for updating me. It helps so much."
+* "He talked all weekend about the activity you did!"
+* "She came home so proud of her artwork."
 
-### Ask for Clarification — It's Okay Not to Know Everything (communication strategies for autism)
+Good news shared in both directions builds trust and keeps people talking.
 
-School meetings, paperwork, and educational jargon can get overwhelming fast. It's completely okay to ask:
+### Final thoughts
 
-"What does that term mean?"
+Parent-teacher communication works fine with short notes and simple systems. What counts is staying in touch, being honest and working toward the same goal: your child's progress, joy and confidence.
 
-"Can you show me an example?"
-
-"How will this support look in the classroom?"
-
-"What data will you use to track progress?"
-
-Asking questions doesn't make you difficult — it makes you an advocate. And your child deserves someone who asks for clarity.
-
-### Celebrate the Wins — Even the Small Ones (positive parent-school collaboration)
-
-When communication focuses only on problems, the relationship feels heavy. Make room for the positive moments, too.
-
-Teachers love hearing things like:
-
-"Thank you for updating me — it helps so much."
-
-"He talked all weekend about the activity you did!"
-
-"She came home so proud of her artwork."
-
-Celebrating together strengthens trust and encourages more communication from both sides.
-
-### Final Thoughts: You Don't Have to Communicate Perfectly — You Just Have to Communicate
-
-Parent-teacher communication isn't about long emails or complicated systems. It's about staying connected, being honest, and working toward the same vision: your child's progress, joy, and confidence.
-
-At On Target ABA, we're here to support your family every step of the way — at home, at school, and everywhere in between. When parents, teachers, and ABA providers communicate openly, your child receives the strongest foundation for learning and growth.
-
-If you ever need help preparing for a school meeting, understanding behavior at school, or communicating with teachers, our BCBAs and RBTs are here to help you feel confident and supported.
+If you need help preparing for a school meeting, understanding behavior at school or communicating with teachers, the BCBAs and RBTs at On Target ABA are here to help, at home, at school and everywhere in between.

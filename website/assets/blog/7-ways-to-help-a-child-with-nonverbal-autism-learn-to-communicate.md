@@ -12,111 +12,82 @@ hidden: false
 ---
 # 7 Ways to Help a Child With Nonverbal Autism Learn to Communicate
 
-When your child isn't using spoken words yet, it can bring up a lot of questions — How can I help my child speak? What should I focus on? Am I doing enough?
+## How can I help my nonverbal autistic child communicate?
 
-You're not alone. Many children on the autism spectrum communicate differently, and spoken language often develops on a unique timeline.
+Use play and the things your child loves, since kids communicate more when they're motivated. Respond right away to every point, reach, sign or sound, and put words to it. Model short, simple phrases through the day, and work with your ABA team so home and therapy routines match.
 
-At [On Target ABA](/our-process), we believe communication is not just about speech. It's about connection, understanding, and giving your child the tools they need to express themselves confidently — in ways that work for them.
+## What tools help nonverbal autistic children communicate?
 
-Below are seven supportive, research-based ways to help children with nonverbal autism move toward meaningful communication.
+AAC (Augmentative and Alternative Communication) tools include the Picture Exchange Communication System (PECS), visual choice boards, speech-generating devices and communication apps. They reduce frustration and work best introduced early, not saved as a last resort.
 
-### 1. Build Communication Through Play
+## Can a nonverbal autistic child learn to talk?
 
-Children learn best when they're having fun. Play naturally creates opportunities for turn-taking, imitation, and shared attention — the building blocks of communication.
+Spoken language often develops on its own timeline. Research shows AAC often increases spoken language instead of stopping it, and many children with nonverbal autism go on to develop words, gestures, signs or AAC-based communication.
 
-For example:
+## Communication is more than speech
+
+If your child isn't using spoken words yet, you may wonder how to help them speak and whether you're doing enough. You're not alone: many children on the autism spectrum communicate differently.
+
+At [On Target ABA](/our-process), we see communication as connection: giving your child the tools to express themselves confidently, in ways that work for them. Here are seven research-based ways to help.
+
+### 1. Build communication through play
+
+Children learn best when they're having fun, and play brings turn-taking, imitation and shared attention, the building blocks of communication. Try:
 
 * Rolling a ball back and forth
 * Taking turns with a favorite toy
 * Pausing during a silly activity so your child signals "more"
 
-Your child's ABA therapist can show you how to turn simple moments into powerful communication teaching opportunities.
+Your child's ABA therapist can show you how to make these teaching moments.
 
-### 2. Expand Your Child's Gestures and Sounds
+### 2. Expand your child's gestures and sounds
 
-Before most children use words, they communicate through:
+Before most children use words, they reach, point, make eye contact, smile and make sounds. When your [child makes any attempt to communicate](https://www.autismspeaks.org/expert-opinion/seven-ways-help-your-child-nonverbal-autism-speak), respond right away so they learn their gestures and sounds work.
 
-* Reaching
-* Pointing
-* Eye contact
-* Smiling
-* Vocal sounds
+If your child points at bubbles, say "Bubbles! You want bubbles!" Over time, this shows them how a gesture can become a word or phrase.
 
-When your [child makes any attempt to communicate](https://www.autismspeaks.org/expert-opinion/seven-ways-help-your-child-nonverbal-autism-speak), respond right away. This teaches them that gestures and sounds have power.
+### 3. Use AAC tools early
 
-If your child points at bubbles, you might say:
-
-**"Bubbles! You want bubbles!"**
-
-Modeling shows them how their gesture can become a word or phrase over time.
-
-### 3. Use AAC Tools Early (Not as a Last Resort)
-
-One of the most common myths is that AAC (Augmentative and Alternative Communication) will stop a child from learning to talk. Research shows the opposite is true — AAC often increases spoken language.
-
-AAC may include:
+Research shows AAC often increases spoken language. It may include:
 
 * [Picture Exchange Communication System (PECS)](/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system)
 * Visual choice boards
 * Speech-generating devices
 * Communication apps
 
-These tools reduce frustration and help children understand the power of expressing themselves.
+These tools ease frustration and show children what expressing themselves can do.
 
-### 4. Model Language Throughout the Day
+### 4. Model language throughout the day
 
-Even if your child isn't speaking yet, they are always listening and learning.
-
-You can help by:
+Your child is listening and learning even before they speak. You can help by:
 
 * Labeling items ("juice," "swing," "car")
 * Narrating your actions ("Mom is cooking pasta")
 * Using short, simple phrases
-* Modeling excitement and emotion
+* Showing excitement and emotion
 
-Children learn language through consistent exposure — especially when it's tied to things they love.
+Steady exposure teaches language best when it's tied to things your child loves.
 
-### 5. Follow Your Child's Interests
+### 5. Follow your child's interests
 
-Kids communicate more when they're motivated. When you follow what excites them, you naturally create more opportunities for communication.
+Following what excites your child creates more chances to communicate. If your child loves swings, swing time is perfect to model "go," "more," or "my turn." Many families are surprised how quickly skills grow when activities are child-led.
 
-Does your child love swings? Then that's a perfect time to model "go," "more," or "my turn."
+### 6. Celebrate all forms of communication
 
-Every interest becomes a teaching moment — and many families are surprised by how quickly communication skills grow when activities are child-led.
+Your child might reach, sign, use a picture icon, make a sound, grab your hand or use a speech device. Celebrating every attempt encourages more, and a child who feels understood joins in more and grows in confidence.
 
-### 6. Celebrate All Forms of Communication
+### 7. Work closely with your ABA team
 
-Communication may look different for every child. It might be:
-
-* Reaching
-* Signing
-* Using a picture icon
-* Making a sound
-* Grabbing your hand
-* Using a speech device
-
-When you celebrate every attempt, you encourage more communication.
-
-When your child feels understood, they participate more — and confidence grows.
-
-### 7. Work Closely With Your ABA Team
-
-ABA therapy focuses on building communication skills step-by-step using individualized teaching plans.
-
-At On Target ABA, your child's BCBA and RBT team will:
+ABA therapy builds communication step by step with individualized teaching plans. At On Target ABA, your child's BCBA and RBT team will:
 
 - Assess your child's current communication skills
 - Identify what motivates your child
 - Introduce AAC tools if appropriate
-- Teach communication through play, routines, and natural interactions
+- Teach communication through play, routines and natural interactions
 - Coach parents on strategies to use at home
 
-You are an essential part of the process — when home and therapy routines match, progress happens faster.
+You're an essential part of this. When home and therapy routines match, progress happens faster.
 
-### The Most Important Message: Your Child Can Communicate
+### Your child can communicate
 
-[Your child already has a voice](/blog/posts/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most) — even if it's not spoken yet.
-
-With patience, the right tools, and a supportive team, many children with nonverbal autism go on to develop words, gestures, signs, or AAC-based communication that allows them to connect with the world in meaningful ways.
-
-And at On Target ABA, we're here to walk that journey with you every step of the way.
+[Your child already has a voice](/blog/posts/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most), even if it isn't spoken yet. With patience, the right tools and a supportive team, many children with nonverbal autism connect with the world through words, gestures, signs or AAC. At On Target ABA, we're here to walk that journey with you.

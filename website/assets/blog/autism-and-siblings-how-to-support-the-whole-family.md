@@ -5,195 +5,211 @@ category: Community & Events
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-and-siblings-how-to-support-the-whole-family/pexels-shvetsa-3771660-1024x683.jpg
 excerpt: When a child receives an autism diagnosis, siblings navigate complex emotions and unique challenges that often go unaddressed.
-read_time: 13 min read
+read_time: 12 min read
 source_url: "https://ontargetaba.com/2026/05/08/autism-and-siblings-how-to-support-the-whole-family/"
 draft: false
 hidden: false
 ---
 # Autism and Siblings: How to Support the Whole Family
 
-### The Children Nobody Talks About
+## How can you support siblings of autistic children?
 
-When an autism diagnosis arrives, the focus lands — understandably, necessarily — on the child who received it. On evaluations, therapy schedules, IEP meetings, insurance authorizations, waitlists. On learning everything there is to know about autism and what it means for your child's future.
+Give each sibling regular one-on-one time with a parent that belongs only to them, and explain autism honestly in words that fit their age. Make sure they have at least one trusted adult they can tell anything to without being judged, and help them meet other kids who have a brother or sister with autism. Let them learn about their sibling without making them responsible for caregiving.
 
-But in the rooms of the same house, other children are also processing what has happened. Watching their parents navigate something unfamiliar and enormous. Noticing that their brother's meltdowns rearrange the family's plans, again. Wondering why their sister gets so much attention. Feeling guilty for feeling that. Stepping up in ways no one asked them to. Feeling things they cannot name.
+## What resources are there for siblings of children with autism?
 
-Siblings of autistic children are among the most overlooked members of the autism family. And yet the research is clear: the sibling experience — the emotional landscape, the long-term impact, the resilience that is possible — depends significantly on how families recognize, name, and respond to what siblings are going through.
+Sibshops are peer support groups for siblings of children with disabilities, offered in many communities and online. The Sibling Support Project runs workshops and resources for brothers and sisters of all ages, and Autism Speaks offers tool kits, community connections and the Autism Response Team. A counselor or therapist who works with autism families can also help.
 
-This blog is for those siblings. And for the parents who love all of their children and are trying to hold everything at once.
+## How does autism affect family relationships and siblings?
 
-### What Research Tells Us About the Sibling Experience
+Siblings of autistic children show higher rates of anxiety, depression and adjustment problems, and some take on caregiving far beyond their age. Many also grow up unusually empathetic and mature, and as adults call the relationship one of the most meaningful of their lives. How it goes depends a lot on how the family talks about autism and responds to what siblings feel, and the strongest predictor of how siblings adjust is their parents' mental health.
 
-The sibling experience in autism families is genuinely complex — and the research reflects that complexity rather than painting a simple picture.
+## The children nobody talks about
 
-Studies consistently find that siblings of autistic children experience higher rates of anxiety, depression, and adjustment difficulties than children in families without a disabled sibling. They are more likely to experience parentification — taking on caregiving or caretaking responsibilities beyond what is typical for their age. They may experience social isolation if friends do not understand their family's situation, or if family commitments limit participation in typical social activities.
+When a child is diagnosed with autism, the family's attention goes to that child, and it has to: evaluations, therapy schedules, IEP meetings, insurance authorizations, waitlists, and learning what autism means for your child's future.
 
-At the same time, many siblings of autistic children demonstrate remarkable qualities — elevated empathy, perspective-taking, tolerance for difference, maturity, advocacy skills, and a deep capacity for relationship. Many adult siblings of autistic people describe their sibling relationship as one of the most formative and meaningful of their lives. The research captures both the burden and the gift — and families who understand both are better equipped to support all of their children.
+Other children in the same house are taking it in too. They watch their parents deal with something new and huge. They notice that their brother's meltdowns cancel the family's plans again. They wonder why their sister gets so much attention, then feel guilty for wondering. Some step up in ways nobody asked them to.
 
-Sibling adjustment tends to be better when:
+Siblings are some of the most overlooked people in autism families, and research shows that how they fare depends a great deal on whether their families notice what they're going through and respond to it. This post is for them, and for parents who love all their children and are trying to hold everything at once.
 
-* Parents communicate openly and age-appropriately about autism
-* Siblings have their own time, attention, and space that belongs to them
-* Families maintain some normalcy and protect time for the whole family
-* Siblings have at least one trusted adult to whom they can express negative feelings without judgment
-* Siblings connect with peers who share similar family experiences
+## What research says about siblings of autistic children
 
-And sibling adjustment tends to be more difficult when:
+Studies consistently find that siblings of autistic children have higher rates of anxiety, depression and adjustment difficulties than children without a disabled sibling. They are more likely to experience parentification, taking on caregiving beyond what is typical for their age. They may also feel isolated if friends don't understand their family, or if family commitments keep them from ordinary social activities.
 
-* Autism is not named or explained — leaving siblings to fill in the blanks with their imagination
-* Siblings feel invisible or secondary to their autistic brother or sister's needs
-* Parents are so depleted that emotional availability for their other children is significantly reduced
-* Siblings carry guilt about their own frustration, resentment, or ambivalence
-* There is no outlet — no language, no peer, no professional — for the complexity of what they feel
+Many of the same siblings show real strengths: empathy, the ability to see another person's point of view, tolerance for difference, maturity, advocacy skills and a deep capacity for relationships. Many adult siblings of autistic people describe the relationship as one of the most formative and meaningful of their lives. Families who understand both the hard parts and the good ones are better able to support all their children.
 
-### The Emotional Landscape Siblings Navigate
+Siblings tend to adjust better when:
 
-Understanding what siblings actually experience — the specific emotional territory they inhabit — is the first step toward supporting them effectively.
+* Parents talk openly about autism in words that fit the child's age
+* Siblings have their own time, attention and space
+* Families keep some normal routines and protect time together
+* Siblings have at least one trusted adult they can tell negative feelings to without being judged
+* Siblings know peers who have similar families
 
-#### Confusion and Uncertainty
+Siblings tend to struggle more when:
 
-Many younger siblings of autistic children experience confusion before they have language for what they are observing. Why does my brother react that way? Why can't my sister come to my birthday party? Why does my family's routine depend so much on someone else's needs?
+* Nobody names or explains autism, so siblings fill in the blanks with their imagination
+* Siblings feel invisible or second to their autistic brother or sister's needs
+* Parents are so worn out they have little emotional energy left for their other children
+* Siblings feel guilty about their own frustration, resentment or mixed feelings
+* They have no outlet for what they feel: no words for it, no peer, no professional
 
-Children need information to make sense of their world. In the absence of information, they construct explanations — and the explanations children construct are often less accurate and more frightening than the truth. Age-appropriate, honest, compassionate communication about autism is one of the most powerful things parents can offer siblings.
+## What siblings feel
 
-#### Mixed and Conflicting Emotions
+Knowing what siblings actually go through is the first step toward helping them.
 
-Siblings of autistic children frequently experience emotions that feel contradictory or shameful: deep love alongside resentment. Fierce protectiveness alongside embarrassment. Pride alongside envy. Loyalty alongside grief for the family they imagined they would have.
+### Confusion
 
-These are not character flaws. They are entirely normal human responses to a genuinely complex situation. The problem is not that siblings feel these things. The problem is when there is no safe place to feel them — when the family culture communicates, explicitly or implicitly, that these feelings are wrong or dangerous.
+Many younger siblings are confused before they have words for what they see. Why does my brother react that way? Why can't my sister come to my birthday party? Why does our routine depend so much on someone else?
 
-When siblings cannot safely name their ambivalence, it goes underground. It comes out sideways — in acting out, in withdrawal, in psychosomatic symptoms, in relationships with peers. What siblings need is the radical permission to feel everything — including the difficult things — without that threatening their fundamental sense of being loved and valued members of the family.
+Children make sense of the world with whatever information they have. When nobody explains, they invent explanations, and those are often less accurate and scarier than the truth. Honest, kind, age-appropriate talk about autism is one of the most helpful things parents can give siblings.
 
-#### Parentification and Excessive Responsibility
+### Mixed feelings
 
-Some siblings — particularly older ones — take on caregiving roles that are beyond what is typical for their age. They help manage meltdowns. They advocate for their sibling in social situations. They modify their own behavior to maintain peace in the household. They suppress their own needs to minimize demand on already-stretched parents.
+Siblings often feel things that seem to contradict each other or feel shameful: love and resentment, fierce protectiveness and embarrassment, pride and envy, loyalty and grief for the family they thought they'd have.
 
-This can produce genuinely admirable qualities — maturity, responsibility, empathy. It can also produce exhaustion, resentment, and a lost childhood. Parents who notice this pattern need to name it gently and clearly: your job is to be a child. The caregiving is ours.
+These are normal reactions to a hard situation. Trouble starts when there is no safe place to feel them, when the family signals, openly or quietly, that those feelings are wrong. Feelings a child can't say out loud tend to come out some other way: acting out, withdrawing, physical symptoms, or problems with friends. Siblings need permission to feel all of it, including the hard parts, while knowing they are still loved and valued.
 
-#### Fear About the Future
+### Too much responsibility
 
-Older siblings and adolescent siblings of autistic children often carry questions about the future that they do not know how to ask. Will I be responsible for my brother when my parents are gone? What does my sister's future look like? What does my own future look like, given this?
+Some siblings, often the older ones, take on caregiving that is beyond their age. They help manage meltdowns, speak up for their sibling with other kids, change their own behavior to keep the peace, and hide their own needs so they don't add to their parents' load.
 
-These questions are real and deserve honest, age-appropriate engagement. Families that avoid them leave siblings to carry the weight of unanswered questions alone.
+That can build maturity, responsibility and empathy. It can also lead to exhaustion, resentment and a lost childhood. If you see this pattern, say it gently and plainly: your job is to be a kid, and the caregiving is ours.
 
-#### Pride and Identity
+### Worry about the future
 
-Many siblings — particularly as they move into adolescence and adulthood — describe their sibling relationship as a source of profound identity, pride, and meaning. They become advocates. They choose helping professions. They develop a perspective on neurodiversity, on acceptance, on the full spectrum of human value that their peers often lack.
+Older siblings and teens often have questions they don't know how to ask. Will I be responsible for my brother when my parents are gone? What will my sister's future look like? What about mine?
 
-This is a genuine gift. It is not a compensation for the hard parts — it coexists with them. And it is worth naming and honoring in the context of the whole sibling experience.
+These questions deserve honest answers at a level the child can handle. When families avoid them, siblings carry the questions alone.
 
-### Talking to Siblings About Autism: Age-Appropriate Guidance
+### Pride and identity
 
-One of the most important things parents can do for siblings is give them information — in language that matches their developmental level, with space for questions and feelings.
+Many siblings, especially as teens and adults, say the relationship shaped who they are and gives them pride and meaning. Some become advocates or choose helping professions. Many understand neurodiversity, acceptance and the worth of every person in a way their peers often don't. That pride sits alongside the hard parts without canceling them out, and it deserves to be recognized.
 
-#### For toddlers and preschoolers (ages 2–5):
+## How to explain autism to siblings at every age
 
-Very young children do not need complex explanations. They need simple, concrete language that answers the questions they are actually asking.
+Siblings need information in language that fits their development, with room for questions and feelings.
+
+### Toddlers and preschoolers (ages 2 to 5)
+
+Very young children need simple, concrete words that answer the questions they're actually asking.
 
 "Your brother's brain works a little differently from yours. Some things are harder for him, like using words when he's upset. That's why he sometimes cries loudly. It doesn't mean anything is wrong with you, and it doesn't mean we love you any less."
 
-At this age, reassurance is more important than information. Young children primarily need to know they are safe, loved, and not responsible for what they observe.
+At this age, reassurance matters more than information. Young children mainly need to know they are safe, loved and not responsible for what they see.
 
-#### For early school age (ages 6–9):
+### Early school age (ages 6 to 9)
 
-Children in this range can handle more information and are beginning to notice how their family differs from others. They may be asked questions by classmates that they do not know how to answer.
+Children this age can take in more and are starting to notice how their family differs from others. Classmates may ask them questions they don't know how to answer.
 
-"Your sister has autism. That means her brain processes things differently — like sounds and changes in routine feel much bigger and more overwhelming to her than they do to you and me. That's why we do some things differently in our family. She's getting therapy to help her learn new skills."
+"Your sister has autism. That means her brain processes things differently. Sounds and changes in routine feel much bigger and more overwhelming to her than they do to you and me. That's why we do some things differently in our family. She's getting therapy to help her learn new skills."
 
-At this age, it can be helpful to practice what to say when friends ask questions — giving children language and confidence for social situations.
+It helps to practice what they can say when friends ask, so they feel ready.
 
-#### For preteens and adolescents (ages 10–17):
+### Preteens and teens (ages 10 to 17)
 
-Older children and teenagers can handle honest, nuanced information — including the honest complexities of autism, of the family experience, and of the future.
+Older kids can handle honest, detailed information, including the hard parts of autism, family life and the future.
 
-"I know this family is harder in some ways than other families. I know there are times you feel invisible or like your needs don't matter as much. I want you to know that is not the truth — even when our actions make it feel that way. I'm sorry for the times we fall short. And I want to hear about what this is like for you."
+"I know this family is harder in some ways than other families. I know there are times you feel invisible or like your needs don't matter as much. I want you to know that is not the truth, even when our actions make it feel that way. I'm sorry for the times we fall short. And I want to hear about what this is like for you."
 
-At this age, the most important thing is not information delivery but genuine conversation — and genuine listening.
+At this age, a real conversation where you mostly listen does more than handing over information.
 
-### Practical Strategies for Supporting Siblings
+## Ways to support siblings of children with autism
 
-**Protect one-on-one time.** Regular, consistent, protected time between a parent and each non-autistic child — time that belongs to them, that is not interrupted by the needs of their sibling — is one of the most powerful interventions available to autism families. It does not need to be long. It needs to be reliable.
+### Protect one-on-one time
 
-**Create safe emotional outlets.** Siblings need at least one trusted adult — a parent, a counselor, a therapist — to whom they can express the full range of what they feel without fear of judgment or the sense that they are being disloyal. Consider connecting siblings with a counselor or therapist who has experience with autism families.
+Regular time between a parent and each non-autistic child, time that belongs to them and isn't interrupted by their sibling's needs, is one of the most helpful things autism families can do. It doesn't need to be long. It needs to happen reliably.
 
-**Connect siblings with peers.** Programs specifically designed for siblings of autistic children — Sibshops, sibling support groups, and other peer-based programs — allow siblings to connect with other children who understand their experience from the inside. This kind of peer connection is protective in ways that adult support cannot fully replicate.
+### Give them a safe place for their feelings
 
-**Name the imbalance and acknowledge it directly.** Many parents hope that if they don't draw attention to the imbalance in attention and resources, their other children won't notice. They notice. And the silence feels worse than the imbalance. Naming it directly — "I know that our family life is more complicated because of your brother's needs, and I know that affects you" — is more helpful than pretending it isn't happening.
+Siblings need at least one trusted adult, whether a parent, counselor or therapist, who can hear everything they feel without judging them or making them feel disloyal. A counselor or therapist with experience in autism families is worth considering.
 
-**Protect family fun.** Autism families sometimes allow the logistical demands of therapy schedules and behavioral management to crowd out the family activities that create connection and joy. Protecting time for whole-family fun — activities chosen with the preferences of all family members in mind — is important both practically and symbolically.
+### Connect them with other siblings
 
-**Teach siblings (without burdening them).** There is a difference between helping a sibling understand their autistic brother or sister — which empowers them — and using a sibling as a co-therapist or behavioral support — which burdens them. Siblings can learn why their sibling behaves the way they do, and how to respond calmly, without being made responsible for outcomes.
+Programs built for siblings of autistic children, such as Sibshops and sibling support groups, let kids meet others who understand their life from the inside. Adults can't fully replace that kind of peer connection.
 
-**Watch for warning signs.** Academic decline, social withdrawal, behavioral changes, somatic complaints (headaches, stomachaches without medical cause), expressions of hopelessness or excessive guilt — these may all signal that a sibling needs more support than the family can provide alone. A referral to a therapist who specializes in siblings of children with disabilities is appropriate and often highly helpful.
+### Say the imbalance out loud
 
-### Supporting Your Own Wellbeing — For the Sake of All Your Children
+Many parents hope their other children won't notice the difference in attention and resources if nobody mentions it. They notice, and the silence feels worse than the imbalance. Saying something like "I know our family life is more complicated because of your brother's needs, and I know that affects you" helps more than pretending.
 
-Parental wellbeing is not peripheral to this conversation. It is central to it.
+### Protect family fun
 
-The most significant predictor of sibling adjustment is parental mental health. Parents who are depleted, anxious, and running on empty have less emotional availability for all of their children — and siblings are particularly likely to suppress their own needs in response to a parent who is clearly overwhelmed.
+Therapy schedules and behavior management can crowd out the activities that bring a family together. Set aside time for things the whole family enjoys, chosen with everyone's preferences in mind.
 
-Caring for yourself — seeking your own support, protecting your own relationships, asking for help — is not a luxury that good parents forgo in service of their children. It is the foundation that makes everything else possible.
+### Teach siblings without burdening them
 
-If you are reading this in the middle of a hard night, with the weight of too many competing needs pressing down on you — please hear this: you are doing something extraordinarily difficult. The fact that you are thinking about your other children, wondering how to support them, looking for guidance — that is an act of love. It is also an act of extraordinary courage to acknowledge that what your family needs extends beyond what you can give alone.
+Helping a child understand their autistic brother or sister gives them confidence. Using them as a co-therapist or behavior helper puts too much on them. Siblings can learn why their sibling acts a certain way and how to respond calmly without being made responsible for how things turn out.
 
-Reach out for support. For yourself. For your marriage or partnership, if you have one. For your other children. The community of families living this experience is larger than you may know — and within it, there is more understanding, more solidarity, and more practical wisdom than any single family can generate on its own.
+### Watch for warning signs
 
-### How On Target ABA Supports the Whole Family
+Falling grades, pulling away from friends, changes in behavior, headaches or stomachaches with no medical cause, hopelessness or heavy guilt can all mean a sibling needs more support than the family can give alone. A therapist who specializes in siblings of children with disabilities is an appropriate referral and often helps a lot.
 
-At On Target ABA, we understand that the child in our care is not separate from their family. They are embedded in relationships — with parents, with siblings, with extended family — that shape and are shaped by everything that happens in therapy.
+## Taking care of yourself helps all your children
 
-Our approach to family-centered care includes:
+The strongest predictor of how siblings adjust is their parents' mental health. Parents who are worn out and anxious have less emotional energy for any of their children, and siblings are especially likely to hide their own needs when they can see a parent is overwhelmed.
 
-Parent training that equips families with the strategies, language, and understanding to carry ABA principles into their homes — reducing the burden on all family members by creating more consistency and predictability across the child's environments.
+Getting your own support, protecting your own relationships and asking for help are what make everything else possible for your family.
 
-Open communication with all family members who are involved in a child's daily life — including guidance, when appropriate, on how to talk to siblings about what they are observing.
+If you're reading this late on a hard night with too many needs pulling at you, you are doing something very difficult. Thinking about your other children and looking for ways to help them is an act of love. It also takes courage to admit your family needs more than you can give alone.
 
-Sensitivity to whole-family context in every clinical decision we make — recognizing that the best outcome for the autistic child is one that sustains the whole family system, not one that optimizes the child's therapy at the expense of everyone else's wellbeing.
+Reach out for support for yourself, for your marriage or partnership if you have one, and for your other children. More families are living this than you may realize, and together they hold more understanding and practical know-how than any one family has alone.
 
-**Connection to resources** — when siblings or parents need support beyond what ABA therapy provides, we help families identify and connect with the right resources, including sibling support programs, family therapy, and parent support groups.
+## How On Target ABA supports the whole family
 
-We believe that supporting a child with autism means supporting the family that loves them. And that means every member of that family.
+At On Target ABA, we see the child in our care as part of a family. Their relationships with parents, siblings and extended family shape therapy, and therapy shapes those relationships.
 
-### Resources for Siblings and Families
+Our family-centered care includes:
 
-**Sibshops** — peer support groups specifically designed for siblings of children with disabilities. Available in many communities and online. Find a Sibshops program at siblingsupport.org.
+Parent training that gives families the strategies, language and understanding to carry ABA principles into the home. More consistency across the child's settings eases the load on everyone in the family.
 
-[**The Sibling Support Project**](https://siblingsupport.org/) — a national program dedicated to the interests of brothers and sisters of people with disabilities. Offers workshops, resources, and connection for siblings of all ages.
+Open communication with every family member involved in the child's daily life, including guidance, when it fits, on how to talk with siblings about what they're seeing.
 
-[**Autism Speaks Family Services**](https://www.autismspeaks.org/) — resources for autism families, including tool kits, community connections, and the Autism Response Team, available at autismspeaks.org.
+Attention to the whole family in every clinical decision. The best outcome for the autistic child is one the whole family can sustain, without giving up everyone else's wellbeing for the child's therapy.
 
-[Sibling Stories](https://www.autismspeaks.org/blog/sibling-of-autism) — books and memoirs written by adult siblings of autistic people, which can be powerful both for adolescent siblings and for parents who want to understand the sibling experience more deeply.
+Connection to resources. When siblings or parents need support beyond ABA therapy, we help families find sibling support programs, family therapy and parent support groups.
 
-### Frequently Asked Questions
+Supporting a child with autism means supporting every member of the family that loves them.
+
+## Resources for siblings and families
+
+Sibshops: peer support groups for siblings of children with disabilities, available in many communities and online. Find a Sibshops program at siblingsupport.org.
+
+[The Sibling Support Project](https://siblingsupport.org/): a national program for brothers and sisters of people with disabilities, with workshops, resources and connection for siblings of all ages.
+
+[Autism Speaks Family Services](https://www.autismspeaks.org/): resources for autism families, including tool kits, community connections and the Autism Response Team, at autismspeaks.org.
+
+[Sibling Stories](https://www.autismspeaks.org/blog/sibling-of-autism): books and memoirs by adult siblings of autistic people, helpful for teen siblings and for parents who want to understand the sibling experience better.
+
+## Frequently asked questions
 
 **Q: How do I explain autism to my young child without scaring them?**
 
-Keep it simple, concrete, and reassuring. Focus on what you know your child is observing — specific behaviors — and give them simple language for why those behaviors happen. Emphasize that their sibling is loved, that they are loved, and that the family is safe. Follow your child's lead — answer the questions they ask without overwhelming them with information they are not yet ready for.
+Keep it simple, concrete and reassuring. Start with the specific behaviors your child sees and give simple words for why they happen. Tell them their sibling is loved, they are loved and the family is safe. Follow their lead and answer what they ask without piling on information they aren't ready for.
 
 **Q: My neurotypical child is acting out and I think it's related to the attention their sibling gets. What should I do?**
 
-Name it. Tell your child that you know the family dynamic is hard sometimes, and that you hear them — even if their behavior is telling you rather than their words. Prioritize one-on-one time. Consider whether a counselor might be helpful. Do not wait for the behavior to resolve on its own.
+Name it. Tell your child you know family life is hard sometimes and that you hear them, even if their behavior is saying it instead of their words. Make one-on-one time a priority and consider whether a counselor might help. Don't wait for the behavior to go away on its own.
 
 **Q: Should I involve siblings in autism therapy or training?**
 
-Age-appropriate sibling involvement can be positive — helping a sibling understand why their brother or sister behaves a certain way, and learning simple supportive responses. What should be avoided is placing caregiving responsibility on a sibling or using them as a behavioral support resource. The line between empowering and burdening is important to maintain.
+Some involvement, matched to their age, can be good: helping a sibling understand why their brother or sister acts a certain way and learning simple ways to respond. Avoid giving a sibling caregiving duties or using them as behavior support. Keep a clear line between empowering them and burdening them.
 
 **Q: My older child has said they resent their sibling's autism. How do I respond?**
 
-With empathy, not correction. Resentment is a completely normal response to a genuinely difficult situation. The worst thing you can do is shame a child for feeling it. Acknowledge the feeling, express your understanding, and create space for the conversation to continue. You might say: "I hear you. I understand why you feel that way. I'm not going to pretend this is always easy. And I love you, and I'm here."
+With empathy instead of correction. Resentment is a normal response to a hard situation, and shaming a child for it is the worst thing you can do. Acknowledge the feeling, tell them you understand and keep the conversation open. You might say: "I hear you. I understand why you feel that way. I'm not going to pretend this is always easy. And I love you, and I'm here."
 
 **Q: Are there long-term negative effects for siblings of autistic children?**
 
-Research shows a mixed picture. Some siblings experience lasting effects — particularly anxiety and depression — especially when their families lacked support and open communication. But many siblings go on to describe their experience as deeply formative in positive ways — developing exceptional empathy, advocacy skills, and a broadened understanding of human difference. The outcome depends significantly on how the family navigates the experience — which is exactly why the strategies in this blog matter.
+The research is mixed. Some siblings have lasting effects, especially anxiety and depression, most often when their families lacked support and open communication. Many others describe the experience as formative in good ways, with strong empathy, advocacy skills and a wider understanding of human difference. Much depends on how the family handles it, which is why the strategies above matter.
 
-At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid.
 
 [→ Contact us to learn about our family-centered approach to ABA therapy](/contact)
 
 [→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)
 
-[→ Read: Autism and mental health — understanding co-occurring conditions](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support)
+[→ Read: Autism and mental health, understanding co-occurring conditions](/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support)
 
 [→ Read: Practical daily life tips for autism caregivers](/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism)
 
-[→ Read: The caregiver skills training program — a free resource every family should know](/blog/posts/the-caregiver-skills-training-program-a-free-evidence-based-resource)
+[→ Read: The caregiver skills training program, a free resource every family should know](/blog/posts/the-caregiver-skills-training-program-a-free-evidence-based-resource)

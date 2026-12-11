@@ -5,65 +5,75 @@ category: Specialized Programs
 author: On Target ABA Team
 hero_image: /assets/blog/images/bcbs-aba-copay-question-double-copays-for-split-rbt-shifts/pexels-tima-miroshnichenko-6694571-scaled-e1787934331129.jpg
 excerpt: When a child receives full-day Applied Behavior Analysis (ABA) therapy at a single location, but the shift is split between two different Registered...
-read_time: 6 min read
+read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/08/28/bcbs-aba-copay-question-double-copays-for-split-rbt-shifts/"
 draft: false
 hidden: false
 ---
-## 🧠 AI Summary:
-
-When a child receives full-day Applied Behavior Analysis (ABA) therapy at a single location, but the shift is split between two different Registered Behavior Technicians (RBTs), families often worry they will be charged multiple copays per day. In insurance billing, copay generation is determined by how claims are structured under standard CPT billing codes rather than the physical number of technicians. This guide explains how Blue Cross Blue Shield (BCBS) and the Federal Employee Program (FEP Blue) process multi-provider days, identifies the structural pitfalls that trigger double billing, and outlines proactive steps to audit your statements.
-
 ## BCBS ABA Copay Question: Double Copays for Split RBT Shifts?
 
-Coordinating a comprehensive care path for an [autism spectrum diagnosis](https://www.astraaba.com/blog/understanding-bcbs-coverage-for-aba-therapy) involves managing a massive volume of structural logistics. Between confirming network boundaries, balancing therapy hours, and securing medical necessity authorizations, parents quickly find themselves functioning as full-time case managers.
+## What should I ask the ABA billing director about split RBT shifts?
 
-However, once therapy is safely underway—such as an intensive program running from 9:00 AM to 3:30 PM directly inside a child’s daycare center—a brand-new financial headache frequently emerges:
+Ask whether their system bundles all of the day's 97153 units onto a single claim form. If the morning RBT and the afternoon RBT each log their session note on their own, the billing software can submit two separate claims for the same day, and the insurer will charge two copays. Raising this before therapy starts is the easiest way to avoid a duplicate charge.
 
-*“Our insurance copay is $35 per visit under FEP Blue. My child stays at the same daycare continuously all day, but two different RBTs from the same ABA provider split the day—one therapist covers the morning shift and another takes over for the afternoon. Will our insurance process this day as a single $35 copay, or will we be hit with two separate $35 copays because two distinct individuals delivered the care?”*
+## Which billing code decides the copay for ABA therapy?
 
-If you are staring at an upcoming[explanation of benefits](https://behavioral-innovations.com/blog/aba-therapy-with-blue-cross-and-blue-shield-bcbs/) (EOB) statement and asking this exact BCBS ABA copay question, understanding the mechanical rules of medical billing is the key to preventing unexpected out-of-pocket expenses.
+Direct 1-on-1 therapy from an RBT is billed under CPT Code 97153, in 15-minute units. When one provider sends one claim for one day under that code, the insurer assigns a single flat per-day copay (e.g., $35), however many hours or technicians were involved. A second copay can apply when a BCBA delivers a different service the same day, billed under Code 97155 or 97156.
 
-The short answer is that it should legally process as a single daily copay, but specific coding choices made by your provider’s billing office can accidentally trigger double billing if they aren’t audited carefully.
+## How do I ask BCBS for a COB review of a double copay?
 
-## 1. How Insurance Claims View “The Split Shift”
+Call the member services number on the back of your insurance card and ask for a formal Coordination of Benefits (COB) review by a claims specialist. Explain that your child never left the daycare center and received one continuous 97153 service, split between two RBTs from a single provider.
 
-To understand why this confusion occurs, you have to look past the physical presence of the therapists and examine how automated claims engines read data. Insurance software does not know—and does not care—that RBT Sarah handled the morning and RBT John handled the afternoon. Instead, the automated system looks at three specific parameters:
+## When two RBTs share one day
 
-1. The Date of Service (DOS): The specific calendar day the service took place.
+Getting care in place after an [autism spectrum diagnosis](https://www.astraaba.com/blog/understanding-bcbs-coverage-for-aba-therapy) takes a lot of logistics. Between checking network rules, balancing therapy hours and getting medical necessity authorizations, many parents end up working as full-time case managers.
 
-2. The Tax ID / NPI Number: The unique identifier of the rendering organization or billing group.
+Once therapy is running, say an intensive program from 9:00 AM to 3:30 PM inside a child's daycare center, a new money question often comes up:
 
-3. [The CPT Billing Code:](https://www.horizonblue.com/providers/policies-procedures/policies/reimbursement-policies-guidelines/applied-behavior-analysis-treatment-autism-spectrum-disorders) The specific procedure code mapped to the session hours.
+*"Our insurance copay is $35 per visit under FEP Blue. My child stays at the same daycare all day, but two different RBTs from the same ABA provider split the day. One covers the morning and another takes the afternoon. Will insurance treat this as one $35 copay, or will we get two separate $35 copays because two people delivered the care?"*
 
-When your child receives 1-on-1 direct therapy from an RBT, the hours are universally billed under CPT Code 97153 (Therapeutic Procedures/Direct Time). This code is billed in 15-minute operational units.
+If you're looking at an upcoming [explanation of benefits](https://behavioral-innovations.com/blog/aba-therapy-with-blue-cross-and-blue-shield-bcbs/) (EOB) and wondering the same thing, knowing how medical billing works will help you avoid surprise costs.
 
-If both RBTs work for the exact same ABA company, the billing department compiles all the 15-minute units accumulated by both technicians throughout that calendar day and submits them onto a single, unified HCFA-1500 claim form under the company’s central National Provider Identifier (NPI) number.
+The short answer is that it should legally process as a single daily copay, but some coding choices in your provider's billing office can trigger double billing if nobody checks them.
 
-Because the[insurance company receives one claim](https://intercaretherapy.com/resources/aba-therapy-cost) from one provider on one day for one continuous code, the software assigns a single, flat per-day copay (e.g., $35). The total volume of hours delivered does not change your baseline cost-share.
+## 1. How insurance claims see a split shift
 
-## 2. Why FEP Blue and BCBS Might Accidentally Charge You Twice
+Claims go through automated software, and it has no idea that RBT Sarah handled the morning and RBT John handled the afternoon. It looks at three things:
 
-While the standard guideline dictates a single daily copay, insurance adjudications are notoriously prone to automated errors. If you review an EOB statement from FEP Blue Basic or a commercial BCBS plan and notice a double charge, it is typically driven by one of two structural billing errors:
+1. The Date of Service (DOS): the calendar day the service took place.
 
-### I. The Multi-Claim Split Error
+2. The Tax ID / NPI Number: the identifier of the rendering organization or billing group.
 
-If the ABA provider’s billing software is not optimized, it may accidentally auto-generate two completely separate claim lines for the exact same day. This occurs if the morning RBT logs their session note independently and the afternoon RBT logs theirs separately, causing the software to submit two distinct claims rather than merging the 15-minute units together. When the insurance system receives two separate claims, its software automatically flags them as two independent visits and hits your account with two copays.
+3. [The CPT Billing Code:](https://www.horizonblue.com/providers/policies-procedures/policies/reimbursement-policies-guidelines/applied-behavior-analysis-treatment-autism-spectrum-disorders) the procedure code tied to the session hours.
 
-### II. Concurrent Billing Code Triggers
+Direct 1-on-1 therapy from an RBT is billed under CPT Code 97153 (Therapeutic Procedures/Direct Time), in 15-minute units.
 
-A double copay is legally allowed and processed if your child receives two completely different categories of behavioral service on the same day.
+If both RBTs work for the same ABA company, the billing department adds up all the 15-minute units from both technicians that day and submits them on one HCFA-1500 claim form under the company's National Provider Identifier (NPI) number.
 
-- The Scenario: If an RBT provides 1-on-1 therapy (Code 97153) in the morning, and the supervising Board Certified Behavior Analyst (BCBA) arrives in the afternoon to conduct a formal, face-to-face program modification or parent-coaching session (billed under Code 97155 or 97156), the system reads these as distinct clinical procedures. Under[standard FEP Blue policy](https://www.fepblue.org/news/2020/10/29/02/03/The-Different-Costs-of-Care) structures, because a specialist performed a separate, higher-tier clinical service alongside direct care, the policy may generate a secondary copay charge for that specific day.
+Because the [insurance company receives one claim](https://intercaretherapy.com/resources/aba-therapy-cost) from one provider on one day for one code, it assigns a single flat per-day copay (e.g., $35). The number of hours delivered doesn't change your cost-share.
 
-## 3. Action Steps to Audit Your ABA Statements
+## 2. Why FEP Blue and BCBS might charge you twice by mistake
 
-To protect your family from paying hundreds of dollars in erroneous duplicate co-pays over a month of intensive childcare, implement this protective administrative checklist:
+The standard is one copay a day, but automated claims processing makes mistakes. If an EOB from FEP Blue Basic or a commercial BCBS plan shows a double charge, it usually comes from one of two billing problems.
 
-- Sync Directly with the ABA Provider’s Billing Office: Before therapy loops begin, contact the clinic’s billing director directly. State explicitly:* “My child’s day is being split between two RBTs. Please verify that your system is configured to bundle all daily 97153 units onto a single claim form, rather than submitting separate, independent shifts.”*
+### I. Two claims for one day
 
-- Request an Itemized Ledger: If you suspect an error, do not pay the invoice immediately. Demand an itemized statement from the provider showing the exact CPT codes, unit counts, and therapist signatures mapped to those calendar dates.
+Some provider billing software creates two separate claims for the same day. This happens when the morning RBT and the afternoon RBT each log their session note separately and the software submits them as two claims instead of merging the 15-minute units. The insurer sees two claims, treats them as two visits and charges two copays.
 
-- File a Formal Coordination of Benefits (COB) Review: If FEP Blue incorrectly assesses two copays for a single day of 97153 care, call the member services number printed on the back of your insurance card. Request a formal claims specialist review, explaining that the child never left the daycare center and received a single, continuous, split-shift behavioral procedure from a singular provider network.
+### II. Different billing codes on the same day
 
-At [On Target ABA](/about), we believe that navigating the complexities of behavioral healthcare should never require a parent to shoulder unnecessary financial stress. Our dedicated clinical intake and billing coordinators manage the health insurance landscape from start to finish.We work directly alongside major commercial networks and federal employee programs like FEP Blue to complete upfront benefits verifications, audit daily code tracking units, and secure clear authorizations. We handle the administrative details seamlessly so your family can focus entirely on celebrating your child’s developmental growth, social communication milestones, and long-term independence.
+A double copay is legally allowed when your child receives two different kinds of behavioral service on the same day.
+
+For example, an RBT provides 1-on-1 therapy (Code 97153) in the morning, and the supervising Board Certified Behavior Analyst (BCBA) comes in the afternoon for a face-to-face program modification or parent-coaching session (billed under Code 97155 or 97156). The system reads these as separate clinical procedures. Under [standard FEP Blue policy](https://www.fepblue.org/news/2020/10/29/02/03/The-Different-Costs-of-Care), a specialist performing a separate, higher-tier service alongside direct care may generate a second copay for that day.
+
+## 3. How to check your ABA statements
+
+Over a month of intensive care, duplicate copays can add up to hundreds of dollars. These steps help you catch them.
+
+- Talk to the provider's billing office first. Before therapy begins, call the clinic's billing director and say something like: *"My child's day is being split between two RBTs. Please confirm your system bundles all daily 97153 units onto a single claim form instead of submitting separate shifts."*
+
+- Ask for an itemized ledger. If you think there's an error, don't pay the invoice right away. Ask the provider for an itemized statement showing the CPT codes, unit counts and therapist signatures for those dates.
+
+- Request a Coordination of Benefits (COB) review. If FEP Blue charges two copays for one day of 97153 care, call the member services number on the back of your insurance card. Ask for a formal claims specialist review and explain that your child never left the daycare center and received one continuous, split-shift service from a single provider.
+
+At [On Target ABA](/about), we don't think parents should carry extra financial stress while getting their child behavioral care. Our intake and billing coordinators handle insurance from start to finish. We work with major commercial networks and federal employee programs like FEP Blue to verify benefits up front, check daily code units and secure clear authorizations, so your family can focus on your child's growth in communication, social skills and independence.

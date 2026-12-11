@@ -5,200 +5,193 @@ category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2026/05/pexels-ann-h-45017-1887995-1024x683.jpg
 excerpt: Families approaching ABA therapy often have numerous questions about what the intervention entails and whether it suits their child.
-read_time: 13 min read
+read_time: 11 min read
 source_url: "https://ontargetaba.com/2026/05/15/your-questions-about-aba-therapy-answered/"
 draft: false
 hidden: false
 ---
 # Your Questions About ABA Therapy — Answered
 
-## You Have Questions. We Have Answers.
+## What is ABA therapy?
 
-When a family first hears the words "ABA therapy" — from a pediatrician, a developmental specialist, another parent, or a search result at 1:00 AM — the questions usually start immediately.
+Applied Behavior Analysis (ABA) is a therapy based on the science of learning and behavior. It helps individuals with autism and other developmental disorders learn skills that improve their quality of life, and it works to reduce behaviors that create safety concerns or get in the way of daily life. Good ABA uses the things a child already enjoys to teach new skills.
 
-_What is it, exactly?_
-_Is it the right thing for my child?_
-_Is it the kind of therapy where they just drill kids at a table?_
-_How long does it take? How often? What does a session look like?_
-_Will my child actually like it?_
-_Will it cost us everything?_
+## What questions should I ask an ABA therapist or BCBA?
 
-These are good questions. They deserve clear, honest answers — not brochure language or clinical jargon that leaves families more confused than when they started.
+Start with caseload: ask how many families each BCBA oversees, since a BCBA with a manageable caseload can review your child's data often and adjust the program when needed. Ask whether the program is built around your child's strengths, challenges and your family's priorities, and whether the approach is play-based. Then ask how parents are trained, whether you can see your child's data, how quickly calls get returned and how long the waitlist is.
 
-This blog is those answers. The real ones. Written for families who are trying to understand whether ABA therapy is right for their child, how to access it, and what to expect when they do.
+## What does an ABA therapist do?
 
-## What Is ABA Therapy?
+Two people usually share the work. The BCBA (Board Certified Behavior Analyst) assesses your child, sets goals, designs the program and supervises it. The RBT (Registered Behavior Technician) works directly with your child, session by session, carrying out that program and collecting data on each goal.
 
-Applied Behavior Analysis — ABA — is a therapy based on the science of learning and behavior. It helps individuals with autism and other developmental disorders learn skills that improve their quality of life. ABA therapy focuses on teaching necessary skills and reducing behaviors that create safety concerns or significantly interfere with daily functioning.
+## How do I start ABA therapy in Ohio?
 
-At its most fundamental level, ABA looks at three things: what happens before a behavior, the behavior itself, and what happens after it. This framework — called the ABC model (Antecedent, Behavior, Consequence) — allows therapists to understand why a behavior is occurring and to design environments and interventions that support more effective, safer, and more independent behavior.
+On Target ABA serves children ages 2 through 12 in Ohio and Utah, with center-based, home-based and school-based services. Call us, fill out the contact form at ontargetaba.com or send us an email; no referral is required, and you don't need a diagnosis first because we do on-site autism evaluations. Ohio has an autism insurance mandate, and our intake team checks your coverage before your child begins.
 
-ABA is a scientific behavioral approach that uses learning techniques and principles to bring about meaningful change. Developmentally centered, ABA capitalizes on learning by increasing opportunities and using the things a child already enjoys to teach them new skills.
+## The questions families ask first
 
-The emphasis on the child's existing interests is important — and it is one of the most common misconceptions about ABA that deserves direct correction. Quality ABA therapy is not about making a child comply with things they find aversive. It is about using what a child already loves as the context for building the skills they need.
+When a family first hears "ABA therapy," whether from a pediatrician, a developmental specialist, another parent or a search result at 1:00 AM, the questions start right away. What is it, exactly? Is it right for my child? Is it the kind of therapy where they drill kids at a table? How long does it take, how often, and what does a session look like? Will my child like it? Will it cost us everything?
 
-## Is ABA Therapy Just Drills and Flashcards?
+Those are fair questions, and they deserve plain answers without brochure language or clinical jargon. This post answers them for families trying to decide whether ABA is right for their child, how to get it and what to expect.
 
-This is one of the most persistent and most damaging [myths about ABA](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know) — and it deserves a direct answer.
+## How does ABA therapy work?
 
-No. Quality ABA therapy is not just drills and flashcards.
+ABA looks at three things: what happens before a behavior, the behavior itself, and what happens after it. This is called the ABC model (Antecedent, Behavior, Consequence). It lets therapists understand why a behavior happens and set up the environment and teaching so a child can act in safer, more effective and more independent ways.
 
-The image of ABA therapy as a child sitting at a table, flipping through picture cards, and responding to prompts — that image describes one specific technique within ABA, called Discrete Trial Training (DTT), which is one tool in a much larger toolkit. It is sometimes used, sometimes not, and when it is used well, it is embedded in a broader program that includes a significant amount of naturalistic, play-based, child-led learning.
+Because it is developmentally centered, ABA creates more chances to learn and builds them around what a child already likes. Many people picture ABA as making a child comply with things they dislike. Good ABA uses what a child loves as the setting for the skills they need.
 
-Modern, quality ABA therapy looks much more like this: a child and their therapist on the floor, playing with toys the child chose, with learning opportunities woven into every natural, enjoyable moment. A child asking for "more bubbles" and receiving more bubbles. A child reaching for a preferred toy and being supported to use words or a communication device before they get it. A child and their therapist playing a game, laughing together, with clinical precision embedded in every interaction.
+## Is ABA therapy just drills and flashcards?
 
-ABA is a scientific behavioral approach that uses learning techniques and principles to bring about meaningful change. Developmentally centered, ABA capitalizes on learning by increasing opportunities and using the things a child already enjoys to teach them new skills. ABA does not implement rigid formats, but rather compassionate, strategic and structured approaches in order to increase comfort for children over time.
+No. This is one of the most persistent and damaging [myths about ABA](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know).
 
-The best ABA therapy doesn't feel like therapy. It feels like play — with purpose.
+The picture of a child at a table flipping through picture cards describes one technique, Discrete Trial Training (DTT). It is one tool among many. Some programs use it and some don't, and when it is used well it sits inside a broader program with a lot of naturalistic, play-based, child-led learning.
 
-## Who Delivers ABA Therapy?
+Modern ABA usually looks like a child and therapist on the floor playing with toys the child picked, with learning built into the fun. A child asks for "more bubbles" and gets more bubbles. A child reaches for a favorite toy and gets support to use words or a communication device first. The two of them play a game and laugh together while the therapist works carefully toward the child's goals.
 
-ABA therapy is delivered by a team with two primary roles.
+ABA avoids rigid formats. It uses compassionate, planned and structured approaches that help children grow more comfortable over time. Done well, it feels like play with a purpose.
 
-**The BCBA — Board Certified Behavior Analyst** — is the clinical supervisor responsible for designing your child's individualized treatment program. The BCBA conducts the intake assessment, sets the goals, selects the strategies, trains the therapy team, reviews data regularly, adjusts the program as your child grows, and meets with families to share progress and discuss priorities. A BCBA has completed graduate-level training in behavior analysis and passed a rigorous national certification examination.
+## Who delivers ABA therapy?
 
-**The RBT — Registered Behavior Technician** — is the trained paraprofessional who works directly with your child, session by session, implementing the program designed by the BCBA. An ABA service provider is a trained professional who applies the principles of behavior analysis to support children with autism in building skills and reducing behaviors that interfere with daily life. RBTs receive supervised training and pass a national competency examination before working with clients independently.
+A team with two main roles.
 
-At On Target ABA, every child has their own dedicated RBT — not shared between multiple children — and a BCBA who carries a deliberately smaller caseload so that they know your child specifically, in detail, and can respond quickly when the program needs adjustment.
+The BCBA, or Board Certified Behavior Analyst, is the clinical supervisor who designs your child's individualized treatment program. The BCBA does the intake assessment, sets goals, chooses strategies, trains the therapy team, reviews data regularly, adjusts the program as your child grows, and meets with your family to talk about progress and priorities. BCBAs have graduate-level training in behavior analysis and have passed a national certification exam.
 
-## What Does a Typical ABA Session Look Like?
+The RBT, or Registered Behavior Technician, is the trained paraprofessional who works directly with your child each session, carrying out the program the BCBA designed. RBTs get supervised training and pass a national competency exam before they work with clients on their own.
 
-This depends on the child, the goals, and the approach — but here is what a session typically involves at a quality ABA provider.
+At On Target ABA, every child has their own dedicated RBT who isn't shared with other children. Our BCBAs carry smaller caseloads on purpose, so they know your child in detail and can respond quickly when the program needs a change.
 
-ABA therapy typically starts with a thorough assessment from a Board Certified Behavior Analyst (BCBA). The BCBA will assess your child's current skills, preferences, and behavior patterns, typically through in-person meetings, observation, and standardized assessments. Based on their findings, the BCBA, along with input from the individual and their family, will set specific, measurable goals to work toward. From there, the behavior analyst will develop a tailored intervention plan that includes strategies and techniques to teach new skills and manage behaviors.
+## What does a typical ABA session look like?
 
-Once therapy begins, a typical session involves:
+It depends on the child, the goals and the approach, but here is the usual pattern at a good provider.
 
-- **Relationship-building.** Especially in early sessions, the RBT spends time simply getting to know the child — learning what motivates them, how they play, what they find rewarding, and how they engage with a new person. The therapeutic relationship is the foundation of everything that follows.
+Therapy starts with an assessment by a BCBA, who looks at your child's current skills, preferences and behavior patterns through in-person meetings, observation and standardized assessments. With input from your child and your family, the BCBA sets specific, measurable goals and writes a plan with the strategies to teach new skills and manage behaviors.
 
-- **Naturalistic learning opportunities.** Embedded in play, daily routines, and activities the child has chosen, the RBT creates frequent, natural opportunities to practice the skills targeted in the child's program.
+Once therapy begins, a session usually includes:
 
-- **Data collection.** Throughout every session, the RBT collects data on the child's performance across their program goals. This data is reviewed by the BCBA regularly and drives clinical decisions.
+- Relationship-building. In early sessions especially, the RBT spends time getting to know your child: what motivates them, how they play, what they find rewarding and how they engage with someone new. Everything else is built on that relationship.
+- Naturalistic learning. During play, daily routines and activities your child picks, the RBT creates frequent chances to practice the skills in your child's program.
+- Data collection. The RBT records how your child does on each goal throughout the session. The BCBA reviews this data regularly and uses it to make clinical decisions.
+- Reinforcement. When your child tries or reaches a target behavior, the RBT gives them something they really want, which makes the behavior more likely to happen again.
+- Family handoff. At the end, the RBT tells you how the session went, what your child worked on and anything worth noting.
 
-- **Reinforcement.** When the child attempts or achieves a target behavior, the RBT provides reinforcement — something the child genuinely wants — that strengthens the behavior and makes it more likely to occur again.
+Sessions typically last between two and four hours, depending on the child's age, needs and the intensity of the program.
 
-- **Family handoff.** At the end of the session, the RBT shares feedback with the parent about how the session went, what the child worked on, and any observations worth noting.
+## What does ABA therapy work on?
 
-Sessions typically last between two and four hours, depending on the child's age, needs, and the intensity of the program.
+ABA helps children with autism build social skills, communication and independence in daily living, which are the skills that make relationships possible. That can include making eye contact, taking turns and having conversations. At On Target ABA, programs target four core areas.
 
-## What Does ABA Therapy Actually Work On?
+### Communication
 
-ABA therapy helps children with autism develop essential social skills, communication abilities, and daily living independence. These skills are crucial for building relationships and interacting with others. This may include making eye contact, taking turns, and engaging in conversations.
+For nonverbal or minimally verbal children, this often means building a first way to communicate, using pictures, devices, signs or words to ask for things, express needs and connect with others. For children with emerging or fluent language, it means social communication: back-and-forth conversation, seeing another person's point of view and pragmatic language.
 
-More specifically, ABA therapy at On Target ABA targets skills across four core domains:
+### Social and play skills
 
-**Communication.** For nonverbal or minimally verbal children, this often means building a first functional communication system — using pictures, devices, signs, or words to make requests, express needs, and engage with others. For children with emerging or fluent language, it means building the social communication skills — conversational reciprocity, perspective-taking, pragmatic language — that make real connection possible.
+Joint attention, imitation, turn-taking, playing with peers, flexible play, starting conversations and making friends. These let children take part in the social world of childhood and beyond.
 
-**Social and play skills.** Joint attention, imitation, turn-taking, peer interaction, flexible play, initiating conversations, making friends — the skills that allow children to participate meaningfully in the social world of childhood and beyond.
+### Emotional regulation
 
-**Emotional regulation.** Building the capacity to recognize, name, and manage difficult emotions — and to access coping strategies in the moment of activation, not just in calm retrospect.
+Learning to recognize, name and manage hard emotions, and to use coping strategies while upset as well as afterward when calm.
 
-**Daily living and independence.** Toileting, dressing, mealtimes, hygiene, community navigation, self-management — the skills that allow children to participate more fully and independently in their daily lives.
+### Daily living and independence
 
-ABA can improve abilities such as completing tasks, communicating, and learning new skills. It can implement maintenance behaviors such as self-control and self-regulation, teach transfer of learned behaviors to new environments, and modify behavioral patterns.
+Toileting, dressing, mealtimes, hygiene, getting around in the community and self-management, so children can do more of their daily lives on their own.
 
-## How Long Does ABA Therapy Take?
+ABA can also build self-control and self-regulation, help children use what they've learned in new places, and change patterns of behavior.
 
-There is no universal answer. Some children make rapid progress and transition out of intensive ABA within a year or two. Others benefit from longer-term support. The goal is always to help your child reach a point where they can thrive with less intensive intervention.
+## How long does ABA therapy take?
 
-The intensity and duration of ABA therapy is individualized — based on the child's age, the complexity of their support needs, and the goals identified in their program. Younger children and children with more significant support needs often receive more intensive programs — fifteen to thirty or more hours per week. Older children or children with less intensive needs may receive fewer hours.
+There's no universal answer. Some children make fast progress and move out of intensive ABA within a year or two. Others benefit from longer support.
 
-What remains constant is the goal: building skills and independence to the point where less intensive support is needed. ABA therapy is not intended to be a permanent dependency. It is intended to build a foundation that allows children to access more of life with less intensive support over time.
+The intensity and length of a program depend on the child's age, how much support they need and their goals. Younger children and children with greater support needs often get fifteen to thirty or more hours per week. Older children or children with lighter needs may get fewer.
 
-## At What Age Should ABA Therapy Start?
+The goal stays the same throughout: build skills and independence until your child can thrive with less intensive support over time.
 
-Most children will start with ABA therapy for autism between the ages of 2 and 6 when their brains are most adaptable to change, or upon initial diagnosis. The young brain is remarkably flexible, constantly creating new pathways and connections.
+## At what age should ABA therapy start?
 
-[Early intervention](/early-intervention-autism-program) — beginning ABA therapy as early as possible — consistently produces the strongest long-term outcomes. This is not because ABA therapy stops working after age six. It is because the neuroplasticity of the young brain makes the formative years an especially powerful window for skill acquisition and lasting change.
+Most children start ABA therapy for autism between the ages of 2 and 6, when their brains adapt most easily, or when they are first diagnosed. A young brain is very flexible and keeps forming new pathways and connections.
 
-That said: it is never too late to begin. ABA therapy is most effective when started before the age of six when the brain is still developing, but it can still be beneficial for older children and autistic adults. Children who begin ABA therapy in middle childhood or adolescence still make meaningful gains. The question is never whether to begin — it is whether to begin now.
+[Early intervention](/early-intervention-autism-program), starting ABA as early as possible, consistently produces the strongest long-term outcomes. ABA keeps working after age six; the early years are simply an especially strong window for learning skills that last.
+
+It's never too late to begin, though. ABA is most effective when started before the age of six, while the brain is still developing, but older children and autistic adults can still benefit, and children who begin in middle childhood or adolescence still make meaningful gains.
 
 At On Target ABA, we serve children ages 2 through 12.
 
-## Will ABA Therapy Take Over Our Family's Schedule?
+## Will ABA therapy take over our family's schedule?
 
-It can feel that way at first, especially with an intensive program. But most families find that the progress their child makes — in communication, behavior, and independence — makes the investment worthwhile.
+It can feel that way at first, especially with an intensive program. Many families rearrange work, childcare and routines around therapy, and we know that's a real cost.
 
-ABA therapy is a significant time commitment — particularly in intensive early intervention programs. Many families rearrange work schedules, childcare arrangements, and routines to accommodate therapy. This is real, and we do not minimize it.
+Most families also find that the skills their child gains, especially in communication and emotional regulation, make daily caregiving easier and more than make up for the time. A child who can reliably say what they need, handle transitions with less distress and do more of their routine on their own leaves the whole family with more room for everything else.
 
-What most families also find is that the skills their child builds in ABA therapy — particularly in communication and emotional regulation — reduce the daily demands of caregiving in ways that more than compensate for the schedule commitment. A child who can communicate their needs reliably, who can navigate transitions with less distress, who can participate more independently in daily routines — that child and their family have more capacity for everything else.
+We also know family life is complicated, so we work with you on a schedule that is clinically meaningful and still manageable.
 
-At On Target ABA, we also recognize that family life is complex, and we work with families to design schedules that are clinically meaningful without being unmanageable.
-
-## Does Insurance Cover ABA Therapy?
+## Does insurance cover ABA therapy?
 
 In most cases, yes.
 
-Many private [insurance companies](/insurance) are required by law to cover ABA therapy for children with autism. All Medicaid plans are required to cover ABA therapy if it is deemed medically necessary for a child under the age of 21 with autism.
+Many private [insurance companies](/insurance) are required by law to cover ABA therapy for children with autism. All Medicaid plans must cover ABA therapy when it is deemed medically necessary for a child under the age of 21 with autism.
 
-Both Ohio and Utah have autism insurance mandates — state laws that require insurance companies to cover autism therapy, including ABA. Most major commercial insurance plans, as well as Medicaid, cover ABA therapy for children with an autism diagnosis.
+Ohio and Utah both have autism insurance mandates, state laws requiring insurers to cover autism therapy, including ABA. Most major commercial plans and Medicaid cover ABA for children with an autism diagnosis.
 
-A good provider will help you navigate this process. At On Target ABA, our intake team handles insurance verification and prior authorization on your behalf. You tell us your insurance, and we find out what you're covered for before your child begins — no surprises.
+At On Target ABA, our intake team handles insurance verification and prior authorization for you. Tell us your insurance and we'll find out what's covered before your child begins. If you're worried about coverage, contact us before deciding ABA is out of reach. In the vast majority of cases, it's covered.
 
-If you have concerns about coverage, contact us before you assume ABA therapy is out of reach. In the vast majority of cases, it is covered.
+## Can my child start ABA therapy without a diagnosis?
 
-## What If My Child Doesn't Have a Diagnosis Yet?
+You don't need a formal diagnosis to contact us. On Target ABA offers on-site autism evaluations, so if your child hasn't been diagnosed yet, we can do the evaluation ourselves and you won't wait months on a hospital waitlist. Contact us and we'll schedule it and go from there.
 
-You do not need to wait for a formal diagnosis to contact us.
+Because we handle evaluation and therapy in one place, many families get from first concern to first session much faster than through traditional referrals.
 
-On Target ABA offers on-site autism evaluations — meaning that if your child does not yet have a diagnosis, we can conduct the evaluation ourselves. You do not need to wait months on a hospital-based waitlist. Contact us directly, and we will schedule the evaluation and move forward from there.
+## How do I know if an ABA provider is good?
 
-Many families find that the path from first concern to first therapy session is significantly shorter at On Target ABA than through traditional referral pathways — because we handle the evaluation and the therapy in one place.
+This question matters a great deal for your child's experience and outcomes. Look for:
 
-## How Do I Know If a Provider Is Good?
+- BCBAs with manageable caseloads. A BCBA who reviews your child's data often and adjusts the program when needed has a caseload they can actually handle. Ask how many families each BCBA oversees.
+- Individualized programs. Your child's program should be built around their strengths, challenges, learning style and your family's priorities, rather than a template used for every child.
+- A naturalistic, play-based approach. You should see an engaged child learning through enjoyable, everyday activities.
+- Family involvement. The best providers treat parents as partners. Family training, where you learn the strategies your child's team uses so you can use them at home, should be a central part of the program.
+- Data transparency. You should be able to see your child's data, understand it and know how it shapes clinical decisions.
+- Responsive communication. Progress updates, same-day call returns and early notice of program changes show a provider takes the family relationship seriously.
+- No excessive waitlist. The best providers work to get families started within weeks, because they understand timeliness is a clinical value.
 
-This is one of the most important questions a family can ask — and the answer matters enormously for your child's experience and outcomes.
+## ABA therapy at On Target ABA
 
-Signs of a quality ABA provider include:
+We believe every family deserves clear answers before they begin, and a team that keeps communicating clearly throughout their child's program.
 
-- **BCBAs with meaningful caseloads.** A BCBA who knows your child specifically — who reviews their data frequently and adjusts their program when needed — is a BCBA with a caseload they can actually manage. Ask how many families each BCBA oversees.
+We built our model around smaller caseloads, no excessive waitlist and real investment in every child and family we serve. Our BCBAs know your child. Our RBTs come to every session prepared, motivated and connected to the children they work with, and we show families we care through consistent, specific follow-through.
 
-- **Programs that are genuinely individualized.** Your child's program should be built around their specific strengths, challenges, learning style, and your family's priorities — not a templated curriculum applied to every child.
+If you still have questions, [call us](/contact). The first conversation is always free, and no question is too small.
 
-- **A naturalistic, play-based approach.** Quality ABA therapy looks like an engaged child learning in natural, enjoyable contexts — not a child sitting at a table doing drills.
+## Quick-reference FAQ
 
-- **Family involvement.** The best ABA providers treat parents as partners, not bystanders. Family training — teaching you the strategies your child's team is using so you can reinforce them at home — should be a central part of any quality program.
+### What age does On Target ABA serve?
 
-- **Data transparency.** You should be able to see your child's data, understand what it means, and know how it is being used to drive clinical decisions.
-
-- **Responsive communication.** You should never be left wondering. Progress updates, same-day call returns, proactive communication about program changes — these are signs of a provider who takes the family relationship seriously.
-
-- **No excessive waitlist.** The best providers work to ensure that families can access services in weeks, not months — because they understand that timeliness is a clinical value.
-
-## ABA Therapy at On Target ABA
-
-At On Target ABA, we believe that every family deserves clear answers before they begin — and a team that continues to communicate clearly throughout their child's program.
-
-We built our model around smaller caseloads, no excessive waitlist, and genuine investment in every child and family we serve. Our BCBAs know your child. Our RBTs show up every session prepared, motivated, and genuinely connected to the children they work with. And our families never wonder whether we care — because we show them, consistently and specifically, that we do. If you still have questions — call us. The first conversation is always free. And no question is too small.
-
-If you still have questions — [call us](/contact). The first conversation is always free. And no question is too small.
-
-## Quick-Reference FAQ
-
-**Q: What age does On Target ABA serve?**
 Children ages 2 through 12.
 
-**Q: What locations does On Target ABA serve?**
-Ohio and Utah, through center-based, home-based, and school-based services.
+### Where does On Target ABA provide services?
 
-**Q: Does On Target ABA accept insurance?**
-Yes — most major insurance plans and Medicaid. Our intake team handles verification on your behalf.
+Ohio and Utah, with center-based, home-based and school-based services.
 
-**Q: Do I need a diagnosis to contact On Target ABA?**
-No. We offer on-site autism evaluations. Contact us regardless of where you are in the diagnostic process.
+### Does On Target ABA accept insurance?
 
-**Q: What is the difference between an RBT and a BCBA?**
-The BCBA designs and supervises your child's program. The RBT delivers the day-to-day therapy under BCBA supervision.
+Yes, most major insurance plans and Medicaid. Our intake team handles verification for you.
 
-**Q: How do I get started?**
-Call us, fill out our contact form at ontargetaba.com, or send us an email. No referral required. The first conversation is free and carries no obligation.
+### Do I need a diagnosis to contact On Target ABA?
+
+No. We offer on-site autism evaluations, so contact us wherever you are in the diagnostic process.
+
+### What is the difference between an RBT and a BCBA?
+
+The BCBA designs and supervises your child's program. The RBT delivers the day-to-day therapy under the BCBA's supervision.
+
+### How do I get started?
+
+Call us, fill out the contact form at ontargetaba.com or send us an email. No referral is required. The first conversation is free and carries no obligation.
 
 ---
 
-_At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_On Target ABA serves children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid._
 
-[→ Contact us to take the first step — no referral needed](/contact)
-[→ Read: How to get started with ABA therapy at On Target ABA — a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
-[→ Read: ABA therapy myths vs. facts — what every family should know](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know)
-[→ Read: What is Pivotal Response Treatment (PRT)?](/blog/posts/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families)
-[→ Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)
+[Contact us to take the first step, no referral needed](/contact)
+[Read: How to get started with ABA therapy at On Target ABA, a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)
+[Read: ABA therapy myths vs. facts, what every family should know](/blog/posts/myths-about-aba-therapy-what-parents-should-really-know)
+[Read: What is Pivotal Response Treatment (PRT)?](/blog/posts/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families)
+[Read: When it comes to your child's progress, we move mountains](/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains)

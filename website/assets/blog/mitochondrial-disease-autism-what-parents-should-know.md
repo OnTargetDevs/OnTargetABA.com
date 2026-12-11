@@ -12,98 +12,68 @@ hidden: false
 ---
 # Mitochondrial Disease & Autism: Understanding the Connection
 
-### AI Summary
+## Is there a link between mitochondrial disease and autism?
 
-Some children with mitochondrial disease may also have autism, while others may only show a few overlapping symptoms—or none at all. This blog explains the relationship between autism and mitochondrial disorders in a simple, parent-friendly way. Although research is still developing, we break down what families need to know, what symptoms may appear together, and why every child's profile is unique. On Target ABA is here to help families understand complex topics with clarity, compassion, and support.
+There is some overlap, but research is still evolving and having both conditions is uncommon. The two can overlap because both involve the brain and the body's energy systems. Scientists still need more research to fully understand the connection.
 
-### Mitochondrial Disease & Autism: What Parents Should Know
+## Can a child have both mitochondrial disease and autism?
 
-When your child receives an autism diagnosis, it's natural to explore what else might be contributing to their symptoms or behaviors. One question some families ask is:
+Yes, it's possible, but it's rare. Some children with mitochondrial disease meet full criteria for autism spectrum disorder (ASD). Others show a few autism-like signs, and some have no autism-related symptoms at all.
 
-**"Is there a relationship between mitochondrial disease and autism?"**
+## What is mitochondrial dysfunction, and do most children with autism have it?
 
-The answer is complex — but we're here to explain it in a simple, supportive way.
+Mitochondria are tiny "energy factories" inside our cells. When they don't work the way they should, a child may have fatigue, muscle weakness, or developmental differences, and this is known as a mitochondrial disease. Most children with autism do not have a mitochondrial disease, though a small number have both.
 
-### What Are Mitochondria, and Why Do They Matter?
+## Why parents ask about this
 
-Mitochondria are tiny "energy factories" inside our cells. They help the body produce energy so muscles, organs, and tissues can work properly.
+After an autism diagnosis, it's natural to wonder what else might be contributing to your child's symptoms or behaviors. Some families want to know whether mitochondrial disease plays a part. The answer is complicated, so here is a plain walk through what's known.
 
-When the mitochondria don't work the way they should, a child may experience things like fatigue, muscle weakness, or developmental differences. This is known as a mitochondrial disease.
+### What mitochondria do
 
-### Can a Child Have Both Mitochondrial Disease and Autism?
+Mitochondria help the body make energy so muscles, organs, and tissues can work properly. A child whose mitochondria don't work well may show fatigue, muscle weakness, or developmental differences.
 
-Yes — it's possible, but it's rare.
+### The ways the two conditions can show up together
 
-Here's what research shows so far:
+Here's what research shows so far about children with mitochondrial disease:
 
-#### 1. A child with a mitochondrial disease may also have autism.
-
-Some children meet full criteria for autism spectrum disorder (ASD).
-
-#### 2. A child with mitochondrial disease may show some autism-like signs.
-
-This may include things like differences in communication, challenges with social skills, or repetitive behaviors — but not enough for a full [ASD diagnosis](/blog/posts/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child).
-
-#### 3. A child may have mitochondrial disease with no autism-related symptoms at all.
+1. Some also have autism and meet full criteria for ASD.
+2. Some show autism-like signs, such as differences in communication, trouble with social skills, or repetitive behaviors, without enough of them for a full [ASD diagnosis](/blog/posts/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child).
+3. Some have no autism-related symptoms at all.
 
 Every child's presentation is unique.
 
-### What About Children With Autism? Do They Have Mitochondrial Disease?
+### When a child with autism also has mitochondrial disease
 
-Most children with autism do NOT have a mitochondrial disease.
-
-But a small number may experience both conditions. When autism and mitochondrial disease occur together, children may also show additional medical challenges, such as:
+When the two occur together, children may also have other medical challenges, such as:
 
 * Epilepsy or seizures
 * Low or high muscle tone
 * Movement disorders
 * Fatigue or muscle weakness
 
-These symptoms vary significantly from child to child.
+These vary a lot from child to child.
 
-### Is There a Strong Link Between Autism and Mitochondrial Disease?
+### How strong the link is
 
-Right now, the research is still evolving.
+[Autism Speaks](https://www.autismspeaks.org/medical-conditions-associated-autism) notes that interest in this topic is growing, but the link is still considered rare and not fully understood.
 
-Here's what we know:
+### What parents should take away
 
-* Having _both_ conditions is **uncommon**.
-* Some overlaps exist because both involve brain and body energy systems.
-* Scientists still need more research to fully understand the connection.
+An autism diagnosis does not mean your child has mitochondrial disease, and a mitochondrial disease diagnosis does not mean autism will develop. Each child's medical and developmental profile is unique.
 
-Resources like [Autism Speaks](https://www.autismspeaks.org/medical-conditions-associated-autism) note that while interest in this topic is growing, the link is still considered rare and not fully understood.
-
-### What Parents Should Take Away
-
-If your child has autism, it does not mean they have mitochondrial disease.
-
-If your child has mitochondrial disease, it does not automatically mean autism will develop.
-
-Each child's medical and developmental profile is unique.
-
-The best next step is always to:
+Good next steps are to:
 
 * Work closely with your pediatrician
 * Share any medical, developmental, or behavioral concerns
 * Ask about genetic or metabolic testing if recommended
 * Continue early intervention supports like ABA therapy
 
-### How On Target ABA Supports Families
+### How On Target ABA supports families
 
-At On Target ABA, we work with children across a wide range of developmental profiles. Whether your child has autism alone or autism with co-occurring medical conditions, our goal is the same:
+We work with children across a wide range of developmental profiles. Whether your child has autism alone or autism along with other medical conditions, we aim to help them grow and communicate in a way that fits their individual needs.
 
-To help them grow, communicate, and thrive in a way that honors their individual needs.
+You can learn more about our center-based services in [Cleveland](https://share.google/dpzR0R5ldtOEAfjvm), [Columbus](https://share.google/CmsVDQqunQE4YPJR5), [Worthington](https://share.google/jTY0n61TqQLWacZLQ), and [Utah](https://share.google/yIbLn4u7L4lJhfTAM). For more reading, the CDC has an autism overview at [https://www.cdc.gov/autism](https://www.cdc.gov/autism).
 
-Families can learn more about our center-based services in:
+### Final thoughts
 
-[Cleveland](https://share.google/dpzR0R5ldtOEAfjvm) • [Columbus](https://share.google/CmsVDQqunQE4YPJR5) • [Worthington](https://share.google/jTY0n61TqQLWacZLQ) • [Utah](https://share.google/yIbLn4u7L4lJhfTAM)
-
-And here's a trusted external resource for additional reading:
-
-CDC Autism Overview → [https://www.cdc.gov/autism](https://www.cdc.gov/autism)
-
-### Final Thoughts
-
-Autism and mitochondrial disease can occur together, but it is rare — and every child's experience looks different. What matters most is having a supportive team, a clear plan, and therapies tailored to your child's strengths.
-
-[On Target ABA](/our-process) is here to walk this journey with you.
+Autism and mitochondrial disease can occur together, though it's rare, and every child's experience looks different. A supportive team, a clear plan, and therapy built around your child's strengths help most. [On Target ABA](/our-process) is here to walk this journey with you.

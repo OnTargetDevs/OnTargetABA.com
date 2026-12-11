@@ -12,144 +12,152 @@ hidden: false
 ---
 # Autism and Heart Health: What New Research Means for Your Child's Long-Term Wellbeing
 
-## AI Summary
+## Is autism linked to high blood pressure?
 
-New research from the American Heart Association and Autism Speaks reveals that autistic people face significantly higher risks for heart disease, high blood pressure, and diabetes compared to the general population. A joint fellowship program is now funding researchers to close critical gaps in cardiovascular care for the autism community. This blog breaks down what the research means, why it matters, and how families raising children with autism can take a proactive whole-child approach to long-term health.
+Yes. Autistic people are significantly more likely to have high blood pressure than the general public. Studies have consistently found higher rates of high blood pressure, obesity, and type 2 diabetes in autistic people than in neurotypical peers, yet autistic people are less likely to get adequate cardiovascular screening and preventive care.
 
----
+## Does autism affect the heart?
 
-## What the New Research Is Saying
+Autistic people are significantly more likely to have heart disease than the general public. A 2023 review of studies published in JAMA Pediatrics found that people with autism have a higher risk of developing cardiometabolic diseases. Researchers are also concerned about cerebrovascular health, which covers blood flow in the brain and stroke risk.
 
-### The American Heart Association and Autism Speaks Are Joining Forces
+## Can autism cause high blood pressure?
 
-In a landmark collaboration, [the American Heart Association (AHA) and Autism Speaks have announced a joint fellowship program](https://www.autismspeaks.org/news/request-applications-research-cardiovascular-health-autism) funding predoctoral and postdoctoral researchers studying the connections between autism and cardiovascular and brain health. The initiative &mdash; which includes 2027 fellowship awards &mdash; is part of a broader, multi-million dollar effort to address what researchers are calling a critical and underserved area of autism health care.
+Researchers do not yet fully understand why the risk is higher. Several factors may contribute: less physical activity, food selectivity, poor sleep, chronic stress and anxiety, the metabolic side effects of some medications, and barriers to regular health care.
 
-The goal is not just discovery. A key emphasis of this program is implementation science &mdash; the study of how evidence-based approaches can be translated into real-world care, in clinics and communities where families actually are. Because knowing something works in a lab is not enough. Families need that knowledge to reach their child's pediatrician, their school team, and their therapy providers.
+## Do autistic children have high blood pressure?
 
-### What the Studies Are Finding
+Most children with autism will not develop serious cardiovascular problems in childhood. The patterns that lead to heart disease in adults often begin early, though, so ask your child's pediatrician about blood pressure monitoring at well-child visits, along with sleep, diet, and physical activity.
 
-The research connecting autism to cardiovascular risk is not brand new &mdash; but it is accelerating. A 2023 review of studies published in JAMA Pediatrics found that people with autism have a higher risk of developing cardiometabolic diseases. Additional studies have consistently identified elevated rates of high blood pressure, obesity, and type 2 diabetes in autistic individuals compared to neurotypical peers.
+## About this research
 
-Here is a snapshot of what the emerging research shows:
+New research from the American Heart Association and Autism Speaks shows that autistic people face significantly higher risks for heart disease, high blood pressure, and diabetes than the general population. A joint fellowship program now funds researchers working to close gaps in cardiovascular care for the autism community. Below is what the research says and how families can look after their child's health over the long run.
 
-* Autistic people are significantly more likely to experience heart disease and high blood pressure than the general public.
-* Cardiometabolic conditions &mdash; including obesity, insulin resistance, and metabolic syndrome &mdash; appear at higher rates in the autism community.
-* Cerebrovascular health, which includes brain blood flow and stroke risk, is also an area of growing concern.
-* Despite these elevated risks, autistic individuals are less likely to receive adequate cardiovascular screening and preventive care.
-* There are significant health equity gaps &mdash; meaning autistic people do not always have access to the same quality of cardiovascular care as the rest of the population.
+## What the new research says about autism and heart disease
 
-These are not small statistics. They represent real families, real children, and real futures that depend on the medical community catching up to what the data is showing.
+### The American Heart Association and Autism Speaks are working together
 
-## Why Are Autistic People at Higher Risk?
+[The American Heart Association (AHA) and Autism Speaks have announced a joint fellowship program](https://www.autismspeaks.org/news/request-applications-research-cardiovascular-health-autism) that funds predoctoral and postdoctoral researchers studying how autism relates to cardiovascular and brain health. The initiative, which includes 2027 fellowship awards, is part of a larger multi-million dollar effort in an area of autism care that researchers call critical and underserved.
 
-Researchers are still working to fully understand the mechanisms, but several factors may contribute to the elevated cardiovascular risk in autistic individuals:
+The program puts weight on implementation science, the study of how evidence-based approaches make it into everyday care in the clinics and communities where families live. A finding that works in a lab helps no one until it reaches a child's pediatrician, school team, and therapy providers.
 
-* **Sedentary behavior** &mdash; many autistic children and adults engage in less physical activity due to sensory sensitivities, social barriers, or limited access to inclusive recreational programs.
-* **Dietary patterns** &mdash; food selectivity is extremely common in autism and can lead to nutritional imbalances that affect metabolic health over time.
-* **Sleep disruption** &mdash; sleep problems affect up to 80% of autistic children, and chronic poor sleep is a well-established risk factor for cardiovascular disease.
-* **Chronic stress and anxiety** &mdash; high rates of anxiety in autism may contribute to elevated cortisol levels and long-term cardiovascular strain.
-* **Medication effects** &mdash; some medications used to manage co-occurring conditions in autism, including certain antipsychotics, carry known metabolic side effects.
-* **Barriers to care** &mdash; communication differences, sensory sensitivities in clinical settings, and lack of provider training can all make it harder for autistic individuals to access consistent healthcare.
+### What the studies are finding
 
-Understanding these pathways is exactly what the AHA and Autism Speaks fellowships are designed to investigate &mdash; so that interventions can be developed that actually work for autistic people and their families.
+Research connecting autism to cardiovascular risk has been around for a while, and it is picking up speed. A 2023 review of studies published in JAMA Pediatrics found that people with autism have a higher risk of developing cardiometabolic diseases. Other studies have consistently found higher rates of high blood pressure, obesity, and type 2 diabetes in autistic individuals compared to neurotypical peers.
 
-## What This Means for Parents of Young Children with Autism
+The research so far shows that:
 
-If your child was recently diagnosed with autism &mdash; or has been receiving services for years &mdash; you may be wondering what this research means for you right now. Here is what we would encourage every autism family to consider.
+* Autistic people are significantly more likely to have heart disease and high blood pressure than the general public.
+* Cardiometabolic conditions, including obesity, insulin resistance, and metabolic syndrome, appear at higher rates in the autism community.
+* Cerebrovascular health, which includes brain blood flow and stroke risk, is a growing concern.
+* Despite these risks, autistic individuals are less likely to receive adequate cardiovascular screening and preventive care.
+* Autistic people do not always have access to the same quality of cardiovascular care as everyone else.
 
-### Start the Conversation with Your Pediatrician Early
+## Why are autistic people at higher risk?
 
-Cardiovascular health is not just an adult concern. The habits, patterns, and health markers established in childhood lay the foundation for lifetime health. That means now is the time to talk to your child's pediatrician about:
+Researchers are still working out the mechanisms, but several factors may play a part:
+
+* Sedentary behavior. Many autistic children and adults get less physical activity because of sensory sensitivities, social barriers, or few inclusive recreation programs nearby.
+* Diet. Food selectivity is extremely common in autism and can lead to nutritional imbalances that affect metabolic health over time.
+* Sleep. Sleep problems affect up to 80% of autistic children, and chronic poor sleep is a well-established risk factor for cardiovascular disease.
+* Stress and anxiety. High rates of anxiety in autism may raise cortisol levels and strain the heart and blood vessels over the long term.
+* Medication. Some medications used for co-occurring conditions, including certain antipsychotics, have known metabolic side effects.
+* Barriers to care. Communication differences, sensory sensitivities in clinics, and gaps in provider training can make consistent health care harder to get.
+
+The AHA and Autism Speaks fellowships are meant to study these pathways so researchers can develop interventions that work for autistic people and their families.
+
+## What this means for parents of young children with autism
+
+Whether your child was just diagnosed or has been in services for years, here is what we would encourage every autism family to think about.
+
+### Start the conversation with your pediatrician early
+
+Heart health matters in childhood too. Habits and health markers set in the early years shape health for life, so now is a good time to ask your child's pediatrician about:
 
 * Blood pressure monitoring at well-child visits
-* Cholesterol and blood sugar baseline levels, especially if there is a family history of heart disease or diabetes
-* Weight and BMI trends over time, without stigma or shame &mdash; just information
-* Sleep health and whether your child is getting adequate, quality rest
-* Physical activity levels and any barriers to movement your child faces
+* Baseline cholesterol and blood sugar levels, especially if heart disease or diabetes runs in the family
+* Weight and BMI trends over time, treated as information with no stigma or shame
+* Sleep, and whether your child is getting enough good rest
+* How active your child is and what gets in the way of movement
 
-You do not need to wait for a problem to appear. Proactive conversations with your child's medical team are one of the most powerful things you can do.
+You do not need to wait for a problem to show up before raising these questions with your child's medical team.
 
-### Pay Attention to Diet &mdash; With Grace and Strategy
+### Pay attention to diet, gently and with a plan
 
-Food selectivity in autism is real, it is common, and it is not a parenting failure. Many children with autism have genuine sensory aversions to textures, temperatures, and flavors that make expanding their diet genuinely difficult. But over time, a highly restricted diet can affect metabolic health.
+Food selectivity in autism is common, and it is not a parenting failure. Many autistic children have real sensory aversions to certain textures, temperatures, and flavors, which makes expanding their diet hard. Over time, though, a very restricted diet can affect metabolic health.
 
 Some strategies that can help:
 
-* Work with an occupational therapist who specializes in feeding therapy to gradually expand food acceptance.
-* Focus on increasing fiber, vegetables, and whole grains rather than eliminating favorite foods entirely.
-* Use positive reinforcement strategies &mdash; including ABA-based feeding programs &mdash; to build new food associations without pressure or force.
-* Consult with a registered dietitian who has experience working with autistic children.
+* Work with an occupational therapist who specializes in feeding therapy to slowly widen the foods your child accepts.
+* Add fiber, vegetables, and whole grains instead of taking away favorite foods.
+* Use positive reinforcement, including ABA-based feeding programs, to build new food associations without pressure or force.
+* See a registered dietitian who has experience with autistic children.
 
-Small, sustainable changes over time make a far bigger difference than sudden dietary overhauls.
+Small changes you can keep up do far more than a sudden overhaul.
 
-### Prioritize Movement in Ways That Feel Good to Your Child
+### Find movement your child enjoys
 
-Exercise does not have to mean team sports or gym class. For many autistic children, movement looks different &mdash; and that is perfectly okay. What matters is that it is consistent and enjoyable.
+Exercise does not have to mean team sports or gym class. For many autistic children movement looks different, and that is fine as long as it happens regularly and they enjoy it.
 
-* Sensory-friendly swimming, trampolining, cycling, and hiking are excellent options for many autistic children.
-* Movement breaks built into the daily routine, even short ones, add up significantly over time.
-* ABA therapy often incorporates movement and activity naturally into skill-building, play, and community-based learning.
+* Sensory-friendly swimming, trampolining, cycling, and hiking work well for many autistic children.
+* Short movement breaks built into the day add up over time.
+* ABA therapy often brings movement into skill-building, play, and community-based learning.
 
-The goal is not performance. It is building a body that stays healthy and a child who associates movement with joy &mdash; not obligation.
+The aim is a healthy body and a child who connects movement with fun.
 
-### Take Sleep Seriously
+### Take sleep seriously
 
-If your [child struggles with sleep](/blog/posts/autism-and-sleep-why-children-struggle-and-what-actually-helps) &mdash; and many autistic children do &mdash; this is worth prioritizing, not just for their behavior and learning, but for their long-term cardiovascular health. Chronic sleep deprivation in childhood is linked to higher rates of obesity, hypertension, and metabolic dysfunction.
+Many autistic children [struggle with sleep](/blog/posts/autism-and-sleep-why-children-struggle-and-what-actually-helps), and it is worth working on for their behavior, their learning, and their heart health later in life. Chronic sleep deprivation in childhood is linked to higher rates of obesity, hypertension, and metabolic dysfunction.
 
-Talk to your child's physician about sleep hygiene strategies, melatonin if appropriate, and any sensory or anxiety-related barriers to sleep your child may be experiencing. ABA therapy can also address bedtime routine behaviors directly and effectively.
+Talk to your child's physician about sleep hygiene, melatonin if appropriate, and any sensory or anxiety-related problems that keep your child up. ABA therapy can also work directly on bedtime routine behaviors.
 
-## The Whole-Child Approach: Why ABA Therapy Is Part of This Conversation
+## How ABA therapy fits into whole-child health
 
-At first glance, ABA therapy and cardiovascular health might seem like an unlikely pairing. But they are more connected than most people realize.
+ABA therapy and heart health might seem like an odd pair, but they are closely connected.
 
-ABA therapy &mdash; Applied Behavior Analysis &mdash; is the gold standard evidence-based treatment for autism. And while its most visible focus is on communication, behavior, and daily living skills, its impact extends far beyond those categories.
+Applied Behavior Analysis (ABA) is the gold standard evidence-based treatment for autism. Its best-known focus is communication, behavior, and daily living skills, and its effects reach well past those areas:
 
-Here is how ABA therapy contributes to the kind of whole-child health that this research is calling for:
+* Routines. ABA helps children build and keep predictable daily routines, including regular sleep, mealtimes, and physical activity. Routine is deeply protective for cardiovascular health.
+* Less stress and anxiety. Teaching functional communication and emotional regulation lowers the chronic stress that adds to cardiovascular risk over time.
+* Feeding programs. Board Certified Behavior Analysts (BCBAs) and ABA therapists often work on food acceptance, widening a child's diet in a gradual, positive, data-driven way.
+* Physical activity. ABA in natural environments often includes play-based and community-based activities that get kids moving.
+* Independence and self-care. As children gain daily living skills, they can take more part in their own health care: understanding medical visits, describing symptoms, and following health routines.
+* Family coaching. ABA programs coach caregivers too, so the habits started in therapy carry on at home every day.
 
-* **Routine building** &mdash; ABA helps children develop and maintain predictable daily routines, including consistent sleep schedules, mealtimes, and physical activity patterns. Routine is deeply protective for cardiovascular health.
-* **Stress and anxiety reduction** &mdash; by teaching children functional communication and emotional regulation skills, ABA reduces the chronic stress load that contributes to cardiovascular risk over time.
-* **Feeding and dietary programs** &mdash; Board Certified Behavior Analysts (BCBAs) and ABA therapists frequently work on food acceptance, expanding dietary variety in a gradual, positive, data-driven way.
-* **Physical activity integration** &mdash; ABA therapy in natural environments often includes play-based and community-based activities that naturally incorporate movement.
-* **Independence and self-care** &mdash; as children build independence in daily living skills, they become better equipped to participate in their own health care &mdash; understanding medical visits, communicating symptoms, and following health routines.
-* **Family education and support** &mdash; ABA programs coach caregivers too, which means the healthy habits started in therapy can be reinforced at home every single day.
+## How On Target ABA supports whole-child health
 
-We see the whole child. Always.
+At On Target ABA, we care about the life a child is building at home, at school, in the community, and in their body, as well as what they can do in our center.
 
-## How On Target ABA Supports Whole-Child Health
+Our [clinical team of BCBAs](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) works with families, pediatricians, school teams, and other providers so that every child's plan reflects their full range of needs. When research like this shows the health stakes are higher and broader than we once thought, we take it seriously. We fold it into how we think about whole-child care, raise it in our conversations with families, and advocate for every child we serve to get the support they need.
 
-At On Target ABA, we are not just focused on what a child can do in our center. We are focused on the life they are building &mdash; at home, at school, in their community, and in their body.
+We serve children ages 2 to 12 across Ohio and Utah, and most insurance is accepted. If you have questions about your child's ABA program, how our services fit into your child's overall health, or how to reach our clinical team, we would love to hear from you.
 
-Our [clinical team of BCBAs](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) works collaboratively with families, pediatricians, school teams, and other providers to ensure that every child's plan reflects their full range of needs. When research like this comes out &mdash; research that tells us the health stakes are higher and broader than we once thought &mdash; we take it seriously. We update how we think about whole-child care. We bring it into our conversations with families. And we advocate for every child we serve to have access to the support they need.
-
-We serve children ages 2 to 12 across Ohio and Utah. Most insurance is accepted. If you have questions about your child's ABA program, how our services fit into a whole-child health approach, or how to connect with our clinical team, we would love to hear from you.
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 **Q1: Should I be worried about my young child's heart health if they have autism?**
 
-The research is not a reason to panic &mdash; it is a reason to be proactive. Most children with autism will not develop serious cardiovascular problems in childhood. But the patterns that lead to adult cardiovascular disease often begin early. Talking to your pediatrician about baseline health monitoring, sleep, diet, and physical activity now is a smart, informed step that costs nothing and could make a real difference over time.
+There is no reason to panic, and good reason to plan ahead. Most children with autism will not develop serious cardiovascular problems in childhood, but the patterns behind adult heart disease often start early. Talking to your pediatrician now about baseline health checks, sleep, diet, and physical activity costs nothing and could make a real difference over time.
 
 **Q2: Are the cardiovascular risks the same for all autistic people?**
 
-Not necessarily. The research suggests elevated risk across the autism spectrum, but the magnitude may vary based on individual factors including co-occurring conditions, medication use, diet, activity level, sleep quality, and access to healthcare. This is one of the reasons the AHA and Autism Speaks fellowships are so important &mdash; the more we understand individual risk factors, the better we can tailor prevention and care.
+Not necessarily. The research points to higher risk across the autism spectrum, but how much higher may depend on co-occurring conditions, medication use, diet, activity level, sleep quality, and access to health care. The AHA and Autism Speaks fellowships aim to learn more about these individual risk factors so prevention and care can be better tailored.
 
 **Q3: Can ABA therapy actually help with diet and physical activity?**
 
-Yes, absolutely. ABA therapy is a highly flexible, individualized approach that can address a wide range of behaviors &mdash; including feeding behaviors, activity avoidance, and daily health routines. Many ABA programs include specific protocols for food acceptance and physical activity engagement, particularly for children with significant sensory sensitivities or behavioral patterns that limit participation.
+Yes. ABA therapy is flexible and individualized, so it can address feeding behaviors, activity avoidance, and daily health routines. Many ABA programs include specific protocols for food acceptance and physical activity, especially for children whose sensory sensitivities or behavior patterns limit what they join in.
 
 **Q4: What is implementation science and why does it matter for autism families?**
 
-Implementation science is the study of how research findings can be effectively put into practice in real-world settings &mdash; clinics, schools, and communities. It matters because many excellent research discoveries never actually reach the people who need them. The AHA and Autism Speaks fellowship program's emphasis on implementation science means the goal is not just to produce new knowledge, but to ensure that knowledge changes how autistic people are actually cared for. That is a meaningful commitment.
+Implementation science studies how research findings get put into practice in clinics, schools, and communities. Many good discoveries never reach the people who need them. Because the AHA and Autism Speaks fellowship program emphasizes implementation science, its goal includes changing how autistic people are actually cared for, beyond producing new knowledge.
 
 **Q5: Where can I learn more about the AHA and Autism Speaks cardiovascular research initiative?**
 
-You can visit AutismSpeaks.org and the American Heart Association's website at heart.org for the latest information on the fellowship program and related research. Your child's pediatrician or developmental specialist may also be able to point you toward current clinical guidelines as they evolve.
+Visit AutismSpeaks.org and the American Heart Association's website at heart.org for the latest on the fellowship program and related research. Your child's pediatrician or developmental specialist may also be able to point you to current clinical guidelines as they change.
 
 ---
 
-At On Target ABA, we serve children ages 2&ndash;12 across Ohio and Utah, providing evidence-based ABA therapy that builds real skills in real places. Most insurance is accepted. If you have questions about how ABA therapy supports your child's whole-child health and wellbeing, reach out to our team today &mdash; because every child deserves care that sees all of who they are.
+On Target ABA serves children ages 2 to 12 across Ohio and Utah with evidence-based ABA therapy that builds real skills in real places. Most insurance is accepted. If you have questions about how ABA therapy can support your child's overall health and wellbeing, reach out to our team.
 
-### Related Reading
+### Related reading
 
 * [What Is ABA Therapy? A Complete Guide for Parents](/blog/posts/your-questions-about-aba-therapy-answered)
 * [How ABA Therapy Supports Daily Living Skills in Children with Autism](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)

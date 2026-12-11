@@ -5,101 +5,101 @@ category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/10/pexels-vlada-karpovich-7026028-1024x683.jpg
 excerpt: The article explains how ABA therapy teaches children with autism to understand their needs, express them confidently, and make choices.
-read_time: 5 min read
+read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/10/27/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves/"
 draft: false
 hidden: false
 ---
 # Teaching Self-Advocacy Skills in ABA Therapy: Helping Kids Speak Up for Themselves
 
-### Introduction: Why Self-Advocacy Matters
+## What are self-advocacy skills for kids?
 
-Every child deserves to understand their own needs and speak up for themselves. For [children with autism](https://www.autismspeaks.org/), learning self-advocacy skills isn't just helpful—it's transformational. These are the skills that lead to choosing what activity they want, saying when they need a break, or explaining how they feel.
+Self-advocacy skills let a child understand their own needs and speak up for them. That includes saying "I need a break," making choices, stating preferences, and taking part in decisions that affect them.
 
-At On Target ABA, we believe that teaching self-advocacy is a core part of therapy. Not only do children learn to follow directions and ask for help, but they also learn to make choices and express their voice. In turn, families see children grow more confident, more independent, and more connected to their own lives.
+## How does ABA therapy teach self-advocacy skills?
 
-This guide walks you through what to expect during your child's journey, how we make learning fun, and why every session is a step toward growth and confidence.
+Therapists build choices into sessions, model how to ask for wants and needs, and use visual supports like choice boards. Prompts fade so the child asks on their own, and practice moves across settings so the skills last outside therapy.
 
-### What Are Self-Advocacy Skills in ABA Therapy?
+## How do you teach a child to self-advocate at home?
 
-In the context of ABA therapy, self-advocacy skills refer to a child's ability to:
+Offer two choices at a time, celebrate every attempt, and role-play asking for help or a break. Model it yourself ("I need a drink of water") and keep home consistent with therapy.
 
-* Recognize and communicate their needs (for example, "I need a break.")
-* Make choices (like selecting a preferred activity)
-* Set and express preferences (such as what to wear, eat, or play)
-* Participate in decisions that affect them
-* Understand how their actions and words influence others
+## Why is self-advocacy important?
 
-By teaching these skills early, children learn that they are not just passive learners—they are active participants in their own growth.
+It builds independence and self-esteem. A child who can say "I need quiet" can look after their own feelings, which leads to fewer meltdowns.
 
-### Why Self-Advocacy Should Be Taught Early
+## Why self-advocacy matters for children with autism
 
-**1. Builds Independence**
+Every child deserves to understand their needs and speak up for themselves. For [children with autism](https://www.autismspeaks.org/), that can mean choosing an activity, saying when they need a break, or explaining how they feel.
 
-When a child learns to say, "I'm done," or "I'd like blue," they move toward self-reliance. That independence matters not just in therapy, but in school, home, and social settings.
+At On Target ABA, self-advocacy is a core part of therapy, alongside following directions and asking for help. Families see their children grow more confident and independent.
 
-**2. Improves Communication**
+### What self-advocacy skills include
 
-Self-advocacy encourages meaningful expression, not simply following prompts. [Kids communicate](/blog/posts/communication-skills-in-aba-from-gestures-to-words-and-beyond) why they feel something, not just that they feel something.
+In ABA therapy, a child learns to:
 
-**3. Supports Emotional Regulation**
+* Recognize and communicate needs (for example, "I need a break.")
+* Make choices, like picking a favorite activity
+* Express preferences about what to wear, eat, or play
+* Take part in decisions that affect them
+* Understand how their actions and words affect others
 
-When children express their needs—"I need quiet"—they're actively advocating for their own emotional well-being. That leads to fewer meltdowns and greater self-control.
+Learning these early helps children take an active part in their own growth.
 
-**4. Encourages Respect and Self-Worth**
+### Why teach self-advocacy early
 
-Learning to advocate shows children their voice matters. This builds self-esteem and teaches others to listen and respond.
+Saying "I'm done" or "I'd like blue" moves a child toward independence at school, at home and with friends, as well as in therapy.
 
-Research in behavior analysis supports that when children are given opportunities for choice and communication, they engage more and develop stronger skills. ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10710535/))
+It improves communication, because [kids communicate](/blog/posts/communication-skills-in-aba-from-gestures-to-words-and-beyond) why they feel something as well as what they feel.
 
-### How On Target ABA Teaches Self-Advocacy
+It helps with emotional regulation. A child who asks for quiet is looking after their own well-being, which means fewer meltdowns and more self-control.
 
-At On Target ABA, our approach includes:
+It also builds self-worth. Speaking up shows children their voice matters and teaches others to listen.
 
-* Choice-making opportunities built into sessions (e.g., "Do you want red or blue?")
-* Communication modeling to teach how to express wants and needs
-* Visual supports and cues for children to indicate preferences (choice boards, cards)
-* Prompt fading so children ask for what they want on their own
-* Generalization across settings so skills transfer beyond therapy
+Research in behavior analysis finds that children given chances to choose and communicate engage more and build stronger skills. ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10710535/))
 
-**Example Practice**
+### How On Target ABA teaches self-advocacy
 
-During a play session:
+* Choices built into sessions ("Do you want red or blue?")
+* Modeling how to express wants and needs
+* Visual supports such as choice boards and cards
+* Prompt fading, so children ask on their own
+* Practice across settings so skills transfer beyond therapy
 
-1. Child is shown two preferred toys.
-2. Therapist asks: "Which one do you want?"
-3. Child points to or says choice.
-4. The toy is given.
+### An example from a play session
+
+1. The child is shown two preferred toys.
+2. The therapist asks, "Which one do you want?"
+3. The child points to or says their choice.
+4. The child gets the toy.
 5. Praise follows: "Great choice! You asked for what you wanted!"
 
-Over time, these small moments build into strong self-advocacy habits that carry into lunchrooms, classrooms, and homes.
+Small moments like this become habits that carry into lunchrooms, classrooms, and homes.
 
-### Parent Tips for Reinforcing Self-Advocacy at Home
+### Parent strategies for self-advocacy at home
 
-For parents seeking to reinforce self-advocacy outside of sessions, try:
+* Offer two choices at a time: "Do you want apples or grapes?"
+* Encourage spoken requests or gestures: "Say what you want."
+* Celebrate every attempt. Even nonverbal pointing is progress.
+* Role-play asking for help, saying no, or asking for a break.
+* Teach a "break" signal and let your child pick a quiet space when overwhelmed.
+* Model it: "I need a drink of water" or "Let's take a break."
 
-* Offer two choices at a time: e.g., "Do you want apples or grapes?"
-* Encourage verbal requests or visual gestures: "Say what you want."
-* Celebrate every attempt: Even non-verbal pointing is progress.
-* Use role-play: Practice asking for help, saying no, or requesting a break.
-* Teach a "break" signal: Let your child choose a quiet space when overwhelmed.
-* Model self-advocacy: "I need a drink of water" or "Let's take a break" shows the skill in action.
+Consistency between home and therapy helps the skills carry over.
 
-Consistency between home and therapy greatly boosts generalization and effectiveness.
+### When a child struggles to speak up
 
-### Overcoming Common Challenges
+Some children resist making choices or feel anxious about speaking up. In those cases:
 
-Some children may resist choice-making or feel anxious about expressing themselves. In those cases:
+* Start with very simple choices (one or two) and add more slowly.
+* Use visual supports and gestures until spoken requests come easier.
+* Reinforce attempts generously, even when the wording isn't perfect.
+* Teach calming strategies alongside self-advocacy, so speaking up feels safe.
 
-* Start with very simple choices (one or two) and gradually increase complexity.
-* Use visual supports and gestures until verbal requests become easier.
-* Reinforce attempts lavishly—even if not perfectly worded.
-* Teach calming strategies alongside self-advocacy, so the child associates speaking up with comfort.
+Studies show that a lack of access to self-advocacy training can hold back progress. ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10710535/))
 
-Studies show that lack of access to self-advocacy training can act as a barrier to progress. ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10710535/))
+### Giving children their voice
 
-### Conclusion: Giving Children Their Voice
+Self-advocacy is a life skill as well as a therapy goal. Children who learn to speak up and make choices gain more say over their own lives.
 
-Self-advocacy is more than a therapy goal—it's a life skill. When children learn to speak up, choose their path, and express their needs, they step into their own power.
-
-At On Target ABA, we're dedicated to [helping children develop self-advocacy alongside communication, social, and life skills](https://www.cdc.gov/autism/living-with/index.html) — because every child deserves to feel heard, respected, and confident.
+At On Target ABA, we [help children develop self-advocacy alongside communication, social, and life skills](https://www.cdc.gov/autism/living-with/index.html) so every child can feel heard, respected, and confident.

@@ -5,89 +5,91 @@ category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck/pexels-karola-g-7296459-scaled.jpg
 excerpt: While Autism Spectrum Disorder (ASD) is primarily defined by social and communication criteria, objective clinical tracking reveals that up to 87% of...
-read_time: 7 min read
+read_time: 5 min read
 source_url: "https://ontargetaba.com/2026/08/20/gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck/"
 draft: false
 hidden: false
 ---
-## 🧠 AI Summary:
-
-While Autism Spectrum Disorder (ASD) is primarily defined by social and communication criteria, objective clinical tracking reveals that up to 87% of individuals on the spectrum present with significant, co-occurring gross motor skills deficits. These physical hurdles are driven by underlying neurological variations in motor planning (praxis), low baseline muscle tone (hypotonia), and proprioceptive processing bottlenecks. This guide explores these hidden coordination barriers and provides four actionable, sensory-integrated activities to build your child’s physical confidence and strength at home.
-
 ## Gross Motor Skills in ASD: Uncovering the Hidden Coordination Bottleneck
 
-When parents, educators, and clinicians discuss a child’s autism spectrum journey, the conversation almost exclusively centers around social communication milestones, speech development, and sensory sensitivities. We discuss eye contact, language scripts, and texture aversions extensively. However, there is a major, often overlooked component of the neurodivergent experience that silently impacts a child’s independence, playground confidence, and daily energy reserves: gross motor skills in ASD.
+## How does autism affect motor skills?
 
-Gross motor skills are the foundational physical abilities that allow us to coordinate large muscle groups to perform whole-body movements—such as running, jumping, balancing, kicking a ball, and maintaining an upright seated posture at a school desk.
+Autism Spectrum Disorder (ASD) is defined by social and communication criteria, yet up to 87% of people on the spectrum also have significant gross motor skill deficits. A child may seem clumsy, trip on flat floors, struggle to catch a ball, or slouch at a desk. Laziness or a lack of interest in sports rarely explains it. These are visible signs of a neurological coordination bottleneck.
 
-When a child on the spectrum presents as clumsy, frequently trips over flat surfaces, struggles to catch a ball, or defaults to a slouched posture, it is rarely a sign of laziness or a simple lack of interest in sports.
+## Why are kids with autism not well coordinated?
 
-Instead, it is the visible manifestation of a complex, neurological coordination bottleneck. By understanding the biological mechanics behind these physical hurdles, we can design targeted, low-stress physical activities that empower our kids to move through their world with genuine confidence and strength.
+Behavior science and pediatric neurology point to three drivers: trouble with motor planning (praxis), low muscle tone (hypotonia), and slow processing of proprioceptive and vestibular input. Each one makes it harder for the brain to know where the body is and to plan how it should move. The sections below explain each driver in more detail.
 
-## 1. The Core Neurobiological Drivers Behind Motor Delays
+## What are examples of gross motor skills in ABA?
 
-To [effectively build a child’s physical coordination](https://journals.sagepub.com/home/aota), we have to look past the superficial muscle tissue and examine how the neurodivergent brain communicates with the musculoskeletal system [AJOT]. Behavior science and pediatric neurology identify three distinct drivers of gross motor delays on the spectrum:
+Gross motor skills use large muscle groups for whole-body movement, such as running, jumping, balancing, kicking a ball, and sitting upright at a school desk. At On Target ABA, our BCBAs and RBTs build these skills into 1-on-1 play routines and break complex movements into small, data-tracked steps. At home, obstacle courses, balance lines, balloon tossing and animal walks work on the same skills.
 
-### The Action Strategy:
+## Why motor skills get overlooked
 
-### I. Deficits in Motor Planning (Praxis)
+When parents, teachers and clinicians talk about a child's autism, the conversation usually centers on social communication, speech and sensory sensitivities. We spend a lot of time on eye contact, language scripts and texture aversions. Gross motor skills get far less attention, even though they affect a child's independence, confidence on the playground and daily energy.
 
-Motor planning—clinically known as praxis—is the complex, multi-step cognitive process that allows a child’s brain to form an idea for a physical movement, plan the exact sequence of muscle contractions required, and seamlessly execute that plan [Rethink Behavioral Health].
+Once we understand what is happening in the body, we can plan low-stress physical activities that help kids move through their world with real confidence and strength.
 
-For a neurotypical child, catching a ball happens automatically. For an individual with autism, their brain must actively calculate a massive checklist of data in a split second: How fast is the ball moving? When do I raise my arms? How wide do I open my hands? Because this neurological loop experiences a processing delay, the child’s physical movements can appear uncoordinated, delayed, or fragmented [Muzique].
+## 1. What causes motor delays in autism
 
-### II. Low Muscle Tone (Hypotonia) and Core Instability
+To [build a child's physical coordination](https://journals.sagepub.com/home/aota), we have to look at how the brain communicates with the muscles and joints [AJOT]. Behavior science and pediatric neurology identify three distinct drivers of gross motor delays on the spectrum.
 
-A significant portion of children on the spectrum present with mild to moderate hypotonia, which is a baseline lack of passive tension within the muscle tissues [Verywell Health]. Hypotonia does not mean the child lacks physical strength; rather, it means their muscles must work twice as hard just to fight gravity.
+### I. Motor planning (praxis)
 
-This frequently manifests as core instability. A child with low core tone will slouch heavily at their school desk, tire rapidly during standard walks, or adopt a wide, unstable stance when standing still to keep from losing their balance.
+Motor planning, which clinicians call praxis, is how a child's brain forms an idea for a movement, plans the exact order of muscle contractions, and carries it out [Rethink Behavioral Health].
 
-### III. Proprioceptive and Vestibular Processing Bottlenecks
+A neurotypical child catches a ball automatically. A child with autism may have to work out a long list of things in a split second: how fast the ball is moving, when to raise their arms, how wide to open their hands. Because that loop runs with a processing delay, their movements can look uncoordinated, late or fragmented [Muzique].
 
-The proprioceptive system relies on hidden receptors inside our joints and muscles to tell our brain exactly where our body parts are in space without us needing to look at them [AJOT]. The vestibular system regulates our balance and spatial orientation via fluid in the inner ear.
+### II. Low muscle tone (hypotonia) and core instability
 
-When an individual experiences a processing bottleneck in these two sensory systems, they lose their physical grounding. They may overshoot a step, miscalculate the distance to a chair, stomp their feet heavily when walking to seek tactile feedback, or struggle intensely with bilateral coordination tasks (like swimming or riding a bicycle) that require the left and right sides of the body to perform different movements simultaneously [Muzique].
+Many children on the spectrum have mild to moderate hypotonia, a baseline lack of passive tension in the muscles [Verywell Health]. A child with hypotonia can still be strong. Their muscles simply have to work twice as hard just to fight gravity.
 
-## 2. 4 Clinical Physical Activities to Build Coordination at Home
+Low tone often shows up as core instability. The child slouches heavily at a school desk, tires quickly on ordinary walks, or stands with a wide, unsteady stance to keep their balance.
 
-Helping a child master their gross motor milestones is not achieved by forcing them into chaotic, competitive team sports, which frequently increases their [social anxiety and sensory overload](https://www.autismparentingmagazine.com/understandings-of-verbal-behavior/) [Autism Parenting Magazine]. True physical development happens through predictable, structured, and highly reinforcing movement pathways.
+### III. Proprioceptive and vestibular processing
 
-### Activity #1: High-Contrast “Heavy Work” Obstacle Courses
+The proprioceptive system uses receptors in the joints and muscles to tell the brain where each body part is, so we don't have to look [AJOT]. The vestibular system handles balance and spatial orientation through fluid in the inner ear.
 
-“Heavy work” refers to any physical activity that pushes or pulls against the body’s musculoskeletal system, delivering intense, grounding proprioceptive input directly to the joints [AJOT]. This input acts as a natural neurological sedative, lowering anxiety while building muscle tone.
+When processing in these two systems is slow, a child loses their sense of physical grounding. They may overshoot a step, misjudge the distance to a chair, or stomp heavily when walking to seek tactile feedback. Bilateral coordination tasks like swimming or riding a bicycle, where the left and right sides of the body do different movements at the same time, can be very hard for them [Muzique].
 
-- The Setup: Build a simple backyard or living room obstacle course using household items. Incorporate actions like pushing a heavy laundry basket filled with books, crawling like a bear under dining room chairs, and jumping with both feet onto couch cushions.
+## 2. 4 activities to build gross motor coordination at home
 
-- The Benefit: The deep pressure input from crawling and pushing instantly signals the brain where the muscles are, immediately improving spatial awareness and motor planning.
+Pushing a child into chaotic, competitive team sports often adds to their [social anxiety and sensory overload](https://www.autismparentingmagazine.com/understandings-of-verbal-behavior/) [Autism Parenting Magazine]. Motor skills grow through movement that is predictable, structured and rewarding for the child.
 
-### Activity #2: Linear Balance Beam Priming
+### Activity #1: "Heavy work" obstacle courses
 
-Because abstract spatial navigation can feel overwhelming, utilizing high-contrast, linear visual boundaries helps an autistic child calculate balance tasks with significantly less cognitive strain [Rethink Behavioral Health].
+Heavy work is any activity where the body pushes or pulls against resistance, which sends strong, grounding proprioceptive input to the joints [AJOT]. That input has a calming effect, lowering anxiety while building muscle tone.
 
-- The Setup: Place a bright strip of painters tape across your living room floor, or use a low-profile foam balance beam. Have your child practice walking heel-to-toe along the line. To elevate the challenge, have them halt at specific visual markers to balance on one foot for 3 seconds.
+- The setup: Build a simple obstacle course in the backyard or living room from household items. Have your child push a heavy laundry basket full of books, crawl like a bear under the dining room chairs, and jump with both feet onto couch cushions.
 
-- The Benefit: This targeted activity isolates the vestibular system, forcing the core muscles to engage and stabilize the spine without overloading the child with complex visual data.
+- The benefit: The deep pressure from crawling and pushing tells the brain where the muscles are, which improves spatial awareness and motor planning.
 
-### Activity #3: Targeted Balloon Tossing (Slowing the Visual Field)
+### Activity #2: Balance beam and tape line walking
 
-Catching a traditional tennis ball or playground ball requires rapid visual tracking and lightning-fast motor reflexes, which can easily trigger a fight-or-flight freeze response in a clumsy child.
+Open space with no clear boundaries can feel overwhelming. A bright, straight line gives an autistic child something to follow, so balance tasks take much less mental effort [Rethink Behavioral Health].
 
-- The Setup: Replace standard balls with a brightly colored, slow-moving balloon. Practice passing the balloon back and forth using hands, elbows, or feet, keeping it from touching the floor.
+- The setup: Put a bright strip of painter's tape across your living room floor, or use a low foam balance beam. Have your child walk heel-to-toe along the line. For more challenge, have them stop at markers along the way and balance on one foot for 3 seconds.
 
-- The Benefit: Because balloons travel through the air at a fraction of the speed of a standard ball, it slows down the visual field. This gives the neurodivergent brain a wide, low-stress window to calculate, adjust, and successfully execute the necessary motor planning sequence.
+- The benefit: The activity works the vestibular system and makes the core muscles engage to steady the spine, without flooding the child with complex visual information.
 
-### Activity #4: Animal Walk Imitation Games
+### Activity #3: Balloon tossing to slow things down
 
-Imitating the movements of different animals is a highly reinforcing, naturalistic way to target specific muscle groups without making the activity feel like a rigid physical therapy drill [Verywell Health].
+Catching a tennis ball or playground ball takes fast visual tracking and quick reflexes, which can push a clumsy child into a fight-or-flight freeze.
 
-- The Setup: Use visual prompt cards to play a game of “Animal Charades.” Practice Crab Walks (sitting on the floor, lifting the hips, and walking on hands and feet) to build shoulder girdle and upper body stability, or Frog Jumps to target lower-body explosive power and bilateral leg extension.
+- The setup: Swap the ball for a brightly colored balloon. Pass it back and forth using hands, elbows or feet, and try to keep it off the floor.
 
-- The Benefit: These positions actively challenge core muscle tone, improve bilateral integration, and build reciprocal limb movement patterns in an engaging, play-based format.
+- The benefit: A balloon moves at a fraction of the speed of a ball, which slows down the visual field. Your child gets a wide, low-stress window to judge, adjust and complete the movement.
 
-## 3. The Power of Integrated, Whole-Child Behavioral Care
+### Activity #4: Animal walk games
 
-At [On Target ABA](/about), we recognize that a child’s physical development is deeply intertwined with their behavioral and emotional success. If a child lacks the gross motor skills to safely play alongside peers during school recess, they face an elevated risk of social isolation, low self-esteem, and peer exclusion [Autism Parenting Magazine].
+Copying the way animals move works specific muscle groups while feeling like play, so it never turns into a rigid physical therapy drill [Verywell Health].
 
-Our customized Applied Behavior Analysis (ABA) care tracks don’t look at physical milestones in isolation. Our Board Certified Behavior Analysts (BCBAs) and Registered Behavior Technicians (RBTs) actively embed gross motor skill development directly into our naturalistic 1-on-1 therapy play routines [Rethink Behavioral Health, On Target ABA].
+- The setup: Use picture prompt cards to play "Animal Charades." Try Crab Walks (sit on the floor, lift the hips, and walk on hands and feet) to build shoulder girdle and upper body stability, or Frog Jumps for lower-body power and leg extension on both sides.
 
-By breaking complex motor actions down into small, data-tracked, achievable steps—and celebrating every milestone with intense positive reinforcement—we help your child build the structural stamina, spatial awareness, and physical confidence they need to navigate their daily environments with complete independence and joy.
+- The benefit: These positions challenge core muscle tone, improve bilateral integration, and build reciprocal limb movement in a game your child will want to play.
+
+## 3. How ABA therapy supports gross motor skills
+
+At [On Target ABA](/about), we see a child's physical development as closely tied to their behavioral and emotional progress. A child who lacks the gross motor skills to play safely with peers at school recess is at higher risk of social isolation, low self-esteem and being left out [Autism Parenting Magazine].
+
+Our Applied Behavior Analysis (ABA) programs look at physical milestones alongside everything else. Our Board Certified Behavior Analysts (BCBAs) and Registered Behavior Technicians (RBTs) build gross motor practice into naturalistic 1-on-1 play routines [Rethink Behavioral Health, On Target ABA]. We break complex movements into small, data-tracked steps and celebrate each milestone with plenty of positive reinforcement. Over time, your child builds the stamina, spatial awareness and physical confidence to handle daily life more independently.
