@@ -5,132 +5,106 @@ category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/blog/images/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths/pexels-ann-h-45017-6266316-1024x683.jpg
 excerpt: ABA therapy is frequently misunderstood, with misconceptions preventing families from accessing beneficial treatment.
-read_time: 14 min read
+read_time: 12 min read
 source_url: "https://ontargetaba.com/2026/03/25/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths/"
 draft: false
 hidden: false
 ---
 # ABA Therapy Is Not What You Think It Is: Debunking the Most Common Myths
 
-## The Myths That Are Getting in the Way
+## What are the most common myths about ABA therapy?
 
-If you've spent any time researching autism therapy online, you've almost certainly encountered strong opinions about Applied Behavior Analysis — and not all of them have been positive.
+The myths parents run into most often are that ABA is just flashcards and drills at a table, that it tries to make autistic kids act "normal," that it is one-size-fits-all, that it uses punishment, that it isn't backed by science, that it is only for young children, that it only deals with challenging behaviors, and that all providers are the same. Modern ABA is play-based and built around each child, and it relies on positive reinforcement. It is also the most thoroughly researched intervention available for autism. Each myth is covered in detail below.
 
-Some call it robotic. Others say it's outdated. There are corners of the internet where ABA is painted as harmful, coercive, and focused on erasing who your child is rather than supporting who they're becoming.
+## Why is ABA therapy controversial?
 
-And here's the truth: some of those criticisms are rooted in real history. Early versions of ABA — practiced decades ago — did include techniques that modern behavior analysts would never use today. The field has evolved enormously. But the myths haven't kept up with the science, and that gap is costing families.
+Some of the criticism comes from real history. Early versions of ABA, practiced decades ago, included aversive techniques that caused genuine harm, and modern behavior analysts would never use them today. Some autism advocates also worry that ABA prioritizes socially acceptable behavior in ways that undermine identity development. The scientific consensus strongly supports modern, ethical ABA as effective and beneficial, particularly when it is individualized and delivered by qualified clinicians.
 
-Even though [ABA therapy](/aba-therapy-guide) has been around for five decades and has been shown to be an effective method for helping individuals cope with difficult behaviors, there are still many myths and misconceptions that surround the therapy. Those misconceptions can become a genuine barrier to treatment — meaning children who could benefit from ABA never receive it because their parents encountered misinformation first.
+## How do I choose an ethical ABA provider?
 
-This post is about changing that. We're going through the most common myths about ABA therapy one by one, replacing them with what the research actually says, and giving you a clear picture of what modern, ethical, play-based ABA actually looks like — including at On Target ABA.
+Ask how many clients each BCBA carries, how often a BCBA will directly observe your child's sessions, what a typical session looks like, how challenging behaviors are handled, and how you will be involved as a parent. Red flags include large caseloads, infrequent BCBA supervision, and an overreliance on structured table work over naturalistic play. Look for providers who are accredited and follow the ethical guidelines of the Behavior Analyst Certification Board.
 
-## What Is ABA Therapy, Really?
+## The myths that get in the way
 
-Before we dive into the myths, let's establish a clear baseline.
+If you've spent any time researching autism therapy online, you've almost certainly run into strong opinions about Applied Behavior Analysis, and plenty of them are negative. Some people call it robotic or outdated. In some corners of the internet it's painted as harmful and coercive, focused on erasing who your child is instead of supporting who they're becoming.
 
-Applied Behavior Analysis is a scientific approach to understanding behavior and using that understanding to create meaningful, positive change. ABA therapy involves a combination of evidence-based techniques, positive reinforcement, and experimentation to help children with autism learn, develop, and act in a way that is best for them. By breaking down complex skills into smaller, manageable steps, ABA therapists can teach children new behaviors and help them replace challenging behaviors with more appropriate ones.
+Some of those criticisms come from real history. Early versions of ABA did include techniques that modern behavior analysts would never use. The field has changed enormously since then, but the myths haven't kept up with the science, and that gap is costing families.
+
+[ABA therapy](/aba-therapy-guide) has been around for five decades and has been shown to help individuals cope with difficult behaviors, yet myths about it are still everywhere. They can become a real barrier to treatment: children who could benefit from ABA never receive it because their parents met the misinformation first.
+
+Below we go through the most common myths one at a time, compare each with what the research says, and describe what modern, ethical, play-based ABA looks like, including at On Target ABA.
+
+## What is ABA therapy?
+
+Applied Behavior Analysis is a scientific approach to understanding behavior and using that understanding to make meaningful, positive change. ABA therapy combines evidence-based techniques, positive reinforcement and experimentation to help children with autism learn, develop, and act in ways that are best for them. Therapists break complex skills into smaller, manageable steps so they can teach new behaviors and help children replace challenging behaviors with more appropriate ones.
 
 The foundation of ABA is the [ABCs of behavior](/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained):
 
-- **Antecedent —** What happens before a behavior
-- **Behavior** — The action itself
-- **Consequence** — What happens after the behavior
+- Antecedent: what happens before a behavior
+- Behavior: the action itself
+- Consequence: what happens after the behavior
 
-By understanding this chain, therapists can identify what triggers certain behaviors, what skills need to be taught, and what consequences (rewards, natural outcomes) best support learning. The goal is never compliance for its own sake — it's building the skills a child needs to thrive in their own life.
+Once therapists understand this chain, they can see what triggers certain behaviors, which skills need to be taught, and which consequences (rewards, natural outcomes) best support learning. The goal is to build the skills a child needs to thrive in their own life, and compliance for its own sake is never the point.
 
-ABA has been at the forefront of evidence-based interventions for decades and is recommended by many governments, including in the United States and Canada, as a well-established, scientifically proven therapy.
+ABA has been at the forefront of evidence-based interventions for decades, and many governments, including the United States and Canada, recommend it as a well-established, scientifically proven therapy.
 
-Now let's talk about what it isn't.
+## Myth #1: "ABA therapy is just sitting at a table doing flashcards and drills"
 
-## Myth #1: "ABA Therapy Is Just Sitting at a Table Doing Flashcards and Drills"
+This is probably the most widespread misconception about ABA, and even some therapists in other fields still believe it.
 
-This is probably the most widespread misconception about ABA — and it's one that even some therapists in other fields still believe.
+The image of a child sitting across from a therapist, drilled on picture cards over and over, comes from one technique called Discrete Trial Training (DTT). People often think of DTT when ABA comes up, but it is one teaching procedure among many based on ABA principles. Several naturalistic approaches are also based in ABA, such as Incidental Teaching, Pivotal Response Training, and Functional Communication Training.
 
-The image of a child sitting across from a therapist, being drilled on picture cards over and over again, comes from a specific technique called Discrete Trial Training (DTT). DTT is one tool in the ABA toolkit. It is not the whole toolkit.
+Modern ABA takes place in living rooms, playgrounds, classrooms, grocery stores, and therapy centers that look nothing like a clinical office. It happens during pretend bowling games, art projects and outdoor play. It follows the child's interests, works learning into natural routines, and meets children in the places where they live. At The Autism Clinic, learning takes place everywhere: outside on the playground, in small groups, and when playing games with a peer.
 
-People often think of DTT when ABA is mentioned; however, DTT is one teaching procedure of many based on principles of ABA. There are numerous naturalistic teaching approaches based in ABA such as Incidental Teaching, Pivotal Response Training, and Functional Communication Training.
+At On Target ABA, this naturalistic approach is central to everything we do. A client practicing turn-taking during a pretend bowling game, or working on communication skills during a sensory play activity, is doing ABA, even though it looks nothing like what most people imagine.
 
-Modern ABA therapy takes place in living rooms, playgrounds, classrooms, grocery stores, and therapy centers that look nothing like a clinical office. It happens during pretend bowling games and art projects and outdoor play. It follows the child's interests, embeds learning into natural routines, and meets children in the environments where they actually live.
+## Myth #2: "ABA tries to make autistic kids act 'normal'"
 
-At The Autism Clinic, learning takes place everywhere: outside on the playground, in small groups, and when playing games with a peer.
+This myth cuts deepest because it touches your child's identity, dignity, and right to be exactly who they are. Making a child seem "normal" is not the goal of modern, ethical ABA.
 
-At On Target ABA, this naturalistic approach is central to everything we do. When you see our clients practicing turn-taking during a pretend bowling game, or working on communication skills during a sensory play activity — that is ABA. It just doesn't look like what most people imagine.
+There is no cure for autism. ABA therapy aims to help autistic children and adults cope with their challenges and learn to live more independently. Research has recently shifted its focus to early intervention instead of finding a cure.
 
-## Myth #2: "ABA Tries to Make Autistic Kids Act 'Normal'"
+At On Target ABA, the goal is never to make your child appear neurotypical. We help your child build the skills they need to communicate, connect, navigate their world, and live as independently as possible on their own terms. That might mean helping a nonverbal child find a way to express their needs, supporting a child who struggles with transitions so unexpected changes feel less catastrophic, or teaching a child to play alongside peers so they can experience the joy of friendship. Work like this removes barriers between a child and the life they deserve, and it leaves who they are intact.
 
-This myth cuts deepest, because it touches on something that matters profoundly: your child's identity, dignity, and right to be exactly who they are.
+ABA is a highly individualized and flexible approach that teaches children functional skills and promotes independence. It helps children learn to navigate social situations and improve their communication and behavior, and it does not aim to create robotic responses.
 
-Let's be direct: this is not the goal of modern, ethical ABA.
+## Myth #3: "ABA is one-size-fits-all"
 
-There is no cure for autism. ABA therapy aims to help autistic children and adults cope with their challenges and learn to live more independently. Research has shifted recently to early intervention as a focus, rather than finding a cure for autism.
+Some parents worry that their child will be put through the same scripted, rigid program as every other child, with no room for their child's unique profile. In practice, ABA uses a treatment plan designed for each individual's needs and abilities, and therapists work closely with each child to build it.
 
-The goal of ABA at On Target ABA is never to make your child appear neurotypical. It is to help your child build the skills they need to communicate, connect, navigate their world, and live as independently as possible on their own terms.
+Every child who begins ABA therapy first receives a comprehensive assessment from a BCBA. It looks at current skills, areas of challenge, communication style, learning preferences, and family priorities, and it drives a treatment plan built for that child and no one else. As the child grows and changes, ongoing assessments and data analysis let therapists track progress and adjust the plan.
 
-That might look like helping a nonverbal child find a way to express their needs. It might mean supporting a child who is struggling with transitions so that unexpected changes feel less catastrophic. It might involve teaching a child how to play alongside peers so they can experience the joy of friendship.
+At On Target ABA, our BCBAs keep intentionally small caseloads so they have time to individualize deeply, in practice as well as on paper, week after week.
 
-None of that is about erasing who a child is. It's about removing barriers that stand between a child and the life they deserve.
+## Myth #4: "ABA uses punishment and harsh techniques"
 
-In reality, ABA therapy is a highly individualized and flexible approach that focuses on teaching children functional skills and promoting independence. It does not aim to create robotic responses, but rather to help children learn how to navigate social situations and improve their communication and behavior.
+This myth has roots in real history. Early behavioral interventions, including some work associated with the field's origins, did use aversive techniques that caused genuine harm, and that history should be acknowledged honestly.
 
-## Myth #3: "ABA Is One-Size-Fits-All"
+Modern ABA is built on rewarding positive behavior. Punishment may have been common practice as late as the 1950s, but research since then has shown that punishment is not the most effective way to correct a behavioral issue. Today's ABA uses positive reinforcement: finding what a child values and using it to motivate learning and growth. That might be a preferred snack, a favorite toy, a high five, extra time on a preferred activity, or enthusiastic praise from a therapist who knows and cares about the child.
 
-Some parents worry that ABA means their child will be put through the same program as every other child — that the therapy is scripted, rigid, and unable to account for their child's unique profile.
+Many of the harmful practices associated with ABA were used in the past and are no longer part of modern approaches. The main goal of ABA therapy today is to improve quality of life through positive reinforcement and customized strategies. When trained and ethical professionals practice it, ABA therapy is not harmful, and research supports its effectiveness in achieving long-term benefits.
 
-The reality is the opposite.
+The Behavior Analyst Certification Board (BACB), the professional body that certifies BCBAs, has strict ethical guidelines for how ABA must be practiced. Providers who deviate from those guidelines risk losing their certification. When you evaluate any ABA provider, ask directly: What is your approach to challenging behaviors? What does a typical session look like? How do you use reinforcement? The answers will tell you what you need to know.
 
-ABA therapy employs a highly individualized and tailored treatment plan that is specifically designed to meet the unique needs of each individual. ABA therapists work closely with each individual to develop a personalized treatment plan that addresses their unique needs and abilities.
-
-Every child who begins ABA therapy receives a comprehensive assessment first — conducted by a BCBA — that examines their current skills, areas of challenge, communication style, learning preferences, and family priorities. That assessment drives a treatment plan that is built specifically for that child and no one else.
-
-As the child grows and changes, the plan grows with them. Through ongoing assessments and data analysis, therapists can track progress and make necessary adjustments to the treatment plan.
-
-At On Target ABA, our BCBAs maintain intentionally small caseloads specifically so they have the time to individualize deeply — not just on paper, but in practice, week after week.
-
-## Myth #4: "ABA Uses Punishment and Harsh Techniques"
-
-This myth has roots in real history. Early behavioral interventions — including some work associated with the field's origins — did include aversive techniques that caused genuine harm. It is important to acknowledge that history honestly.
-
-But modern ABA is fundamentally different.
-
-The foundation of ABA therapy is rewarding positive behavior, not punishing behaviors. While punishment may have been common practice as late as the 1950s, advancements in research have come a long way and have shown that punishment is not the most effective course of action for correcting a behavioral issue.
-
-Contemporary ABA is built on positive reinforcement — finding what a child values and using that to motivate learning and growth. This might be a preferred snack, a favorite toy, a high five, extra time on a preferred activity, or simply enthusiastic praise from a therapist who genuinely knows and cares about the child.
-
-Many of the harmful practices associated with ABA were used in the past and are no longer part of modern approaches. The primary goal of ABA therapy today is to enhance the quality of life for individuals by using positive reinforcement and customized strategies. When practiced by trained and ethical professionals, ABA therapy is not harmful, and research supports its effectiveness in achieving long-term benefits for individuals.
-
-The Behavior Analyst Certification Board (BACB) — the professional body that certifies BCBAs — has strict ethical guidelines governing how ABA must be practiced. Providers who deviate from those guidelines risk losing their certification.
-
-When evaluating any ABA provider, it's worth asking directly: What is your approach to challenging behaviors? What does a typical session look like? How do you use reinforcement? The answers will tell you everything you need to know.
-
-## Myth #5: "ABA Isn't Backed by Science"
-
-Perhaps no myth is more directly contradicted by the evidence than this one.
+## Myth #5: "ABA isn't backed by science"
 
 Researchers from Frank Porter Graham Child Development Institute reviewed several evidence-based practices and found that applied behavior analysis techniques have the most scientific support. A number of state and federal agencies, including the Surgeon General of the United States and the New York State Department of Health, endorse ABA as an effective treatment for autism.
 
-ABA is not a new or experimental therapy. Therapists began using ABA in the early 1960s as a way of teaching communication, social, academic, play, work, and community living skills. Over six decades of peer-reviewed research have accumulated — across thousands of studies, across multiple countries, across diverse populations of children and adults.
+ABA is not a new or experimental therapy. Therapists began using it in the early 1960s to teach communication, social, academic, play, work, and community living skills. Over six decades of peer-reviewed research have accumulated since then, across thousands of studies, multiple countries, and diverse populations of children and adults. Over 50 years of that research has led to knowledge about how to change behavior in ways the person or their caregivers value.
 
-Over 50 years of applied behavior analysis research has led to the development of knowledge about how to change behavior in ways the person or their caregivers value.
+Both the U.S. Surgeon General and the American Psychological Association recognize ABA as a best practice for children with autism spectrum disorders as well as adults with autism. Studies have shown that when ABA therapy is delivered consistently for one to three years, autistic children improve in intellectual and social functioning, as well as language development. ABA is the most thoroughly researched intervention available for autism, and the research continues to support it when qualified, ethical practitioners deliver it.
 
-Both the U.S. Surgeon General and the American Psychological Association recognize ABA as a best practice for children with autism spectrum disorders as well as adults with autism. These studies have shown that when ABA therapy is delivered consistently for one to three years, autistic children see improvements in intellectual and social functioning, as well as language development.
+## Myth #6: "ABA is only for young children"
 
-The science is not ambiguous. ABA is the most thoroughly researched intervention available for autism — and the research continues to support its effectiveness when delivered by qualified, ethical practitioners.
+Early intervention is powerful, and research shows that starting ABA therapy in the toddler years brings significant developmental benefits. ABA stays useful after that age, though.
 
-## Myth #6: "ABA Is Only for Young Children"
+Even children with autism spectrum disorder who are functioning at the highest level can benefit from the learning opportunities ABA provides, such as better conversation and socialization skills. ABA principles apply across the lifespan. Older children can use ABA for more complex social skills, academic support, vocational preparation, and independent living skills. Adults with autism benefit from ABA approaches in community integration, employment support, and daily living.
 
-Early intervention is incredibly powerful — and there's compelling research showing that beginning ABA therapy in the toddler years yields significant developmental benefits. But the idea that ABA stops being useful after a certain age is simply not true.
+At On Target ABA, we serve children ages 2 to 12, because the early and middle childhood years are a critical developmental window. The principles that guide our work apply at any age.
 
-Even children with autism spectrum disorder who are functioning at the highest level can still benefit from the learning opportunities and experiences provided by ABA therapy. For higher-functioning children, ABA therapy can help improve their conversation skills, socialization skills, and so much more.
+## Myth #7: "ABA only addresses challenging behaviors"
 
-ABA principles apply across the lifespan. Older children can use ABA to work on more complex social skills, academic support, vocational preparation, and independent living skills. Adults with autism benefit from ABA approaches in community integration, employment support, and daily living.
-
-At On Target ABA, we serve children ages 2–12 — recognizing that the early and middle childhood years represent a critical developmental window. But the principles that guide our work are not limited by age.
-
-## Myth #7: "ABA Only Addresses Challenging Behaviors"
-
-When people think of ABA, they often think of a child having a tantrum and a therapist working to reduce that behavior. And yes — ABA can and does address challenging behaviors. But that is a fraction of what the therapy encompasses.
-
-There is a vast body of research demonstrating the use of ABA to teach socially significant behaviors such as recycling, daily living skills, safety practices, academics, social skills, language, and more.
+When people think of ABA, they often picture a child having a tantrum and a therapist working to reduce that behavior. ABA does address challenging behaviors, but they are a fraction of what the therapy covers. A large body of research shows ABA being used to teach socially significant behaviors such as recycling, daily living skills, safety practices, academics, social skills, language, and more.
 
 ABA can teach a child to:
 
@@ -142,82 +116,58 @@ ABA can teach a child to:
 - Manage transitions and unexpected changes
 - Read, write, and engage with academic content
 
-The scope of ABA is as wide as the scope of human behavior — which means it can be applied to virtually any skill a child needs to build for a fuller, more independent life.
+The scope of ABA is as wide as human behavior, so it can be applied to almost any skill a child needs for a fuller, more independent life.
 
-## Myth #8: "All ABA Providers Are the Same"
+## Myth #8: "All ABA providers are the same"
 
-This one is critically important for families to understand — because it's where the myths about ABA often have their most legitimate basis.
+This is where the myths about ABA often have their most legitimate basis. Like any field, ABA varies widely in quality. A well-run program with qualified, ethical, compassionate clinicians looks entirely different from an overextended provider with under-supervised staff and cookie-cutter programs. Finding a qualified professional who uses evidence-based practices matters a great deal, so look for providers who are accredited and who follow the ethical guidelines of professional organizations like the Behavior Analyst Certification Board.
 
-ABA, like any field, has a wide spectrum of quality. A well-run ABA program with qualified, ethical, compassionate clinicians looks entirely different from an overextended provider with under-supervised staff and cookie-cutter programs.
-
-Not all providers are equal, and finding a qualified professional who uses evidence-based practices is essential. Look for providers who are accredited and who follow ethical guidelines established by professional organizations like the Behavior Analyst Certification Board.
-
-When evaluating an ABA provider, ask:
+When you evaluate an ABA provider, ask:
 
 - How many clients does each BCBA carry? Smaller caseloads mean more individualized care.
 - How often will a BCBA directly observe my child's sessions? Frequent supervision means faster program adjustments.
-- What does a typical session look like? The answer should involve play, child-led activities, and naturalistic learning — not just table work.
-- How are challenging behaviors addressed? The answer should center on positive reinforcement and teaching replacement behaviors — never punishment.
+- What does a typical session look like? The answer should involve play, child-led activities, and naturalistic learning, with table work as only one part.
+- How are challenging behaviors addressed? The answer should center on positive reinforcement and teaching replacement behaviors, never punishment.
 - How will you communicate with me as a parent? Regular, meaningful parent involvement is a hallmark of quality ABA.
 
-The quality of your child's experience depends enormously on the quality of the provider — not just whether they practice "ABA."
+Your child's experience depends far more on the quality of the provider than on whether they practice "ABA."
 
-## What Modern, Ethical ABA Actually Looks Like
+## What modern, ethical ABA looks like
 
-At On Target ABA, here's what ABA therapy looks like on a typical day:
+Here is what a typical day of ABA therapy looks like at On Target ABA. A child arrives at our center and starts a session with a familiar RBT who knows their name, their interests, and exactly where they are in their program. The session might begin with a preferred activity, like LEGOs, sensory play, or a pretend bowling game, with chances built in to practice targeted skills like requesting, turn-taking, or labeling.
 
-A child arrives at our center and transitions into a session guided by a familiar RBT who knows their name, their interests, and exactly where they are in their program. The session might begin with a preferred activity — LEGOs, sensory play, or yes, a pretend bowling game — embedded with opportunities to practice targeted skills like requesting, turn-taking, or labeling.
+The RBT collects data throughout, noting whether the child initiated a communication, waited for their turn, or needed a prompt. That data goes to the supervising BCBA, who reviews it regularly and adjusts the program.
 
-The RBT is collecting data throughout — noting whether the child initiated a communication, waited for their turn, or needed a prompt. That data goes to the supervising BCBA, who reviews it regularly and adjusts the program accordingly.
+Parents receive regular updates, attend parent training sessions, and learn to support their child's goals at home, because the best outcomes happen when therapy continues beyond the clinic. Every part of the day is planned, tracked with data, and built around the child.
 
-The child's parents receive regular updates, attend parent training sessions, and are equipped to support their child's goals at home — because we know that the best outcomes happen when therapy doesn't stay at the clinic.
+## The ongoing debate about ABA
 
-That is ABA. Intentional, joyful, data-driven, and built entirely around your child.
+There is legitimate debate within the ABA community and among autism advocates. ABA experts have argued that professionals must integrate a neurodiversity perspective into their practice, and some ND proponents have expressed concern that ABA therapy is harmful because it prioritizes socially acceptable behavior in ways that undermine identity development.
 
-## A Note on the Ongoing Conversation
+These conversations are important. The field of ABA should always listen to autistic voices, question its own assumptions, and keep evolving, and the best practitioners do. The evidence does not support dismissing ABA wholesale as harmful or ineffective, though, particularly for children with more significant support needs. Individuals with severe ASD, who historically have benefited from ABA, are marginalized by anti-ABA activists who seek to curtail access to evidence-based ABA interventions. Every family deserves accurate information that hasn't been filtered by advocacy at either extreme.
 
-It would be dishonest to pretend there is no legitimate debate within the ABA community and among autism advocates. ABA experts have argued that professionals must integrate a neurodiversity perspective into their practice, with some ND proponents expressing concern that ABA therapy is harmful because it prioritizes socially acceptable behavior in ways that undermine identity development.
+## The bottom line
 
-These conversations are important. The field of ABA should always be listening to autistic voices, questioning its own assumptions, and evolving. The best ABA practitioners do exactly that.
+ABA therapy that is practiced ethically, delivered by qualified clinicians, and built around your child's individual needs is the most evidence-supported intervention available for autism spectrum disorder. In practice it is play, connection, skill-building and careful data collection, all aimed at helping a child become the fullest version of themselves. Your child deserves accurate information and access to therapy that works.
 
-What is not supported by the evidence, however, is the wholesale dismissal of ABA as harmful or ineffective — particularly for children with more significant support needs who have historically benefited the most from behavioral intervention. Individuals with severe ASD, who historically have benefited from ABA, are marginalized by anti-ABA activists who seek to curtail access to evidence-based ABA interventions.
+## Frequently asked questions about ABA therapy
 
-Every family deserves accurate information — not a filtered version shaped by advocacy on either extreme.
+### Does ABA therapy work for all children with autism?
 
-## The Bottom Line
+Research supports ABA as beneficial across the autism spectrum, for children with a wide range of abilities and support needs. The intensity, format, and focus of therapy should be tailored to each child's profile and family priorities.
 
-ABA therapy — practiced ethically, delivered by qualified clinicians, and built around your child's individual needs — is the most evidence-supported intervention available for autism spectrum disorder.
+### Will my child "graduate" from ABA therapy?
 
-It is not what the myths say it is. It is not flashcards and punishment and robotic compliance. It is play and connection and skill-building and data and joy and the careful, patient work of helping a child become the fullest version of themselves.
+ABA therapy is not indefinite. Goals are set, progress is tracked, and therapy is adjusted or concluded based on your child's development. The aim is always to build skills that reduce a child's need for therapy over time.
 
-Your child deserves accurate information. And they deserve access to therapy that truly works.
+### How is ABA different from speech or occupational therapy?
 
-## Frequently Asked Questions
-
-### Q: Is ABA therapy still considered controversial?
-
-There is ongoing debate within the autism community about ABA, largely rooted in historical practices that modern ABA has moved away from. The scientific consensus strongly supports modern, ethical ABA as effective and beneficial, particularly when individualized and delivered by qualified clinicians.
-
-### Q: How do I know if an ABA provider is ethical and high-quality?
-
-Ask about BCBA caseload sizes, supervision frequency, session structure, how challenging behaviors are handled, and how parents are involved. Red flags include large caseloads, infrequent BCBA supervision, and an overreliance on structured table work over naturalistic play.
-
-### Q: Does ABA therapy work for all children with autism?
-
-Research supports ABA as beneficial across the autism spectrum — for children with a wide range of abilities and support needs. The intensity, format, and focus of therapy should be individualized to each child's profile and family priorities.
-
-### Q: Will my child "graduate" from ABA therapy?
-
-ABA therapy is not indefinite. Goals are set, progress is tracked, and therapy is adjusted or concluded based on your child's development. The aim is always to build skills that reduce dependence on therapy over time, not to create a permanent dependency.
-
-### Q: How is ABA different from other therapies like speech or occupational therapy?
-
-ABA, speech therapy (SLP), and occupational therapy (OT) often complement each other. ABA focuses broadly on behavior and skill-building across all domains. SLP focuses specifically on communication and language. OT focuses on sensory processing and fine/gross motor skills. Many children benefit from a combination of all three.
+ABA, speech therapy (SLP), and occupational therapy (OT) often complement each other. ABA focuses broadly on behavior and skill-building across all areas of development. SLP focuses on communication and language, and OT focuses on sensory processing and fine and gross motor skills. Many children benefit from a combination of all three.
 
 ---
 
 At [On Target ABA](/our-process), we serve families across Ohio and Utah with center-based, home-based, and school-based ABA therapy. Most families begin within weeks of contacting us. If you have questions about whether ABA is right for your child, we'd love to talk.
 
-→ [Contact us to check availability in your area](/contact)
-→ [Learn about our approach to ABA therapy](/our-process)
-→ [Read about what to expect in your child's first ABA session](/blog/posts/what-to-expect-starting-aba-therapy)
+- [Contact us to check availability in your area](/contact)
+- [Learn about our approach to ABA therapy](/our-process)
+- [Read about what to expect in your child's first ABA session](/blog/posts/what-to-expect-starting-aba-therapy)
