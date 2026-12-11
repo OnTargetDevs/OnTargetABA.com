@@ -12,6 +12,8 @@ from __future__ import annotations
 import datetime as _dt
 import json
 import os
+import re
+import subprocess
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -39,6 +41,7 @@ STATIC_PAGES = [
     ("/early-intervention-autism-program","0.85", "monthly"),
     ("/murray-utah",                      "0.85", "weekly"),
     ("/mayfield-ohio",                    "0.85", "weekly"),
+    ("/brooklyn-ohio",                    "0.85", "weekly"),
     ("/gahanna-ohio",                     "0.85", "weekly"),
     ("/reynoldsburg-ohio",                "0.85", "weekly"),
     ("/locations",                        "0.8",  "monthly"),
@@ -93,26 +96,71 @@ STATIC_PAGES = [
     ("/aba-for-school-age", "0.8", "monthly"),
     ("/aba-for-teenagers", "0.75", "monthly"),
     ("/aba-for-nonverbal-children", "0.75", "monthly"),
-    ("/salt-lake-city-aba-therapy/", "0.8", "monthly"),
 ]
 
-# noindex'd pages — omit from sitemap entirely
+# noindex'd pages — omit from sitemap entirely. Any page whose built HTML
+# carries a robots noindex meta is also skipped (see is_noindex), so a page
+# marked noindex in inject-seo.py never needs a second entry here. Google Ads
+# landing pages are not listed at all.
 SKIP = {"/thank-you", "/thank-you-confirmation"}
+NOINDEX_RE = re.compile(r"<meta[^>]+name=[\"']robots[\"'][^>]*noindex", re.I)
 
 
 def today_iso() -> str:
     return _dt.date.today().isoformat()
 
 
-def url_node(loc: str, lastmod: str, changefreq: str, priority: str) -> str:
+def url_node(loc: str, lastmod: str | None, changefreq: str, priority: str) -> str:
     return (
         "  <url>\n"
         f"    <loc>{escape(loc)}</loc>\n"
-        f"    <lastmod>{lastmod}</lastmod>\n"
-        f"    <changefreq>{changefreq}</changefreq>\n"
+        + (f"    <lastmod>{lastmod}</lastmod>\n" if lastmod else "")
+        + f"    <changefreq>{changefreq}</changefreq>\n"
         f"    <priority>{priority}</priority>\n"
         "  </url>\n"
     )
+
+
+def page_file(path: str) -> Path | None:
+    """The HTML file a clean URL is served from, or None if there is none."""
+    rel = norm_path(path).lstrip("/")
+    if not rel:
+        return ROOT / "index.html"
+    for cand in (ROOT / f"{rel}.html", ROOT / rel / "index.html"):
+        if cand.is_file():
+            return cand
+    return None
+
+
+def is_noindex(page: Path) -> bool:
+    return bool(NOINDEX_RE.search(page.read_text(encoding="utf-8", errors="ignore")))
+
+
+def _git_has_history() -> bool:
+    """False on a shallow clone (Cloudflare Pages builds), where every file's
+    last commit is the branch head and the date would be the build day."""
+    try:
+        out = subprocess.run(["git", "rev-parse", "--is-shallow-repository"],
+                             cwd=ROOT, capture_output=True, text=True, timeout=20)
+        return out.returncode == 0 and out.stdout.strip() == "false"
+    except Exception:
+        return False
+
+
+GIT_HAS_HISTORY = _git_has_history()
+
+
+def git_lastmod(page: Path) -> str | None:
+    """Last commit date of the page's file; None (lastmod omitted) without full git history."""
+    if not GIT_HAS_HISTORY:
+        return None
+    try:
+        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", str(page)],
+                             cwd=ROOT, capture_output=True, text=True, timeout=20)
+        d = out.stdout.strip()
+        return d if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d) else None
+    except Exception:
+        return None
 
 
 def norm_path(path: str) -> str:
@@ -162,8 +210,15 @@ def main() -> int:
         if norm_path(path) in redirected:
             print(f"  - skipped (redirect source): {path}")
             continue
+        page = page_file(path)
+        if page is None:
+            print(f"  - skipped (no page file): {path}")
+            continue
+        if is_noindex(page):
+            print(f"  - skipped (noindex): {path}")
+            continue
         loc = SITE if path == "/" else SITE + path
-        parts.append(url_node(loc, today, changefreq, priority))
+        parts.append(url_node(loc, git_lastmod(page), changefreq, priority))
         static_count += 1
 
     # Blog posts
