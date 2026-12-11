@@ -84,8 +84,8 @@
   },
   "exclude": {
     "cleveland.html": ["airport"],
-    "insurance-medicaid-utah.html": ["airport"],
+    "insurance-medicaid-utah.html": ["airport", "improved", "renovated", "facility"],
     "mayfield-ohio.html": ["airport"],
-    "salt-lake-city.html": ["airport"]
+    "salt-lake-city.html": ["airport", "improved", "renovated", "facility"]
   }
 }
