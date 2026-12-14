@@ -12,6 +12,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-14
+
+### Added
+
+- no Ohio-tagged reviews on the Utah pages, via the review data
+- drop the three Ohio-tagged review cards from the Salt Lake City page
+
+
 ## [Unreleased] &mdash; 2026-12-11
 
 ### Fixed
