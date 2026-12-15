@@ -12,6 +12,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-15
+
+### Added
+
+- Ridge Park is now open; banner and page drop the Dec 14 opening date
+
+
 ## [Unreleased] &mdash; 2026-12-14
 
 ### Added
