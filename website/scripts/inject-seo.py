@@ -22,6 +22,13 @@ ROOT = Path(__file__).parent.parent
 # `SITE_DOMAIN=https://beta.ontargetaba.com python inject-seo.py`) so a beta
 # build does not bake production URLs into its canonical tags.
 SITE = os.environ.get("SITE_DOMAIN", "https://ontargetaba.com").rstrip("/")
+# shortcut: share images load from the live new-site host while ontargetaba.com is still WordPress (404s /assets/); set ASSET_DOMAIN to SITE at the cutover.
+ASSET_SITE = os.environ.get("ASSET_DOMAIN", "https://beta.ontargetaba.com").rstrip("/")
+
+
+def asset_url(url: str) -> str:
+    """Point a SITE /assets/ URL at ASSET_SITE; anything else unchanged."""
+    return ASSET_SITE + url[len(SITE):] if url.startswith(SITE + "/assets/") else url
 
 # ---------------------------------------------------------------- shared blocks
 
@@ -1030,7 +1037,7 @@ def build_head_block(slug: str, page: dict) -> str:
     desc = page["desc"]
     keywords = page.get("keywords", "")
     # Prefer per-page generated OG image (1200x630 SVG); fall back to logo.
-    image = page.get("image") or resolve_og_image(slug)
+    image = asset_url(page.get("image") or resolve_og_image(slug))
     noindex = page.get("noindex", False)
     # Admin overrides (assets/data/page-seo.json) can split og:* and
     # twitter:* away from the default title/desc. Fall back to title/desc
@@ -1039,7 +1046,7 @@ def build_head_block(slug: str, page: dict) -> str:
     og_description = page.get("og_description") or desc
     twitter_title = page.get("twitter_title") or title
     twitter_description = page.get("twitter_description") or desc
-    twitter_image = page.get("twitter_image") or image
+    twitter_image = asset_url(page.get("twitter_image") or image)
 
     # Only the last crumb may stand for the current page; an unlinked middle
     # crumb (e.g. "Legal") has no URL of its own, so it is left out of the LD.
