@@ -391,7 +391,7 @@ SEO_PAGES = {
     },
     "brooklyn-ohio.html": {
         "title": "ABA Therapy in Brooklyn, OH | On Target ABA",
-        "desc": "Center-based and in-home ABA therapy plus autism evaluations at our new Brooklyn center near Ridge Park Square, serving Brooklyn, Parma and Cleveland's west side. Opens Monday, December 14.",
+        "desc": "Center-based and in-home ABA therapy plus autism evaluations at our new Brooklyn center near Ridge Park Square, serving Brooklyn, Parma and Cleveland's west side. Now open.",
         "keywords": "ABA therapy Brooklyn OH, ABA therapy Cleveland west side, autism evaluation Brooklyn Ohio, ABA therapy Parma",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Brooklyn (Ridge Park)", None)],
         "primary_type": "LocalLocation",
