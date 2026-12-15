@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-15
 
+### Fixed
+
+- share images load from beta.ontargetaba.com until the cutover (#230)
+
+
+## [Unreleased] &mdash; 2026-12-15
+
 ### Added
 
 - Ridge Park is now open; banner and page drop the Dec 14 opening date
