@@ -474,8 +474,13 @@ def render(head: str, post: dict, meta: dict,
     head = set_meta_content(head, "seo-tw-title", title)
     head = set_meta_content(head, "seo-tw-image", image)
     if image != DEFAULT_OG_IMAGE:
-        # The template's fixed 1200x630 hints describe the default card, not a hero photo.
-        head = re.sub(r'<meta (?:property|name)="(?:og|twitter):image:(?:width|height)" content="\d+" />\n?', "", head)
+        # The template's fixed 1200x630 hints describe the default card: use the hero's real size, or drop them.
+        if image_dims:
+            w, h = image_dims
+            head = re.sub(r'(<meta (?:property|name)="(?:og|twitter):image:width" content=")\d+(" />)', lambda m: f"{m.group(1)}{w}{m.group(2)}", head)
+            head = re.sub(r'(<meta (?:property|name)="(?:og|twitter):image:height" content=")\d+(" />)', lambda m: f"{m.group(1)}{h}{m.group(2)}", head)
+        else:
+            head = re.sub(r'<meta (?:property|name)="(?:og|twitter):image:(?:width|height)" content="\d+" />\n?', "", head)
 
     for meta_id, key in (("seo-article-pub", "date"), ("seo-og-article-pub", "date"),
                          ("seo-article-author", "author"), ("seo-og-article-author", "author"),
