@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-16
 
+### Fixed
+
+- take the Blanca chat off every page until it is functional
+
+
+## [Unreleased] &mdash; 2026-12-16
+
 ### Changed
 
 - use the WebP insurance logos on the remaining 20 pages
