@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-16
 
+### Chore
+
+- audit and gate a changed blog post; blog URLs use /blog/posts/ (#228)
+
+
+## [Unreleased] &mdash; 2026-12-16
+
 ### Fixed
 
 - og:image width/height carry the hero photo's real size instead of being dropped (#229)
