@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-16
 
+### Fixed
+
+- og:image width/height carry the hero photo's real size instead of being dropped (#229)
+
+
+## [Unreleased] &mdash; 2026-12-16
+
 ### Added
 
 - Medicaid autism waiver in Ohio and Utah, draft for review (#226)
