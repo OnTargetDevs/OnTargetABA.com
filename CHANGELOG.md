@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-16
 
+### Added
+
+- Medicaid autism waiver in Ohio and Utah, draft for review (#226)
+
+
+## [Unreleased] &mdash; 2026-12-16
+
 ### Fixed
 
 - PNG share cards in the brand fonts for about, contact, locations, our-services (#231)
