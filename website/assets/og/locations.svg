@@ -28,7 +28,7 @@
   </g>
 
   <!-- Eyebrow -->
-  <text x="176" y="165" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="22" fill="#0E5E6E" letter-spacing="3">ON TARGET ABA  &#183;  BLOG</text>
+  <text x="176" y="165" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="22" fill="#0E5E6E" letter-spacing="3">ON TARGET ABA</text>
 
   <!-- Title (up to 3 wrapped lines) -->
   <text x="176" y="299.4" font-family="'Fraunces', Georgia, serif" font-weight="700" font-size="68" fill="#163243" letter-spacing="-0.5">Now serving Utah and Ohio.</text>
