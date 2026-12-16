@@ -14,6 +14,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-16
 
+### Changed
+
+- use the WebP insurance logos on the remaining 20 pages
+
+
+## [Unreleased] &mdash; 2026-12-16
+
 ### Added
 
 - wire Utah Autism Testing HIPAA Jotform 263445163488162
