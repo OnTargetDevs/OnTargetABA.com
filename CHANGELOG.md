@@ -14,6 +14,15 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-16
 
+### Added
+
+- wire Utah Autism Testing HIPAA Jotform 263445163488162
+- Utah testing page - MotivHealth and Cigna logos in two rows, review trimmed, final heading
+- add Utah Autism Testing landing page (/utah-autism-testing/) - draft, Utah Jotform pending
+
+
+## [Unreleased] &mdash; 2026-12-16
+
 ### Chore
 
 - audit and gate a changed blog post; blog URLs use /blog/posts/ (#228)
