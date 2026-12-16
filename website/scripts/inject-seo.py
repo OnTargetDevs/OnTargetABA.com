@@ -1020,6 +1020,10 @@ def resolve_og_image(slug: str) -> str:
         og_name = "home.svg"
     else:
         og_name = slug.replace(".html", "") + ".svg"
+    png_name = og_name[:-4] + ".png"
+    if (ROOT / "assets" / "og" / png_name).exists():
+        # Facebook does not render SVG og:image; scripts/render-og-png.py makes these.
+        return f"{SITE}/assets/og/{png_name}"
     og_path = ROOT / "assets" / "og" / og_name
     if og_path.exists():
         return f"{SITE}/assets/og/{og_name}"
@@ -1124,10 +1128,10 @@ def build_head_block(slug: str, page: dict) -> str:
         f'<meta property="og:description" content="{og_description}" />',
         f'<meta property="og:image" content="{image}" />',
         ('<meta property="og:image:width" content="1200" />'
-         if image.endswith(('.svg', 'og-default-2026.png')) else
+         if ('/assets/og/' in image or image.endswith('og-default-2026.png')) else
          '<meta property="og:image:width" content="734" />'),
         ('<meta property="og:image:height" content="630" />'
-         if image.endswith(('.svg', 'og-default-2026.png')) else
+         if ('/assets/og/' in image or image.endswith('og-default-2026.png')) else
          '<meta property="og:image:height" content="120" />'),
         '<meta name="twitter:card" content="summary_large_image" />',
         '<meta name="twitter:site" content="@ontargetaba" />',
