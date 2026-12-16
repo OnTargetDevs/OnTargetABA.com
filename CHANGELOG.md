@@ -12,6 +12,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-16
+
+### Fixed
+
+- PNG share cards in the brand fonts for about, contact, locations, our-services (#231)
+
+
 ## [Unreleased] &mdash; 2026-12-15
 
 ### Fixed
