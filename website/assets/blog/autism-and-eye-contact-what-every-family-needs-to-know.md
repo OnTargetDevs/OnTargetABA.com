@@ -4,7 +4,7 @@ date: 2026-04-14
 category: Developmental Milestones
 author: On Target ABA Team
 hero_image: /assets/blog/images/autism-and-eye-contact-what-every-family-needs-to-know/pexels-laziccvanja-14490820-1024x683.jpg
-excerpt: Eye contact is frequently misunderstood in autism contexts.
+excerpt: Eye contact is often misunderstood in autism. Why it can feel stressful, why forcing it backfires, and how autistic children show connection instead.
 read_time: 9 min read
 source_url: "https://ontargetaba.com/2026/04/14/autism-and-eye-contact-what-every-family-needs-to-know/"
 draft: false
