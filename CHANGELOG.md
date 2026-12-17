@@ -16,6 +16,17 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- send old links Google still shows to the matching page instead of a 404
+
+### Docs
+
+- drop hand-written line, the workflow adds it
+
+
+## [Unreleased] &mdash; 2026-12-17
+
+### Fixed
+
 - don't list posts whose URL redirects to another post
 
 
