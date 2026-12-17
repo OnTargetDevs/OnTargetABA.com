@@ -12,6 +12,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-17
+
+### Added
+
+- fuller descriptions for 11 posts that had one-line excerpts
+
+
 ## [Unreleased] &mdash; 2026-12-16
 
 ### Fixed
