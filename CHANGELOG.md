@@ -16,6 +16,10 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+### Fixed (2026-12-21, faint text, second pass)
+- `/locations`: the area label under each center name on the dark band ("Salt Lake City area" and the rest) was yellow on teal, 3.18:1. Now cream; the yellow icons stay.
+- `app.css`: `.rd-step p` and `.rd-faq__a` take the band's light color inside `.rd-band`, so a step list or FAQ placed on a dark band can't turn dark-on-dark the way the Ohio page did.
+
 ## [Unreleased] &mdash; 2026-12-21
 
 ### Fixed
