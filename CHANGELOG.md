@@ -16,6 +16,16 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+### Changed (2026-12-21, PR #225 re-applied to the current site)
+- Ages: ABA therapy is ages 2&ndash;14 and autism evaluations ages 2&ndash;7 (up to 12 case by case) on every page that states the ABA age range, including the homepage hero and FAQ, and in the `suggestedMaxAge` (12 to 14) of the Service JSON-LD (`inject-seo.py` default and the teen/school/testing descriptions). Early intervention program ranges (2&ndash;7) and evaluation-only ranges are unchanged.
+- Speech therapy FAQ on `faqs`, `columbus`, `gahanna-ohio` and `reynoldsburg-ohio`, and one line on `our-services`.
+- Utah (`murray-utah`, `salt-lake-city`): "usually no waitlist" in place of "short wait times", a fuller "what makes On Target different" answer, and more Salt Lake neighborhoods.
+- `faqs`: centers line names in-home and community ABA across the Columbus area, Greater Cleveland and Greater Akron.
+- `autism-testing`: a "signs in 2 to 5 year olds" section and FAQ (needs BCBA review), and "one team" wording in place of "under one roof".
+- Utah: the Murray page description no longer says in-home ABA; in Utah all care is center-based (Nate).
+- FAQPage JSON-LD on 31 pages whose visible FAQ had no structured data; each matches the visible questions and answers.
+- All changed wording on the 18 translated pages is translated into the 10 published languages (`scripts/i18n/*.json`).
+
 ### Fixed (2026-12-21, meet the team cards)
 - Meet the Team: "More about" sits right under each card's text; opening one card no longer pushes the links on the cards beside it to the bottom (`.rd-mtt-more` margin-top was auto).
 - Nick Dodds's regional card shows the Mayfield Village center hours and phone, like the Utah card. His photo is still to come.
