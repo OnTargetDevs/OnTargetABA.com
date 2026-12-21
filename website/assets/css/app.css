@@ -1035,6 +1035,7 @@ body {
   background: radial-gradient(circle, var(--c-coral-bright) 0 26%, transparent 27% 48%, var(--c-teal-bright) 49% 64%, transparent 65%);
 }
 .rd-skill p { color: var(--c-ink-soft); margin-top: 3px; line-height: 1.55; }
+.rd-band .rd-skill p { color: #D8E7E3; } /* on the dark green band the line above it is unreadable (1.3:1) */
 
 /* ---- Card rail: swipeable on phones, a grid on desktop ---- */
 .rd-rail {
