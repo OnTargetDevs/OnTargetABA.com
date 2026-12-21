@@ -25,6 +25,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 - FAQPage JSON-LD on 31 pages whose visible FAQ had no structured data; each matches the visible questions and answers.
 - All changed wording on the 18 translated pages is translated into the 10 published languages (`scripts/i18n/*.json`).
 
+### Fixed (2026-12-21, meet the team cards)
+- Meet the Team: "More about" sits right under each card's text; opening one card no longer pushes the links on the cards beside it to the bottom (`.rd-mtt-more` margin-top was auto).
+- Nick Dodds's regional card shows the Mayfield Village center hours and phone, like the Utah card. His photo is still to come.
+
+### Added (2026-12-21, center directors)
+- Meet the Team: center director cards for Mallory Galeti (Brooklyn, Ridge Park) and Mackenzie Osman (Reynoldsburg), with initials until photos come. Hours and phones copied from each center page.
+
 ## [Unreleased] &mdash; 2026-12-21
 
 ### Fixed

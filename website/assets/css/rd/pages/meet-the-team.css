@@ -59,7 +59,7 @@
 }
 
 /* ---- "More about" disclosure inside a card ---- */
-.rd-mtt-more { width: 100%; margin-top: auto; border-top: 1px solid var(--c-line); }
+.rd-mtt-more { width: 100%; margin-top: 8px; border-top: 1px solid var(--c-line); } /* sits right under the text; auto pushed it to the bottom when a neighbour opened */
 .rd-mtt-more > summary {
   list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: .5rem;
   min-height: 44px; padding-top: 4px; font-weight: 700; color: var(--c-coral);
