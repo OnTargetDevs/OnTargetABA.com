@@ -10,6 +10,10 @@ Entries are grouped by `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed`,
 and `Security`. The `changelog.yml` workflow appends new entries to the
 `[Unreleased]` block based on Conventional Commit prefixes on `main`.
 
+## 2026-12-21: readable text on the Ohio page's dark band
+
+- `website/assets/css/app.css`: the three service descriptions (in-home, school-based, daycare-based) on `/locations/aba-therapy-in-ohio/` were dark text on dark green (1.3:1). `.rd-band .rd-skill p` now uses the band's light text color. A contrast scan of the 61 regular pages found no other faint text on a plain background.
+
 ## [Unreleased]
 
 ## [Unreleased] &mdash; 2026-12-17
