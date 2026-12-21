@@ -39,6 +39,7 @@ STATIC_PAGES = [
     ("/early-intervention-autism-program","0.85", "monthly"),
     ("/murray-utah",                      "0.85", "weekly"),
     ("/mayfield-ohio",                    "0.85", "weekly"),
+    ("/brooklyn-ohio",                    "0.85", "weekly"),
     ("/gahanna-ohio",                     "0.85", "weekly"),
     ("/reynoldsburg-ohio",                "0.85", "weekly"),
     ("/locations",                        "0.8",  "monthly"),
@@ -104,10 +105,22 @@ def today_iso() -> str:
     return _dt.date.today().isoformat()
 
 
-def url_node(loc: str, lastmod: str, changefreq: str, priority: str) -> str:
+def load_i18n() -> tuple[set[str], list[dict]]:
+    """(English paths that have translations, the languages that have a words file)."""
+    d = ROOT / "scripts" / "i18n"
+    try:
+        cfg = json.loads((d / "languages.json").read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return set(), []
+    paths = {"/" if p == "index" else "/" + p for p in cfg["pages"]}
+    return paths, [l for l in cfg["languages"] if not l.get("hold")]
+
+
+def url_node(loc: str, lastmod: str, changefreq: str, priority: str, alternates: str = "") -> str:
     return (
         "  <url>\n"
         f"    <loc>{escape(loc)}</loc>\n"
+        f"{alternates}"
         f"    <lastmod>{lastmod}</lastmod>\n"
         f"    <changefreq>{changefreq}</changefreq>\n"
         f"    <priority>{priority}</priority>\n"
@@ -152,10 +165,12 @@ def main() -> int:
 
     parts: list[str] = []
     parts.append('<?xml version="1.0" encoding="UTF-8"?>\n')
-    parts.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+    parts.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
 
     # Static pages
     static_count = 0
+    i18n_count = 0
+    i18n_paths, i18n_langs = load_i18n()
     for path, priority, changefreq in STATIC_PAGES:
         if path in SKIP:
             continue
@@ -163,6 +178,15 @@ def main() -> int:
             print(f"  - skipped (redirect source): {path}")
             continue
         loc = SITE if path == "/" else SITE + path
+        if path in i18n_paths and i18n_langs:
+            urls = [("en", loc)] + [(l["tag"], f"{SITE}/{l['code']}{path}") for l in i18n_langs]
+            alts = "".join(f'    <xhtml:link rel="alternate" hreflang="{t}" href="{escape(u)}"/>\n'
+                           for t, u in urls + [("x-default", loc)])
+            for t, u in urls:
+                parts.append(url_node(u, today, changefreq, priority if t == "en" else "0.6", alts))
+            static_count += 1
+            i18n_count += len(urls) - 1
+            continue
         parts.append(url_node(loc, today, changefreq, priority))
         static_count += 1
 
@@ -184,8 +208,8 @@ def main() -> int:
     parts.append("</urlset>\n")
 
     SITEMAP_PATH.write_text("".join(parts), encoding="utf-8")
-    print(f"  + sitemap.xml: {static_count} static + {post_count} blog "
-          f"= {static_count + post_count} URLs")
+    print(f"  + sitemap.xml: {static_count} static + {i18n_count} translated + {post_count} blog "
+          f"= {static_count + i18n_count + post_count} URLs")
 
     robots = (
         "# On Target ABA\n"

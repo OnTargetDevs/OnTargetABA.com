@@ -1,0 +1,17 @@
+{
+  "pages": ["index", "our-services", "autism-testing", "center-based-aba-therapy", "in-home-aba-therapy", "school-based-aba-therapy", "early-intervention-autism-program", "cleveland", "columbus", "salt-lake-city", "murray-utah", "mayfield-ohio", "brooklyn-ohio", "gahanna-ohio", "reynoldsburg-ohio", "locations", "contact", "insurance"],
+  "languages": [
+    {"code": "es", "tag": "es", "name": "Español"},
+    {"code": "ar", "tag": "ar", "name": "العربية", "dir": "rtl"},
+    {"code": "so", "tag": "so", "name": "Soomaali"},
+    {"code": "ru", "tag": "ru", "name": "Русский"},
+    {"code": "zh", "tag": "zh-Hans", "name": "中文"},
+    {"code": "uk", "tag": "uk", "name": "Українська"},
+    {"code": "ne", "tag": "ne", "name": "नेपाली"},
+    {"code": "hi", "tag": "hi", "name": "हिन्दी"},
+    {"code": "pt", "tag": "pt-BR", "name": "Português"},
+    {"code": "am", "tag": "am", "name": "አማርኛ"},
+    {"code": "to", "tag": "to", "name": "Lea Faka-Tonga", "hold": "needs a native speaker first"},
+    {"code": "sm", "tag": "sm", "name": "Gagana Sāmoa", "hold": "needs a native speaker first"}
+  ]
+}
