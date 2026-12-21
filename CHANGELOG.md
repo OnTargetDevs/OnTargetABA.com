@@ -16,6 +16,10 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+### Fixed (2026-12-21, meet the team cards)
+- Meet the Team: "More about" sits right under each card's text; opening one card no longer pushes the links on the cards beside it to the bottom (`.rd-mtt-more` margin-top was auto).
+- Nick Dodds's regional card shows the Mayfield Village center hours and phone, like the Utah card. His photo is still to come.
+
 ### Added (2026-12-21, center directors)
 - Meet the Team: center director cards for Mallory Galeti (Brooklyn, Ridge Park) and Mackenzie Osman (Reynoldsburg), with initials until photos come. Hours and phones copied from each center page.
 
