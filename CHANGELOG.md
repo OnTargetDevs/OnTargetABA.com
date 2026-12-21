@@ -19,6 +19,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 ### Changed (2026-12-21, language picker)
 - The header language picker is smaller and quieter: a globe, the two-letter code and a small arrow. The list shows each language in its own script with its English name beside it, and a check mark on the current one. Arabic reads right to left inside the list. Same position on phone and desktop; nothing on the page moves.
 
+## [Unreleased] &mdash; 2026-12-21
+
+### Added
+
+- Murray play room photo in the Utah testing page location section
+
+
 ### Added (2026-12-21, translated-by-AI note)
 - Every translated page shows one small grey line above the content, in its own language, saying the page was translated by AI, with a link to the same page in English. Text per language is `ai_note` in `scripts/i18n/languages.json`; `build-i18n.py` adds it; style in `assets/css/i18n.css`. English pages are unchanged.
 
