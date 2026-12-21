@@ -375,7 +375,7 @@ SEO_PAGES = {
     },
     "autism-testing.html": {
         "title": "Autism Testing in Ohio &amp; Utah | On Target ABA",
-        "desc": "Autism evaluations in Cleveland, Columbus and Salt Lake City. Most families pay $0 through insurance. Short wait times.",
+        "desc": "Autism evaluations for toddlers and kids ages 2 to 7 in Cleveland, Columbus and Salt Lake City. Most families pay $0 through insurance. No wait, or a short one at busy times.",
         "keywords": "autism testing Cleveland, autism testing Columbus, autism testing Salt Lake City, autism evaluation Ohio, autism evaluation Utah, autism diagnosis Murray, fast autism testing",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("Autism Testing", None)],
         "primary_type": "MedicalProcedure",
@@ -586,7 +586,7 @@ SEO_PAGES = {
     },
     "school-based-aba-therapy.html": {
         "title": "School-Based ABA Therapy in Ohio | On Target ABA",
-        "desc": "School-based ABA therapy in Ohio. An On Target therapist works beside your child at school, with your child's teachers and IEP team. Ages 2 to 7.",
+        "desc": "School-based ABA therapy in Ohio. An On Target therapist works beside your child at school, with your child's teachers and IEP team. Ages 2 to 14.",
         "keywords": "school-based ABA therapy Ohio, ABA therapy in schools, IEP ABA, daycare ABA Ohio",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("School-Based ABA", None)],
         "primary_type": "Service",
@@ -736,7 +736,7 @@ SEO_PAGES = {
     },
     "aba-for-teenagers.html": {
         "title": 'ABA Therapy for Older Kids and Preteens | On Target ABA',
-        "desc": 'ABA therapy for older kids and preteens in Ohio and Utah: independence, focus and friendship skills. We serve children up to age 12, case by case.',
+        "desc": 'ABA therapy for older kids and preteens in Ohio and Utah: independence, focus and friendship skills. We serve children through age 14.',
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("ABA for Teenagers", None)],
         "primary_type": "Service",
@@ -756,7 +756,7 @@ OHIO_ONLY = ["Ohio"]
 
 
 def service_node(name: str, url: str, desc: str, area: list[str] | None = None,
-                 min_age: int | None = 2, max_age: int = 12) -> dict:
+                 min_age: int | None = 2, max_age: int = 14) -> dict:
     audience = {"@type": "PeopleAudience", "suggestedMaxAge": max_age}
     if min_age is not None:
         audience["suggestedMinAge"] = min_age
@@ -938,7 +938,7 @@ def per_page_extras(slug: str, page: dict, page_url: str) -> list[dict]:
             "aba-for-toddlers.html": ("ABA Therapy for Toddlers", "Play-based, one-to-one ABA therapy for toddlers ages 2 to 3, with parent coaching.", {"max_age": 3}),
             "aba-for-preschoolers.html": ("ABA Therapy for Preschoolers", "ABA therapy for preschoolers ages 3 to 5: kindergarten readiness, peer social skills, language growth and calmer transitions.", {"min_age": 3, "max_age": 5}),
             "aba-for-school-age.html": ("ABA Therapy for School-Age Children", "After-school ABA therapy for school-age kids: homework routines, peer skills, IEP goals and behavior at school.", {"min_age": 6}),
-            "aba-for-teenagers.html": ("ABA Therapy for Older Kids and Preteens", "ABA therapy for older kids and preteens up to age 12, case by case: independence, focus and friendship skills.", {"min_age": None}),
+            "aba-for-teenagers.html": ("ABA Therapy for Older Kids and Preteens", "ABA therapy for older kids and preteens up to age 14: independence, focus and friendship skills.", {"min_age": None}),
             "aba-for-nonverbal-children.html": ("ABA Therapy for Nonspeaking Children", "ABA therapy for nonspeaking children using AAC, PECS, sign and verbal behavior, following whatever communication path works for your child.", {}),
         }
         info = services.get(slug)
