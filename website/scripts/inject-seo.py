@@ -305,7 +305,7 @@ WEBSITE_LD = {
 SEO_PAGES = {
     "index.html": {
         "title": "ABA Therapy &amp; Autism Testing | On Target ABA",
-        "desc": "ABA therapy and autism evaluations for children in Cleveland, Columbus and the Salt Lake Valley. Short wait times, most insurance accepted.",
+        "desc": "ABA therapy and autism evaluations for children in Cleveland, Columbus and the Salt Lake Valley. Short or no wait times, most insurance accepted.",
         "keywords": "ABA therapy, autism testing, applied behavior analysis, autism evaluation Salt Lake City, ABA therapy Cleveland, ABA therapy Columbus, BCBA, early intervention, autism diagnosis Utah",
         "crumbs": [("Home", None)],
         "primary_type": "WebPage",

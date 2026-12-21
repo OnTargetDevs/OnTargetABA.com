@@ -19,6 +19,21 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 ### Changed (2026-12-21, language picker)
 - The header language picker is smaller and quieter: a globe, the two-letter code and a small arrow. The list shows each language in its own script with its English name beside it, and a check mark on the current one. Arabic reads right to left inside the list. Same position on phone and desktop; nothing on the page moves.
 
+### Added (2026-12-21, translated-by-AI note)
+- Every translated page shows one small grey line above the content, in its own language, saying the page was translated by AI, with a link to the same page in English. Text per language is `ai_note` in `scripts/i18n/languages.json`; `build-i18n.py` adds it; style in `assets/css/i18n.css`. English pages are unchanged.
+
+## [Unreleased] &mdash; 2026-12-21
+
+### Added
+
+- Nate's homepage review, text items
+
+
+### Changed (2026-12-21, homepage, Nate's review)
+- Wait times now read "short or no wait times"; the waitlist FAQ says most centers have no waitlist for daytime sessions; autism testing reads "no wait, or a short one at busy times".
+- Success examples and the skills list fit younger children with higher support needs; daily living skills removed; "behavior technicians" instead of RBTs; preschool-like setting wording; psychologists "for families in Ohio and Utah".
+- Centers section: Brooklyn added (also in the hero), a home, school and community card, Akron in areas served, 6 AM to 8 PM flexible session hours, scholarship at Brooklyn, diagnosis and in-home safety FAQ answers reworded, the unnamed-therapist caption removed.
+
 ## [Unreleased] &mdash; 2026-12-21
 
 ### Added
