@@ -16,6 +16,9 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+### Fixed (2026-12-21, Utah ABA ad page kept verbatim)
+- `/utah-aba-therapy/` is a Google Ads landing page like `/cleveland-aba-therapy/`, but the build scripts did not know it, so `add-skip-link.mjs` put a visible "Skip to main content" on it (the page has no site stylesheet to hide it). Added it to the ad-page skip lists in `add-skip-link.mjs`, `selfhost-fonts.mjs`, `bake-footer.py` and `audit-onpage.py`; the built page is now identical to its source.
+
 ### Changed (2026-12-21, PR #225 re-applied to the current site)
 - Ages: ABA therapy is ages 2&ndash;14 and autism evaluations ages 2&ndash;7 (up to 12 case by case) on every page that states the ABA age range, including the homepage hero and FAQ, and in the `suggestedMaxAge` (12 to 14) of the Service JSON-LD (`inject-seo.py` default and the teen/school/testing descriptions). Early intervention program ranges (2&ndash;7) and evaluation-only ranges are unchanged.
 - Speech therapy FAQ on `faqs`, `columbus`, `gahanna-ohio` and `reynoldsburg-ohio`, and one line on `our-services`.
