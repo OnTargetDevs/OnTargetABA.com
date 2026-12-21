@@ -4,7 +4,7 @@ date: 2025-10-25
 category: ABA Therapy Basics
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/10/pexels-yankrukov-8612991-1024x683.jpg
-excerpt: Parents often wonder what happens during ABA therapy sessions.
+excerpt: What happens in an ABA session, from the first play-based sessions that build trust to skill building, breaks, and a progress update for parents.
 read_time: 4 min read
 source_url: "https://ontargetaba.com/2025/10/25/inside-an-aba-session-what-parents-can-expect-from-day-one/"
 draft: false

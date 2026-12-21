@@ -18,6 +18,7 @@
 #   6. Copy the built blog/post.html to blog/posts/<slug>.html per post,
 #      with that post's title/description/og tags in the raw head and the
 #      article pre-rendered (Node: scripts/render-blog-posts.mjs)
+#   6b. Write the translated pages from the finished English ones (scripts/i18n/)
 #   7. Re-generate sitemap.xml from index.json + the static-page registry
 #   8. Push fresh URLs to IndexNow (Bing / Yandex / Seznam / Naver)
 #
@@ -73,6 +74,15 @@ python3 scripts/build-blog-hero-webp.py || echo "  ! build-blog-hero-webp failed
 
 echo "==> Writing a static page per blog post (link previews)..."
 python3 scripts/build-blog-pages.py
+
+echo "==> Building the translated pages (/es/, /ar/, ...) and their hreflang links..."
+python3 -c "import bs4" 2>/dev/null || python3 -m pip install --quiet "beautifulsoup4>=4.12,<5"
+# A preview build fails when new English wording has no translation (CLAUDE.md, "Translations"), which turns the
+# PR's Cloudflare Pages check red. main never fails on it: an /admin edit must still go live.
+if [ "${CF_PAGES_BRANCH:-}" != "main" ]; then
+  python3 scripts/build-i18n.py --check
+fi
+python3 scripts/build-i18n.py
 
 echo "==> Building sitemap.xml + robots.txt..."
 python3 scripts/build-sitemap.py

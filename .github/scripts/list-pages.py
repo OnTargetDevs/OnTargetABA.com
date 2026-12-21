@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate page URL list for Lighthouse CI audits.
 
-Scans website/ for *.html (excluding non-pages) and also generates /blog/<slug>
+Scans website/ for *.html (excluding non-pages) and also generates /blog/posts/<slug>
 URLs from website/assets/blog/*.md (client-side-rendered posts). Outputs
 newline-separated URLs for a given base URL. Supports sharding for parallel
 matrix jobs.
@@ -27,12 +27,12 @@ EXCLUDE_PATHS = {"blog/post.html"}
 
 
 def collect_blog_posts(website: pathlib.Path) -> list[str]:
-    """Return sorted /blog/<slug> URL paths from website/assets/blog/*.md."""
+    """Return sorted /blog/posts/<slug> URL paths from website/assets/blog/*.md."""
     blog_dir = website / "assets" / "blog"
     if not blog_dir.is_dir():
         return []
     return sorted(
-        "/blog/" + md.stem
+        "/blog/posts/" + md.stem
         for md in blog_dir.glob("*.md")
     )
 
@@ -71,6 +71,12 @@ def changed_to_paths(changed_files_path: pathlib.Path, base: str) -> list[str]:
     seen: set[str] = set()
     for line in lines:
         line = line.strip()
+        if line.startswith("website/assets/blog/") and line.endswith(".md"):
+            path = "/blog/posts/" + pathlib.PurePosixPath(line).stem
+            if path not in seen:
+                seen.add(path)
+                urls.append(base + path)
+            continue
         if not line.startswith("website/") or not line.endswith(".html"):
             continue
         rel = line[len("website/"):]
@@ -101,7 +107,7 @@ def main():
     ap.add_argument("--total", type=int, default=6, help="Total shards")
     ap.add_argument("--count", action="store_true", help="Print page count and exit")
     ap.add_argument("--changed-files", default=None,
-                    help="File of git-diff paths; maps HTML files to URL paths")
+                    help="File of git-diff paths; maps HTML pages and blog .md posts to URL paths")
     args = ap.parse_args()
 
     base = args.base_url.rstrip("/")

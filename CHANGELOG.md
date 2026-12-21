@@ -10,7 +10,159 @@ Entries are grouped by `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed`,
 and `Security`. The `changelog.yml` workflow appends new entries to the
 `[Unreleased]` block based on Conventional Commit prefixes on `main`.
 
+## 2026-12-21: readable text on the Ohio page's dark band
+
+- `website/assets/css/app.css`: the three service descriptions (in-home, school-based, daycare-based) on `/locations/aba-therapy-in-ohio/` were dark text on dark green (1.3:1). `.rd-band .rd-skill p` now uses the band's light text color. A contrast scan of the 61 regular pages found no other faint text on a plain background.
+
 ## [Unreleased]
+
+## [Unreleased] &mdash; 2026-12-21
+
+### Added
+
+- say "centers near Gahanna", not "Gahanna centers"
+
+
+### Changed (2026-12-21, language picker)
+- The header language picker is smaller and quieter: a globe, the two-letter code and a small arrow. The list shows each language in its own script with its English name beside it, and a check mark on the current one. Arabic reads right to left inside the list. Same position on phone and desktop; nothing on the page moves.
+
+## [Unreleased] &mdash; 2026-12-21
+
+### Added
+
+- Murray play room photo in the Utah testing page location section
+
+
+### Added (2026-12-21, translated-by-AI note)
+- Every translated page shows one small grey line above the content, in its own language, saying the page was translated by AI, with a link to the same page in English. Text per language is `ai_note` in `scripts/i18n/languages.json`; `build-i18n.py` adds it; style in `assets/css/i18n.css`. English pages are unchanged.
+
+## [Unreleased] &mdash; 2026-12-21
+
+### Added
+
+- Nate's homepage review, text items
+
+
+### Changed (2026-12-21, homepage, Nate's review)
+- Wait times now read "short or no wait times"; the waitlist FAQ says most centers have no waitlist for daytime sessions; autism testing reads "no wait, or a short one at busy times".
+- Success examples and the skills list fit younger children with higher support needs; daily living skills removed; "behavior technicians" instead of RBTs; preschool-like setting wording; psychologists "for families in Ohio and Utah".
+- Centers section: Brooklyn added (also in the hero), a home, school and community card, Akron in areas served, 6 AM to 8 PM flexible session hours, scholarship at Brooklyn, diagnosis and in-home safety FAQ answers reworded, the unnamed-therapist caption removed.
+
+## [Unreleased] &mdash; 2026-12-21
+
+### Added
+
+- the main pages in ten languages, a language picker, and a check that keeps them in step
+
+### Fixed
+
+- shorter Russian and Ukrainian area-check button so it fits on phones
+- final Amharic wording
+
+
+### Added (2026-12-21, languages)
+- The 18 main service and city pages in ten languages, as subdirectories: `/es/`, `/ar/` (right to left), `/so/`, `/ru/`, `/zh/`, `/uk/`, `/ne/`, `/hi/`, `/pt/`, `/am/`. `scripts/build-i18n.py` writes them on every deploy from the English pages and `scripts/i18n/*.json`. Tongan and Samoan are translated but on hold until a native speaker has checked them.
+- `hreflang` links between every version, on the English pages too (`en-us` became `en`), and all 180 translated pages in `sitemap.xml`. `/brooklyn-ohio` was missing from the sitemap list and is now in it.
+- A language picker in the header of every page that uses the shared header; on a page that isn't translated it opens that language's home page.
+- A translations check in every preview build (`build.sh`), and the standing rule in `CLAUDE.md`: every wording change ships with its translations.
+
+## [Unreleased] &mdash; 2026-12-17
+
+### Fixed
+
+- send old links Google still shows to the matching page instead of a 404
+
+### Docs
+
+- drop hand-written line, the workflow adds it
+
+
+## [Unreleased] &mdash; 2026-12-17
+
+### Fixed
+
+- don't list posts whose URL redirects to another post
+
+
+## [Unreleased] &mdash; 2026-12-17
+
+### Added
+
+- fuller descriptions for 11 posts that had one-line excerpts
+
+
+## [Unreleased] &mdash; 2026-12-16
+
+### Fixed
+
+- take the Blanca chat off every page until it is functional
+
+
+## [Unreleased] &mdash; 2026-12-16
+
+### Changed
+
+- use the WebP insurance logos on the remaining 20 pages
+
+
+## [Unreleased] &mdash; 2026-12-16
+
+### Added
+
+- wire Utah Autism Testing HIPAA Jotform 263445163488162
+- Utah testing page - MotivHealth and Cigna logos in two rows, review trimmed, final heading
+- add Utah Autism Testing landing page (/utah-autism-testing/) - draft, Utah Jotform pending
+
+
+## [Unreleased] &mdash; 2026-12-16
+
+### Chore
+
+- audit and gate a changed blog post; blog URLs use /blog/posts/ (#228)
+
+
+## [Unreleased] &mdash; 2026-12-16
+
+### Fixed
+
+- og:image width/height carry the hero photo's real size instead of being dropped (#229)
+
+
+## [Unreleased] &mdash; 2026-12-16
+
+### Added
+
+- Medicaid autism waiver in Ohio and Utah, draft for review (#226)
+
+
+## [Unreleased] &mdash; 2026-12-16
+
+### Fixed
+
+- PNG share cards in the brand fonts for about, contact, locations, our-services (#231)
+
+
+## [Unreleased] &mdash; 2026-12-15
+
+### Fixed
+
+- share images load from beta.ontargetaba.com until the cutover (#230)
+
+
+## [Unreleased] &mdash; 2026-12-15
+
+### Added
+
+- Ridge Park is now open; banner and page drop the Dec 14 opening date
+
+
+## [Unreleased] &mdash; 2026-12-14
+
+### Added
+
+- no Ohio-tagged reviews on the Utah pages, via the review data
+- drop the three Ohio-tagged review cards from the Salt Lake City page
+
 
 ## [Unreleased] &mdash; 2026-12-11
 

@@ -11,6 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).parent.parent
 BLOG_DIR = ROOT / "assets" / "blog"
 INDEX_PATH = BLOG_DIR / "index.json"
+REDIRECTS_PATH = ROOT / "_redirects"
+REDIRECT_STATUSES = {"301", "302", "308"}
 
 # Match common metadata keys at the top of each .md file
 FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.S)
@@ -36,6 +38,21 @@ def parse_frontmatter(text: str) -> dict[str, str]:
     return meta
 
 
+def redirected_post_slugs() -> set[str]:
+    """Post slugs whose /blog/posts/<slug> URL _redirects sends elsewhere (same rule
+    as build-sitemap.py). Listing them would link the blog page to a redirect."""
+    if not REDIRECTS_PATH.exists():
+        return set()
+    out: set[str] = set()
+    for line in REDIRECTS_PATH.read_text(encoding="utf-8-sig").splitlines():
+        f = line.split()
+        if len(f) >= 3 and not f[0].startswith("#") and f[2] in REDIRECT_STATUSES:
+            m = re.fullmatch(r"/blog/posts/([^/]+)/?", f[0])
+            if m:
+                out.add(m.group(1))
+    return out
+
+
 def main() -> int:
     if not BLOG_DIR.exists():
         print("assets/blog does not exist; nothing to index")
@@ -43,11 +60,15 @@ def main() -> int:
 
     posts: list[dict] = []
     skipped: list[str] = []
+    redirected = redirected_post_slugs()
     for md in sorted(BLOG_DIR.glob("*.md")):
         try:
             text = md.read_text(encoding="utf-8", errors="ignore")
         except Exception as e:
             skipped.append(f"{md.name}: read failed ({e})")
+            continue
+        if md.stem in redirected:
+            skipped.append(f"{md.name}: its URL redirects to another post")
             continue
         meta = parse_frontmatter(text)
         if not meta.get("title"):

@@ -92,9 +92,9 @@ function pickFontSize(lineCount, longestLineChars) {
   return 72;
 }
 
-function buildSvg(title) {
+function buildSvg(title, eyebrow = 'ON TARGET ABA  &#183;  BLOG', maxChars = 32) {
   const clean = decodeEntities(title);
-  const lines = wrapTitle(clean, 3, 32);
+  const lines = wrapTitle(clean, 3, maxChars);
   const longest = lines.reduce((m, l) => Math.max(m, l.length), 0);
   const fontSize = pickFontSize(lines.length, longest);
   const lineHeight = Math.round(fontSize * 1.12);
@@ -154,7 +154,7 @@ function buildSvg(title) {
   </g>
 
   <!-- Eyebrow -->
-  <text x="${cardX + padX}" y="${eyebrowY}" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="22" fill="${C.tealDeep}" letter-spacing="3">ON TARGET ABA  &#183;  BLOG</text>
+  <text x="${cardX + padX}" y="${eyebrowY}" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="22" fill="${C.tealDeep}" letter-spacing="3">${eyebrow}</text>
 
   <!-- Title (up to 3 wrapped lines) -->
   ${titleTspans}
@@ -221,7 +221,7 @@ async function main() {
 
   for (const page of staticPages) {
     const out = path.join(OUT_DIR, page.name + '.svg');
-    const svg = buildSvg(page.title);
+    const svg = buildSvg(page.title, 'ON TARGET ABA', 28);
     if (await maybeWrite(out, svg, indexMtime)) made++;
     else skipped++;
   }

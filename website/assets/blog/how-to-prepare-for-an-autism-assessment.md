@@ -4,7 +4,7 @@ date: 2025-11-07
 category: Parent Resources
 author: On Target ABA Team
 hero_image: /assets/blog/images/how-to-prepare-for-an-autism-assessment/woman-observing-a-child-while-drawing.png
-excerpt: Every parent notices things at their own pace.
+excerpt: "How to prepare for your child's autism assessment: what to gather, what to note at home, and what happens during and after the evaluation."
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2025/11/07/how-to-prepare-for-an-autism-assessment/"
 draft: false

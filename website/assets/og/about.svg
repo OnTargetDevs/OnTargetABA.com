@@ -28,11 +28,11 @@
   </g>
 
   <!-- Eyebrow -->
-  <text x="176" y="165" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="22" fill="#0E5E6E" letter-spacing="3">ON TARGET ABA  &#183;  BLOG</text>
+  <text x="176" y="165" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="22" fill="#0E5E6E" letter-spacing="3">ON TARGET ABA</text>
 
   <!-- Title (up to 3 wrapped lines) -->
-  <text x="176" y="293.0" font-family="'Fraunces', Georgia, serif" font-weight="700" font-size="60" fill="#163243" letter-spacing="-0.5">Family-focused ABA, from people</text>
-    <text x="176" y="360.0" font-family="'Fraunces', Georgia, serif" font-weight="700" font-size="60" fill="#163243" letter-spacing="-0.5">who do it every day.</text>
+  <text x="176" y="299.4" font-family="'Fraunces', Georgia, serif" font-weight="700" font-size="68" fill="#163243" letter-spacing="-0.5">Family-focused ABA, from</text>
+    <text x="176" y="375.4" font-family="'Fraunces', Georgia, serif" font-weight="700" font-size="68" fill="#163243" letter-spacing="-0.5">people who do it every day.</text>
 
   <!-- Footer attribution -->
   <text x="176" y="485" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="500" font-size="24" fill="#34495E">On Target ABA &#8212; ABA Therapy &amp; Autism Testing</text>

@@ -285,12 +285,68 @@
         '<div class="grid grid-cols-2 gap-2 px-3 py-2.5 max-w-[640px] mx-auto">' +
           '<a href="' + esc(phone.href) + '" class="btn btn-ghost justify-center text-sm py-3" aria-label="Call ' + esc(phone.label) + '">' +
             '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>' +
-            ' Call' +
+            ' ' + esc(data.callLabel || 'Call') +
           '</a>' +
           '<a href="' + esc(primary.href) + '" class="btn btn-coral justify-center text-sm py-3">' + esc(primary.label) + '</a>' +
         '</div>' +
       '</div>'
     );
+  }
+
+  // Language picker, in the header on every page that uses it. On a page that exists in the chosen
+  // language it opens that version (the page's own hreflang links say which exist); otherwise it opens
+  // that language's home page. Keep the list in step with scripts/i18n/languages.json
+  // (build-i18n.py --check compares them).
+  const LANGS = [
+    ['', 'en', 'English'],
+    ['es', 'es', 'Español'],
+    ['ar', 'ar', 'العربية', 1],
+    ['so', 'so', 'Soomaali'],
+    ['ru', 'ru', 'Русский'],
+    ['zh', 'zh-Hans', '中文'],
+    ['uk', 'uk', 'Українська'],
+    ['ne', 'ne', 'नेपाली'],
+    ['hi', 'hi', 'हिन्दी'],
+    ['pt', 'pt-BR', 'Português'],
+    ['am', 'am', 'አማርኛ']
+  ];
+  // English name beside each native one, so a visitor who landed on the wrong language can find their way back.
+  const LANG_EN = { es: 'Spanish', ar: 'Arabic', so: 'Somali', ru: 'Russian', 'zh-Hans': 'Chinese', uk: 'Ukrainian', ne: 'Nepali', hi: 'Hindi', 'pt-BR': 'Portuguese', am: 'Amharic' };
+  const CHECK = '<svg class="ota-lang-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  const GLOBE = '<svg class="ota-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"/></svg>';
+
+  function langUrl(tag, code) {
+    const alt = document.querySelector('link[rel="alternate"][hreflang="' + tag + '"]');
+    if (!alt) return code ? '/' + code + '/' : '/';
+    try { return new URL(alt.href).pathname; } catch (_) { return code ? '/' + code + '/' : '/'; }
+  }
+
+  function wireLanguagePicker() {
+    const cta = document.querySelector('.ota-hdr-cta');
+    const burger = document.querySelector('[data-mnav-toggle]');
+    if (!cta || !burger || document.querySelector('[data-lang-picker]')) return;
+    const now = document.documentElement.lang || 'en';
+    const cur = LANGS.find((l) => l[1] === now) || LANGS[0];
+    const items = LANGS.map((l) =>
+      '<li><a href="' + esc(langUrl(l[1], l[0])) + '" lang="' + l[1] + '" hreflang="' + l[1] + '"' +
+        (l === cur ? ' aria-current="true"' : '') + '><span class="ota-lang-n"' + (l[3] ? ' dir="rtl"' : '') + '>' + esc(l[2]) + '</span>' +
+        (LANG_EN[l[1]] ? '<span class="ota-lang-en" lang="en" dir="ltr">' + LANG_EN[l[1]] + '</span>' : '') + (l === cur ? CHECK : '') + '</a></li>').join('');
+    const make = (cls) => {
+      const d = document.createElement('details');
+      d.className = 'ota-lang ' + cls;
+      d.setAttribute('data-lang-picker', '');
+      d.innerHTML = '<summary aria-label="Language: ' + esc(cur[2]) + '" title="Language">' + GLOBE + '<span class="ota-lang-code" aria-hidden="true">' + (cur[0] || 'en').toUpperCase() + '</span>' +
+        '<svg class="ota-lang-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul>' + items + '</ul>';
+      return d;
+    };
+    cta.insertBefore(make(''), cta.firstChild);
+    burger.parentNode.insertBefore(make('ota-lang-m lg:hidden'), burger);
+    const all = Array.prototype.slice.call(document.querySelectorAll('[data-lang-picker]'));
+    document.addEventListener('click', (e) => { all.forEach((d) => { if (d.open && !d.contains(e.target)) d.open = false; }); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape') return;
+      all.forEach((d) => { if (d.open) { d.open = false; d.querySelector('summary').focus(); } });
+    });
   }
 
   // Prefer header data inlined at build time by scripts/optimize-pages.py
@@ -491,6 +547,7 @@
       try { data = JSON.parse(inline.textContent) || {}; } catch (e) { /* defaults */ }
     }
     wireDropdowns();
+    wireLanguagePicker();
     wireMobileNavFocus();
     mountMobileCta(data);
     return;
@@ -511,6 +568,7 @@
       }
       slot.outerHTML = html;
       wireDropdowns();
+      wireLanguagePicker();
       wireMobileNavFocus();
       mountMobileCta(headerData);
     })

@@ -4,7 +4,7 @@ date: 2025-11-11
 category: Developmental Milestones, Parent Resources
 author: On Target ABA Team
 hero_image: /assets/images/wp/2025/11/pexels-tima-miroshnichenko-8327971-1024x683.jpg
-excerpt: Parents frequently ask how long ABA therapy takes to show results.
+excerpt: "How long ABA takes to work: early progress often shows within a few months, with more change by 3-6 months. What shapes the timeline, and graduation."
 read_time: 5 min read
 source_url: "https://ontargetaba.com/2025/11/11/how-long-does-it-take-for-aba-therapy-to-work/"
 draft: false

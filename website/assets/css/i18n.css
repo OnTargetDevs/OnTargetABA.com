@@ -1,0 +1,23 @@
+/* Translated pages only (scripts/build-i18n.py links it). The brand fonts have no Arabic, Chinese,
+   Devanagari or Ethiopic letters, and Fraunces has no Cyrillic, so those pages use the device's own. */
+html:lang(ar) { --ota-i18n: "Segoe UI", Tahoma, "Geeza Pro", "Noto Naskh Arabic", "Noto Sans Arabic", sans-serif; }
+html:lang(zh) { --ota-i18n: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+html:lang(ne), html:lang(hi) { --ota-i18n: "Nirmala UI", "Kohinoor Devanagari", "Noto Sans Devanagari", Mangal, sans-serif; }
+html:lang(am) { --ota-i18n: Ebrima, Kefa, "Noto Sans Ethiopic", "Abyssinica SIL", sans-serif; }
+html:lang(ru), html:lang(uk) { --ota-i18n: "Segoe UI", -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif; }
+html:is(:lang(ar), :lang(zh), :lang(ne), :lang(hi), :lang(am), :lang(ru), :lang(uk)) :is(body, h1, h2, h3, h4, h5, p, a, li, span, button, summary, label, input, blockquote, em, strong, div) { font-family: var(--ota-i18n); }
+/* Letter spacing breaks joined letters, and capitals or italics mean nothing in these scripts. */
+html:is(:lang(ar), :lang(zh), :lang(ne), :lang(hi), :lang(am)) * { letter-spacing: 0 !important; text-transform: none !important; }
+html:is(:lang(ar), :lang(zh), :lang(ne), :lang(hi), :lang(am)) :is(em, i) { font-style: normal; }
+html:is(:lang(ar), :lang(ne), :lang(hi), :lang(am)) :is(h1, h2, h3) { line-height: 1.35; }
+
+/* Right to left: the page's flex and grid rows flip by themselves; these are the classes that name a side. */
+html[dir="rtl"] .text-left { text-align: right; }
+html[dir="rtl"] .text-right { text-align: left; }
+html[dir="rtl"] :is(a[href^="tel:"], [dir="ltr"]) { unicode-bidi: isolate; }
+html[dir="rtl"] a[href^="tel:"] { direction: ltr; }
+
+/* "Translated by AI" line above the content: small and quiet, no box. */
+.ota-ai-note { padding: .45rem 0 0; font-size: .8125rem; line-height: 1.45; color: #5B6F70; }
+.ota-ai-note p { margin: 0; }
+.ota-ai-note a { color: #08424C; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }

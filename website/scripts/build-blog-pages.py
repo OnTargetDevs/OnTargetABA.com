@@ -44,7 +44,9 @@ INDEX_JSON = ROOT / "assets" / "blog" / "index.json"
 BLOG_DIR = ROOT / "assets" / "blog"
 OUT_DIR = ROOT / "blog" / "posts"
 ORIGIN = "https://ontargetaba.com"
-DEFAULT_OG_IMAGE = ORIGIN + "/assets/images/og-default-2026.png"
+# shortcut: share images load from the live new-site host while ontargetaba.com is still WordPress; set to ORIGIN at the cutover.
+ASSET_ORIGIN = "https://beta.ontargetaba.com"
+DEFAULT_OG_IMAGE = ASSET_ORIGIN + "/assets/images/og-default-2026.png"
 SLUG_RE = re.compile(r"[a-z0-9][a-z0-9-]*")
 FRONTMATTER_RE = re.compile(r"^---\s*\n([\s\S]*?)\n---\s*\n?([\s\S]*)$")
 FM_LINE_RE = re.compile(r"^([a-zA-Z_][a-zA-Z0-9_]*)\s*:\s*(.*)$")
@@ -449,7 +451,7 @@ def og_image_for(post: dict) -> str:
     if hero.startswith(("https://", "http://")):
         return hero
     if hero.startswith("/") and (ROOT / hero.lstrip("/")).is_file():
-        return ORIGIN + hero
+        return ASSET_ORIGIN + hero
     return DEFAULT_OG_IMAGE
 
 
@@ -474,8 +476,13 @@ def render(head: str, post: dict, meta: dict,
     head = set_meta_content(head, "seo-tw-title", title)
     head = set_meta_content(head, "seo-tw-image", image)
     if image != DEFAULT_OG_IMAGE:
-        # The template's fixed 1200x630 hints describe the default card, not a hero photo.
-        head = re.sub(r'<meta (?:property|name)="(?:og|twitter):image:(?:width|height)" content="\d+" />\n?', "", head)
+        # The template's fixed 1200x630 hints describe the default card: use the hero's real size, or drop them.
+        if image_dims:
+            w, h = image_dims
+            head = re.sub(r'(<meta (?:property|name)="(?:og|twitter):image:width" content=")\d+(" />)', lambda m: f"{m.group(1)}{w}{m.group(2)}", head)
+            head = re.sub(r'(<meta (?:property|name)="(?:og|twitter):image:height" content=")\d+(" />)', lambda m: f"{m.group(1)}{h}{m.group(2)}", head)
+        else:
+            head = re.sub(r'<meta (?:property|name)="(?:og|twitter):image:(?:width|height)" content="\d+" />\n?', "", head)
 
     for meta_id, key in (("seo-article-pub", "date"), ("seo-og-article-pub", "date"),
                          ("seo-article-author", "author"), ("seo-og-article-author", "author"),
