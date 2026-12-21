@@ -16,6 +16,18 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-21
+
+### Added
+
+- the main pages in ten languages, a language picker, and a check that keeps them in step
+
+### Fixed
+
+- shorter Russian and Ukrainian area-check button so it fits on phones
+- final Amharic wording
+
+
 ### Added (2026-12-21, languages)
 - The 18 main service and city pages in ten languages, as subdirectories: `/es/`, `/ar/` (right to left), `/so/`, `/ru/`, `/zh/`, `/uk/`, `/ne/`, `/hi/`, `/pt/`, `/am/`. `scripts/build-i18n.py` writes them on every deploy from the English pages and `scripts/i18n/*.json`. Tongan and Samoan are translated but on hold until a native speaker has checked them.
 - `hreflang` links between every version, on the English pages too (`en-us` became `en`), and all 180 translated pages in `sitemap.xml`. `/brooklyn-ohio` was missing from the sitemap list and is now in it.
