@@ -20,6 +20,21 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- count phone taps on every regular page (GA4 phone_click)
+
+### Fixed
+
+- send phone_click to GA4 only
+
+### Docs
+
+- say what phone_click really sends
+
+
+## [Unreleased] &mdash; 2026-12-21
+
+### Added
+
 - say "centers near Gahanna", not "Gahanna centers"
 
 
