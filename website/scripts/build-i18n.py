@@ -214,6 +214,24 @@ def translate_jsonld(node, plain: dict[str, str], tag: str):
     return plain.get(re.sub(r"\s+", " ", node).strip(), node) if isinstance(node, str) else node
 
 
+def add_ai_note(soup: BeautifulSoup, page: str, lang: dict) -> None:
+    """One quiet line above the page content: translated by AI, with a link to the English page."""
+    main = soup.find(id="main-content")
+    if not main or not lang.get("ai_note"):
+        return
+    text, link = lang["ai_note"]
+    box = soup.new_tag("div", attrs={"class": "ota-ai-note"})
+    wrap = soup.new_tag("div", attrs={"class": "rd-wrap"})
+    p = soup.new_tag("p")
+    p.append(text + " ")
+    a = soup.new_tag("a", href=page_path(page, ""), hreflang="en")
+    a.string = link
+    p.append(a)
+    wrap.append(p)
+    box.append(wrap)
+    main.insert_before(box)
+
+
 def build_page(html: str, page: str, lang: dict, words: dict[str, str], langs: list[dict],
                pages: set[str], missing: set[str]) -> str:
     code, tag = lang["code"], lang["tag"]
@@ -249,6 +267,7 @@ def build_page(html: str, page: str, lang: dict, words: dict[str, str], langs: l
                                      for p in el["srcset"].split(",") if p.strip())
     if lang.get("dir"):
         isolate_ltr(soup)
+    add_ai_note(soup, page, lang)
     url = SITE + page_path(page, code)
     canon = soup.find("link", rel="canonical")
     canon["href"] = url

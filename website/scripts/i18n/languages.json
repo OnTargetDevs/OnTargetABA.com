@@ -1,16 +1,16 @@
 {
   "pages": ["index", "our-services", "autism-testing", "center-based-aba-therapy", "in-home-aba-therapy", "school-based-aba-therapy", "early-intervention-autism-program", "cleveland", "columbus", "salt-lake-city", "murray-utah", "mayfield-ohio", "brooklyn-ohio", "gahanna-ohio", "reynoldsburg-ohio", "locations", "contact", "insurance"],
   "languages": [
-    {"code": "es", "tag": "es", "name": "Español"},
-    {"code": "ar", "tag": "ar", "name": "العربية", "dir": "rtl"},
-    {"code": "so", "tag": "so", "name": "Soomaali"},
-    {"code": "ru", "tag": "ru", "name": "Русский"},
-    {"code": "zh", "tag": "zh-Hans", "name": "中文"},
-    {"code": "uk", "tag": "uk", "name": "Українська"},
-    {"code": "ne", "tag": "ne", "name": "नेपाली"},
-    {"code": "hi", "tag": "hi", "name": "हिन्दी"},
-    {"code": "pt", "tag": "pt-BR", "name": "Português"},
-    {"code": "am", "tag": "am", "name": "አማርኛ"},
+    {"code": "es", "tag": "es", "name": "Español", "ai_note": ["Esta página fue traducida con inteligencia artificial.", "Leer en inglés"]},
+    {"code": "ar", "tag": "ar", "name": "العربية", "dir": "rtl", "ai_note": ["تُرجمت هذه الصفحة باستخدام الذكاء الاصطناعي.", "اقرأها بالإنجليزية"]},
+    {"code": "so", "tag": "so", "name": "Soomaali", "ai_note": ["Boggan waxaa lagu turjumay AI (sirdoonka macmalka ah).", "Ku akhri Ingiriisi"]},
+    {"code": "ru", "tag": "ru", "name": "Русский", "ai_note": ["Эта страница переведена с помощью искусственного интеллекта.", "Читать на английском"]},
+    {"code": "zh", "tag": "zh-Hans", "name": "中文", "ai_note": ["本页由人工智能翻译。", "阅读英文原文"]},
+    {"code": "uk", "tag": "uk", "name": "Українська", "ai_note": ["Цю сторінку перекладено за допомогою штучного інтелекту.", "Читати англійською"]},
+    {"code": "ne", "tag": "ne", "name": "नेपाली", "ai_note": ["यो पृष्ठ AI (कृत्रिम बुद्धिमत्ता) ले अनुवाद गरेको हो।", "अङ्ग्रेजीमा पढ्नुहोस्"]},
+    {"code": "hi", "tag": "hi", "name": "हिन्दी", "ai_note": ["इस पेज का अनुवाद AI (आर्टिफ़िशियल इंटेलिजेंस) से किया गया है।", "अंग्रेज़ी में पढ़ें"]},
+    {"code": "pt", "tag": "pt-BR", "name": "Português", "ai_note": ["Esta página foi traduzida com inteligência artificial.", "Ler em inglês"]},
+    {"code": "am", "tag": "am", "name": "አማርኛ", "ai_note": ["ይህ ገጽ በAI (ሰው ሰራሽ አስተውሎት) ተተርጉሟል።", "በእንግሊዝኛ ያንብቡ"]},
     {"code": "to", "tag": "to", "name": "Lea Faka-Tonga", "hold": "needs a native speaker first"},
     {"code": "sm", "tag": "sm", "name": "Gagana Sāmoa", "hold": "needs a native speaker first"}
   ]
