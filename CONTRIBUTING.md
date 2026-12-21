@@ -112,3 +112,7 @@ through CI for an obvious typo.
 
 See `docs/` for the user-facing walkthroughs (admin dashboard, deployment
 checklist, architecture notes).
+
+## Translations
+
+A wording change on a main page, the header, the footer or the announcement bar must include its translation into every language, in the same PR. The preview build (the Cloudflare Pages check) fails otherwise. Steps: "Translations" in `CLAUDE.md`.

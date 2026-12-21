@@ -109,6 +109,26 @@ If you're stuck on a pattern, check these in order:
 2. **`~/Downloads/Claude/newbridgesaba/`** — Tailwind-via-CDN + AOS + Alpine.js patterns, glass-nav backdrop, schema.org JSON-LD breadcrumbs.
 3. **`~/Downloads/Claude/Darabaner-ABA-Website/`** — another ABA brand site by the same user; useful for cross-checking voice and CTA patterns.
 
+## Translations (standing rule, Nate 2026-12-21)
+
+**Whenever a page changes, the same change goes to every language version in the same PR, translated. No English-only follow-ups.** The languages must never drift from the English pages.
+
+The 18 main service and city pages exist in the languages listed in `website/scripts/i18n/languages.json` (`/es/`, `/ar/`, `/so/`, ...). `website/scripts/build-i18n.py` writes them on every deploy from the finished English pages, so layout, photos, links, phone numbers and scripts carry over by themselves. **Only wording needs work.** The pages themselves are not in git: never edit or commit `website/es/` and the rest.
+
+For every change that touches wording on those pages, the header, the footer or the announcement bar:
+
+1. Make the English change. Run the page steps from `website/`: `inject-seo.py`, `bake-header.py`, `bake-footer.py`, `bake-reviews.py`, `optimize-pages.py` (all in `scripts/`).
+2. `python3 scripts/build-i18n.py --missing` writes `i18n-missing.json` with the untranslated English per language.
+3. Translate each piece into every language: same meaning, same strength of claim ("most", "may", "short wait times" stay exactly as cautious), same digits, every `<gN>` / `<xN/>` tag kept, names of insurers, programs, streets and people left in English. No promise of service in that language.
+4. `python3 scripts/build-i18n.py --add ../i18n-missing.json`, then `--prune` to drop wording no page uses.
+5. `python3 scripts/build-i18n.py --check` must pass. Every preview build runs it, so a PR that leaves a language behind gets a red Cloudflare Pages check. Never merge past that.
+6. Undo the page steps' edits to the HTML you did not mean to change, and commit the `scripts/i18n/*.json` files with the English change.
+7. Look at the changed page in Arabic (right to left) and one other language, at 390 px and on desktop.
+
+A new page joins by adding its slug to `pages` in `languages.json`; a new language by adding its entry, its words file and its line in `LANGS` in `assets/js/header.js`. A language with `"hold"` is translated but not published: Tongan and Samoan wait for a native speaker. Parent reviews stay in the parent's own English (`keep_english.json`). The Jotform forms, blog posts and ad landing pages are English only.
+
+Edits made in `/admin` go straight to `main`, where the check does not block. Until they are translated, the changed sentence shows in English on the translated pages, and the next PR's check goes red until someone adds it. The translation is due the same day.
+
 ## Deployment (Cloudflare Pages)
 
 Host is CF Pages — **not Vercel**. Don't ship `vercel.json`; it's noise.

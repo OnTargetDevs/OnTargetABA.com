@@ -25,3 +25,18 @@ __pycache__/
 
 # Build output: per-post static pages (website/scripts/build-blog-pages.py)
 website/blog/posts/
+
+# Translated pages: written by website/scripts/build-i18n.py on every deploy
+/website/es/
+/website/ar/
+/website/so/
+/website/ru/
+/website/zh/
+/website/uk/
+/website/ne/
+/website/hi/
+/website/pt/
+/website/am/
+/website/to/
+/website/sm/
+/i18n-missing.json
