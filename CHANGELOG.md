@@ -16,6 +16,9 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+### Added (2026-12-21, center directors)
+- Meet the Team: center director cards for Mallory Galeti (Brooklyn, Ridge Park) and Mackenzie Osman (Reynoldsburg), with initials until photos come. Hours and phones copied from each center page.
+
 ## [Unreleased] &mdash; 2026-12-21
 
 ### Fixed
