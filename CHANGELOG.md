@@ -22,6 +22,7 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 - Utah (`murray-utah`, `salt-lake-city`): "usually no waitlist" in place of "short wait times", a fuller "what makes On Target different" answer, and more Salt Lake neighborhoods.
 - `faqs`: centers line names in-home and community ABA across the Columbus area, Greater Cleveland and Greater Akron.
 - `autism-testing`: a "signs in 2 to 5 year olds" section and FAQ (needs BCBA review), and "one team" wording in place of "under one roof".
+- Utah: the Murray page description no longer says in-home ABA; in Utah all care is center-based (Nate).
 - FAQPage JSON-LD on 31 pages whose visible FAQ had no structured data; each matches the visible questions and answers.
 - All changed wording on the 18 translated pages is translated into the 10 published languages (`scripts/i18n/*.json`).
 

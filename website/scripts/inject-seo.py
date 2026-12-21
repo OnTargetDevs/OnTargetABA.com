@@ -382,7 +382,7 @@ SEO_PAGES = {
     },
     "murray-utah.html": {
         "title": "ABA Therapy in Murray, Utah — On Target ABA Salt Lake Valley",
-        "desc": "Center-based and in-home ABA therapy plus autism testing in Murray, Utah. Serving the Salt Lake Valley.",
+        "desc": "Center-based ABA therapy plus autism testing in Murray, Utah. Serving the Salt Lake Valley.",
         "keywords": "ABA therapy Murray UT, ABA therapy Salt Lake City, autism clinic Utah, autism services Murray",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Murray, Utah", None)],
         "primary_type": "LocalLocation",
