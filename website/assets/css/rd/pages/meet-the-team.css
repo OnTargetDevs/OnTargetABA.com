@@ -144,3 +144,7 @@
   .rd-mtt-stack .rd-mtt-city { margin-bottom: 4px; }
   .rd-mtt-stack .rd-call { margin-top: 8px; }
 }
+
+/* Credentials under a clinical director's name */
+.rd-mtt-cred { margin-top: -4px; font-size: .82rem; font-weight: 700; letter-spacing: .04em; color: var(--c-teal-deep); }
+.rd-mtt-person--dark .rd-mtt-cred { color: var(--c-sun); }

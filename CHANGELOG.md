@@ -17,7 +17,7 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 ## [Unreleased]
 
 ### Added (2026-12-21, center directors)
-- Meet the Team: center director cards for Mallory Galeti (Brooklyn, Ridge Park) and Mackenzie Osman (Reynoldsburg), with initials until photos come. Hours and phones copied from each center page.
+- Meet the Team: center director cards for Mallory Galeti (Brooklyn, Ridge Park) and Mackenzie Osman (Reynoldsburg), with initials until photos come. Hours and phones copied from each center page. Clinical directors show their credentials under their names: BCBA, COBA in Ohio; BCBA for Utah (Nate: every clinical director must hold both to apply; COBA is an Ohio license).
 
 ## [Unreleased] &mdash; 2026-12-21
 
