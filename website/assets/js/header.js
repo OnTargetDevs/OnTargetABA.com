@@ -310,6 +310,9 @@
     ['pt', 'pt-BR', 'Português'],
     ['am', 'am', 'አማርኛ']
   ];
+  // English name beside each native one, so a visitor who landed on the wrong language can find their way back.
+  const LANG_EN = { es: 'Spanish', ar: 'Arabic', so: 'Somali', ru: 'Russian', 'zh-Hans': 'Chinese', uk: 'Ukrainian', ne: 'Nepali', hi: 'Hindi', 'pt-BR': 'Portuguese', am: 'Amharic' };
+  const CHECK = '<svg class="ota-lang-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
   const GLOBE = '<svg class="ota-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"/></svg>';
 
   function langUrl(tag, code) {
@@ -325,13 +328,15 @@
     const now = document.documentElement.lang || 'en';
     const cur = LANGS.find((l) => l[1] === now) || LANGS[0];
     const items = LANGS.map((l) =>
-      '<li><a href="' + esc(langUrl(l[1], l[0])) + '" lang="' + l[1] + '" hreflang="' + l[1] + '"' + (l[3] ? ' dir="rtl"' : '') +
-        (l === cur ? ' aria-current="true"' : '') + '>' + esc(l[2]) + '</a></li>').join('');
+      '<li><a href="' + esc(langUrl(l[1], l[0])) + '" lang="' + l[1] + '" hreflang="' + l[1] + '"' +
+        (l === cur ? ' aria-current="true"' : '') + '><span class="ota-lang-n"' + (l[3] ? ' dir="rtl"' : '') + '>' + esc(l[2]) + '</span>' +
+        (LANG_EN[l[1]] ? '<span class="ota-lang-en" lang="en" dir="ltr">' + LANG_EN[l[1]] + '</span>' : '') + (l === cur ? CHECK : '') + '</a></li>').join('');
     const make = (cls) => {
       const d = document.createElement('details');
       d.className = 'ota-lang ' + cls;
       d.setAttribute('data-lang-picker', '');
-      d.innerHTML = '<summary aria-label="Language: ' + esc(cur[2]) + '">' + GLOBE + '<span lang="' + cur[1] + '">' + esc(cur[2]) + '</span></summary><ul>' + items + '</ul>';
+      d.innerHTML = '<summary aria-label="Language: ' + esc(cur[2]) + '" title="Language">' + GLOBE + '<span class="ota-lang-code" aria-hidden="true">' + (cur[0] || 'en').toUpperCase() + '</span>' +
+        '<svg class="ota-lang-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul>' + items + '</ul>';
       return d;
     };
     cta.insertBefore(make(''), cta.firstChild);
