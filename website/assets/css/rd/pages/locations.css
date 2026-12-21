@@ -166,7 +166,8 @@ a.rd-chip { text-decoration: none; }
 .rd-band .rd-loc-card .rd-home-loc__state, .rd-band .rd-loc-card .rd-loc-row__label { color: #E6F1EB; }
 .rd-band .rd-loc-card .rd-home-loc__name, .rd-band .rd-loc-card p.rd-home-loc__addr, .rd-band .rd-loc-card p.rd-home-hrs,
 .rd-band .rd-loc-card .rd-loc-row--call, .rd-band .rd-loc-card .rd-loc-card__svc li { color: #fff; }
-.rd-band .rd-loc-card p.rd-loc-card__sub, .rd-band .rd-loc-row svg, .rd-band .rd-loc-card__svc svg { color: var(--c-sun); }
+.rd-band .rd-loc-row svg, .rd-band .rd-loc-card__svc svg { color: var(--c-sun); }
+.rd-band .rd-loc-card p.rd-loc-card__sub { color: var(--c-cream); } /* yellow on the teal card was 3.18:1 */
 .rd-band .rd-loc-card__svc { border-color: rgba(251,250,234,.25); }
 .rd-band .rd-loc-dir { background: var(--c-sun); border-color: var(--c-sun); color: var(--c-ink); }
 .rd-band .rd-loc-dir svg { color: var(--c-ink); }

@@ -1036,6 +1036,7 @@ body {
 }
 .rd-skill p { color: var(--c-ink-soft); margin-top: 3px; line-height: 1.55; }
 .rd-band .rd-skill p { color: #D8E7E3; } /* on the dark green band the line above it is unreadable (1.3:1) */
+.rd-band .rd-step p, .rd-band .rd-faq__a { color: #D8E7E3; } /* same trap: their own dark color would win on a dark band */
 
 /* ---- Card rail: swipeable on phones, a grid on desktop ---- */
 .rd-rail {
