@@ -16,6 +16,11 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+### Changed (2026-12-21, homepage, Nate's review)
+- Wait times now read "short or no wait times"; the waitlist FAQ says most centers have no waitlist for daytime sessions; autism testing reads "no wait, or a short one at busy times".
+- Success examples and the skills list fit younger children with higher support needs; daily living skills removed; "behavior technicians" instead of RBTs; preschool-like setting wording; psychologists "for families in Ohio and Utah".
+- Centers section: Brooklyn added (also in the hero), a home, school and community card, Akron in areas served, 6 AM to 8 PM flexible session hours, scholarship at Brooklyn, diagnosis and in-home safety FAQ answers reworded, the unnamed-therapist caption removed.
+
 ## [Unreleased] &mdash; 2026-12-21
 
 ### Added
