@@ -16,6 +16,9 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+### Changed (2026-12-21, language picker)
+- The header language picker is smaller and quieter: a globe, the two-letter code and a small arrow. The list shows each language in its own script with its English name beside it, and a check mark on the current one. Arabic reads right to left inside the list. Same position on phone and desktop; nothing on the page moves.
+
 ## [Unreleased] &mdash; 2026-12-21
 
 ### Added
