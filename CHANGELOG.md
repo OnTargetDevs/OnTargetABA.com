@@ -16,6 +16,9 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+### Added (2026-12-21, translated-by-AI note)
+- Every translated page shows one small grey line above the content, in its own language, saying the page was translated by AI, with a link to the same page in English. Text per language is `ai_note` in `scripts/i18n/languages.json`; `build-i18n.py` adds it; style in `assets/css/i18n.css`. English pages are unchanged.
+
 ## [Unreleased] &mdash; 2026-12-21
 
 ### Added
