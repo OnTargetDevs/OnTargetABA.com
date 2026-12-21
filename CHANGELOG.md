@@ -18,6 +18,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-21
 
+### Fixed
+
+- omit static lastmod on shallow clones
+- skip noindex pages, list Brooklyn, drop the SLC ad page, real lastmod
+
+
+## [Unreleased] &mdash; 2026-12-21
+
 ### Added
 
 - count phone taps on every regular page (GA4 phone_click)
