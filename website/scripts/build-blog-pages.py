@@ -391,6 +391,9 @@ def render_body(rest: str, post: dict, meta: dict, art: dict, related: list[dict
     }
     if meta.get("source_url"):
         shares["post-source"] = meta["source_url"]
+    else:
+        # No source address: drop the link rather than leave it pointing at "#".
+        rest = sub_once(rest, '<a id="post-source" href="#" class="post-source link-uline" target="_blank" rel="noopener">Originally published on ontargetaba.com</a>', "", "#post-source")
     for el_id, href in shares.items():
         rest = sub_once(rest, f'<a id="{el_id}" href="#"', f'<a id="{el_id}" href="{esc(href)}"', f"#{el_id}")
     if art.get("summary_html"):
