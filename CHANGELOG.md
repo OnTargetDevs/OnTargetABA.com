@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-22
+
+### Fixed
+
+- clear-cut fixes from T.B.'s beta review (12/22) (#250)
+
+
 ### Fixed (2026-12-21, Utah ABA ad page kept verbatim)
 - `/utah-aba-therapy/` is a Google Ads landing page like `/cleveland-aba-therapy/`, but the build scripts did not know it, so `add-skip-link.mjs` put a visible "Skip to main content" on it (the page has no site stylesheet to hide it). Added it to the ad-page skip lists in `add-skip-link.mjs`, `selfhost-fonts.mjs`, `bake-footer.py` and `audit-onpage.py`; the built page is now identical to its source.
 
