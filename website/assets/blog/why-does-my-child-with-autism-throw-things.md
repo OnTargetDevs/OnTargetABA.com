@@ -32,7 +32,7 @@ Teach a replacement behavior instead of relying on punishment. Stay calm, block 
 
 Throwing is one of the most common and confusing challenges families of children with autism face. Maybe your child or toddler throws toys instead of playing with them, or flings whatever is within reach. Knowing why it happens, and having a few strategies ready, can help.
 
-In this guide, the ABA therapy team at [On Target ABA](http://ontargetaba.com) explains why children with autism throw toys and other objects, what the throwing may be telling you, and how evidence-based ABA strategies can help.
+In this guide, the ABA therapy team at [On Target ABA](https://ontargetaba.com/) explains why children with autism throw toys and other objects, what the throwing may be telling you, and how evidence-based ABA strategies can help.
 
 ## Key Takeaways on Why Kids With Autism Throw Things
 
