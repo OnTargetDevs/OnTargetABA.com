@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- Utah autism testing - kids water-play photo in help section
+
+
+## [Unreleased] &mdash; 2026-12-22
+
+### Added
+
 - update Columbus center directors on Meet the Team (#251)
 
 
