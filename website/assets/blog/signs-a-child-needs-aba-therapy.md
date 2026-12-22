@@ -30,7 +30,7 @@ Reach out to a provider. At On Target ABA, our intake team verifies benefits, su
 
 Every child develops at their own pace. Still, you may notice patterns that make you wonder whether your child needs more support. You know your child better than anyone, and if something has been weighing on you, take that feeling seriously.
 
-In this guide, [On Target ABA](http://ontargetaba.com), an experienced provider of applied behavior analysis (ABA), walks through common signs that a child may need ABA therapy and when ABA may help.
+In this guide, [On Target ABA](https://ontargetaba.com/), an experienced provider of applied behavior analysis (ABA), walks through common signs that a child may need ABA therapy and when ABA may help.
 
 ## Key Takeaways on Signs a Child Needs ABA Therapy
 

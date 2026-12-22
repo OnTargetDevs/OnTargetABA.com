@@ -24,7 +24,7 @@ From blinding light displays to unpredictable fireworks, the holiday can quickly
 
 ## Deconstructing the 4th of July Sensory Matrix
 
-To build an effective intervention plan, we must first analyze exactly why Independence Day celebrations introduce so many environmental barriers. When looking at the holiday through a [clinical sensory processing framework](https://health.ucdavis.edu/news/headlines/tips-for-a-sensory-friendly-july-4th--/2021/07), it consists of a complex matrix of sensory inputs:
+To build an effective intervention plan, we must first analyze exactly why Independence Day celebrations introduce so many environmental barriers. When looking at the holiday through a [clinical sensory processing framework](https://web.archive.org/web/20260920075001/https://health.ucdavis.edu/news/headlines/tips-for-a-sensory-friendly-july-4th--/2021/07), it consists of a complex matrix of sensory inputs:
 
 When your child encounters a barrier—such as a broken toy or a missing item—their immediate response might be intense frustration, a meltdown, or complete task avoidance. This happens because the brain is experiencing executive functioning overload. They cannot see the path forward.
 
