@@ -755,6 +755,7 @@
     $('share-tw').href = 'https://twitter.com/intent/tweet?url=' + url + '&text=' + text;
     $('share-li').href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
     if (meta.source_url && els.source) els.source.href = meta.source_url;
+    else if (els.source) els.source.remove();
   }
 
   function setProgressBar() {
