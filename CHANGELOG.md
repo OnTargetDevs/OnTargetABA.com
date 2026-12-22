@@ -18,6 +18,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-22
 
+### Added
+
+- update Columbus center directors on Meet the Team (#251)
+
+
+## [Unreleased] &mdash; 2026-12-22
+
 ### Fixed
 
 - clear-cut fixes from T.B.'s beta review (12/22) (#250)
