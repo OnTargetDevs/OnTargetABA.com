@@ -141,6 +141,10 @@ p{margin:0}
 .lg-cs img{width:137px;height:137px;max-width:none;margin-top:-36px}.lg-molina{height:36px}.lg-umr{height:40px}.lg-champva{height:24px}
 .lg-sh{height:44px}.lg-hu{height:30px}.lg-hc{height:40px}.lg-emi{height:30px}.lg-medicaid{height:40px}.lg-motiv{height:22px}.lg-cigna{height:40px}
 .loc-one{grid-template-columns:minmax(0,1fr);margin-top:40px}
+.loc-one.has-photo{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:56px;align-items:center}
+.loc-photo{margin:0;border-radius:var(--radius);overflow:hidden;aspect-ratio:960/448;background:var(--teal-deep)}
+.loc-photo img{width:100%;height:100%;object-fit:cover}
+@media (max-width:820px){.loc-one.has-photo{grid-template-columns:1fr;row-gap:28px}}
 .logos .ph{font-size:.7rem;width:124px;text-align:center}
 .ins-note{color:#5E7477;font-size:.92rem;max-width:62ch}
 
@@ -454,12 +458,13 @@ details[open] .pm::after{transform:rotate(0)}
   <div class="wrap">
     <h2 class="h2" id="loc-title">Our Utah Location</h2>
     <p class="kicker">Convenient ABA Therapy, Close to Home</p>
-    <div class="loc-grid loc-one">
+    <div class="loc-grid loc-one has-photo">
       <div class="place" id="murray-center">
         <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#F2C50C"/><circle cx="22" cy="22" r="14" fill="#08424C"/><circle cx="22" cy="22" r="6" fill="#F2C50C"/></svg>
         <h3>Murray &ndash; Salt Lake Valley</h3>
         <address>5444 S Green St<br>Murray, UT 84123</address>
       </div>
+      <figure class="loc-photo"><img src="/lp-assets/utah-aba-therapy/murray-play-room-960.webp" srcset="/lp-assets/utah-aba-therapy/murray-play-room-640.webp 640w, /lp-assets/utah-aba-therapy/murray-play-room-960.webp 960w" sizes="(max-width:820px) 100vw, 720px" width="960" height="448" loading="lazy" alt="The bright play room at our Murray, Utah center, with a slide, climbing frame and child-size tables"></figure>
     </div>
   </div>
 </section>
@@ -497,7 +502,7 @@ details[open] .pm::after{transform:rotate(0)}
       <div class="cta-row"><a class="btn btn-primary js-cta" href="#get-started">Get Started with ABA Therapy</a></div>
     </div>
     <div class="svc-photo arch">
-      <img src="/lp-assets/cleveland-aba-therapy/gym-portrait-520.webp" srcset="/lp-assets/cleveland-aba-therapy/gym-portrait-520.webp 520w, /lp-assets/cleveland-aba-therapy/gym-portrait-760.webp 760w" sizes="(max-width:960px) 420px, 380px" width="520" height="638" loading="lazy" alt="A bright therapy room with a climbing wall, soft rainbow arch and colorful rugs">
+      <img src="/lp-assets/utah-aba-therapy/piggyback-portrait-520.webp" srcset="/lp-assets/utah-aba-therapy/piggyback-portrait-520.webp 520w, /lp-assets/utah-aba-therapy/piggyback-portrait-760.webp 760w" sizes="(max-width:960px) 420px, 380px" width="520" height="638" loading="lazy" alt="A smiling boy getting a piggyback ride from his therapist at an On Target ABA center">
     </div>
   </div>
 </section>
