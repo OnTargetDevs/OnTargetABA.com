@@ -1081,6 +1081,7 @@ body {
   position: relative; z-index: 1;
 }
 .rd-steps--plain .rd-step::before { content: "\2713"; }
+.rd-steps.rd-steps--plain .rd-step::after { display: none; }
 .rd-step:not(:last-child)::after { content: ""; position: absolute; left: 25px; top: 62px; bottom: 8px; width: 2px; background: var(--c-line); }
 .rd-step .rd-h3 { padding-top: 13px; }
 .rd-step p { color: var(--c-ink-soft); margin-top: 4px; line-height: 1.6; }
