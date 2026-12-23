@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- claim only what is always true (Joshua's side, 12/22 8:57 PM) (#255)
+
+
+## [Unreleased] &mdash; 2026-12-23
+
+### Added
+
 - Joshua's side review fixes (12/22 evening) (#253)
 
 
