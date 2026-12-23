@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-23
+
+### Added
+
+- Joshua's side review fixes (12/22 evening) (#253)
+
+
 ## [Unreleased] &mdash; 2026-12-22
 
 ### Added
