@@ -20,6 +20,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Chore
 
+- show every measured performance score in the report
+- compare the middle performance score of the three runs
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Chore
+
 - fail unless every planned measurement is in the results
 - measure a big PR in parallel parts so the check can finish
 
