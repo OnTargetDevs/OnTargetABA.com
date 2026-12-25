@@ -20,6 +20,15 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- final STOP wording, automated texts by reply, others by phone
+- narrow the STOP wording and add the phone as a second way
+- opt out by replying STOP, without a phone number
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
 - in-home subtitle no longer repeats the card below it
 - apply the last two review findings (job application, scholarship)
 - fix two section labels on Our Services and one on the older-kids page
