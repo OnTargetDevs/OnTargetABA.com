@@ -14,7 +14,7 @@ tag (doubleclick.net), which is required business tracking.  They are
 reported but excluded when computing the "adjusted best-practices" score
 used for the pass/fail gate.
 """
-import argparse, json, os, pathlib, re, sys
+import argparse, json, os, pathlib, re, statistics, sys
 from datetime import datetime, timezone
 
 # Audits caused by Google Ads; excluded from the adjusted BP score.
@@ -128,14 +128,21 @@ def parse_results(results_base: pathlib.Path, ref: dict | None = None) -> list[d
             print(f"Warning: could not parse {manifest_path}: {e}", file=sys.stderr)
             continue
 
+        # Lighthouse picks its representative run by load times, not by score: a single run on a busy
+        # machine (59 next to 76 and 76) can stand for the page. The gate uses the middle score.
+        performance: dict[str, list[float]] = {}
         for entry in entries:
-            # For 1-run jobs every entry is representative; for 3-run jobs pick median.
+            performance.setdefault(entry.get("url", ""), []).append(float(entry.get("summary", {}).get("performance") or 0))
+
+        for entry in entries:
+            # For 1-run jobs every entry is representative; for 3-run jobs pick one for the details.
             if not entry.get("isRepresentativeRun", True):
                 continue
             url = entry.get("url", "")
             path = url_to_path(url)
             summary = entry.get("summary", {})
             scores = {k: round(float(summary.get(k, 0)) * 100, 1) for k in CAT_KEYS}
+            scores["performance"] = round(statistics.median(performance[url]) * 100, 1)
 
             adj_bp = scores["best-practices"]
             top_failing: list[tuple[str, float, str]] = []
