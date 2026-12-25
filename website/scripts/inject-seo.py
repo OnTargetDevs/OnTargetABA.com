@@ -49,10 +49,10 @@ ORG_LD = {
     "telephone": "+1-888-989-5011",
     "description": (
         "Compassionate, evidence-based ABA therapy and autism testing for "
-        "children. Quality care, short wait times. Serving Cleveland, Columbus, "
+        "children. Quality care, short or no wait times. Serving Cleveland, Columbus, "
         "and the Salt Lake Valley."
     ),
-    "slogan": "Quality care, short wait times.",
+    "slogan": "Quality care, short or no wait times.",
     "foundingDate": "2022",
     "knowsAbout": [
         "Applied Behavior Analysis",
@@ -278,7 +278,7 @@ WEBSITE_LD = {
     "@id": f"{SITE}/#website",
     "url": f"{SITE}/",
     "name": "On Target ABA",
-    "description": "ABA therapy and autism testing for children. Quality care, short wait times.",
+    "description": "ABA therapy and autism testing for children. Quality care, short or no wait times.",
     "publisher": {"@id": f"{SITE}/#organization"},
     "inLanguage": "en-US",
     "potentialAction": [{
@@ -701,7 +701,7 @@ SEO_PAGES = {
     },
     "cost-of-autism-evaluation.html": {
         "title": 'How Much Does an Autism Evaluation Cost? — On Target ABA',
-        "desc": 'Most families pay $0 through insurance. Without insurance, typical costs run $2,000-$4,000. Our process: free benefits check, short wait times.',
+        "desc": 'Most families pay $0 through insurance. Without insurance, typical costs run $2,000-$4,000. Our process: free benefits check, short or no wait times.',
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Autism Testing", "autism-testing.html"), ("Cost of Autism Evaluation", None)],
         "primary_type": "Article",
@@ -715,7 +715,7 @@ SEO_PAGES = {
     },
     "aba-for-toddlers.html": {
         "title": 'ABA Therapy for Toddlers (Ages 2 to 3) | On Target ABA',
-        "desc": 'Play-based, one-to-one ABA therapy for toddlers ages 2 to 3 in Ohio and Utah. Why starting early matters. Short wait times, and we check your insurance.',
+        "desc": 'Play-based, one-to-one ABA therapy for toddlers ages 2 to 3 in Ohio and Utah. Why starting early matters. Short or no wait times, and we check your insurance.',
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("ABA for Toddlers", None)],
         "primary_type": "Service",
