@@ -14,7 +14,7 @@ tag (doubleclick.net), which is required business tracking.  They are
 reported but excluded when computing the "adjusted best-practices" score
 used for the pass/fail gate.
 """
-import argparse, json, os, pathlib, re, sys
+import argparse, json, os, pathlib, re, statistics, sys
 from datetime import datetime, timezone
 
 # Audits caused by Google Ads; excluded from the adjusted BP score.
@@ -128,14 +128,21 @@ def parse_results(results_base: pathlib.Path, ref: dict | None = None) -> list[d
             print(f"Warning: could not parse {manifest_path}: {e}", file=sys.stderr)
             continue
 
+        # Lighthouse picks its representative run by load times, not by score: a single run on a busy
+        # machine (59 next to 76 and 76) can stand for the page. The gate uses the middle score.
+        performance: dict[str, list[float]] = {}
         for entry in entries:
-            # For 1-run jobs every entry is representative; for 3-run jobs pick median.
+            performance.setdefault(entry.get("url", ""), []).append(float(entry.get("summary", {}).get("performance") or 0))
+
+        for entry in entries:
+            # For 1-run jobs every entry is representative; for 3-run jobs pick one for the details.
             if not entry.get("isRepresentativeRun", True):
                 continue
             url = entry.get("url", "")
             path = url_to_path(url)
             summary = entry.get("summary", {})
             scores = {k: round(float(summary.get(k, 0)) * 100, 1) for k in CAT_KEYS}
+            scores["performance"] = round(statistics.median(performance[url]) * 100, 1)
 
             adj_bp = scores["best-practices"]
             top_failing: list[tuple[str, float, str]] = []
@@ -153,6 +160,7 @@ def parse_results(results_base: pathlib.Path, ref: dict | None = None) -> list[d
             target[path] = {
                 "path": path,
                 "performance": scores["performance"],
+                "performance-runs": [round(s * 100) for s in performance[url]],
                 "accessibility": scores["accessibility"],
                 "best-practices": scores["best-practices"],
                 "best-practices-adjusted": adj_bp,
@@ -180,6 +188,12 @@ def _cell(score: float, cat_key: str, path: str, baseline: dict, show_delta: boo
     return s
 
 
+def _runs(page: dict) -> str:
+    """Every measured performance score of a page, e.g. " <sub>59/76/76</sub>"; nothing for a single run."""
+    runs = page.get("performance-runs", [])
+    return f" <sub>{'/'.join(map(str, runs))}</sub>" if len(runs) > 1 else ""
+
+
 def make_table(pages: list[dict], baseline: dict, show_delta: bool = False) -> str:
     sorted_pages = sorted(
         pages,
@@ -194,7 +208,7 @@ def make_table(pages: list[dict], baseline: dict, show_delta: bool = False) -> s
         failing_str = "; ".join(t for t, _, _ in p["top-failing"][:3]) or "—"
         rows.append(
             f"| `{path}` "
-            f"| {_cell(p['performance'], 'performance', path, baseline, show_delta)} "
+            f"| {_cell(p['performance'], 'performance', path, baseline, show_delta)}{_runs(p)} "
             f"| {_cell(p['accessibility'], 'accessibility', path, baseline, show_delta)} "
             f"| {_cell(p['best-practices-adjusted'], 'best-practices-adjusted', path, baseline, show_delta)} "
             f"| {_cell(p['seo'], 'seo', path, baseline, show_delta)} "
@@ -271,7 +285,7 @@ def check_regressions(pages: list[dict], baseline: dict, changed: list[str], ref
             if cat == "performance" and ref and path in ref:
                 main_score = ref[path]["performance"]
                 if score < main_score - TOLERANCE[cat]:
-                    issues.append(f"`{path}` performance: {score:.0f} vs main {main_score:.0f} in this run (Δ {score-main_score:+.0f})")
+                    issues.append(f"`{path}` performance: {score:.0f} vs main {main_score:.0f} in this run (Δ {score-main_score:+.0f}); runs{_runs(p)}, main{_runs(ref[path])}")
                 continue
             if cat == "performance":
                 # No same-run main measurement (e.g. a page that isn't on main yet): the stored
