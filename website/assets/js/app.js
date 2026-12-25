@@ -49,19 +49,6 @@
     return 'https://form.jotform.com/' + id + '?' + qs.toString();
   };
 
-  // ---------- Form pages ready sooner ----------
-  // Browsers with speculation rules render the page in the background on a touch
-  // or a short hover. The Jotform frame itself only loads once the page is opened,
-  // so Jotform counts one view.
-  try {
-    if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {
-      const rules = document.createElement('script');
-      rules.type = 'speculationrules';
-      rules.textContent = JSON.stringify({ prerender: [{ where: { href_matches: ['/contact', '/pre-intake-form'] }, eagerness: 'moderate' }] });
-      document.head.appendChild(rules);
-    }
-  } catch (e) {}
-
   // ---------- Scroll reveal ----------
   // We don't hide .reveal in CSS — above-the-fold content paints
   // immediately. Here we stamp `.r-hide` only on elements that are
