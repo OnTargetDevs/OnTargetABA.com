@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- "top-of-market" pay for BCBAs, as Joshua suggested
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
 - leave the scholarship sentence as it is until an owner decides
 - keep the BCBA pay wording until Joshua answers on pay ranges
 - Joshua's answers of 12/25 on pay, scholarship and case agreements
