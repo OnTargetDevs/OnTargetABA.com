@@ -379,6 +379,15 @@ def main():
             ]
 
         comment = "\n".join(comment_parts)
+        if len(comment) > 60000:  # GitHub refuses comments over 65,536 characters
+            comment = "\n".join([
+                *comment_parts[:3],
+                f"Audited {len(pages)} page(s). The full table is too long for a comment; every score is in the run's artifacts.",
+                "",
+                "### ❌ Regressions detected" if regressions else "### ✅ No regressions vs baseline",
+                "",
+                *[f"- {r}" for r in regressions[:200]],
+            ])
 
         # Update baseline for any newly audited pages
         new_baseline = update_baseline(pages, baseline)
