@@ -16,6 +16,22 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- in-home subtitle no longer repeats the card below it
+- apply the last two review findings (job application, scholarship)
+- fix two section labels on Our Services and one on the older-kids page
+- translate the reworded sentences into all ten languages
+- fixes from the independent wording review
+- carry Joshua's center-page wording standard across the site
+
+### Fixed
+
+- wording polish on home and center pages
+
+
 ## [Unreleased] &mdash; 2026-12-23
 
 ### Added
