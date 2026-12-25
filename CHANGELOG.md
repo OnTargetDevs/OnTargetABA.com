@@ -20,6 +20,15 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- leave the scholarship sentence as it is until an owner decides
+- keep the BCBA pay wording until Joshua answers on pay ranges
+- Joshua's answers of 12/25 on pay, scholarship and case agreements
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
 - put back six wordings nobody ordered to change
 - keep the four parent quotes on the pages
 - no 'without the wait' in the footer, no daily note in the parent portal
