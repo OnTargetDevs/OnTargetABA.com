@@ -40,6 +40,7 @@ jobs:
     outputs:
       changed: ${{ steps.pages.outputs.changed }}
       parts: ${{ steps.pages.outputs.parts }}
+      runs: ${{ steps.pages.outputs.runs }}
 
     steps:
       - uses: actions/checkout@v4
@@ -156,6 +157,7 @@ jobs:
 
           {
             echo "changed=${CHANGED_PATHS:-/}"
+            echo "runs=$(( $(grep -c . /tmp/urls.txt) * 3 ))"
             echo "parts=$(python3 .github/scripts/split-urls.py /tmp/urls.txt)"
           } >> "$GITHUB_OUTPUT"
 
@@ -189,14 +191,17 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: lhci-pr-part-${{ matrix.part.id }}
-          path: .lighthouseci/
+          path: |
+            .lighthouseci/manifest.json
+            .lighthouseci/*.report.json
+          retention-days: 14
           include-hidden-files: true
           if-no-files-found: error
 
   pr-audit:
     name: "Lighthouse – PR"
     if: >
-      !cancelled() &&
+      always() &&
       github.event_name == 'pull_request' &&
       !startsWith(github.head_ref, 'admin/')
     needs: [pr-plan, pr-part]
@@ -226,6 +231,7 @@ jobs:
           python3 .github/scripts/merge-report.py \
             --mode pr \
             --lhci-dir lhci-pr \
+            --expected-runs "${{ needs.pr-plan.outputs.runs }}" \
             --baseline .github/lighthouse-baseline.json \
             --changed-pages "${{ needs.pr-plan.outputs.changed }}"
 
