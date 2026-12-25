@@ -138,4 +138,4 @@ Progress usually builds from small, deliberate changes: a new light in one room,
 
 At [On Target ABA](/about), our therapists help families find strategies like these that fit their child and their daily life. Whether your child gets [center-based](/center-based-aba-therapy), home-based or school-based ABA therapy, our team can help you build a plan that works.
 
-Serving families in Ohio (Gahanna, Nela Park, Mayfield) and Utah (Salt Lake City area). Contact us today to learn how ABA therapy and caregiver coaching can support your whole family.
+Serving families in Ohio (Cleveland and Columbus areas) and Utah (Salt Lake City area). Contact us today to learn how ABA therapy and caregiver coaching can support your whole family.

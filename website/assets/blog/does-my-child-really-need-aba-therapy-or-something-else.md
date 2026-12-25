@@ -130,7 +130,7 @@ If you're still unsure, trust your instincts. No one knows your child better tha
 
 The sooner support begins, the stronger the results. Research shows that children who receive early intervention, ideally before age 5, develop greater independence and communication skills that last a lifetime. Even if you're still waiting on a diagnosis, ABA therapy can provide structure and progress in the meantime.
 
-Each session works on confidence, communication, emotional understanding, and daily life skills.
+Each session works on confidence, communication and emotional understanding.
 
 ## How On Target ABA supports families
 

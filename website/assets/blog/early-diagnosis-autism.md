@@ -18,7 +18,7 @@ Autism can usually be diagnosed reliably between 18 months and two years old. By
 
 ## Why is early diagnosis of autism important?
 
-The years from birth to three are the period of peak neuroplasticity, when a child's brain forms new connections faster than it ever will again. A diagnosis in that window lets therapy start while your child's brain is most ready to build communication, social and daily living skills, and earlier support is consistently linked to stronger long-term outcomes. It also helps you understand how your child communicates, which usually means fewer meltdowns at home.
+The years from birth to three are the period of peak neuroplasticity, when a child's brain forms new connections faster than it ever will again. A diagnosis in that window lets therapy start while your child's brain is most ready to build communication and social skills, and earlier support is consistently linked to stronger long-term outcomes. It also helps you understand how your child communicates, which usually means fewer meltdowns at home.
 
 ## How does an early autism diagnosis affect starting therapy sooner?
 
@@ -57,7 +57,7 @@ For parents [seeing possible signs](/blog/posts/my-child-might-have-autism-what-
 
 ### 1. It gives your kiddo a head start
 
-A child's brain develops fastest between birth and about three years old. This is the period of peak neuroplasticity, when the brain builds new neural connections at its fastest rate and responds most to learning and to what's around it. Catching autism in this window means [therapy](/center-based-aba-therapy) can use that growth to help children build communication, social and daily living skills.
+A child's brain develops fastest between birth and about three years old. This is the period of peak neuroplasticity, when the brain builds new neural connections at its fastest rate and responds most to learning and to what's around it. Catching autism in this window means [therapy](/center-based-aba-therapy) can use that growth to help children build communication and social skills.
 
 Many parents tell us they wish they had known sooner, so they could have had the right support at that time.
 

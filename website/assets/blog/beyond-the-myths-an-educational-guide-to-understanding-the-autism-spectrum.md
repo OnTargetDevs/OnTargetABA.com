@@ -99,4 +99,4 @@ If you are looking for personalized, family-focused support designed to help you
 
 ---
 
-*📍 Serving families across Ohio (Gahanna, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area).👉 [Contact us today](/contact) to learn how professional ABA therapy and evidence-based caregiver coaching can support your entire family’s athletic and developmental journey.*
+*📍 Serving families across Ohio (Cleveland and Columbus areas) and Utah (Murray, Salt Lake City area).👉 [Contact us today](/contact) to learn how professional ABA therapy and evidence-based caregiver coaching can support your entire family’s athletic and developmental journey.*

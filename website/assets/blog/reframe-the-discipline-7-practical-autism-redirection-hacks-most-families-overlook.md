@@ -126,4 +126,4 @@ At [On Target ABA](/our-process), our clinical teams help families find strategi
 
 ---
 
-*We serve families across Ohio (Gahanna, Nela Park, Mayfield) and Utah (Murray / Salt Lake City area). [Contact our clinical intake team](/contact) to learn how ABA therapy and parent training can bring more calm to your household's daily routine.*
+*We serve families across Ohio (Cleveland and Columbus areas) and Utah (Murray / Salt Lake City area). [Contact our clinical intake team](/contact) to learn how ABA therapy and parent training can bring more calm to your household's daily routine.*

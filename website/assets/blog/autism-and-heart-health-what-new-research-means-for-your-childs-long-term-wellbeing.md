@@ -114,7 +114,7 @@ Talk to your child's physician about sleep hygiene, melatonin if appropriate, an
 
 ABA therapy and heart health might seem like an odd pair, but they are closely connected.
 
-Applied Behavior Analysis (ABA) is the gold standard evidence-based treatment for autism. Its best-known focus is communication, behavior, and daily living skills, and its effects reach well past those areas:
+Applied Behavior Analysis (ABA) is the gold standard evidence-based treatment for autism. Its best-known focus is communication and behavior, and its effects reach well past those areas:
 
 * Routines. ABA helps children build and keep predictable daily routines, including regular sleep, mealtimes, and physical activity. Routine is deeply protective for cardiovascular health.
 * Less stress and anxiety. Teaching functional communication and emotional regulation lowers the chronic stress that adds to cardiovascular risk over time.
