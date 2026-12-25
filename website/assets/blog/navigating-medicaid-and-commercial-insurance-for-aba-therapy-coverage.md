@@ -76,6 +76,4 @@ A few calls up front can save months of paperwork delays:
 
 - Check the date on your diagnosis. Many insurers want a diagnostic evaluation from within the last 2 to 3 years before they authorize current services. Update it before you send an intake packet.
 
-- Ask about Single Case Agreements (SCAs). If there is no qualified in-network ABA provider near you, ask your commercial insurer to negotiate a Single Case Agreement. It has the insurer cover an out-of-network provider at in-network rates because of the local gap in care.
-
 At On Target ABA, our intake and billing coordinators handle insurance credentialing from start to finish. We check your [insurance benefits](/insurance), coordinate with Medicaid MCOs and get medical necessity authorizations so your child can start therapy without unnecessary delays.

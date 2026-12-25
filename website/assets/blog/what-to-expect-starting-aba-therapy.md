@@ -48,7 +48,7 @@ Next, our team verifies your insurance benefits quickly. We work with most major
 * Molina
 * Medical Mutual
 
-We are also Jon Peterson and Autism Scholarship providers. We'll explain exactly what's covered, so nothing comes as a surprise.
+Our Mayfield, Columbus Airport and Reynoldsburg centers also accept the Ohio Autism Scholarship. We'll explain exactly what's covered, so nothing comes as a surprise.
 
 ### Step 3: Initial assessment with a BCBA
 
