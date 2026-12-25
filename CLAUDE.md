@@ -287,7 +287,7 @@ right column already hosts location cards. Build order in `build.sh`:
 
 ## Things the user has corrected / preferred
 
-- **Real customer reviews only** — don't fabricate testimonials. Currently in the marquee (sources are real Google reviews provided by the user): S. R., A. D., C. S., D. M., Carmen E., Jack M., **Andreana Tadaj**, **Ruchie Kaplan** (Cleveland), **Zi Zi World Tarpeh** (Columbus airport).
+- **Real customer reviews only** — don't fabricate testimonials. They live in `website/assets/data/reviews.json`. Never write a parent's or child's name or initials on the site or in this repo; a quote needs a known source (2026-12-25).
 - **Markdown blog rendering at runtime** — the single `blog/post.html` template + the `marked.js`/DOMPurify pattern, like Agudah-MD. Never commit per-post HTML. The build-time copies in `blog/posts/` carry the head meta and the pre-rendered article (2026-12-07); edit the template, `assets/js/post-shape.js` or the build scripts, never the copies.
 - **No puzzle-piece imagery** for autism content — the autism community has moved away from it. Stick to the brand's target/bullseye + warm photography.
 - **HTML entities for arrows / em-dashes / quotes** in body text — protects against mojibake when a CDN or server picks the wrong charset. `fix-encoding.ps1` enforces this.

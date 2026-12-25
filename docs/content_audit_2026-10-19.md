@@ -183,7 +183,7 @@ Joshua, on a screenshot of `become-an-rbt.html`: "No!" to $18; "$23-27.50"; "Car
 
 | Claim | Where | Status + source |
 |---|---|---|
-| Reviewer names: Andreana Tadaj, Ruchie Kaplan, Carmen E., Zi Zi World Tarpeh, Jack M. (+ S.R., A.D., C.S., D.M. in marquees) | `autism-testing.html:1226–1294,481–561`; `cleveland.html:673` (Ruchie Kaplan · Cleveland); `columbus.html:779,784`; `gahanna-ohio.html:933`; service-page testimonials | **VERIFIED** — CLAUDE.md real-reviewer list (incl. Ruchie Kaplan = Cleveland, Zi Zi World Tarpeh = Columbus). |
+| Reviewer names: [reviewer], [reviewer], [reviewer], [reviewer], [reviewer] (+ S.R., A.D., C.S., D.M. in marquees) | `autism-testing.html:1226–1294,481–561`; `cleveland.html:673` ([reviewer] · Cleveland); `columbus.html:779,784`; `gahanna-ohio.html:933`; service-page testimonials | **VERIFIED** — CLAUDE.md real-reviewer list (incl. [reviewer] = Cleveland, [reviewer] = Columbus). |
 | "Verified 5-star reviews" / "Google review" labels | `autism-testing.html:1139,1227` | **VERIFIED** — sourced from real Google reviews (CLAUDE.md). |
 
 ## 14. Blog company facts (248 posts — company-fact mentions only)
