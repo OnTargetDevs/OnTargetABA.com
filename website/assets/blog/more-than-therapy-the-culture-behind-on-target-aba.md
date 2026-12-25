@@ -138,7 +138,7 @@ It means your child's BCBA knows them — specifically, in detail, as an individ
 
 **Q: What locations does On Target ABA serve?**
 
-We serve families across Ohio and Utah through center-based, home-based, and school-based ABA therapy.
+We serve families with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio.
 
 **Q: Does On Target ABA accept insurance?**
 
@@ -150,7 +150,7 @@ Reach out — by phone, by the contact form on our website, or by email. The fir
 
 ---
 
-At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2–14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid.
 
 [→ Contact us to take the first step](/contact)
 [→ Read: How to get started with ABA therapy — a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)

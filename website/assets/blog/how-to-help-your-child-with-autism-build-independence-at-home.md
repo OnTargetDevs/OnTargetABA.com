@@ -140,7 +140,6 @@ ABA therapy gives the structure, reinforcement and step-by-step teaching that in
 
 * Cleveland
 * Columbus
-* Worthington
 * Utah
 
 with individualized programs that target independence goals.

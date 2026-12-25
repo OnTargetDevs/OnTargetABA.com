@@ -30,7 +30,7 @@ A session opens with a warm-up, then moves into work on your child's goals, with
 
 ## Why session length is different for every child
 
-Session length is one of the first things new families ask about, and there isn't one answer that fits every child. At On Target ABA we build each program around the child's age, attention span, goals and daily routine, whether that means a full-day center program or shorter sessions. Below is how we decide, and what a day looks like at our centers in Cleveland, Columbus, Worthington, and Utah.
+Session length is one of the first things new families ask about, and there isn't one answer that fits every child. At On Target ABA we build each program around the child's age, attention span, goals and daily routine, whether that means a full-day center program or shorter sessions. Below is how we decide, and what a day looks like at our centers in Cleveland, Columbus, and Utah.
 
 ## What is an ABA session?
 
@@ -40,7 +40,7 @@ An ABA (Applied Behavior Analysis) session is a structured block of therapy in w
 - Social interaction
 - Following directions
 - Play and motor skills
-- Self-help skills like dressing or brushing teeth
+- Following routines and directions
 - Managing behaviors and transitions
 
 Therapists use positive reinforcement and play, and every activity is planned for learning.
@@ -126,7 +126,7 @@ When parents and therapists work together, children make faster, more meaningful
 
 ## The On Target ABA difference
 
-Therapy time is a big commitment for families. Our programs use play-based learning, balance structure with flexibility, build confidence through small wins every day, and keep families informed with ongoing communication. In Cleveland, Columbus, Worthington, or Utah, our team shapes each schedule around your child's needs and your family's goals.
+Therapy time is a big commitment for families. Our programs use play-based learning, balance structure with flexibility, build confidence through small wins every day, and keep families informed with ongoing communication. In Cleveland, Columbus, or Utah, our team shapes each schedule around your child's needs and your family's goals.
 
 ## Finding the right schedule for your child
 

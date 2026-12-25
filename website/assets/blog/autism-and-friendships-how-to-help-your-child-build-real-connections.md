@@ -162,7 +162,7 @@ ABA breaks social skills into small, teachable steps and practices them through 
 
 ## Helping Your Child Connect With On Target ABA
 
-At [On Target ABA](/our-process), we believe every child deserves the chance to connect, play and belong. Our center-based, home-based and school-based programs across Ohio and Utah use play-based, child-centered ABA therapy to help children ages 2 to 12 build social skills, communication and confidence while respecting who they are.
+At [On Target ABA](/our-process), we believe every child deserves the chance to connect, play and belong. Our programs in Ohio and Utah use play-based, child-centered ABA therapy to help children ages 2 to 14 build social skills, communication and confidence while respecting who they are.
 
 Whether your child is just starting to notice other kids or is ready to join group play, our BCBAs and RBTs build individualized plans that meet them where they are.
 

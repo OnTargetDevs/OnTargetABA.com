@@ -22,7 +22,7 @@ A session usually opens with a greeting and a quick review of what your child le
 
 ## What to expect from ABA sessions at home
 
-On Target ABA offers therapy at home or in our centers across Ohio and Utah. At home, a Registered Behavior Technician works one-on-one with your child, and you are part of the team. During or after sessions, therapists coach you on using reinforcement at home and share strategies for daily routines.
+On Target ABA offers therapy at our centers in Ohio and Utah, and at home in Ohio. At home, a Registered Behavior Technician works one-on-one with your child, and you are part of the team. During or after sessions, therapists coach you on using reinforcement at home and share strategies for daily routines.
 
 ## Starting ABA therapy
 
@@ -64,7 +64,7 @@ Therapists use ABA methods such as:
 
 * Discrete Trial Training (DTT), which breaks a skill into small steps
 * [Natural Environment Teaching (NET)](https://www.autismspeaks.org/applied-behavior-analysis), which teaches through play and daily routines
-* Task Analysis, which teaches self-help skills like brushing teeth one step at a time
+* Task Analysis, which teaches longer skills one step at a time
 
 **3. Reinforcement**
 
@@ -112,7 +112,7 @@ It depends on your child's goals and needs, but sessions typically run between 2
 
 ## The On Target ABA difference
 
-We care about the relationship as much as the data. Therapists meet every child with patience, parents stay informed and trained, and every session includes play. Whether at home or in our centers across Ohio and Utah, we want ABA therapy to be a good experience for the whole family.
+We care about the relationship as much as the data. Therapists meet every child with patience, parents stay informed and trained, and every session includes play. Whether at home or in one of our centers, we want ABA therapy to be a good experience for the whole family.
 
 ## Your first day
 

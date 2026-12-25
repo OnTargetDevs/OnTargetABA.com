@@ -22,7 +22,7 @@ A typical assessment includes interviews, a developmental history, questionnaire
 
 ## Can I get an autism evaluation in Columbus?
 
-On Target ABA doesn't diagnose adults, so we encourage you to see a professional who specializes in adult autism evaluation. We provide ABA therapy for children in Columbus, Cleveland, Worthington and Utah.
+On Target ABA doesn't diagnose adults, so we encourage you to see a professional who specializes in adult autism evaluation. We provide ABA therapy for children in Columbus, Cleveland and Utah.
 
 ## Seeking a diagnosis as an adult
 
@@ -74,7 +74,7 @@ The person is the same as before, with a clearer understanding of themselves. Ma
 
 The clinician will often make recommendations, which may include therapy options, sensory tools, lifestyle adjustments or workplace accommodations. Each adult decides which ones fit their goals.
 
-### Finding help locally (Cleveland, Columbus, Worthington, Utah)
+### Finding help locally (Cleveland, Columbus, Utah)
 
 We don't diagnose adults at On Target ABA, so we always encourage people to see a professional who specializes in adult autism evaluation. If your children receive ABA therapy with us, our team supports everyone involved, including adults looking for answers.
 
@@ -82,7 +82,6 @@ Our location pages have more support and contact information:
 
 - ABA Therapy in Cleveland
 - ABA Therapy in Columbus
-- ABA Therapy in Worthington
 - ABA Therapy in Utah
 
 For national resources, see:

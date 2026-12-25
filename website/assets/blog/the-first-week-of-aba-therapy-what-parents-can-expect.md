@@ -180,5 +180,4 @@ We support parents through the whole process, starting on day one. You'll find o
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah

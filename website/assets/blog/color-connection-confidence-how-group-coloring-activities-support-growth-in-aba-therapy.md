@@ -122,7 +122,6 @@ Our centers in
 
 - [Columbus, Ohio](https://www.google.com/search?q=On+Target+ABA&stick=H4sIAAAAAAAA_-NgU1I1qLCwMLawsEwxNzJKszROS0uzMqhItTQyNzA0TTNOMk9JtTBLXMTK65-nEJJYlJ5aouDo5AgA_c8XKzkAAAA&hl=en&mat=CeNLQBq2uBb4ElcBTVDHni06meB2UiYl7W786cvQ1knUPMb6Y3a2w3JIZEy9o0oTo222n_cvXfWKoeZ5_XL-gAx5RshYsnLUT3sg2lv99sFW_qj528RoGlmrmb_CwYpe0Q4&authuser=0)
 
-- [Worthington, Ohio](https://www.google.com/search?q=On+Target+ABA&stick=H4sIAAAAAAAA_-NgU1I1qLCwMLZIM05JNkgyN0tOMzG0MqgwMzBLTjJOtTAzMbBMTrQwW8TK65-nEJJYlJ5aouDo5AgA0mDGpjkAAAA&hl=en&mat=CfRahVbIEvAcElcBTVDHnmcPjTQGUAy9u_apd5AFIUT70vtufZsifpIm4BKHeFH7Qu9mML0T_43PvIZRvF_g7OJDCCn0BXqIxpmW8SeHBFhzUQwDQpyKdBcw3leFsOEPWL8&authuser=0)
 
 - [Utah](https://www.google.com/search?q=On+Target+ABA&stick=H4sIAAAAAAAA_-NgU1I1qLAwNzWysEw0sTQwT0pMMTC0MqgwMU81skg1SjYySzY0Mk4zWMTK65-nEJJYlJ5aouDo5AgAQT_BCDkAAAA&hl=en&mat=CSbWKdqywiEHElcBTVDHnrJv5DB_cb2skgKNS8JmVSYIV99TcmLNLnHm1wkkIIhuxMHuRmAn2TZpApB3oq56XfAAKZyO04iltEc0u-VVlx5--2jNOADp6mjzbBKZxwcDpWU&authuser=0)
 

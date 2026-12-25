@@ -18,7 +18,7 @@ In ABA therapy, reading work starts with an assessment by a Board Certified Beha
 
 ## Can ABA therapy help a child with autism learn to read?
 
-Yes. ABA is an evidence-based framework for teaching academic and pre-academic skills, and reading is one of them. A child who is still learning letters might work on matching, pointing to and naming letters, while a child who decodes well but struggles to understand the text works on comprehension. At On Target ABA, our clinicians build these literacy goals into each child's individualized treatment plan.
+Yes. ABA is an evidence-based framework for teaching academic and pre-academic skills, and reading is one of them. A child who is still learning letters might work on matching, pointing to and naming letters, while a child who decodes well but struggles to understand the text works on comprehension. Insurance pays for ABA therapy, not for school subjects, so at On Target ABA we work on reading only with children who use the Ohio Autism Scholarship.
 
 ## Why reading matters
 
@@ -132,7 +132,7 @@ Reading practice can continue outside therapy sessions. A few ways to help at ho
 
 Reading is a foundational life skill, and many children with autism need an individualized approach to get there. ABA breaks reading into achievable steps, keeps children motivated, and adjusts instruction based on data from each session.
 
-At On Target ABA, our team works with each child and family to build reading goals into a personalized treatment plan, so every child has the tools to become a confident reader.
+At On Target ABA, children who use the [Ohio Autism Scholarship](/autism-scholarship-program-ohio) can have reading goals in their plan.
 
 ---
 

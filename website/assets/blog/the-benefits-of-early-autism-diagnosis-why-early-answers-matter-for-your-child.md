@@ -126,7 +126,7 @@ Many families wait months—or years—for an evaluation or ABA services. But yo
 
 At On Target ABA, we support families by offering:
 
-* Immediate openings (no waitlist)
+* Short or no wait times
 * Support during and after the diagnostic process
 * Parent training so you know exactly how to help at home
 * A warm, play-based, center-based environment
