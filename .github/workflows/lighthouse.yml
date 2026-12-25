@@ -108,28 +108,14 @@ jobs:
             "origin/${{ github.base_ref }}...HEAD" > /tmp/changed.txt 2>/dev/null \
             || touch /tmp/changed.txt
 
-          # Shared-asset change → audit every page
-          ASSETS=$(grep -cE \
-            '^website/(assets/|_headers|_redirects|build\.sh|package\.json)' \
-            /tmp/changed.txt || true)
-
-          echo "${BASE}/" > /tmp/urls.txt   # homepage always
-
-          if [ "${ASSETS:-0}" -gt 0 ]; then
-            # Blog posts share one template: audit every non-blog page, the blog index,
-            # two sample posts and any post this PR changes, not all ~265 posts.
-            echo "Shared assets changed – auditing all non-blog pages plus sample posts"
-            python3 .github/scripts/list-pages.py --base-url "$BASE" > /tmp/all_pages.txt
-            grep -v "^${BASE}/blog/" /tmp/all_pages.txt >> /tmp/urls.txt || true
-            grep "^${BASE}/blog/" /tmp/all_pages.txt | head -2 >> /tmp/urls.txt || true
-            python3 .github/scripts/list-pages.py \
-              --base-url "$BASE" \
-              --changed-files /tmp/changed.txt >> /tmp/urls.txt || true
-          else
-            python3 .github/scripts/list-pages.py \
-              --base-url "$BASE" \
-              --changed-files /tmp/changed.txt >> /tmp/urls.txt || true
-          fi
+          # The homepage, and what the change touches: changed pages and posts, pages with a
+          # changed picture, one page of each kind when shared code changed. All of them are
+          # gated. Every page is measured on Mondays, and on demand (workflow_dispatch).
+          echo "${BASE}/" > /tmp/urls.txt
+          python3 .github/scripts/list-pages.py --self-test
+          python3 .github/scripts/list-pages.py \
+            --base-url "$BASE" \
+            --changed-files /tmp/changed.txt >> /tmp/urls.txt
 
           # Deduplicate
           sort -u /tmp/urls.txt -o /tmp/urls.txt
@@ -175,6 +161,12 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+
+      # The first measurement on a fresh runner is slow, and the PR always goes before main.
+      - name: Warm up
+        run: >
+          npx --yes lighthouse https://ontargetaba.pages.dev/ --quiet
+          --chrome-flags="--headless=new" --output=json --output-path=/dev/null || true
 
       # ── Run Lighthouse (3 runs per page, median used for score) ────────────
       - name: Run Lighthouse CI

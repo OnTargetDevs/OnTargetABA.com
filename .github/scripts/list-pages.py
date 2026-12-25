@@ -13,17 +13,27 @@ Usage:
     # Shard 2 of 12 for a matrix job
     python3 list-pages.py --base-url https://... --shard 2 --total 12
 
-    # Map changed files (from git diff) to URL paths
+    # Map changed files (from git diff) to URL paths: changed pages and posts, pages that
+    # show a changed picture, and SAMPLE_PAGES when code shared by every page changed
     python3 list-pages.py --changed-files /tmp/changed.txt --base-url https://...
+
+    python3 list-pages.py --self-test
 
     # Just print the count
     python3 list-pages.py --count
 """
-import argparse, pathlib, sys
+import argparse, pathlib, re, sys
 
 EXCLUDE_NAMES = {"404.html", "test.html", "landing.html"}
 EXCLUDE_TOP_DIRS = {"admin", "functions", "assets", "node_modules"}
 EXCLUDE_PATHS = {"blog/post.html"}
+
+# Code and data that every page is built from. A change here is measured on one page of each kind.
+SHARED = re.compile(r"^website/(assets/(js|css|fonts|templates|vendor)/|assets/(asset-manifest|blog/index|data/(header|footer|widget|head-scripts|pages|blog-settings))\.json$|blog/post\.html$"
+                    r"|_headers$|_redirects$|_routes\.json$|tailwind\.config\.js$|build\.sh$|package\.json$|scripts/(?!i18n/|test-)[^/]+$)")
+SAMPLE_PAGES = ["/", "/center-based-aba-therapy", "/cleveland", "/insurance", "/autism-testing", "/contact", "/blog",
+                "/cleveland-aba-therapy", "/blog/posts/what-to-expect-starting-aba-therapy"]
+IMAGE = re.compile(r"^website/(.+\.(?:webp|png|jpe?g|svg|avif|gif))$", re.I)
 
 
 def collect_blog_posts(website: pathlib.Path) -> list[str]:
@@ -64,9 +74,21 @@ def collect_pages(website: pathlib.Path) -> list[str]:
     return html_pages + blog_pages
 
 
-def changed_to_paths(changed_files_path: pathlib.Path, base: str) -> list[str]:
+def with_touched_pages(lines: list[str], website: pathlib.Path) -> list[str]:
+    """Add the page and post files that name a changed picture."""
+    names = {pathlib.PurePosixPath(m[1]).name for m in map(IMAGE.match, lines) if m}
+    if not names:
+        return lines
+    sources = [*website.rglob("*.html"), *(website / "assets" / "blog").glob("*.md")]
+    return lines + ["website/" + f.relative_to(website).as_posix() for f in sorted(sources)
+                    if any(n in text for text in [f.read_text(encoding="utf-8", errors="replace")] for n in names)]
+
+
+def changed_to_paths(changed_files_path: pathlib.Path, base: str, website: pathlib.Path = pathlib.Path("website")) -> list[str]:
     """Read a newline-separated file of changed git paths and return URLs."""
-    lines = changed_files_path.read_text().splitlines()
+    lines = [line.strip() for line in changed_files_path.read_text().splitlines()]
+    shared = any(SHARED.match(line) for line in lines)
+    lines = with_touched_pages(lines, website)
     urls: list[str] = []
     seen: set[str] = set()
     for line in lines:
@@ -96,7 +118,36 @@ def changed_to_paths(changed_files_path: pathlib.Path, base: str) -> list[str]:
         if path not in seen:
             seen.add(path)
             urls.append(base + path)
-    return urls
+    return urls + [base + p for p in SAMPLE_PAGES if shared and p not in seen]
+
+
+def self_test():
+    import tempfile
+    root = pathlib.Path(tempfile.mkdtemp())
+    site = root / "website"
+    for name, text in {"index.html": "", "a.html": "<img src=assets/images/x-640.webp>", "b.html": "", "c/index.html": "",
+                       "blog/post.html": "", "assets/blog/p.md": "![](/assets/images/x-640.webp)", "assets/blog/q.md": ""}.items():
+        (site / name).parent.mkdir(parents=True, exist_ok=True)
+        (site / name).write_text(text)
+
+    def urls(*changed):
+        (root / "changed.txt").write_text("\n".join(changed))
+        return changed_to_paths(root / "changed.txt", "", site)
+
+    assert urls("website/b.html", "website/c/index.html", "README.md") == ["/b", "/c"]
+    assert urls("website/assets/blog/q.md") == ["/blog/posts/q"]
+    assert urls("website/assets/images/x-640.webp") == ["/a", "/blog/posts/p"]
+    assert urls("website/assets/images/unused.webp", "website/scripts/i18n/es.json", "website/scripts/test-x.py") == []
+    assert urls("website/assets/data/reviews.json") == []
+    for shared in ("assets/js/app.js", "assets/css/app.css", "assets/data/header.json", "_headers", "scripts/inject-seo.py", "blog/post.html",
+                   "tailwind.config.js", "assets/blog/index.json"):
+        assert urls("website/" + shared) == SAMPLE_PAGES, shared
+    both = urls("website/assets/css/app.css", "website/index.html")
+    assert both.count("/") == 1 and set(both) == set(SAMPLE_PAGES)
+    real = pathlib.Path(__file__).resolve().parents[2] / "website"
+    missing = set(SAMPLE_PAGES) - set(collect_pages(real))
+    assert not missing, f"sample pages that no longer exist: {missing}"
+    print("self-test ok")
 
 
 def main():
@@ -108,7 +159,11 @@ def main():
     ap.add_argument("--count", action="store_true", help="Print page count and exit")
     ap.add_argument("--changed-files", default=None,
                     help="File of git-diff paths; maps HTML pages and blog .md posts to URL paths")
+    ap.add_argument("--self-test", action="store_true")
     args = ap.parse_args()
+
+    if args.self_test:
+        return self_test()
 
     base = args.base_url.rstrip("/")
 
@@ -116,7 +171,7 @@ def main():
         cf = pathlib.Path(args.changed_files)
         if not cf.exists():
             sys.exit(0)  # No changed files file → nothing to print
-        for url in changed_to_paths(cf, base):
+        for url in changed_to_paths(cf, base, pathlib.Path(args.website_dir)):
             print(url)
         return
 
