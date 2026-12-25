@@ -18,6 +18,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-25
 
+### Fixed
+
+- a plainer letter f in the headlines
+
+
+## [Unreleased] &mdash; 2026-12-25
+
 ### Added
 
 - "top-of-market" pay for BCBAs, as Joshua suggested
