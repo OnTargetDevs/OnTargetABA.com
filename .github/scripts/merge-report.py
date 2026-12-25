@@ -160,6 +160,7 @@ def parse_results(results_base: pathlib.Path, ref: dict | None = None) -> list[d
             target[path] = {
                 "path": path,
                 "performance": scores["performance"],
+                "performance-runs": [round(s * 100) for s in performance[url]],
                 "accessibility": scores["accessibility"],
                 "best-practices": scores["best-practices"],
                 "best-practices-adjusted": adj_bp,
@@ -187,6 +188,12 @@ def _cell(score: float, cat_key: str, path: str, baseline: dict, show_delta: boo
     return s
 
 
+def _runs(page: dict) -> str:
+    """Every measured performance score of a page, e.g. " <sub>59/76/76</sub>"; nothing for a single run."""
+    runs = page.get("performance-runs", [])
+    return f" <sub>{'/'.join(map(str, runs))}</sub>" if len(runs) > 1 else ""
+
+
 def make_table(pages: list[dict], baseline: dict, show_delta: bool = False) -> str:
     sorted_pages = sorted(
         pages,
@@ -201,7 +208,7 @@ def make_table(pages: list[dict], baseline: dict, show_delta: bool = False) -> s
         failing_str = "; ".join(t for t, _, _ in p["top-failing"][:3]) or "—"
         rows.append(
             f"| `{path}` "
-            f"| {_cell(p['performance'], 'performance', path, baseline, show_delta)} "
+            f"| {_cell(p['performance'], 'performance', path, baseline, show_delta)}{_runs(p)} "
             f"| {_cell(p['accessibility'], 'accessibility', path, baseline, show_delta)} "
             f"| {_cell(p['best-practices-adjusted'], 'best-practices-adjusted', path, baseline, show_delta)} "
             f"| {_cell(p['seo'], 'seo', path, baseline, show_delta)} "
@@ -278,7 +285,7 @@ def check_regressions(pages: list[dict], baseline: dict, changed: list[str], ref
             if cat == "performance" and ref and path in ref:
                 main_score = ref[path]["performance"]
                 if score < main_score - TOLERANCE[cat]:
-                    issues.append(f"`{path}` performance: {score:.0f} vs main {main_score:.0f} in this run (Δ {score-main_score:+.0f})")
+                    issues.append(f"`{path}` performance: {score:.0f} vs main {main_score:.0f} in this run (Δ {score-main_score:+.0f}); runs{_runs(p)}, main{_runs(ref[path])}")
                 continue
             if cat == "performance":
                 # No same-run main measurement (e.g. a page that isn't on main yet): the stored
