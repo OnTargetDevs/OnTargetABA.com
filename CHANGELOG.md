@@ -20,6 +20,15 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- W34's exact words on the SMS page
+- offers only with the separate box, never from the service numbers
+- terms, privacy and SMS page say the same about our texts
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
 - two lines more, found in review
 - what we say about ourselves in 281 posts is right now
 - Brooklyn off the scholarship center list on three more pages
