@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- one STOP sentence for every text, not only automated ones
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
 - final STOP wording, automated texts by reply, others by phone
 - narrow the STOP wording and add the phone as a second way
 - opt out by replying STOP, without a phone number
