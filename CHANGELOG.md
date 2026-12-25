@@ -18,6 +18,15 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-25
 
+### Fixed
+
+- only the child's story loses its names; public reviewers keep theirs
+- parents and a child are no longer named in reviews and three posts
+- parent reviews on four ad pages show no names
+
+
+## [Unreleased] &mdash; 2026-12-25
+
 ### Added
 
 - one STOP sentence for every text, not only automated ones
