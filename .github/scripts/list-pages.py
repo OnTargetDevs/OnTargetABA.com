@@ -29,8 +29,8 @@ EXCLUDE_TOP_DIRS = {"admin", "functions", "assets", "node_modules"}
 EXCLUDE_PATHS = {"blog/post.html"}
 
 # Code and data that every page is built from. A change here is measured on one page of each kind.
-SHARED = re.compile(r"^website/(assets/(js|css|fonts|templates|vendor)/|assets/data/(header|footer|widget|head-scripts|pages)\.json$|blog/post\.html$"
-                    r"|_headers$|_redirects$|build\.sh$|package\.json$|scripts/(?!i18n/|test-)[^/]+$)")
+SHARED = re.compile(r"^website/(assets/(js|css|fonts|templates|vendor)/|assets/(asset-manifest|blog/index|data/(header|footer|widget|head-scripts|pages|blog-settings))\.json$|blog/post\.html$"
+                    r"|_headers$|_redirects$|_routes\.json$|tailwind\.config\.js$|build\.sh$|package\.json$|scripts/(?!i18n/|test-)[^/]+$)")
 SAMPLE_PAGES = ["/", "/center-based-aba-therapy", "/cleveland", "/insurance", "/autism-testing", "/contact", "/blog",
                 "/cleveland-aba-therapy", "/blog/posts/what-to-expect-starting-aba-therapy"]
 IMAGE = re.compile(r"^website/(.+\.(?:webp|png|jpe?g|svg|avif|gif))$", re.I)
@@ -139,7 +139,8 @@ def self_test():
     assert urls("website/assets/images/x-640.webp") == ["/a", "/blog/posts/p"]
     assert urls("website/assets/images/unused.webp", "website/scripts/i18n/es.json", "website/scripts/test-x.py") == []
     assert urls("website/assets/data/reviews.json") == []
-    for shared in ("assets/js/app.js", "assets/css/app.css", "assets/data/header.json", "_headers", "scripts/inject-seo.py", "blog/post.html"):
+    for shared in ("assets/js/app.js", "assets/css/app.css", "assets/data/header.json", "_headers", "scripts/inject-seo.py", "blog/post.html",
+                   "tailwind.config.js", "assets/blog/index.json"):
         assert urls("website/" + shared) == SAMPLE_PAGES, shared
     both = urls("website/assets/css/app.css", "website/index.html")
     assert both.count("/") == 1 and set(both) == set(SAMPLE_PAGES)
