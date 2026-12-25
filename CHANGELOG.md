@@ -18,6 +18,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-25
 
+### Chore
+
+- five more files count as shared by every page
+- measure the pages a change touches, after a warm-up
+
+
+## [Unreleased] &mdash; 2026-12-25
+
 ### Fixed
 
 - a plainer letter f in the headlines
