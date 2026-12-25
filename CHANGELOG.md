@@ -20,6 +20,18 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- put back six wordings nobody ordered to change
+- keep the four parent quotes on the pages
+- no 'without the wait' in the footer, no daily note in the parent portal
+- Columbus has its regional clinical director; review rule updated
+- 'short or no wait times' everywhere, no claim of a gym in every center
+- every page read once more, wording, facts and links fixed
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
 - W34's exact words on the SMS page
 - offers only with the separate box, never from the service numbers
 - terms, privacy and SMS page say the same about our texts
