@@ -52,7 +52,7 @@ Early developmental skills — joint attention, eye contact, imitation, and basi
 
 - Reduced problem behaviors. ABA identifies the function behind challenging behaviors (like tantrums or self-injury) and replaces them with appropriate alternatives — and it’s far easier to redirect a behavior pattern before it’s had years to solidify.
 
-- Greater independence in daily living skills. Toileting, dressing, feeding, and safety awareness are all common early ABA goals that set the stage for a child’s growing autonomy.
+- Greater independence. Following routines, waiting, asking for help and staying safe set the stage for a child’s growing autonomy.
 
 - Smoother school transitions. Children who enter kindergarten or preschool with stronger communication and self-regulation skills tend to adjust more easily to classroom routines and expectations.
 

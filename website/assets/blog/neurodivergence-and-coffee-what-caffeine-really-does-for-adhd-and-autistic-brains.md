@@ -137,7 +137,7 @@ If you notice heart palpitations, panic, persistent insomnia, or headaches when 
 
 ## How ABA Therapy Supports Routines and Self-Regulation
 
-Coffee often stands in for a deeper need for focus, energy, structure, or calm. [Applied Behavior Analysis (ABA) therapy helps children build those skills](/blog/posts/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids) in ways that last. At OnTarget ABA, our team creates individualized plans that may focus on:
+Coffee often stands in for a deeper need for focus, energy, structure, or calm. [Applied Behavior Analysis (ABA) therapy helps children build those skills](/blog/posts/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids) in ways that last. At On Target ABA, our team creates individualized plans that may focus on:
 
 - Consistent daily routines, including healthy morning and bedtime habits
 - Self-regulation and coping strategies for big feelings
@@ -145,7 +145,7 @@ Coffee often stands in for a deeper need for focus, energy, structure, or calm. 
 - Task initiation and attention for school and home activities
 - Parent training so families can carry strategies into everyday life
 
-OnTarget ABA provides ABA therapy and autism evaluations for families in Columbus and the Cleveland area in Ohio, and in Murray across the Salt Lake Valley in Utah. If you have questions about your child's development, focus, or daily routines, our team is here to help. [*Contact OnTarget ABA*](/contact) today to schedule a consultation.
+On Target ABA provides ABA therapy and autism evaluations for families in Columbus and the Cleveland area in Ohio, and in Murray across the Salt Lake Valley in Utah. If you have questions about your child's development, focus, or daily routines, our team is here to help. [*Contact OnTarget ABA*](/contact) today to schedule a consultation.
 
 ## Frequently Asked Questions
 

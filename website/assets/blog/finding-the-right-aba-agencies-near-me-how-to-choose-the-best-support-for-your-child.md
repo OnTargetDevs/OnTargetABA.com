@@ -71,7 +71,7 @@ These questions reveal not just expertise — but empathy. The right agency shou
 
 At [On Target ABA](/about), we've built our centers around one promise: every child deserves the best start possible.
 
-* **No waitlist** – families can begin services quickly.
+* **Short or no wait times** – many of our centers have no waitlist for daytime sessions.
 * **Bright, engaging centers** – designed for play and learning.
 * **Compassionate team** – certified professionals who care.
 * **Flexible options** – in-home or in-center sessions.

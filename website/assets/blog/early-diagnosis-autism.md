@@ -22,7 +22,7 @@ The years from birth to three are the period of peak neuroplasticity, when a chi
 
 ## How does an early autism diagnosis affect starting therapy sooner?
 
-Most insurance providers require a formal autism diagnosis before they will cover ABA therapy, so putting off the evaluation also puts off treatment. Hospital-based evaluations can carry waitlists of a year or more. On Target ABA offers free autism evaluations with no waitlist, and the same provider handles both testing and therapy, so families don't start over once a diagnosis is confirmed.
+Most insurance providers require a formal autism diagnosis before they will cover ABA therapy, so putting off the evaluation also puts off treatment. Hospital-based evaluations can carry waitlists of a year or more. On Target ABA offers autism evaluations with short or no wait times, and most families pay $0. The same provider handles both testing and therapy, so families don't start over once a diagnosis is confirmed.
 
 ## If you're still deciding
 
@@ -124,7 +124,7 @@ An early diagnosis gives your child access to ABA therapy while their brain is m
 
 Many families wait months or even years for an autism evaluation or ABA services, and hospital-based evaluations can have waitlists of a year or more. Your kiddo shouldn't have to wait that long for help.
 
-On Target ABA offers free autism evaluations with no waitlist, and the same provider handles testing and therapy, so families don't start over once a diagnosis is confirmed. At our six centers in Ohio and Utah, each BCBA has a caseload of 8-10 children, well below the industry norm of 20+. Therapy is play-based and child-led, and many of our centers have a gym with swings, slides and climbing equipment.
+On Target ABA offers autism evaluations with short or no wait times, and most families pay $0. The same provider handles testing and therapy, so families don't start over once a diagnosis is confirmed. We have seven centers in Ohio and Utah, and caseloads are small, so your BCBA gets to know your child. Therapy is play-based and child-led, and many of our centers have a gym with swings, slides and climbing equipment.
 
 We support families at every stage with:
 

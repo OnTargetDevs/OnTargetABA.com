@@ -64,7 +64,7 @@ Therapists use ABA methods such as:
 
 * Discrete Trial Training (DTT), which breaks a skill into small steps
 * [Natural Environment Teaching (NET)](https://www.autismspeaks.org/applied-behavior-analysis), which teaches through play and daily routines
-* Task Analysis, which teaches self-help skills like brushing teeth one step at a time
+* Task Analysis, which teaches longer skills one step at a time
 
 **3. Reinforcement**
 

@@ -147,7 +147,7 @@ A calm learning space makes a big difference. Consider:
 
 ## How ABA therapy builds early math skills
 
-ABA therapy also builds the pre-academic and early math skills children need before and during school. At On Target ABA, programs are individualized for children ages 2 to 14 and can include goals such as:
+ABA methods can also build the early math skills children need before and during school. Insurance pays for ABA therapy, not for school subjects, so at On Target ABA we teach math only to children who use the Ohio Autism Scholarship. Their goals can include:
 
 - Matching and sorting by color, shape, and size
 - Rote counting and one-to-one correspondence

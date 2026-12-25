@@ -88,7 +88,7 @@ It focuses on:
 * Communication (like learning to request needs or start conversations)
 * Social skills (like sharing, turn-taking, or playing with peers)
 * Behavioral regulation (like handling transitions calmly)
-* Daily living skills (like brushing teeth, dressing, or feeding independently)
+* Following routines (like getting through the morning step by step)
 
 So, if you've been wondering whether the signs your child needs ABA therapy are showing — ABA can provide the tools to turn those challenges into progress.
 

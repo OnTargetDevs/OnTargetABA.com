@@ -123,8 +123,6 @@ If you are in the thick of it right now — in the exhaustion, in the advocacy, 
 
 Not the polished version of you. The real one. The one who cried in the parking lot and then went back inside. The one who is Googling things at midnight. The one who loves their child with a fierceness that has no adequate vocabulary.
 
-This matters enormously for generalization. A skill learned in isolation, at a table, prompted by a flashcard, is much harder to transfer to a playground or a classroom than a skill built through the very experiences it needs to show up in.
-
 ## The Therapeutic Relationship: Why the Fun Matters
 
 There's something else happening during joyful ABA sessions that doesn't always get named — and it's one of the most important factors in therapy outcomes.

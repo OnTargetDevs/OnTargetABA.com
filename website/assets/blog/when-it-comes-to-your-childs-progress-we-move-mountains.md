@@ -14,7 +14,7 @@ hidden: false
 
 ## Does On Target ABA offer ABA therapy in Utah?
 
-Yes. On Target ABA serves children ages 2 to 14 across Ohio and Utah. Therapy can happen at one of our centers, at home or at school, depending on what fits your child and your family.
+Yes. On Target ABA serves children ages 2 to 14 across Ohio and Utah. Therapy happens at one of our centers, and in Ohio also at home or at school, depending on what fits your child and your family.
 
 ## What is On Target ABA?
 

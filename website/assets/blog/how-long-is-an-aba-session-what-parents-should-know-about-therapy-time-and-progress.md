@@ -40,7 +40,7 @@ An ABA (Applied Behavior Analysis) session is a structured block of therapy in w
 - Social interaction
 - Following directions
 - Play and motor skills
-- Self-help skills like dressing or brushing teeth
+- Following routines and directions
 - Managing behaviors and transitions
 
 Therapists use positive reinforcement and play, and every activity is planned for learning.

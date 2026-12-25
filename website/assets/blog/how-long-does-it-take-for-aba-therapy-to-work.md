@@ -77,7 +77,7 @@ After one full year of ABA therapy, you'll likely see real change in both skills
 
 - Better communication, with more words or consistent gestures
 - Longer attention span and an easier time following routines
-- More independence with dressing, feeding or toileting
+- More independence in everyday routines
 - More social participation at home and in groups
 
 Children who attend regular sessions show faster and longer-lasting growth.

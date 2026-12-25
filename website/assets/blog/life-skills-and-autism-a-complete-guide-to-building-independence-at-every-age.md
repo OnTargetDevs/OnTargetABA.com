@@ -205,7 +205,7 @@ ABA therapy is one of the most effective frameworks for teaching life skills to 
 
 Most people with autism do well with clear, hands-on instruction in the life skills that build independence. Life skills classes and independent living programs are common ways to learn them, and a teacher or therapist usually leads them.
 
-[At On Target ABA](/about), life skills are a core clinical priority in every program we design.
+[At On Target ABA](/about), we work on the skills behind daily life: communication, following routines and directions, and staying calm when plans change.
 
 **Task analysis and chaining.** ABA breaks complex skills into teachable pieces, which suits life skills well. Any daily living skill can be broken down, put in order, and taught step by step, with data tracking progress at each stage.
 

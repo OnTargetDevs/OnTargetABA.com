@@ -136,4 +136,4 @@ You don't have to handle unpredictable behavior and communication struggles alon
 
 ---
 
-*Serving families across Ohio (Gahanna, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area). Contact On Target ABA today to [schedule an intake assessment](/pre-intake-form) and learn how our center-based and in-home ABA therapy programs can help your family build meaningful communication.*
+*Serving families across Ohio (Gahanna, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area). Contact On Target ABA today to [schedule an intake assessment](/pre-intake-form) and learn how our ABA therapy programs can help your family build meaningful communication.*
