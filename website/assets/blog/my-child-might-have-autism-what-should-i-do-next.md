@@ -172,7 +172,6 @@ You can start by reaching out to your nearest center:
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah
 
 Because the earlier you start, the brighter your child's path becomes. 🌟

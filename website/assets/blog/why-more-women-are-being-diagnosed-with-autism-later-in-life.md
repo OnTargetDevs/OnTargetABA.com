@@ -159,7 +159,7 @@ A diagnosis opens the door to support, and what that support looks like depends 
 
 ---
 
-At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid.
 
 [Contact us to learn about evaluations and ABA therapy services](/contact)
 

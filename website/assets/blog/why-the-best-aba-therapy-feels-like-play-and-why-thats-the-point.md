@@ -182,7 +182,7 @@ Our BCBAs assess each child's motivators during the intake process and build tho
 
 Our centers are designed to support play-based therapy: equipped with sensory rooms, play spaces, outdoor areas, and materials that reflect the diverse interests and needs of the children we serve.
 
-We serve children ages 2–12 across Ohio and Utah in center-based, home-based, and school-based settings. And we train parents to extend the playful, intentional approach of therapy into the everyday moments of home life — because the best learning doesn't stop when the session ends.
+We serve children ages 2–14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. And we train parents to extend the playful, intentional approach of therapy into the everyday moments of home life — because the best learning doesn't stop when the session ends.
 
 ## For Parents: What to Look For in Play-Based ABA
 

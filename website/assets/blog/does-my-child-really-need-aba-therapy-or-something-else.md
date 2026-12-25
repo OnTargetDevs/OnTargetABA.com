@@ -146,7 +146,6 @@ You can find us in:
 
 *   Cleveland, Ohio
 *   Columbus, Ohio
-*   Worthington, Ohio
 *   Utah
 
 ## Finding the right fit for your child

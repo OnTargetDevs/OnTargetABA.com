@@ -152,7 +152,7 @@ If you're a parent and you see these patterns in your daughter (the intense soci
 
 If you're a woman who recognizes yourself here, seeking an adult autism evaluation is an appropriate and increasingly common step. Many clinicians specialize in adult autism diagnosis, including the particular challenge of diagnosing women who have masked well for decades. A diagnosis won't change who you are. It explains who you have always been.
 
-For both, Autism Speaks has resources including the free First Concern to Action Tool Kit and information about autism evaluations at [autismspeaks.org](https://www.autismspeaks.org). On Target ABA offers on-site autism evaluations in Ohio and Utah for children ages 2 to 12.
+For both, Autism Speaks has resources including the free First Concern to Action Tool Kit and information about autism evaluations at [autismspeaks.org](https://www.autismspeaks.org). On Target ABA offers on-site autism evaluations in Ohio and Utah for children ages 2 to 14.
 
 ## How ABA therapy supports autistic girls
 
@@ -186,4 +186,4 @@ Autism Speaks has resources on autism in women and girls, including signs, evalu
 
 ---
 
-_At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid. We offer on-site autism evaluations._
+_At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid. We offer on-site autism evaluations._

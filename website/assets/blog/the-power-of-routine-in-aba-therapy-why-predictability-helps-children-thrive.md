@@ -76,7 +76,7 @@ Structured schedules give a child:
 - emotional stability
 - confidence in transitions
 
-In our centers in Cleveland, Columbus, Worthington and Utah, we use visual schedules, timers, countdowns and consistent routines to help every child feel safe and supported.
+In our centers in Cleveland, Columbus and Utah, we use visual schedules, timers, countdowns and consistent routines to help every child feel safe and supported.
 
 ### Routine, transitions and flexibility
 
@@ -127,7 +127,6 @@ We work with families in:
 
 - Cleveland, OH
 - Columbus, OH
-- Worthington, OH
 - Salt Lake City, UT
 
 Each center offers caring, individualized support to help your child grow with confidence.

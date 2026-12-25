@@ -145,7 +145,7 @@ Coffee often stands in for a deeper need for focus, energy, structure, or calm. 
 - Task initiation and attention for school and home activities
 - Parent training so families can carry strategies into everyday life
 
-OnTarget ABA provides ABA therapy and autism evaluations for families in Columbus, Worthington, and the Cleveland area in Ohio, and in Murray across the Salt Lake Valley in Utah. If you have questions about your child's development, focus, or daily routines, our team is here to help. [*Contact OnTarget ABA*](/contact) today to schedule a consultation.
+OnTarget ABA provides ABA therapy and autism evaluations for families in Columbus and the Cleveland area in Ohio, and in Murray across the Salt Lake Valley in Utah. If you have questions about your child's development, focus, or daily routines, our team is here to help. [*Contact OnTarget ABA*](/contact) today to schedule a consultation.
 
 ## Frequently Asked Questions
 

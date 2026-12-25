@@ -140,7 +140,7 @@ At [On Target ABA](/about), our clinical teams work with families to build strat
 
 ---
 
-*We serve families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area). Contact On Target ABA to [find out how our personalized ABA services](/our-process) and caregiver coaching can bring peace back to your home routines.*
+*We serve families across Ohio (Gahanna, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area). Contact On Target ABA to [find out how our personalized ABA services](/our-process) and caregiver coaching can bring peace back to your home routines.*
 
 ## Frequently asked questions
 

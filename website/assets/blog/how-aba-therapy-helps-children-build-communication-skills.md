@@ -181,7 +181,6 @@ Our communication-focused ABA programs serve families in:
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah
 
 Each center offers individualized plans, parent coaching and regular updates on how your child's communication is growing.

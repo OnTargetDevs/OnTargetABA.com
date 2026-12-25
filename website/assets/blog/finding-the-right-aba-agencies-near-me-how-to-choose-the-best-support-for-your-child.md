@@ -28,7 +28,7 @@ But what makes one ABA agency stand out from another?
 
 It's not just the data — it's the delivery.
 
-At On Target ABA, our goal is to make therapy feel like play while still achieving measurable results. Whether your child works with our team in Cleveland, Columbus, Worthington, or Utah, each program is built around joy, learning, and trust.
+At On Target ABA, our goal is to make therapy feel like play while still achieving measurable results. Whether your child works with our team in Cleveland, Columbus, or Utah, each program is built around joy, learning, and trust.
 
 ### What to Look for When Searching "ABA Agencies Near Me"
 

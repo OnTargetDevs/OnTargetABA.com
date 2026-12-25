@@ -154,7 +154,7 @@ Q5: How does ABA therapy at On Target ABA address stigma?
 
 We approach therapy from a place of respect for each child’s individuality. Our goals are built around what will genuinely improve a child’s life — communication, independence, emotional regulation — not around making a child seem more “typical.” We also support families in navigating the social and emotional aspects of raising a child with autism, including conversations about stigma when they come up.
 
----***At On Target ABA, we serve children ages 2–12 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how our team supports families, reach out today. You are not alone, and neither is your child.****Related Reading *
+---***At On Target ABA, we serve children ages 2–14 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how our team supports families, reach out today. You are not alone, and neither is your child.****Related Reading *
 
 [*What Is ABA Therapy? A Complete Guide for Parents
 *](/blog/posts/your-questions-about-aba-therapy-answered)*[Understanding Stimming: What It Is and Why It Matters](/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed)

@@ -162,7 +162,6 @@ On Target ABA offers parent education, individualized programs and compassionate
 
 * Cleveland
 * Columbus
-* Worthington
 * Utah
 
 ### Final thoughts

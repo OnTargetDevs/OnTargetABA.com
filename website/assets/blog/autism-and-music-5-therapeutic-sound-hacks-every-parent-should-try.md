@@ -112,4 +112,4 @@ At On Target ABA, our clinical teams work with families to design strategies tha
 
 ---
 
-*Serving families across Ohio (Gahanna, Worthington, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area). [Contact us today](/contact) to learn how ABA therapy and caregiver coaching can support your whole family's development.*
+*Serving families across Ohio (Gahanna, Nela Park, Mayfield) and Utah (Murray, Salt Lake City area). [Contact us today](/contact) to learn how ABA therapy and caregiver coaching can support your whole family's development.*

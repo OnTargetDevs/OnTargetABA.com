@@ -168,7 +168,6 @@ We serve families in:
 
 - Cleveland, Ohio
 - Columbus, Ohio
-- Worthington, Ohio
 - Utah
 
 If you're ready to help your child grow in confidence and independence, we're here to guide you from the first step through every milestone after it.

@@ -40,7 +40,7 @@ Being a parent is not a sprint. It's okay to take breaks, say no to extra commit
 
 ### You're Not Alone This Year
 
-On Target ABA is here to support you through every milestone. Whether you're in [Cleveland](https://share.google/dpzR0R5ldtOEAfjvm) • [Columbus](https://share.google/CmsVDQqunQE4YPJR5) • [Worthington](https://share.google/jTY0n61TqQLWacZLQ) • [Utah](https://share.google/yIbLn4u7L4lJhfTAM), you have a team cheering you on this year.
+On Target ABA is here to support you through every milestone. Whether you're in [Cleveland](https://share.google/dpzR0R5ldtOEAfjvm) • [Columbus](https://share.google/CmsVDQqunQE4YPJR5) • [Utah](https://share.google/yIbLn4u7L4lJhfTAM), you have a team cheering you on this year.
 
 And if you want extra tools, Autism Speaks offers great parent resources:
 

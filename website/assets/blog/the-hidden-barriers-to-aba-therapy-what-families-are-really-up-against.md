@@ -102,13 +102,13 @@ Advocacy and policy: Parent-led advocacy organizations keep pushing for stronger
 
 If you are facing these barriers right now, whether that means fighting an insurance denial, sitting on a 12-month waitlist or living hours from the nearest BCBA, your frustration is valid. The system has not made this easy, and the difficulty has nothing to do with how hard you are trying or how much you love your child.
 
-At On Target ABA, we believe every child deserves high-quality, evidence-based behavioral support regardless of their zip code, their family's income or the language spoken at home. Our center-based and home-based programs across Ohio and Utah are designed to reduce barriers wherever we can, and we work with families to navigate insurance and funding.
+At On Target ABA, we believe every child deserves high-quality, evidence-based behavioral support regardless of their zip code, their family's income or the language spoken at home. Our center programs in Ohio and Utah and our home programs in Ohio are designed to reduce barriers wherever we can, and we work with families to navigate insurance and funding.
 
 The road to access is still too long for too many families, but more people are talking about it every year.
 
 ---
 
-*On Target ABA provides center-based, home-based and school-based ABA therapy for children ages 2 to 12 in Ohio and Utah. To learn more about services or to begin the intake process, contact us today.*
+*On Target ABA provides ABA therapy for children ages 2 to 14 at our centers in Ohio and Utah, and at home and school in Ohio. To learn more about services or to begin the intake process, contact us today.*
 
 ### Related reading
 

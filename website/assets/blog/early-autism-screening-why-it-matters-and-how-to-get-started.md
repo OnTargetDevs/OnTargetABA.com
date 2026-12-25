@@ -132,7 +132,7 @@ Our evaluation process is thorough, individualized, and conducted by qualified p
 
 If an autism diagnosis is confirmed, our team can move quickly to begin the ABA therapy intake process — reducing the gap between diagnosis and first session. We accept most major insurance plans, including many Medicaid plans, and our intake team helps families navigate coverage so that cost is not a barrier to getting started.
 
-We serve children ages 2 to 7 (older children up to 12 case by case) across Ohio and Utah through center-based, home-based, and school-based therapy. If you have a concern about your child’s development — even a vague one, even a feeling you can’t quite name — we encourage you to reach out.
+We serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. If you have a concern about your child’s development — even a vague one, even a feeling you can’t quite name — we encourage you to reach out.
 
 The earlier you act, the more you can do.
 
