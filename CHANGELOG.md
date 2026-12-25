@@ -18,6 +18,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-25
 
+### Chore
+
+- fail unless every planned measurement is in the results
+- measure a big PR in parallel parts so the check can finish
+
+
+## [Unreleased] &mdash; 2026-12-25
+
 ### Fixed
 
 - only the child's story loses its names; public reviewers keep theirs
