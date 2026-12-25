@@ -18,6 +18,24 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-25
 
+### Added
+
+- two lines more, found in review
+- what we say about ourselves in 281 posts is right now
+- Brooklyn off the scholarship center list on three more pages
+- take Brooklyn off the scholarship lines on the home and center-based pages
+- name Brooklyn as a scholarship center only once the State approval is on file
+- apply leadership feedback to every page
+- list Cleveland under other locations on the early intervention page
+- apply the leadership rules to the early intervention page (sample)
+
+### Fixed
+
+- give the Mayfield Village card its box back
+
+
+## [Unreleased] &mdash; 2026-12-25
+
 ### Chore
 
 - show every measured performance score in the report
