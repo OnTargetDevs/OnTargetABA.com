@@ -128,7 +128,7 @@ On Target ABA offers autism evaluations with short or no wait times, and most fa
 
 We support families at every stage with:
 
-- Free autism evaluations with no waitlist
+- Autism evaluations with short or no wait times
 - Autism Scholarship accepted (Ohio)
 - Help requesting diagnostic reports from hospitals for your family
 - Parent training so you know how to support your child at home
