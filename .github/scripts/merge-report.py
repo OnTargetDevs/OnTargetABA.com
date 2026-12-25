@@ -321,6 +321,8 @@ def main():
     ap.add_argument("--output", default="report.md")
     ap.add_argument("--changed-pages", default="/",
                     help="Comma-separated list of URL paths changed by the PR")
+    ap.add_argument("--expected-runs", type=int, required=False,
+                    help="Fail unless exactly this many Lighthouse runs are in the results (pr mode)")
     ap.add_argument("--update-baseline", action="store_true",
                     help="Write updated baseline.json after parsing results")
     args = ap.parse_args()
@@ -335,6 +337,11 @@ def main():
 
     # ── PR mode ──────────────────────────────────────────────────────────────
     if args.mode == "pr":
+        if args.expected_runs is not None:
+            found = sum(len(json.loads(m.read_text())) for m in pathlib.Path(args.lhci_dir).rglob("manifest.json"))
+            if found != args.expected_runs or found == 0:
+                print(f"::error::{found} Lighthouse runs found, {args.expected_runs} expected: not every page was measured.")
+                sys.exit(1)
         ref: dict = {}
         pages = parse_results(pathlib.Path(args.lhci_dir), ref)
         if not pages:
@@ -379,6 +386,15 @@ def main():
             ]
 
         comment = "\n".join(comment_parts)
+        if len(comment) > 60000:  # GitHub refuses comments over 65,536 characters
+            comment = "\n".join([
+                *comment_parts[:3],
+                f"Audited {len(pages)} page(s). The full table is too long for a comment; every score is in the run's artifacts.",
+                "",
+                "### ❌ Regressions detected" if regressions else "### ✅ No regressions vs baseline",
+                "",
+                *[f"- {r}" for r in regressions[:200]],
+            ])
 
         # Update baseline for any newly audited pages
         new_baseline = update_baseline(pages, baseline)
