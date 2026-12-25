@@ -132,7 +132,7 @@ Our evaluation process is thorough, individualized, and conducted by qualified p
 
 If an autism diagnosis is confirmed, our team can move quickly to begin the ABA therapy intake process — reducing the gap between diagnosis and first session. We accept most major insurance plans, including many Medicaid plans, and our intake team helps families navigate coverage so that cost is not a barrier to getting started.
 
-We serve children ages 2 to 7 (older children up to 12 case by case) across Ohio and Utah through center-based, home-based, and school-based therapy. If you have a concern about your child’s development — even a vague one, even a feeling you can’t quite name — we encourage you to reach out.
+We serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. If you have a concern about your child’s development — even a vague one, even a feeling you can’t quite name — we encourage you to reach out.
 
 The earlier you act, the more you can do.
 
@@ -153,7 +153,7 @@ You will receive a written report with the evaluation findings and recommendatio
 **Q: My child is older than 3 — is it too late for early intervention?**  
 No. While the earliest years offer the greatest neurological plasticity, children of all ages benefit from ABA therapy and other evidence-based interventions. Progress is always possible. If you have concerns about an older child, seek an evaluation now — there is no age at which getting support is no longer worthwhile.
 
-On Target ABA offers autism evaluations and ABA therapy for children ages 2 to 7 (older children up to 12 case by case) in Ohio and Utah. We accept most major insurance plans, including many Medicaid plans. → Contact us to schedule an evaluation or learn about ABA therapy
+On Target ABA offers ABA therapy for children ages 2 to 14 and autism evaluations mainly for ages 2 to 7 (up to 12 case by case), in Ohio and Utah. We accept most major insurance plans, including many Medicaid plans. → Contact us to schedule an evaluation or learn about ABA therapy
 
 [→ Read: What to do while you’re on an ABA therapy waitlist](/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait)  
 [→ Read: The Autism Response Team — a free resource for families](/blog/posts/the-autism-response-team-a-free-resource-every-autism-family-should-know-about)  

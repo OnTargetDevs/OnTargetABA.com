@@ -18,11 +18,11 @@ Autism can usually be diagnosed reliably between 18 months and two years old. By
 
 ## Why is early diagnosis of autism important?
 
-The years from birth to three are the period of peak neuroplasticity, when a child's brain forms new connections faster than it ever will again. A diagnosis in that window lets therapy start while your child's brain is most ready to build communication, social and daily living skills, and earlier support is consistently linked to stronger long-term outcomes. It also helps you understand how your child communicates, which usually means fewer meltdowns at home.
+The years from birth to three are the period of peak neuroplasticity, when a child's brain forms new connections faster than it ever will again. A diagnosis in that window lets therapy start while your child's brain is most ready to build communication and social skills, and earlier support is consistently linked to stronger long-term outcomes. It also helps you understand how your child communicates, which usually means fewer meltdowns at home.
 
 ## How does an early autism diagnosis affect starting therapy sooner?
 
-Most insurance providers require a formal autism diagnosis before they will cover ABA therapy, so putting off the evaluation also puts off treatment. Hospital-based evaluations can carry waitlists of a year or more. On Target ABA offers free autism evaluations with no waitlist, and the same provider handles both testing and therapy, so families don't start over once a diagnosis is confirmed.
+Most insurance providers require a formal autism diagnosis before they will cover ABA therapy, so putting off the evaluation also puts off treatment. Hospital-based evaluations can carry waitlists of a year or more. On Target ABA offers autism evaluations with short or no wait times, and most families pay $0. The same provider handles both testing and therapy, so families don't start over once a diagnosis is confirmed.
 
 ## If you're still deciding
 
@@ -57,7 +57,7 @@ For parents [seeing possible signs](/blog/posts/my-child-might-have-autism-what-
 
 ### 1. It gives your kiddo a head start
 
-A child's brain develops fastest between birth and about three years old. This is the period of peak neuroplasticity, when the brain builds new neural connections at its fastest rate and responds most to learning and to what's around it. Catching autism in this window means [therapy](/center-based-aba-therapy) can use that growth to help children build communication, social and daily living skills.
+A child's brain develops fastest between birth and about three years old. This is the period of peak neuroplasticity, when the brain builds new neural connections at its fastest rate and responds most to learning and to what's around it. Catching autism in this window means [therapy](/center-based-aba-therapy) can use that growth to help children build communication and social skills.
 
 Many parents tell us they wish they had known sooner, so they could have had the right support at that time.
 
@@ -124,11 +124,11 @@ An early diagnosis gives your child access to ABA therapy while their brain is m
 
 Many families wait months or even years for an autism evaluation or ABA services, and hospital-based evaluations can have waitlists of a year or more. Your kiddo shouldn't have to wait that long for help.
 
-On Target ABA offers free autism evaluations with no waitlist, and the same provider handles testing and therapy, so families don't start over once a diagnosis is confirmed. At our six centers in Ohio and Utah, each BCBA has a caseload of 8-10 children, well below the industry norm of 20+. Therapy is play-based and child-led, and many of our centers have a gym with swings, slides and climbing equipment.
+On Target ABA offers autism evaluations with short or no wait times, and most families pay $0. The same provider handles testing and therapy, so families don't start over once a diagnosis is confirmed. We have seven centers in Ohio and Utah, and caseloads are small, so your BCBA gets to know your child. Therapy is play-based and child-led, and many of our centers have a gym with swings, slides and climbing equipment.
 
 We support families at every stage with:
 
-- Free autism evaluations with no waitlist
+- Autism evaluations with short or no wait times
 - Autism Scholarship accepted (Ohio)
 - Help requesting diagnostic reports from hospitals for your family
 - Parent training so you know how to support your child at home

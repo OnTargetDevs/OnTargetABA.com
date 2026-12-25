@@ -95,7 +95,7 @@ At On Target ABA, early intervention is compassionate, playful, and personalized
 * **Play-Based Learning:** Every skill is taught through fun and movement.
 * **Data-Driven Progress:** We track growth carefully and celebrate every milestone.
 * **Family Collaboration:** Parents are an essential part of every session.
-* **No Waitlist Promise:** We help families start services quickly — because early progress can't wait.
+* **Short or no wait times:** Many of our centers have no waitlist for daytime sessions.
 
 Our early learners program supports toddlers and preschoolers in both in-center and in-home environments, ensuring therapy fits naturally into each child's world.
 

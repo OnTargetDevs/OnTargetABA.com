@@ -57,7 +57,7 @@ Some children need a sensory "reset" before they can settle. That might be deep-
 
 ## How ABA strategies support healthy sleep habits
 
-ABA therapy also reaches into home life, and sleep is one of the places it helps most. At our On Target ABA centers in Cleveland, Columbus, Worthington, and Utah, we help parents set up bedtime routines that are predictable, reinforced with positive feedback, shaped gently over time, and workable for the whole household. We can also help find the triggers that make sleep hard and teach coping strategies your child can use on their own.
+ABA therapy also reaches into home life, and sleep is one of the places it helps most. At our On Target ABA centers in Cleveland, Columbus, and Utah, we help parents set up bedtime routines that are predictable, reinforced with positive feedback, shaped gently over time, and workable for the whole household. We can also help find the triggers that make sleep hard and teach coping strategies your child can use on their own.
 
 ### Building independence at bedtime
 
@@ -103,4 +103,4 @@ Your pediatrician, a sleep specialist or your ABA team can help you work out the
 
 Sleep shapes how children feel, learn and communicate, and when a child with autism sleeps better, days get easier for the whole family. The goal is small, steady habits that help your child feel calm and safe at the end of the day.
 
-Whether you're in Cleveland, Columbus, Worthington, or Utah, our team at On Target ABA can work through this with you. If you're ready for support, [you can begin intake anytime at OnTargetABA.com.](/pre-intake-form)
+Whether you're in Cleveland, Columbus, or Utah, our team at On Target ABA can work through this with you. If you're ready for support, [you can begin intake anytime at OnTargetABA.com.](/pre-intake-form)

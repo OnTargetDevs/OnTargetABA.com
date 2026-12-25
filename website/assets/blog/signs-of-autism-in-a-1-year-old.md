@@ -77,7 +77,7 @@ A screening is a quick check, and screening tools "do not result in diagnoses" (
 
 In an autism evaluation, a qualified clinician watches how your child plays, communicates and relates to people, and asks you about their development so far. A diagnosis is made or ruled out there, never from a screening or a checklist alone.
 
-At On Target ABA, we offer [autism evaluations](/autism-testing) for families who don't have a diagnosis yet, with centers in Cleveland and Columbus, Ohio and Murray, Utah. Our programs focus on children ages 2 to 7. If an evaluation confirms autism and ABA therapy fits your child, our team will talk with you about next steps. If you aren't sure an evaluation is needed, reach out and we'll help you think it through.
+At On Target ABA, we offer [autism evaluations](/autism-testing) for families who don't have a diagnosis yet, with centers in Cleveland and Columbus, Ohio and Murray, Utah. Our evaluations focus on children ages 2 to 7. If an evaluation confirms autism and ABA therapy fits your child, our team will talk with you about next steps. If you aren't sure an evaluation is needed, reach out and we'll help you think it through.
 
 For a wider view, read our guide to [early signs and symptoms of autism](/blog/posts/early-signs-symptoms-of-autism), or our page on [signs of autism in toddlers](/signs-of-autism-in-toddlers).
 

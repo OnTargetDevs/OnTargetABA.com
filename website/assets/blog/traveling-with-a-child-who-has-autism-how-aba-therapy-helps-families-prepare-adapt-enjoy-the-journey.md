@@ -22,7 +22,7 @@ Before you leave, you can use social stories, practice the hard parts of the tri
 
 ## Where can families in Ohio get help traveling with an autistic child?
 
-On Target ABA has teams in Cleveland, Columbus and Worthington, Ohio, and in Utah that help families get ready for trips.
+On Target ABA has teams in Cleveland and Columbus, Ohio, and in Utah that help families get ready for trips.
 
 ## Traveling with autism can feel less overwhelming
 
@@ -156,7 +156,6 @@ Our teams in
 
 *   Cleveland, Ohio
 *   Columbus, Ohio
-*   Worthington, Ohio
 *   Utah
 
 regularly help families prepare for vacations, holidays, and out-of-state travel. We can help you:

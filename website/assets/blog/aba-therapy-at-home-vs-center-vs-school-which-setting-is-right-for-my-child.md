@@ -62,7 +62,7 @@ RBTs, supervised by your child's BCBA, come to your home. Sessions happen in the
 #### Who benefits most
 
 - Younger children who may feel more comfortable and regulated at home.
-- Children working on daily living skills, like toileting, mealtime behavior or morning routines, that are best taught in context.
+- Children working on everyday routines, like getting through the morning step by step, that are best practiced where they happen.
 - Families with transportation challenges or siblings who need to be home.
 - Children with strong foundational skills who are ready to use them in everyday settings.
 

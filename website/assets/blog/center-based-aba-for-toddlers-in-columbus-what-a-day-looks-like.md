@@ -17,7 +17,7 @@ On Target ABA has three centers on the east side of Columbus, all open Monday to
 
 ## Is there center-based ABA therapy in Columbus?
 
-Yes. Our Columbus centers are Airport Early Learners, Airport School Age (2760 Airport Dr, Suite 110, Columbus, OH 43219) and Reynoldsburg. Each one has a gym with swings and slides, and therapy rooms where children work one-on-one with a trained therapist. Our centers serve children ages 2 to 7, and older kids up to 12 case by case.
+Yes. Our Columbus centers are Airport Early Learners, Airport School Age (2760 Airport Dr, Suite 110, Columbus, OH 43219) and Reynoldsburg. They have a gym with swings and slides, and therapy rooms where children work one-on-one with a trained therapist. Our centers serve children ages 2 to 7, and older kids up to 12 case by case.
 
 ## How does ABA therapy for toddlers in Columbus, Ohio work?
 
@@ -62,7 +62,7 @@ Children also practice the routines of a classroom: lining up, moving from one a
 
 At the end of the day, you hear from us. Families get regular updates on how their child is doing, and parent training is built into our program. In our toddler program, every session ends with five to ten minutes of parent coaching.
 
-We also give you simple strategies to carry what your child is learning into home life, such as asking for food at mealtime, calmer bath time routines, and getting dressed and out the door. If you have questions about your child's progress or plan, your BCBA is the person to ask. For anything medical, talk with your pediatrician.
+We also give you simple strategies to carry what your child is learning into home life, such as asking for food at mealtime and calmer transitions between activities. If you have questions about your child's progress or plan, your BCBA is the person to ask. For anything medical, talk with your pediatrician.
 
 You can learn more about our toddler program on our [ABA therapy for toddlers](/aba-for-toddlers) page, or see all three Columbus centers on our [Columbus ABA therapy](/columbus) page.
 

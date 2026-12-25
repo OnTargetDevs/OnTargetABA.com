@@ -119,7 +119,7 @@ Therapists use what they learn when planning individualized therapy goals. Knowi
 
 Every child has their own strengths, needs, and ways of engaging with the world, and preference assessments help ABA therapists shape therapy around those differences.
 
-At On Target, we've used preference assessments and ABA to help hundreds of children improve their language and communication, build play and social skills, and strengthen their daily living skills. If you'd like to learn more about preference assessments or ABA services, [contact On Target](/contact) to talk with a member of our team.
+At On Target, we use preference assessments and ABA to help children improve their language and communication and build play and social skills. If you'd like to learn more about preference assessments or ABA services, [contact On Target](/contact) to talk with a member of our team.
 
 ## FAQs on Preference Assessments in ABA
 

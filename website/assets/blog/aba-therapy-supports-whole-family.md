@@ -46,7 +46,7 @@ Raising a child with autism often means unpredictable routines, strong preferenc
 
 * Build smoother morning and bedtime routines
 * Increase cooperation during meals, transitions or errands
-* Help your child become more independent with hygiene, dressing and toileting
+* Help your child become more independent in everyday routines
 * Teach turn-taking and sharing so siblings get along better
 * Add structure that makes the household calmer
 
@@ -102,7 +102,7 @@ At On Target ABA, we see families as the foundation of a child's success. Along 
 
 ### Ready to start?
 
-Whether you're new to ABA or switching providers, you don't have to wait. With On Target ABA, your child can start therapy in 48 hours or less. Contact us to find ABA therapy that supports your whole family.
+Whether you're new to ABA or switching providers, you don't have to wait. Many of our centers have no waitlist for daytime sessions, so call and we'll tell you how soon your child can start. Contact us to find ABA therapy that supports your whole family.
 
 [888-989-5011](tel:8889895011)
 [https://ontargetaba.com](/)

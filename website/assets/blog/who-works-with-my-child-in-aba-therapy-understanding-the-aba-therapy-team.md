@@ -115,7 +115,6 @@ Learn more about our centers:
 
 * Cleveland
 * Columbus
-* Worthington
 * Utah
 
 At each one, we provide ongoing supervision, thorough staff training, close teamwork between staff, high professional standards and open communication with parents.

@@ -52,7 +52,7 @@ Early developmental skills — joint attention, eye contact, imitation, and basi
 
 - Reduced problem behaviors. ABA identifies the function behind challenging behaviors (like tantrums or self-injury) and replaces them with appropriate alternatives — and it’s far easier to redirect a behavior pattern before it’s had years to solidify.
 
-- Greater independence in daily living skills. Toileting, dressing, feeding, and safety awareness are all common early ABA goals that set the stage for a child’s growing autonomy.
+- Greater independence. Following routines, waiting, asking for help and staying safe set the stage for a child’s growing autonomy.
 
 - Smoother school transitions. Children who enter kindergarten or preschool with stronger communication and self-regulation skills tend to adjust more easily to classroom routines and expectations.
 
@@ -100,7 +100,7 @@ If your child has recently been diagnosed with autism — or you suspect a delay
 
 ## How On Target ABA Supports Early Intervention
 
-At On Target ABA, we specialize in center-based, home-based, and school-based ABA programs for children ages 2 through 12 across Ohio (Columbus, Worthington, Mayfield/Cleveland, and Nela Park/East Cleveland) and Utah (Murray/Salt Lake Valley). Our team of BCBAs and RBTs builds individualized treatment plans designed around each child’s unique strengths and needs — with a strong emphasis on early, play-based intervention for our youngest learners.
+At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. Our team of BCBAs and RBTs builds individualized treatment plans designed around each child’s unique strengths and needs — with a strong emphasis on early, play-based intervention for our youngest learners.
 
 If you’re exploring ABA therapy options for a young child, our team is here to answer questions, walk you through the evaluation process, and help you understand what a personalized treatment plan could look like for your family.
 
