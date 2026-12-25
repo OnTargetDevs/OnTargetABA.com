@@ -18,7 +18,7 @@ A few terms come up often when ABA works on communication. Functional Communicat
 
 ## Can a nonverbal child become verbal with ABA therapy?
 
-Yes, for many children. Scarlet was completely nonverbal when she started at On Target ABA in September 2022, and she now has about 100 words and speaks in small sentences. Progress moves at a different pace for every child, and for some, speech may stay limited. ABA counts AAC as real communication, and giving a child AAC does not reduce their motivation to speak.
+Yes, for many children. One girl was completely nonverbal when she started at On Target ABA, and she now has about 100 words and speaks in small sentences. Progress moves at a different pace for every child, and for some, speech may stay limited. ABA counts AAC as real communication, and giving a child AAC does not reduce their motivation to speak.
 
 ## What does therapy for nonverbal autism look like?
 
@@ -63,13 +63,13 @@ Many ABA programs for nonverbal or minimally verbal children use Verbal Behavior
 
 For some children, speech may remain limited, and that is not a failure. ABA therapy treats AAC as a fully valid way to communicate. Research is clear that providing AAC does not reduce a child's motivation to develop speech. It often increases it, because communicating successfully builds the confidence and neural pathways that speech also depends on.
 
-## Scarlet's story: from silence to sentences
+## One girl's story: from silence to sentences
 
-We've mentioned Scarlet on our website before. Here is her mother, Sarah O'Brien, in her own words:
+Here is her mother, in her own words:
 
-> "When we started at On Target ABA in September 2022, Scarlet was completely nonverbal. Now she has about 100 words, speaks in small sentences, and is even potty training, milestones I once wondered if we'd ever reach. I'll never forget the day she came home and said her first word. She was four years old. Hearing my daughter's voice after four years of silence was one of the best days of my life."
+> "When we started at On Target ABA, [my daughter] was completely nonverbal. Now she has about 100 words, speaks in small sentences, and is even potty training, milestones I once wondered if we'd ever reach. I'll never forget the day she came home and said her first word. She was four years old. Hearing my daughter's voice after four years of silence was one of the best days of my life."
 
-Scarlet's progress came from a skilled BCBA who designed a program just for her, RBTs who showed up consistently and built real rapport, and a mother who stayed involved, carried the strategies home and never stopped believing. It also came from starting therapy and keeping it going.
+Her progress came from a skilled BCBA who designed a program just for her, RBTs who showed up consistently and built real rapport, and a mother who stayed involved, carried the strategies home and never stopped believing. It also came from starting therapy and keeping it going.
 
 Every child moves at a different rate, but progress is possible for every child. Her story isn't an outlier, and it's what we work toward for every family we serve.
 
