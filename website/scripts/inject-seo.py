@@ -368,7 +368,7 @@ SEO_PAGES = {
     },
     "early-intervention-autism-program.html": {
         "title": "Early Intervention Autism Program — The Earlier, the Better",
-        "desc": "Our specialized early intervention day program for children ages 2 to 7. The earlier we see your child, the quicker and greater the success.",
+        "desc": "Our specialized early intervention day program for children ages 2 to 7. The earlier your child starts, the more time there is to learn and grow.",
         "keywords": "early intervention autism, autism day program, early ABA therapy, toddler autism therapy",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("Early Intervention", None)],
         "primary_type": "Service",
@@ -406,7 +406,7 @@ SEO_PAGES = {
     },
     "gahanna-ohio.html": {
         "title": "ABA Therapy in Gahanna, Ohio | On Target ABA",
-        "desc": "On Target ABA's two Airport Drive centers offer center-based and in-home ABA therapy for Gahanna and east Columbus families. Most insurance accepted, including many Medicaid plans.",
+        "desc": "On Target ABA's two Columbus Airport centers offer center-based and in-home ABA therapy for Gahanna and east Columbus families. Most insurance accepted, including many Medicaid plans.",
         "keywords": "ABA therapy Gahanna OH, ABA therapy Columbus, autism clinic east Columbus, ABA New Albany Westerville",
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Gahanna, Ohio", None)],
         "primary_type": "LocalLocation",
@@ -729,7 +729,7 @@ SEO_PAGES = {
     },
     "aba-for-school-age.html": {
         "title": 'ABA Therapy for School-Age Children (Ages 6-12) — On Target ABA',
-        "desc": 'After-school and summer ABA programs for school-age kids. Homework support, peer skills, IEP coordination with teachers, and behavior management.',
+        "desc": 'After-school and summer ABA programs for school-age kids. Peer skills, IEP coordination with teachers, and behavior support at school.',
         "keywords": "",
         "crumbs": [("Home", "index.html"), ("Services", "our-services.html"), ("ABA for School-Age", None)],
         "primary_type": "Service",

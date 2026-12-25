@@ -21,22 +21,6 @@
       "quote": "Beautiful facility. Clean, updated, safe, spacious, with great equipment.",
       "credit": "Google review · Ohio"
     },
-    "professional": {
-      "quote": "Very professional staff who are very knowledgeable about Autism. Highly recommend to any parent who wants excellent therapy for their child.",
-      "credit": "Parent review"
-    },
-    "warm": {
-      "quote": "The therapists are so warm and really knowledgeable.",
-      "credit": "Parent review"
-    },
-    "runs-off": {
-      "quote": "My child runs off to his therapist every time. It's amazing.",
-      "credit": "Parent review"
-    },
-    "doesnt-want-to-leave": {
-      "quote": "My child loves his therapist. When I pick him up, he doesn't want to leave!",
-      "credit": "Parent review"
-    },
     "his-people": {
       "quote": "…you guys let him pick his people and it makes everyday so much better he loves coming here … we absolutely love you guys and cant thank everyone enough for the help that my boy needed hes doing soooo much better",
       "credit": "Parent · Google review"
@@ -50,37 +34,37 @@
       "credit": "Parent · via Facebook"
     }
   },
-  "fill_order": ["his-people", "best-team", "utmost-respect", "phenomenal", "improved", "airport", "professional", "runs-off", "doesnt-want-to-leave", "warm", "renovated", "facility"],
+  "fill_order": ["his-people", "best-team", "utmost-respect", "phenomenal", "improved", "airport", "renovated", "facility"],
   "pages": {
-    "aba-for-nonverbal-children.html": ["improved", "warm", "professional"],
-    "aba-for-preschoolers.html": ["runs-off", "doesnt-want-to-leave", "phenomenal"],
+    "aba-for-nonverbal-children.html": ["improved"],
+    "aba-for-preschoolers.html": ["phenomenal"],
     "aba-for-school-age.html": ["improved", "phenomenal"],
-    "aba-for-teenagers.html": ["phenomenal", "professional", "improved", "warm"],
-    "aba-for-toddlers.html": ["runs-off", "warm", "phenomenal"],
+    "aba-for-teenagers.html": ["phenomenal", "improved"],
+    "aba-for-toddlers.html": ["phenomenal"],
     "aba-therapy-guide.html": ["phenomenal", "improved"],
-    "aba-vs-occupational-therapy.html": ["warm", "professional"],
+    "aba-vs-occupational-therapy.html": [],
     "about.html": [],
-    "autism-scholarship-program-ohio.html": ["airport", "professional", "renovated"],
-    "autism-testing.html": ["runs-off", "phenomenal", "renovated", "warm", "improved", "doesnt-want-to-leave", "airport", "professional", "facility"],
+    "autism-scholarship-program-ohio.html": ["airport", "renovated"],
+    "autism-testing.html": ["phenomenal", "renovated", "improved", "airport", "facility"],
     "center-based-aba-therapy.html": ["improved", "phenomenal"],
     "cleveland.html": ["renovated", "phenomenal", "facility"],
     "clinical-philosophy.html": ["phenomenal"],
     "columbus.html": ["airport", "phenomenal", "improved", "facility"],
     "early-intervention-autism-program.html": ["phenomenal", "improved", "airport"],
-    "gahanna-ohio.html": ["airport", "phenomenal", "professional"],
+    "gahanna-ohio.html": ["airport", "phenomenal"],
     "how-long-does-aba-therapy-take.html": ["improved"],
-    "in-home-aba-therapy.html": ["warm"],
-    "index.html": ["runs-off", "phenomenal", "renovated", "warm", "improved", "doesnt-want-to-leave", "airport", "professional", "facility"],
+    "in-home-aba-therapy.html": [],
+    "index.html": ["phenomenal", "renovated", "improved", "airport", "facility"],
     "insurance-aetna.html": ["phenomenal", "improved", "renovated"],
     "insurance-medicaid-ohio.html": ["renovated", "airport"],
-    "insurance-medicaid-utah.html": ["runs-off", "phenomenal"],
+    "insurance-medicaid-utah.html": ["phenomenal"],
     "mayfield-ohio.html": ["renovated", "phenomenal", "improved", "facility"],
     "meet-the-team.html": ["phenomenal", "airport"],
     "our-services.html": ["improved", "airport"],
-    "reynoldsburg-ohio.html": ["phenomenal", "airport", "doesnt-want-to-leave", "professional"],
-    "salt-lake-city.html": ["phenomenal", "improved", "runs-off", "professional"],
-    "signs-of-autism-in-girls.html": ["warm", "runs-off", "phenomenal"],
-    "signs-of-autism-in-toddlers.html": ["professional", "phenomenal", "airport"]
+    "reynoldsburg-ohio.html": ["phenomenal", "airport"],
+    "salt-lake-city.html": ["phenomenal", "improved"],
+    "signs-of-autism-in-girls.html": ["phenomenal"],
+    "signs-of-autism-in-toddlers.html": ["phenomenal", "airport"]
   },
   "exclude": {
     "cleveland.html": ["airport"],
