@@ -108,7 +108,7 @@ These are not people who ended up in autism therapy by accident. They are people
 
 The clearest measure of any culture is what the people it serves say about it.
 
-_"This is a phenomenal ABA center. Everyone at the center is really kind and patient with my son. I have seen a huge improvement with him. I'm truly grateful for everyone at On Target. Thank you." — Parent, Google review_
+_"This is a phenomenal ABA center. Everyone at the center is really kind and patient with my son. I have seen a huge improvement with him. I'm truly grateful for everyone at On Target. Thank you." — Andreana Tadaj_
 
 _"The rate of her improvement is like nothing I've ever seen before. I honestly don't know what I would have done if I hadn't found this program. I would recommend On Target ABA to any family without hesitation." — Parent review_
 
