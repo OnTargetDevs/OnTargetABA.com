@@ -524,9 +524,9 @@ body {
    overlay and removes it once the form reports its first height. */
 [data-jotform-id] { position: relative; }
 .jot-loading {
-  position: absolute; inset: 0; z-index: 1;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: .9rem; padding: 2rem 1rem; text-align: center;
+  position: absolute; inset: 0; z-index: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+  gap: .9rem; padding: 6rem 1rem 2rem; text-align: center;
   background: #fff; color: var(--c-mute);
   transition: opacity .25s ease;
 }
