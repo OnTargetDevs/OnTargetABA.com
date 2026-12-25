@@ -94,7 +94,7 @@ Ways to support your child at home:
 
 ### ABA Therapy and Apraxia Support at On Target ABA
 
-At On Target ABA, our BCBAs build individualized ABA programs to improve the daily living skills of children with autism. Because we believe effective communication is vital to a child’s well-being and progress, we emphasize all aspects of speech and language development and also address apraxia. We work alongside your child’s SLP so everyone shares the same goals and works in tandem towards progress. 
+At On Target ABA, our BCBAs build individualized ABA programs to build the communication and social skills of children with autism. Because we believe effective communication is vital to a child’s well-being and progress, we emphasize all aspects of speech and language development and also address apraxia. We work alongside your child’s SLP so everyone shares the same goals and works in tandem towards progress. 
 
 Serving families across Utah and Ohio, we’re here to help. [Contact On Target ABA](/contact) today to help your child with autism overcome apraxia and improve communication. 
 

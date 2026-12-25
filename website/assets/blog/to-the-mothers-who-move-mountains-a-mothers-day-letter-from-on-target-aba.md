@@ -100,4 +100,4 @@ We are honored to walk alongside you.
 
 With love and deep respect, from everyone at On Target ABA
 
-_On Target ABA serves children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_On Target ABA serves children ages 2–14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid._

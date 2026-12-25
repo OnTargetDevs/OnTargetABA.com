@@ -10,6 +10,9 @@ source_url: "https://ontargetaba.com/2026/07/29/chill-act-expo-salt-lake-city-20
 draft: false
 hidden: false
 ---
+
+*This event took place on August 8, 2026. The preparation tips below help with any large, busy event.*
+
 ## 🧠 AI Summary:
 
 The CHILL ACT Expo is heading to the Salt Palace Convention Center in Salt Lake City on Saturday, August 8, 2026. For autism therapy centers, neurodivergent schools, and special needs providers, choosing the right [exhibitor](/about) booth tier is the ultimate way to get your brand directly in front of highly targeted families without hidden checkout fees. This blog breaks down how to select your tier, maximize face-to-face trust, and tap into Utah’s largest neurodivergent statewide platform.

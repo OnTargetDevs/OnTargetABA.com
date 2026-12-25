@@ -112,7 +112,7 @@ At On Target ABA, our early intervention programs are built on compassion and sc
 * **Play-Based Learning:** Every session feels natural, fun, and engaging.
 * **Family Collaboration:** Parents are part of every milestone.
 * **Data-Driven Progress:** Goals are measurable, transparent, and celebrated.
-* **Flexible Settings:** Center-based and in-home early intervention options available across Ohio and Utah.
+* **Flexible Settings:** At our centers in Ohio and Utah, and at home in Ohio.
 
 Every small success — a smile, a word, a high-five — is a step toward a brighter future.
 

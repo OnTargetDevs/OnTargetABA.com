@@ -149,7 +149,7 @@ Clinical support is appropriate here. Contact your child's BCBA or ABA therapy p
 
 Yes. Happy stimming, like flapping at an exciting moment, spinning with delight, or vocalizing with joy, is your child expressing real autistic emotion in a moment of happiness. Celebrate it.
 
-At On Target ABA, we serve children ages 2 to 7 (older children up to 12 case by case) across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans, including many Medicaid plans.
+At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans, including many Medicaid plans.
 
 [Contact us to learn more about our approach to ABA therapy](/contact)  
 [Read: Meltdowns vs. tantrums, understanding the difference](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)  

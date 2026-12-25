@@ -154,7 +154,7 @@ When should I start thinking about my child’s future career? You can start bui
 
 ## Building Bright Futures With On Target ABA
 
-At On Target ABA, we see the incredible potential in every child we serve. Our center-based, home-based, and school-based programs across Ohio and Utah help children ages 2–12 build the communication, independence, and life skills that open doors — today and for years to come.
+At On Target ABA, we see the incredible potential in every child we serve. Our programs in Ohio and Utah help children ages 2–14 build the communication, independence, and life skills that open doors — today and for years to come.
 
 Our [BCBAs and RBTs](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) create individualized, play-based plans that honor your child’s strengths and support their growth, step by step.
 

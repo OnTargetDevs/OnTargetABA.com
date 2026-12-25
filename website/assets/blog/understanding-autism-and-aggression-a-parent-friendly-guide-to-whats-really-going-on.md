@@ -213,4 +213,4 @@ Your family can thrive with the right guidance.
 
 If you're feeling unsure of where to start, we're here to help.
 
-Schedule an evaluation today in Cleveland, Columbus, Worthington, or Utah.
+Schedule an evaluation today in Cleveland, Columbus, or Utah.

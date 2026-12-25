@@ -135,4 +135,4 @@ Feeding, grooming, and walking can build independence, with adult support.
 
 A pet cannot replace therapy, but it can add comfort, sensory calm, and confidence to a child's life.
 
-Families across our service areas in Cleveland, Ohio; Columbus, Ohio; Worthington, Ohio; and Utah often tell us how much comfort and happiness a pet has brought into their child's life.
+Families across our service areas in Cleveland, Ohio; Columbus, Ohio; and Utah often tell us how much comfort and happiness a pet has brought into their child's life.

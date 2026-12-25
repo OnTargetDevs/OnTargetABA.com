@@ -164,7 +164,7 @@ The rise reflects several factors: better screening tools, broader diagnostic cr
 
 The response with the most evidence behind it is early intervention, particularly ABA therapy, speech therapy, and occupational therapy, started as early as possible. The research on early intervention is clear that earlier support leads to better long-term outcomes, so that is where your energy is best spent.
 
-_At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid._
 
 [Contact us to learn about early intervention ABA therapy services](/contact)
 [Read: Early autism screening, why it matters and how to get started](/blog/posts/early-autism-screening)

@@ -123,8 +123,6 @@ If you are in the thick of it right now — in the exhaustion, in the advocacy, 
 
 Not the polished version of you. The real one. The one who cried in the parking lot and then went back inside. The one who is Googling things at midnight. The one who loves their child with a fierceness that has no adequate vocabulary.
 
-This matters enormously for generalization. A skill learned in isolation, at a table, prompted by a flashcard, is much harder to transfer to a playground or a classroom than a skill built through the very experiences it needs to show up in.
-
 ## The Therapeutic Relationship: Why the Fun Matters
 
 There's something else happening during joyful ABA sessions that doesn't always get named — and it's one of the most important factors in therapy outcomes.
@@ -182,7 +180,7 @@ Our BCBAs assess each child's motivators during the intake process and build tho
 
 Our centers are designed to support play-based therapy: equipped with sensory rooms, play spaces, outdoor areas, and materials that reflect the diverse interests and needs of the children we serve.
 
-We serve children ages 2–12 across Ohio and Utah in center-based, home-based, and school-based settings. And we train parents to extend the playful, intentional approach of therapy into the everyday moments of home life — because the best learning doesn't stop when the session ends.
+We serve children ages 2–14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. And we train parents to extend the playful, intentional approach of therapy into the everyday moments of home life — because the best learning doesn't stop when the session ends.
 
 ## For Parents: What to Look For in Play-Based ABA
 

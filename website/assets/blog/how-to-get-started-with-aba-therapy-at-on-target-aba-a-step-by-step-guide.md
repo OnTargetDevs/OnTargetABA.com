@@ -22,7 +22,7 @@ Your child's assigned BCBA (Board Certified Behavior Analyst) runs the intake as
 
 ## Does On Target ABA serve families in Utah?
 
-Yes. We serve families across Ohio and Utah and accept most major insurance plans and Medicaid in both states. We work with children ages 2 through 12.
+Yes. We serve families across Ohio and Utah and accept most major insurance plans and Medicaid in both states. We work with children ages 2 to 14.
 
 ## Does On Target ABA offer center-based ABA therapy?
 
@@ -162,11 +162,11 @@ Yes. We can talk through your concerns, explain the evaluation process, and sche
 
 **Q: What ages do you serve?**
 
-On Target ABA serves children ages 2 through 12.
+On Target ABA serves children ages 2 to 14.
 
 **Q: What locations do you serve?**
 
-We serve families across Ohio and Utah with center-based, home-based, and school-based services.
+We serve families with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio.
 
 **Q: How many hours of therapy will my child receive?**
 
@@ -186,4 +186,4 @@ From the moment you reach out, you have a team that knows your child's name and 
 
 The road from first concern to first session can feel long and uncertain, and we hope this guide made it clearer. We'll walk it with you. Reach out; the first conversation is always free.
 
-_On Target ABA serves children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid and offer on-site autism evaluations._
+_On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid and offer on-site autism evaluations._
