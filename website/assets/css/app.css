@@ -543,6 +543,7 @@ body {
   transition: opacity .25s ease;
 }
 .jot-loading.is-done { opacity: 0; pointer-events: none; }
+[data-jotform-id] iframe { min-height: var(--jot-height, 0px) !important; }
 .jot-spinner {
   width: 48px; height: 48px; border-radius: 9999px;
   border: 4px solid var(--c-sage-soft); border-top-color: var(--c-coral-bright);
