@@ -118,7 +118,7 @@ ABA can be helpful for ADHD when it co-occurs with autism. ABA already works on 
 
 If you're unsure what's behind your child's behaviors, an evaluation is a good place to start. ABA won't replace medical care for ADHD, but it can give children practical tools for focus and self-control, and it gives parents a clear way to support them.
 
-At On Target ABA, our BCBAs and RBTs build each child's plan around their needs. We serve families through center-based, in-home, and at-school ABA programs in Ohio and Utah.
+At On Target ABA, our BCBAs and RBTs build each child's plan around their needs. We serve families with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio.
 
 Not sure if ABA is the right fit for your child's attention and behavior? [Get in touch](/contact) with On Target ABA and our team will talk through your options with you.
 

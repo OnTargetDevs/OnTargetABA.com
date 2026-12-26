@@ -63,7 +63,7 @@ Your BCBA uses the assessment data to design an individualized treatment plan th
 * Functional communication
 * Social interaction skills
 * Reducing challenging behaviors
-* Self-help routines like dressing, brushing teeth, and toileting
+* Following everyday routines and directions
 
 Our [Services page](/our-services) explains how we build goals around real-life needs.
 

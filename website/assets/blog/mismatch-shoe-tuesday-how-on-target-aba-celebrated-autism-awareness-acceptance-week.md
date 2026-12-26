@@ -126,7 +126,7 @@ And we celebrate difference. Because difference is not something to overcome. It
 
 Just like every pair of shoes looks different &mdash; every person is unique in their own special way.
 
-_On Target ABA_ serves children ages 2&ndash;12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. [We accept most major insurance plans and Medicaid.](/insurance)
+_On Target ABA_ serves children ages 2&ndash;14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. [We accept most major insurance plans and Medicaid.](/insurance)
 
 - [Contact us to learn more about our approach to ABA therapy](/contact)
 - [Read: ABA therapy ethics &mdash; what every family should know](/blog/posts/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider)

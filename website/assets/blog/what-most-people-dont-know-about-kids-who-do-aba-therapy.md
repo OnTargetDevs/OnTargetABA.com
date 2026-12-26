@@ -96,7 +96,7 @@ Every child who comes to On Target ABA brings their own personality, strengths a
 
 If someone you love is considering ABA therapy, or you've just been curious about what it involves, we hope this gave you a clearer picture. These children are defined by their courage, curiosity and capacity for growth far more than by their diagnoses.
 
-At On Target ABA, we're honored to be part of that journey in Ohio, in Utah and in the lives of every family we serve. We serve children ages 2 to 12 with evidence-based ABA therapy, and most insurance is accepted. If you have questions about how ABA can support your child's growth, confidence and quality of life, contact our team.
+At On Target ABA, we're honored to be part of that journey in Ohio, in Utah and in the lives of every family we serve. We serve children ages 2 to 14 with evidence-based ABA therapy, and most insurance is accepted. If you have questions about how ABA can support your child's growth, confidence and quality of life, contact our team.
 
 Related reading:
 

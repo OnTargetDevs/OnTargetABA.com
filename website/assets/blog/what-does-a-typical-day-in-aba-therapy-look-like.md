@@ -152,7 +152,6 @@ Whether you are just starting or looking at a new center, we would love to show 
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah
 
 Schedule a tour or contact us to see a session for yourself.

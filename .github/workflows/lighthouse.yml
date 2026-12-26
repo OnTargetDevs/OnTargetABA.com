@@ -30,15 +30,17 @@ permissions:
 # (>5 pts, or any drop from 100); they don't swing between runs.
 # ─────────────────────────────────────────────────────────────────────────────
 jobs:
-  pr-audit:
-    name: "Lighthouse – PR"
+  pr-plan:
+    name: "Lighthouse – PR pages"
     if: >
       github.event_name == 'pull_request' &&
       !startsWith(github.head_ref, 'admin/')
     runs-on: ubuntu-latest
-    # A shared-asset PR used to audit all ~340 pages x 3 runs (about 4 h 20 min on
-    # #115, 12/04). The scoped list below runs in about 50 min; this caps a stall.
-    timeout-minutes: 90
+    timeout-minutes: 20
+    outputs:
+      changed: ${{ steps.pages.outputs.changed }}
+      parts: ${{ steps.pages.outputs.parts }}
+      runs: ${{ steps.pages.outputs.runs }}
 
     steps:
       - uses: actions/checkout@v4
@@ -106,28 +108,14 @@ jobs:
             "origin/${{ github.base_ref }}...HEAD" > /tmp/changed.txt 2>/dev/null \
             || touch /tmp/changed.txt
 
-          # Shared-asset change → audit every page
-          ASSETS=$(grep -cE \
-            '^website/(assets/|_headers|_redirects|build\.sh|package\.json)' \
-            /tmp/changed.txt || true)
-
-          echo "${BASE}/" > /tmp/urls.txt   # homepage always
-
-          if [ "${ASSETS:-0}" -gt 0 ]; then
-            # Blog posts share one template: audit every non-blog page, the blog index,
-            # two sample posts and any post this PR changes, not all ~265 posts.
-            echo "Shared assets changed – auditing all non-blog pages plus sample posts"
-            python3 .github/scripts/list-pages.py --base-url "$BASE" > /tmp/all_pages.txt
-            grep -v "^${BASE}/blog/" /tmp/all_pages.txt >> /tmp/urls.txt || true
-            grep "^${BASE}/blog/" /tmp/all_pages.txt | head -2 >> /tmp/urls.txt || true
-            python3 .github/scripts/list-pages.py \
-              --base-url "$BASE" \
-              --changed-files /tmp/changed.txt >> /tmp/urls.txt || true
-          else
-            python3 .github/scripts/list-pages.py \
-              --base-url "$BASE" \
-              --changed-files /tmp/changed.txt >> /tmp/urls.txt || true
-          fi
+          # The homepage, and what the change touches: changed pages and posts, pages with a
+          # changed picture, one page of each kind when shared code changed. All of them are
+          # gated. Every page is measured on Mondays, and on demand (workflow_dispatch).
+          echo "${BASE}/" > /tmp/urls.txt
+          python3 .github/scripts/list-pages.py --self-test
+          python3 .github/scripts/list-pages.py \
+            --base-url "$BASE" \
+            --changed-files /tmp/changed.txt >> /tmp/urls.txt
 
           # Deduplicate
           sort -u /tmp/urls.txt -o /tmp/urls.txt
@@ -154,11 +142,31 @@ jobs:
           done | sort -u >> /tmp/urls.txt
 
           {
-            echo "urls<<URLEOF"
-            cat /tmp/urls.txt
-            echo "URLEOF"
             echo "changed=${CHANGED_PATHS:-/}"
+            echo "runs=$(( $(grep -c . /tmp/urls.txt) * 3 ))"
+            echo "parts=$(python3 .github/scripts/split-urls.py /tmp/urls.txt)"
           } >> "$GITHUB_OUTPUT"
+
+  # One runner measures about 100 addresses in 75 min, so the list is split into parts.
+  # A page and its copy on main are always in the same part (same runner, same time).
+  pr-part:
+    name: "Lighthouse – PR part ${{ matrix.part.id }}"
+    needs: pr-plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.pr-plan.outputs.parts) }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      # The first measurement on a fresh runner is slow, and the PR always goes before main.
+      - name: Warm up
+        run: >
+          npx --yes lighthouse https://ontargetaba.pages.dev/ --quiet
+          --chrome-flags="--headless=new" --output=json --output-path=/dev/null || true
 
       # ── Run Lighthouse (3 runs per page, median used for score) ────────────
       - name: Run Lighthouse CI
@@ -166,10 +174,47 @@ jobs:
         timeout-minutes: 75
         with:
           configPath: ./.lighthouserc.json
-          urls: ${{ steps.pages.outputs.urls }}
+          urls: ${{ matrix.part.urls }}
           runs: 3
-          uploadArtifacts: true
+          uploadArtifacts: false
           temporaryPublicStorage: true
+
+      - name: Upload part results
+        uses: actions/upload-artifact@v4
+        with:
+          name: lhci-pr-part-${{ matrix.part.id }}
+          path: |
+            .lighthouseci/manifest.json
+            .lighthouseci/*.report.json
+          retention-days: 14
+          include-hidden-files: true
+          if-no-files-found: error
+
+  pr-audit:
+    name: "Lighthouse – PR"
+    if: >
+      always() &&
+      github.event_name == 'pull_request' &&
+      !startsWith(github.head_ref, 'admin/')
+    needs: [pr-plan, pr-part]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      # A part that failed or ran out of time means pages without a result: never a pass.
+      - name: Stop if a part did not finish
+        if: needs.pr-part.result != 'success'
+        run: |
+          echo "::error::Not every page was measured (parts: ${{ needs.pr-part.result }})."
+          exit 1
+
+      - uses: actions/checkout@v4
+
+      - name: Download part results
+        uses: actions/download-artifact@v4
+        with:
+          pattern: lhci-pr-part-*
+          path: lhci-pr/
 
       # ── Parse results, check regression, write comment ────────────────────
       - name: Parse results and gate
@@ -177,9 +222,10 @@ jobs:
         run: |
           python3 .github/scripts/merge-report.py \
             --mode pr \
-            --lhci-dir .lighthouseci \
+            --lhci-dir lhci-pr \
+            --expected-runs "${{ needs.pr-plan.outputs.runs }}" \
             --baseline .github/lighthouse-baseline.json \
-            --changed-pages "${{ steps.pages.outputs.changed }}"
+            --changed-pages "${{ needs.pr-plan.outputs.changed }}"
 
       # The baseline is NOT committed from PR runs: writing it onto every PR branch made
       # sibling PRs conflict on this file once one merged. New pages simply have no

@@ -92,7 +92,7 @@ The school can help as well. The NIMH says the school's special education team m
 
 In an autism evaluation, a qualified clinician watches how your child plays, talks and relates to people and asks you about their development since infancy. That is where a diagnosis is made or ruled out.
 
-On Target ABA offers [autism evaluations](/autism-testing) for families who don't have a diagnosis yet, at our centers in Cleveland and Columbus, Ohio and Murray, Utah. Our programs focus on children ages 2 to 7, and we consider older children up to 12 case by case. If the evaluation confirms autism and ABA therapy is a good fit, our team will walk you through what therapy would look like for your child and help you plan from there.
+On Target ABA offers [autism evaluations](/autism-testing) for families who don't have a diagnosis yet, at our centers in Cleveland and Columbus, Ohio and Murray, Utah. Our evaluations focus on children ages 2 to 7, and we consider older children up to 12 case by case. If the evaluation confirms autism and ABA therapy is a good fit, our team will walk you through what therapy would look like for your child and help you plan from there.
 
 ## More in this series
 

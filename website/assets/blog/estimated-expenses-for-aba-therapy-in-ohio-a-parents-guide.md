@@ -126,7 +126,7 @@ No one can promise specific outcomes, but early therapy often builds independenc
 
 ## Is ABA therapy worth the cost?
 
-Only you can decide that for your family. ABA therapy works on everyday skills like communication, self-care, emotional regulation and safety, and families often see changes in daily life. When therapy is covered through [Ohio insurance or Medicaid](/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know), the cost becomes much easier to manage.
+Only you can decide that for your family. ABA therapy works on everyday skills like communication, emotional regulation and safety, and families often see changes in daily life. When therapy is covered through [Ohio insurance or Medicaid](/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know), the cost becomes much easier to manage.
 
 ## Questions to ask your ABA provider about cost
 

@@ -31,6 +31,18 @@
   font-display: swap;
   src: local('Fraunces'), url('../fonts/fraunces-600.woff2') format('woff2');
 }
+/* Joshua, 2026-12-25: only the letter f changes, the headline font stays.
+   This f is Literata's (SIL OFL 1.1, fonts/headline-f-OFL.txt), scaled to 91% so
+   its bar and height match Fraunces. Inlined so headlines never swap their f late;
+   the same file is fonts/headline-f.woff2. */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0066;
+  src: url('data:font/woff2;base64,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') format('woff2');
+}
 
 :root {
   /* ====== On Target ABA brand palette (2026 nudge) ======

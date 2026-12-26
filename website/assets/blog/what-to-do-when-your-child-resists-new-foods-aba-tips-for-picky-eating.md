@@ -163,7 +163,7 @@ Many families need more structured support, and that's okay. ABA feeding program
 * Expanding diet variety
 * Reducing stress during meals
 
-Families working with On Target ABA in Cleveland, Columbus, Worthington, and Utah often say feeding support made the biggest difference in daily life.
+Families working with On Target ABA in Cleveland, Columbus, and Utah often say feeding support made the biggest difference in daily life.
 
 ## Final thoughts
 

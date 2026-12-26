@@ -21,7 +21,7 @@ A child usually qualifies when three things line up: an autism diagnosis report 
 
 ## Is ABA right for my child?
 
-ABA fits best when a child is struggling with things like communication, play, daily routines or behavior that gets in the way of learning. A BCBA can tell you after meeting your child and looking at where they are now. On Target ABA's programs focus on ages 2 to 7, and we consider older children up to 12 case by case.
+ABA fits best when a child is struggling with things like communication, play, daily routines or behavior that gets in the way of learning. A BCBA can tell you after meeting your child and looking at where they are now. On Target ABA offers ABA therapy for ages 2 to 14. Our autism evaluations are mainly for ages 2 to 7, and up to 12 case by case.
 
 ## What are the signs a child may need behavioral therapy?
 
@@ -33,7 +33,7 @@ Parents often hear two different messages. Some friends or relatives say kids de
 
 Waiting to see whether a delay sorts itself out can cost you time that's hard to get back. An evaluation gives you answers without committing you to therapy. If it finds your child is on track, you can stop worrying. If it finds autism, you're already on the path to support.
 
-Our programs at On Target ABA are built for children ages 2 to 7. We also work with older children, up to age 12, on a case-by-case basis, so if your child is past the preschool years, please still reach out.
+On Target ABA serves children ages 2 to 14, so if your child is past the preschool years, please still reach out.
 
 ## Who qualifies for ABA therapy
 

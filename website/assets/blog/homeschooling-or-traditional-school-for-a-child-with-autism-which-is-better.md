@@ -102,7 +102,7 @@ If you decide to switch from one model to another:
 
 [On Target ABA](/about) provides personalized therapy programs focused on communication and social interaction, independence and daily living skills, and academic readiness and behavioral support.
 
-With centers in Cleveland, Columbus, Worthington, and Utah, we help families integrate ABA therapy with their child's education plan.
+With centers in Cleveland, Columbus, and Utah, we help families integrate ABA therapy with their child's education plan.
 
 ## Which option fits your child?
 
