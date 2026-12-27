@@ -290,6 +290,25 @@ def build_page(html: str, page: str, lang: dict, words: dict[str, str], langs: l
     return str(soup)
 
 
+def dead_buttons(soup: BeautifulSoup) -> list[str]:
+    """Button targets of a finished page that lead nowhere: relative, no such page, or no such place on the page."""
+    dead = []
+    for el in soup.select("a.btn[href], [data-cta-href], [data-mobile-cta-href]"):
+        for a in ("href", "data-cta-href", "data-mobile-cta-href"):
+            url = el.get(a) or ""
+            path = re.split(r"[?#]", url)[0].strip("/")
+            if not url or re.match(r"^(?:[a-z][a-z0-9+.-]*:|//)", url, re.I):
+                continue
+            if url.startswith("#"):
+                ok = url == "#" or soup.find(id=url[1:]) is not None
+            else:
+                ok = url.startswith("/") and any((ROOT / f).is_file() for f in (
+                    path or "index.html", f"{path}.html", f"{path}/index.html"))
+            if not ok:
+                dead.append(f"{a}={url}")
+    return dead
+
+
 def main() -> int:
     args = sys.argv[1:]
     mode = args[0] if args else ""
@@ -335,8 +354,17 @@ def main() -> int:
         out = ROOT.parent / "i18n-missing.json"
         out.write_text(json.dumps(todo, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         print(f"  wrote {out}")
+    if not mode:
+        for lang in langs:
+            for page in pages:
+                built = (ROOT / lang["code"] / f"{page}.html").read_text(encoding="utf-8")
+                problems += [f"dead button on /{lang['code']}/{page}: {d}"
+                             for d in dead_buttons(BeautifulSoup(built, "html.parser"))]
     for p in problems:
         print(f"  ! {p}")
+    # Like the translation check: a preview goes red, main never blocks an /admin edit.
+    if not mode and any(p.startswith("dead button") for p in problems) and os.environ.get("CF_PAGES_BRANCH") != "main":
+        return 1
     if mode == "--check" and (todo or problems):
         print("\nThis change adds or changes English wording that is not translated yet (or breaks a translation).\n"
               "Translate it into every language in the same change: see \"Translations\" in CLAUDE.md.")
