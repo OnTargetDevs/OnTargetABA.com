@@ -89,7 +89,7 @@ A screening is a short check, and screening tools "do not result in diagnoses" (
 
 There's no medical test, like a blood test, for autism ([CDC, about autism](https://www.cdc.gov/autism/about/)). During an evaluation, a qualified clinician watches how your child plays, talks and relates to people, and asks you how they've developed so far. A diagnosis is made or ruled out there, never from a checklist alone.
 
-On Target ABA offers [autism evaluations](/autism-testing) for families who don't have a diagnosis yet, with centers in Cleveland and Columbus, Ohio and Murray, Utah. Our programs focus on children ages 2 to 7, so a 5-year-old fits well. If an evaluation confirms autism and ABA therapy is a good fit for your child, our team will walk you through the next steps.
+On Target ABA offers [autism evaluations](/autism-testing) for families who don't have a diagnosis yet, with centers in Cleveland and Columbus, Ohio and Murray, Utah. Our evaluations focus on children ages 2 to 7, so a 5-year-old fits well. If an evaluation confirms autism and ABA therapy is a good fit for your child, our team will walk you through the next steps.
 
 For a wider view, read our guide to [signs of autism in kids](/blog/posts/signs-of-autism-in-kids).
 

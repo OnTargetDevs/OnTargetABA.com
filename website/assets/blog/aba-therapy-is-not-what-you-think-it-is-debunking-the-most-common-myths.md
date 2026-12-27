@@ -100,7 +100,7 @@ Early intervention is powerful, and research shows that starting ABA therapy in 
 
 Even children with autism spectrum disorder who are functioning at the highest level can benefit from the learning opportunities ABA provides, such as better conversation and socialization skills. ABA principles apply across the lifespan. Older children can use ABA for more complex social skills, academic support, vocational preparation, and independent living skills. Adults with autism benefit from ABA approaches in community integration, employment support, and daily living.
 
-At On Target ABA, we serve children ages 2 to 12, because the early and middle childhood years are a critical developmental window. The principles that guide our work apply at any age.
+At On Target ABA, we serve children ages 2 to 14, because the early and middle childhood years are a critical developmental window. The principles that guide our work apply at any age.
 
 ## Myth #7: "ABA only addresses challenging behaviors"
 
@@ -166,7 +166,7 @@ ABA, speech therapy (SLP), and occupational therapy (OT) often complement each o
 
 ---
 
-At [On Target ABA](/our-process), we serve families across Ohio and Utah with center-based, home-based, and school-based ABA therapy. Most families begin within weeks of contacting us. If you have questions about whether ABA is right for your child, we'd love to talk.
+At [On Target ABA](/our-process), we serve families with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. Most families begin within weeks of contacting us. If you have questions about whether ABA is right for your child, we'd love to talk.
 
 - [Contact us to check availability in your area](/contact)
 - [Learn about our approach to ABA therapy](/our-process)

@@ -144,7 +144,6 @@ We proudly serve families in:
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah
 
 Our mission is simple: to help every child reach their full potential, and every parent feel supported through every stage of the journey.

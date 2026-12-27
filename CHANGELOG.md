@@ -16,6 +16,148 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-27
+
+### Fixed
+
+- the Submit button is no longer half covered
+
+
+## [Unreleased] &mdash; 2026-12-27
+
+### Added
+
+- leave the background loading of form pages out
+- the form shows as soon as it paints, and form pages open sooner
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Chore
+
+- five more files count as shared by every page
+- measure the pages a change touches, after a warm-up
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Fixed
+
+- a plainer letter f in the headlines
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- "top-of-market" pay for BCBAs, as Joshua suggested
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- leave the scholarship sentence as it is until an owner decides
+- keep the BCBA pay wording until Joshua answers on pay ranges
+- Joshua's answers of 12/25 on pay, scholarship and case agreements
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- put back six wordings nobody ordered to change
+- keep the four parent quotes on the pages
+- no 'without the wait' in the footer, no daily note in the parent portal
+- Columbus has its regional clinical director; review rule updated
+- 'short or no wait times' everywhere, no claim of a gym in every center
+- every page read once more, wording, facts and links fixed
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- W34's exact words on the SMS page
+- offers only with the separate box, never from the service numbers
+- terms, privacy and SMS page say the same about our texts
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- two lines more, found in review
+- what we say about ourselves in 281 posts is right now
+- Brooklyn off the scholarship center list on three more pages
+- take Brooklyn off the scholarship lines on the home and center-based pages
+- name Brooklyn as a scholarship center only once the State approval is on file
+- apply leadership feedback to every page
+- list Cleveland under other locations on the early intervention page
+- apply the leadership rules to the early intervention page (sample)
+
+### Fixed
+
+- give the Mayfield Village card its box back
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Chore
+
+- show every measured performance score in the report
+- compare the middle performance score of the three runs
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Chore
+
+- fail unless every planned measurement is in the results
+- measure a big PR in parallel parts so the check can finish
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Fixed
+
+- only the child's story loses its names; public reviewers keep theirs
+- parents and a child are no longer named in reviews and three posts
+- parent reviews on four ad pages show no names
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- one STOP sentence for every text, not only automated ones
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- final STOP wording, automated texts by reply, others by phone
+- narrow the STOP wording and add the phone as a second way
+- opt out by replying STOP, without a phone number
+
+
+## [Unreleased] &mdash; 2026-12-25
+
+### Added
+
+- in-home subtitle no longer repeats the card below it
+- apply the last two review findings (job application, scholarship)
+- fix two section labels on Our Services and one on the older-kids page
+- translate the reworded sentences into all ten languages
+- fixes from the independent wording review
+- carry Joshua's center-page wording standard across the site
+
+### Fixed
+
+- wording polish on home and center pages
+
+
 ## [Unreleased] &mdash; 2026-12-23
 
 ### Added

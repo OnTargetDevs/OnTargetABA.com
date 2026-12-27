@@ -128,7 +128,7 @@ In most cases, no. Research consistently shows that special interests help with 
 
 **Q: How does ABA therapy use my child's love of trains?**
 
-Good ABA therapy uses a child's special interest as the main setting for building skills. Communication, social skills, emotional regulation and daily living skills can all be practiced through train activities the child wants to do.
+Good ABA therapy uses a child's special interest as the main setting for building skills. Communication, social skills and emotional regulation can all be practiced through train activities the child wants to do.
 
 **Q: My child only wants to talk about trains. Is this a concern?**
 

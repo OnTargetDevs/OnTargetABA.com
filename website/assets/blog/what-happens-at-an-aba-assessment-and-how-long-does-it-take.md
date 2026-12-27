@@ -85,6 +85,6 @@ If you have questions about your child's health or development that go beyond AB
 
 ## How to get started with On Target ABA
 
-We provide ABA therapy for children ages 2 to 7, and older children up to 12 case by case, at our centers in Cleveland and Columbus, Ohio and Murray, Utah. Sessions happen at our centers and at home, and in Ohio also at school or daycare.
+We provide ABA therapy for children ages 2 to 14 at our centers in Cleveland and Columbus, Ohio and Murray, Utah. In Ohio, sessions can also happen at home, at school or at daycare.
 
 To begin, fill out our [pre-intake form](/pre-intake-form) or [contact us](/contact). We'll verify your insurance, handle prior authorization, and set up the assessment with a BCBA. If your child hasn't been diagnosed yet, we can help with that step too.

@@ -165,7 +165,7 @@ That is a generalization challenge, one of the most common in ABA therapy and on
 
 ---
 
-On Target ABA serves children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid.
 
 [Contact us to learn about our real-world approach to ABA therapy](/contact)
 [Read: What is Natural Environment Teaching? ABA meets real life](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)

@@ -105,7 +105,7 @@ We want to end with this, because it's the most important thing we can say: an e
 
 Children who receive intensive, evidence-based ABA therapy early — especially between ages two and five — often make remarkable gains in communication, social skills, and independence. Some go on to attend mainstream classrooms. Some develop friendships that their parents once feared would never come. Some speak words that family members had stopped hoping to hear.
 
-> "When we started at On Target ABA, Scarlet was completely nonverbal. Now she has about 100 words, speaks in small sentences, and is even potty training." — Sarah O'Brien, On Target ABA parent
+> "When we started at On Target ABA, [my daughter] was completely nonverbal. Now she has about 100 words, speaks in small sentences, and is even potty training." — On Target ABA parent
 
 If you have a concern, trust it. Get the evaluation. Start the conversation. Your child's development can't wait — and neither should you.
 

@@ -165,6 +165,6 @@ When parents wonder how to prepare siblings of a child with autism, the answer i
 
 Each sibling plays a unique role — sometimes as a helper, sometimes as a learner, always as a friend. When families grow together with empathy and patience, every child — autistic or not — learns that kindness is the most powerful skill of all.
 
-At On Target ABA, we're honored to help families build those connections every day, across our centers in Cleveland, Columbus, Worthington, and Utah.
+At On Target ABA, we're honored to help families build those connections every day, across our centers in Cleveland, Columbus, and Utah.
 
 Because supporting one child means supporting the whole family — and that's what real progress looks like. 🌈

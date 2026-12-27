@@ -26,7 +26,7 @@ Two people usually share the work. The BCBA (Board Certified Behavior Analyst) a
 
 ## How do I start ABA therapy in Ohio?
 
-On Target ABA serves children ages 2 through 12 in Ohio and Utah, with center-based, home-based and school-based services. Call us, fill out the contact form at ontargetaba.com or send us an email; no referral is required, and you don't need a diagnosis first because we do on-site autism evaluations. Ohio has an autism insurance mandate, and our intake team checks your coverage before your child begins.
+On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. Call us, fill out the contact form at ontargetaba.com or send us an email; no referral is required, and you don't need a diagnosis first because we do on-site autism evaluations. Ohio has an autism insurance mandate, and our intake team checks your coverage before your child begins.
 
 ## The questions families ask first
 
@@ -114,7 +114,7 @@ Most children start ABA therapy for autism between the ages of 2 and 6, when the
 
 It's never too late to begin, though. ABA is most effective when started before the age of six, while the brain is still developing, but older children and autistic adults can still benefit, and children who begin in middle childhood or adolescence still make meaningful gains.
 
-At On Target ABA, we serve children ages 2 through 12.
+At On Target ABA, we serve children ages 2 to 14.
 
 ## Will ABA therapy take over our family's schedule?
 
@@ -164,7 +164,7 @@ If you still have questions, [call us](/contact). The first conversation is alwa
 
 ### What age does On Target ABA serve?
 
-Children ages 2 through 12.
+Children ages 2 to 14.
 
 ### Where does On Target ABA provide services?
 
@@ -188,7 +188,7 @@ Call us, fill out the contact form at ontargetaba.com or send us an email. No re
 
 ---
 
-_On Target ABA serves children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid._
 
 [Contact us to take the first step, no referral needed](/contact)
 [Read: How to get started with ABA therapy at On Target ABA, a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)

@@ -114,7 +114,7 @@ Talk to your child's physician about sleep hygiene, melatonin if appropriate, an
 
 ABA therapy and heart health might seem like an odd pair, but they are closely connected.
 
-Applied Behavior Analysis (ABA) is the gold standard evidence-based treatment for autism. Its best-known focus is communication, behavior, and daily living skills, and its effects reach well past those areas:
+Applied Behavior Analysis (ABA) is the gold standard evidence-based treatment for autism. Its best-known focus is communication and behavior, and its effects reach well past those areas:
 
 * Routines. ABA helps children build and keep predictable daily routines, including regular sleep, mealtimes, and physical activity. Routine is deeply protective for cardiovascular health.
 * Less stress and anxiety. Teaching functional communication and emotional regulation lowers the chronic stress that adds to cardiovascular risk over time.
@@ -129,7 +129,7 @@ At On Target ABA, we care about the life a child is building at home, at school,
 
 Our [clinical team of BCBAs](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) works with families, pediatricians, school teams, and other providers so that every child's plan reflects their full range of needs. When research like this shows the health stakes are higher and broader than we once thought, we take it seriously. We fold it into how we think about whole-child care, raise it in our conversations with families, and advocate for every child we serve to get the support they need.
 
-We serve children ages 2 to 12 across Ohio and Utah, and most insurance is accepted. If you have questions about your child's ABA program, how our services fit into your child's overall health, or how to reach our clinical team, we would love to hear from you.
+We serve children ages 2 to 14 across Ohio and Utah, and most insurance is accepted. If you have questions about your child's ABA program, how our services fit into your child's overall health, or how to reach our clinical team, we would love to hear from you.
 
 ## Frequently asked questions
 
@@ -155,7 +155,7 @@ Visit AutismSpeaks.org and the American Heart Association's website at heart.org
 
 ---
 
-On Target ABA serves children ages 2 to 12 across Ohio and Utah with evidence-based ABA therapy that builds real skills in real places. Most insurance is accepted. If you have questions about how ABA therapy can support your child's overall health and wellbeing, reach out to our team.
+On Target ABA serves children ages 2 to 14 across Ohio and Utah with evidence-based ABA therapy that builds real skills in real places. Most insurance is accepted. If you have questions about how ABA therapy can support your child's overall health and wellbeing, reach out to our team.
 
 ### Related reading
 

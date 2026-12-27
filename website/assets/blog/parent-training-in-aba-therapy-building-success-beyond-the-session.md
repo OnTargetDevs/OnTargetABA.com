@@ -119,7 +119,6 @@ We offer family-centered ABA programs in:
 
 *   Cleveland, Ohio
 *   Columbus, Ohio
-*   Worthington, Ohio
 *   Utah
 
 ## Final thoughts

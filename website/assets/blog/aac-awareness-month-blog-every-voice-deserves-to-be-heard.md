@@ -132,7 +132,7 @@ Here is what that looks like in practice:
 
 - Coaching families. Parent training helps caregivers model AAC and weave it into everyday routines.
 
-We proudly serve families in Columbus, Worthington, Mayfield and East Cleveland in Ohio, and Murray in Utah’s Salt Lake Valley, with ABA therapy and autism evaluation services.
+We proudly serve families in Columbus, Mayfield and East Cleveland in Ohio, and Murray in Utah’s Salt Lake Valley, with ABA therapy and autism evaluation services.
 
 ## Every Voice Deserves to Be Heard
 

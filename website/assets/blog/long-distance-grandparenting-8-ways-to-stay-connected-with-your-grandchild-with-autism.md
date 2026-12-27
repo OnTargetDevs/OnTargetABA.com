@@ -160,11 +160,11 @@ Yes. Autism Speaks publishes a free Grandparent's Guide to Autism, a toolkit mad
 
 **Q: How can On Target ABA help our family?**
 
-On Target ABA serves children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid. Every program includes family training, and any consistent caregiver in a child's life can take part, including grandparents who live nearby or are visiting.
+On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid. Every program includes family training, and any consistent caregiver in a child's life can take part, including grandparents who live nearby or are visiting.
 
 ---
 
-At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid.
 
 [Contact us to learn about our family-centered approach to ABA therapy](/contact)
 

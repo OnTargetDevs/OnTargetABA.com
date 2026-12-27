@@ -171,7 +171,7 @@ Every program starts with a thorough assessment of your child's current skills, 
 
 Our RBTs are trained to deliver DTT with precision and warmth, since good data and a good relationship go together. The best sessions are ones where a child feels safe and motivated and gets celebrated for every step forward.
 
-We serve children ages 2 to 12 across Ohio and Utah in center-based, home-based, and school-based settings. If you'd like to learn how DTT fits into our approach to ABA therapy, we'd love to talk.
+We serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. If you'd like to learn how DTT fits into our approach to ABA therapy, we'd love to talk.
 
 ### Frequently asked questions
 
@@ -195,7 +195,7 @@ Yes, and they should. Parent training is an essential part of quality ABA therap
 
 Look at the data. Every DTT session produces measurable data on your child's responses, and your BCBA reviews it regularly and will go over your child's progress with you. If your updates don't include data, ask for it. Open, data-driven communication is a sign of quality ABA practice.
 
-_At On Target ABA, we use Discrete Trial Training as part of comprehensive, individualized ABA programs for children ages 2 to 12 across Ohio and Utah. We accept most major insurance plans and Medicaid._
+_At On Target ABA, we use Discrete Trial Training as part of comprehensive, individualized ABA programs for children ages 2 to 14 across Ohio and Utah. We accept most major insurance plans and Medicaid._
 
 [Contact us to learn about our approach to ABA therapy](/contact)  
 [Read: What is Natural Environment Teaching (NET)?](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)  

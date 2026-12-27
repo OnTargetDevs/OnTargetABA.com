@@ -18,7 +18,7 @@ Start with the staff: Board Certified Behavior Analysts (BCBAs) who design each 
 
 ## Where are On Target ABA's locations?
 
-On Target ABA has centers in Cleveland, Ohio; Columbus, Ohio; Worthington, Ohio; and Utah.
+On Target ABA has centers in Cleveland, Ohio; Columbus, Ohio; and Utah.
 
 ## What should parents look for when touring an ABA center?
 
@@ -124,7 +124,6 @@ Parents looking for a center usually want personalized therapy plans, a welcomin
 
 - Cleveland, Ohio
 - Columbus, Ohio
-- Worthington, Ohio
 - Utah
 
 Each center works from the same idea: therapy should be structured, enjoyable for the child, and centered on the family.

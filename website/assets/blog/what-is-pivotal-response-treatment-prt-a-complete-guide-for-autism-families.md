@@ -171,7 +171,7 @@ Yes. PRT is delivered as part of ABA therapy, which most major insurance plans a
 
 ---
 
-_At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid._
 
 _[Contact us to learn about our approach to ABA therapy](/contact)_  
 _[Read: What is Natural Environment Teaching? ABA meets real life](/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families)_  

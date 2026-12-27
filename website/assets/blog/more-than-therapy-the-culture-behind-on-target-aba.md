@@ -110,7 +110,7 @@ The clearest measure of any culture is what the people it serves say about it.
 
 _"This is a phenomenal ABA center. Everyone at the center is really kind and patient with my son. I have seen a huge improvement with him. I'm truly grateful for everyone at On Target. Thank you." — Andreana Tadaj_
 
-_"The rate of her improvement is like nothing I've ever seen before. I honestly don't know what I would have done if I hadn't found this program. I would recommend On Target ABA to any family without hesitation." — Sarah O'Brien, Scarlet's mom_
+_"The rate of her improvement is like nothing I've ever seen before. I honestly don't know what I would have done if I hadn't found this program. I would recommend On Target ABA to any family without hesitation." — Parent review_
 
 These are not cherry-picked testimonials from a marketing database. They are the words of real families — families who came to us worried, uncertain, and hoping that this would be the place that could help their child. And whose children made progress that surprised even them.
 
@@ -138,7 +138,7 @@ It means your child's BCBA knows them — specifically, in detail, as an individ
 
 **Q: What locations does On Target ABA serve?**
 
-We serve families across Ohio and Utah through center-based, home-based, and school-based ABA therapy.
+We serve families with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio.
 
 **Q: Does On Target ABA accept insurance?**
 
@@ -150,7 +150,7 @@ Reach out — by phone, by the contact form on our website, or by email. The fir
 
 ---
 
-At On Target ABA, we serve children ages 2–12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2–14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid.
 
 [→ Contact us to take the first step](/contact)
 [→ Read: How to get started with ABA therapy — a step-by-step guide](/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide)

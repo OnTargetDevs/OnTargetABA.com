@@ -176,7 +176,7 @@ Yes, especially for older children and teens. Daily living and vocational skills
 
 ---
 
-_At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid._
 
 [Contact us to learn about our approach to independence-focused ABA therapy](/contact)
 

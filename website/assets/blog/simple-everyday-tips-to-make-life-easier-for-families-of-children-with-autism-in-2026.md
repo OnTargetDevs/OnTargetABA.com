@@ -65,7 +65,7 @@ Give yourself grace this year — you deserve it.
 
 No matter where your family is located, On Target ABA is ready to support your child's journey:
 
-[Cleveland](https://share.google/dpzR0R5ldtOEAfjvm) • [Columbus](https://share.google/CmsVDQqunQE4YPJR5) • [Worthington](https://share.google/jTY0n61TqQLWacZLQ) • [Utah](https://share.google/yIbLn4u7L4lJhfTAM)
+[Cleveland](https://share.google/dpzR0R5ldtOEAfjvm) • [Columbus](https://share.google/CmsVDQqunQE4YPJR5) • [Utah](https://share.google/yIbLn4u7L4lJhfTAM)
 
 And here's a helpful external resource for extra reading:
 

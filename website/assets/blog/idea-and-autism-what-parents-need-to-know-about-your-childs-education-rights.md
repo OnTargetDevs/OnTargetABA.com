@@ -133,7 +133,7 @@ The IEP process can feel isolating, and at times adversarial. Our clinical team 
 
 Our [Board Certified Behavior Analysts (BCBAs)](/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team) can provide documentation and clinical recommendations for IEP conversations, help you work out what to ask for, and talk with school teams about your child's progress. What happens in the classroom matters as much as what happens in our centers.
 
-We serve children ages 2 to 12 across Ohio and Utah, and most insurance is accepted. Whether you are starting the evaluation process, heading into your first IEP meeting or pushing for more intensive services, we can help.
+We serve children ages 2 to 14 across Ohio and Utah, and most insurance is accepted. Whether you are starting the evaluation process, heading into your first IEP meeting or pushing for more intensive services, we can help.
 
 ## Frequently asked questions about IDEA and autism
 

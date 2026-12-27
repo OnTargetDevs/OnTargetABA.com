@@ -203,7 +203,7 @@ You should feel that your BCBA knows your child specifically. You should get reg
 
 ---
 
-_At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid._
 
 _[Contact us to learn about our BCBA-led approach to ABA therapy](/contact)_
 

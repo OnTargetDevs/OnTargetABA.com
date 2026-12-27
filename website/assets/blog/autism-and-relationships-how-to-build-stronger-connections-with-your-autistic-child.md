@@ -138,7 +138,7 @@ At On Target ABA, relationship goals may include:
 
 - Parent training: Coaching caregivers on strategies to use at home so progress carries over into everyday family life.
 
-Our team, including [Board Certified Behavior Analysts (BCBAs)](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) and Registered Behavior Technicians (RBTs), builds each program around the child's strengths and interests. We serve children ages 2 to 12 through center-based, home-based, and school-based programs.
+Our team, including [Board Certified Behavior Analysts (BCBAs)](/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy) and Registered Behavior Technicians (RBTs), builds each program around the child's strengths and interests. We serve children ages 2 to 14 through center-based, home-based, and school-based programs.
 
 ## A note on the research
 

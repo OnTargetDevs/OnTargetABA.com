@@ -88,7 +88,6 @@ Families at our locations in
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah
 
 often tell us ABA therapy helped restore balance to their home life as well as their child's progress.

@@ -132,7 +132,7 @@ No — Mattel has been expanding representation in the Barbie Fashionistas line 
 Q5: How does representation like this connect to ABA therapy?
 Representation and therapy work together. When a child sees themselves reflected positively in the world around them, it builds the self-esteem and sense of belonging that supports all learning — including the skills built through ABA therapy. A child who feels seen and valued is a child who is more ready to engage, connect, and grow.
 
----***At On Target ABA, we serve children ages 2–12 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how ABA therapy supports your child’s growth, confidence, and quality of life, reach out to our team today. Because every child deserves to be fully seen — in therapy, in culture, and in the toy aisle.****Related Reading *
+---***At On Target ABA, we serve children ages 2–14 across Ohio and Utah, providing evidence-based ABA therapy that sees the whole child — exactly as they are. Most insurance is accepted. If you have questions about how ABA therapy supports your child’s growth, confidence, and quality of life, reach out to our team today. Because every child deserves to be fully seen — in therapy, in culture, and in the toy aisle.****Related Reading *
 
 [*Autism Barbie: Mattel Announces the First-Ever Autistic Doll (Part 1) *](/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children)
 [*Autism Stigma: What It Really Looks Like and How Families Can Respond *](/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond)

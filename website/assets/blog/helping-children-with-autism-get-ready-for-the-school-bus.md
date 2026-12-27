@@ -146,10 +146,10 @@ With steady practice, visual tools and gentle support, many children come to enj
 
 ### How On Target ABA supports bus readiness
 
-Our centers in Cleveland, Columbus, Worthington, and Utah use individualized teaching strategies that mirror real-life routines. Therapists help children build flexibility with transitions, comfort with new environments, coping tools for sensory needs, clear communication and independence with daily routines.
+Our centers in Cleveland, Columbus, and Utah use individualized teaching strategies that mirror real-life routines. Therapists help children build flexibility with transitions, comfort with new environments, coping tools for sensory needs, clear communication and independence with daily routines.
 
 We also work with families on personalized morning strategies, visual supports and practice plans that fit each child.
 
 ### A calmer start to the school day
 
-If you'd like help building morning routines or getting your child ready for the bus, the team at [On Target ABA](/our-process) can help. Families can reach out to our centers in Cleveland, Columbus, Worthington, or Utah to learn more about our individualized therapy programs.
+If you'd like help building morning routines or getting your child ready for the bus, the team at [On Target ABA](/our-process) can help. Families can reach out to our centers in Cleveland, Columbus, or Utah to learn more about our individualized therapy programs.

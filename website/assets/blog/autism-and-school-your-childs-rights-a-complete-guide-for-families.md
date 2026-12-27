@@ -140,7 +140,7 @@ An Independent Educational Evaluation is done by a qualified examiner who doesn'
 
 Document each lapse with specific examples and dates, and send the school a written complaint. If it keeps happening, file a state complaint. Failing to implement an IEP is a FAPE violation, and the state is required to investigate and fix it.
 
-_At On Target ABA, we serve children ages 2-12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_At On Target ABA, we serve children ages 2-14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid._
 
 _[Contact us to learn how our school-based ABA services support your child's educational goals](/contact)_
 

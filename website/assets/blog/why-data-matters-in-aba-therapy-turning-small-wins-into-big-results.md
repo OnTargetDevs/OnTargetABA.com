@@ -138,7 +138,6 @@ Every therapy plan at On Target ABA is built on evidence, compassion and collabo
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah
 
 Each center uses advanced progress-tracking systems and regular BCBA reviews to keep your child's plan as dynamic and personalized as they are.

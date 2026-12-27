@@ -167,7 +167,7 @@ Academic capability and executive functioning are different things. A child who 
 
 Our BCBAs do comprehensive assessments that look at executive functioning across areas. We design individualized programs that build specific skills through task analysis, visual supports, structured routines, reinforcement, and self-monitoring instruction, and we train families to use these approaches in daily life.
 
-_At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based, and school-based ABA therapy. We accept most major insurance plans and Medicaid._
+_At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid._
 
 _[Contact us to learn about our approach to ABA therapy](/contact)_
 _[Read: Building independence in autistic children, 10 strategies that work](/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today)_

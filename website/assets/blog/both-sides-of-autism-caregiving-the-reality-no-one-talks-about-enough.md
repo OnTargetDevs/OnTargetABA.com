@@ -148,7 +148,7 @@ At On Target ABA, we believe that understanding both realities — the family's 
 
 We invest in our clinical team because we know that a supported, well-supervised, appropriately-loaded professional delivers better therapy. We invest in parent training because we know that skills that stay in the therapy room don't change lives — skills that travel home do.
 
-We work with children ages 2–12 across Ohio and Utah in center-based, home-based, and school-based settings. We accept most major insurance plans and Medicaid. We offer on-site autism evaluations. And we start from a place of genuine respect for the families who trust us with the most important thing in their lives.
+We work with children ages 2–14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid. We offer on-site autism evaluations. And we start from a place of genuine respect for the families who trust us with the most important thing in their lives.
 
 Because the reality of autism caregiving — on both sides — is that it matters. Every day. Every session. Every small win. Every hard morning. Every breakthrough.
 

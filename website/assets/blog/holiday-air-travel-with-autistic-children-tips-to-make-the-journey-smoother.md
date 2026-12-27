@@ -152,7 +152,7 @@ Many major airlines have programs and policies for passengers with disabilities.
 
 ---
 
-At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid.
 
 - [Contact us to learn about our approach to ABA therapy](/contact)
 - [Read: Autism and transitions, why change is hard and how to make it easier](/blog/posts/if-my-child-can-talk-they-dont-need-aba-why-this-myth-is-holding-families-back)

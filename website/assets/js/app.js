@@ -283,6 +283,11 @@
         isHeight = /height/i.test(String(data.action || data.type || ''));
       }
       if (!isHeight) return;
+      // Jotform's height leaves out its own "HIPAA Compliance" bar at the bottom, which then covers half the
+      // Submit button. app.css turns this into the minimum height; Jotform's script overwrites inline heights.
+      const px = typeof data === 'string' ? parseInt(data.split(':')[1], 10) : 0;
+      const frame = px && document.getElementById('JotFormIFrame-' + id);
+      if (frame) frame.style.setProperty('--jot-height', (px + 56) + 'px');
       if (id && pending[id]) { settle(id); return; }
       const ids = Object.keys(pending);
       if (!id && ids.length === 1) settle(ids[0]);
@@ -333,7 +338,8 @@
       const canScroll = host.dataset.jotformScroll === 'yes';
       iframe.scrolling = canScroll ? 'yes' : 'no';
       iframe.setAttribute('style',
-        'min-width:100%;max-width:100%;width:100%;height:' + minH + 'px;border:none;' +
+        // The spinner sits behind the frame, so the form shows the moment it paints.
+        'position:relative;z-index:1;min-width:100%;max-width:100%;width:100%;height:' + minH + 'px;border:none;' +
         (canScroll ? 'overflow:auto;' : '')
       );
       iframe.addEventListener('load', () => settle(id));

@@ -43,7 +43,7 @@ ABA helps children:
 * Build routines and independence
 * Learn through structured and natural play
 
-At On Target ABA, sessions can take place in-center, in-home or in community settings across Cleveland, Columbus, Worthington, and Utah.
+At On Target ABA, sessions take place at our centers in Cleveland, Columbus and Murray, Utah, and in Ohio also at home or in the community.
 
 ## What is speech therapy?
 
@@ -108,7 +108,7 @@ At [On Target ABA](/about), we see communication at the heart of every success. 
 * Parents take an active part in our family-centered programs.
 * Services are available in-home, in-center or in a hybrid model.
 * We treat behavior, communication and emotional growth as connected.
-* No waitlist: start services quickly in Cleveland, Columbus, Worthington, or Utah.
+* Short or no wait times: many of our centers have no waitlist for daytime sessions.
 
 ## Using ABA and speech therapy together
 

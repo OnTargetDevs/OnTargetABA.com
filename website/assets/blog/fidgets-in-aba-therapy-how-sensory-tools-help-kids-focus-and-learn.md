@@ -179,7 +179,7 @@ How do I choose the right fidget? Start by noticing what your child already seek
 
 Fidgets in ABA therapy work best when they meet a real need and come with a clear plan. The right fidget can help a child regulate, focus, and stay engaged, turning “Can I fidget?” into “I can learn.”
 
-At On Target ABA, our BCBAs and RBTs build sensory supports into each child’s individualized program. We serve families through center-based, home-based, and school-based ABA programs in Ohio and Utah. Every tool we use is chosen with care and checked against your child’s progress.
+At On Target ABA, our BCBAs and RBTs build sensory supports into each child’s individualized program. We serve families with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. Every tool we use is chosen with care and checked against your child’s progress.
 
 ---
 

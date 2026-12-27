@@ -217,7 +217,7 @@ What matters is the overall pattern: steady effort, real love and the willingnes
 - Help accepted when it's offered
 - Wins celebrated, yours and your child's
 
-At On Target ABA, we support children and families across Ohio and Utah with center-based, home-based, and school-based ABA therapy. Our BCBAs work closely with parents to build strategies that carry from the therapy room into daily life.
+At On Target ABA, we support children and families with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. Our BCBAs work closely with parents to build strategies that carry from the therapy room into daily life.
 
 [Contact us to learn about our parent training approach](/contact)
 [Read: Meltdowns vs. tantrums: what's the difference?](/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help)

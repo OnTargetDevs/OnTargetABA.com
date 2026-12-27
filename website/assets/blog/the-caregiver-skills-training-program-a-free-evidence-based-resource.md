@@ -149,7 +149,7 @@ We share resources like CST because informed, well-prepared families make a big 
 
 Even intensive, high-quality therapy covers a small fraction of a child's waking hours. What parents do in the rest of that time, how they respond, play and communicate, shapes a child's development in ways weekly therapy can't fully replace. Programs like CST help fill that time, and we are grateful they exist.
 
-On Target ABA serves families across Ohio and Utah with center-based, home-based and school-based ABA therapy. Every program we design includes parent training, because so much of a child's learning happens at home, in everyday family life.
+On Target ABA serves families with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. Every program we design includes parent training, because so much of a child's learning happens at home, in everyday family life.
 
 If you'd like to learn more about our approach to parent training, or you're looking for ABA therapy services in Ohio or Utah, we'd love to hear from you. [Contact us to learn about ABA therapy services in Ohio and Utah](/contact)
 

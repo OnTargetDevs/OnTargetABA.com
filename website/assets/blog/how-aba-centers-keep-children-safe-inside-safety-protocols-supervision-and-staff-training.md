@@ -166,7 +166,6 @@ On Target ABA follows strict, consistent safety guidelines at every location. Le
 
 * Cleveland
 * Columbus
-* Worthington
 * Utah
 
 Our centers include:

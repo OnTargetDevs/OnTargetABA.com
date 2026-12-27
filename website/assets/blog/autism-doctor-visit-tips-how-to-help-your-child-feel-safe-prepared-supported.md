@@ -217,7 +217,6 @@ Our team regularly supports families with medical visit preparation across all s
 
 - Cleveland, Ohio
 - Columbus, Ohio
-- Worthington, Ohio
 - Utah
 
 We help parents build:

@@ -114,7 +114,7 @@ We don't chase eye contact at On Target ABA, and we never have. We build the ski
 
 Our BCBAs design individualized programs that respect each child's neurology while steadily widening their social world. Our RBTs build real rapport with the children they serve, so they become people a child wants to look at without being told to. When eye contact happens in our sessions, it's because a child is excited, enjoying the interaction and wants to share the moment.
 
-We serve children ages 2 to 12 across Ohio and Utah in center-based, home-based and school-based settings. If your family wants ABA therapy that respects your child's neurology and builds connection, we'd love to hear from you.
+We serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. If your family wants ABA therapy that respects your child's neurology and builds connection, we'd love to hear from you.
 
 ### Frequently asked questions
 

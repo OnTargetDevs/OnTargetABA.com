@@ -141,7 +141,7 @@ When everyone is consistent, the extinction burst usually doesn't last long, and
 
 ## How we use FCT at On Target ABA
 
-At On Target ABA, we teach FCT during play and real routines. Every center has a gym with swings, slides, and climbing toys, so your child learns while having fun. We keep BCBA caseloads low, so the BCBA knows each child's plan and can adjust FCT closely. We offer [center-based ABA in Ohio](/locations) and [Utah](/salt-lake-city). In Ohio, skills can also be taught or generalized at home, at school, or at daycare.
+At On Target ABA, we teach FCT during play and real routines. Many of our centers have a gym with swings, slides, and climbing toys, so your child learns while having fun. We keep BCBA caseloads low, so the BCBA knows each child's plan and can adjust FCT closely. We offer [center-based ABA in Ohio](/locations) and [Utah](/salt-lake-city). In Ohio, skills can also be taught or generalized at home, at school, or at daycare.
 
 ### Getting started with FCT at On Target ABA
 

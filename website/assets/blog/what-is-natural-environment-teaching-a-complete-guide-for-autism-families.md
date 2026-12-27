@@ -195,7 +195,7 @@ Our BCBAs start every program with thorough preference assessments to find the a
 
 We train our RBTs to run skills programs and also to be present, playful partners who follow a child's lead, use moments as they come up, and turn interactions into learning that doesn't feel like work.
 
-We serve children ages 2 to 12 across Ohio and Utah in center-based, home-based and school-based settings, so we bring NET into your child's actual environments instead of keeping it in a clinic room. We also invest in parent training so the principles your child's therapist uses in sessions become tools you can use every day.
+We serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio, so we bring NET into your child's actual environments instead of keeping it in a clinic room. We also invest in parent training so the principles your child's therapist uses in sessions become tools you can use every day.
 
 A skill that only works in the therapy center isn't finished yet. We're building skills that work at home, at school, at the grocery store and on the playground.
 

@@ -142,7 +142,7 @@ Look after yourself too. Long indoor days are [tiring for parents and caregivers
 
 Flexibility is a skill, and it can be taught. [ABA therapy helps children learn to cope with changes in routine](/blog/posts/your-questions-about-aba-therapy-answered), tolerate new sensory experiences, communicate their needs, and use calming strategies when they feel overwhelmed. Therapists can also help families build visual schedules, social stories, and step-by-step plans for challenges like getting dressed for winter.
 
-At [On Target ABA](/aba-therapy-guide), we support children ages 2 to 12 through center-based, home-based, and school-based programs in Ohio and Utah. We work with families on real-life skills for every season, including the rainy and snowy ones.
+At [On Target ABA](/aba-therapy-guide), we support children ages 2 to 14 at our centers in Ohio and Utah, and at home and school in Ohio. We work with families on real-life skills for every season, including the rainy and snowy ones.
 
 ## Final thoughts
 

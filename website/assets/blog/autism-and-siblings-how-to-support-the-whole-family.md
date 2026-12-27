@@ -202,7 +202,7 @@ With empathy instead of correction. Resentment is a normal response to a hard si
 
 The research is mixed. Some siblings have lasting effects, especially anxiety and depression, most often when their families lacked support and open communication. Many others describe the experience as formative in good ways, with strong empathy, advocacy skills and a wider understanding of human difference. Much depends on how the family handles it, which is why the strategies above matter.
 
-At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with center-based, home-based and school-based ABA therapy. We accept most major insurance plans and Medicaid.
+At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid.
 
 [→ Contact us to learn about our family-centered approach to ABA therapy](/contact)
 

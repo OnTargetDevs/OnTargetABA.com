@@ -42,11 +42,11 @@ CRITICAL ISSUES FOUND:
    - ACTION NEEDED: Add inline citations to published research or remove these claims
 
 2. **TESTIMONIAL CONCERNS** (FAIL - Critical Issue)
-   - Line 411: "Andreana Tadaj" — Name is present but the quote needs verification against CLAUDE.md approved list
-   - CLAUDE.md line 235 lists real testimonials: "S. R., A. D., C. S., D. M., Carmen E., Jack M., **Andreana Tadaj**, Ruchie Kaplan, Zi Zi World Tarpeh"
-   - The quote attributed to Andreana Tadaj on line 411 ("This is a phenomenal ABA center...") should be verified as the actual quote from the real person
+   - Line 411: "[reviewer]" — Name is present but the quote needs verification against CLAUDE.md approved list
+   - CLAUDE.md line 235 lists real testimonials: "S. R., A. D., C. S., D. M., [reviewer], [reviewer], [reviewer], [reviewer], [reviewer]"
+   - The quote attributed to [reviewer] on line 411 ("This is a phenomenal ABA center...") should be verified as the actual quote from the real person
    - Line 413 lists "A. D." — This is an acceptable abbreviated form from the approved list
-   - ACTION NEEDED: Verify that the Andreana Tadaj quote exactly matches the real review
+   - ACTION NEEDED: Verify that the [reviewer] quote exactly matches the real review
 
 3. **PHONE NUMBER REGION MISMATCH** (FAIL - Minor Issue)
    - Page topic: "Signs of Autism in Girls" — This is a general guide, not location-specific
@@ -75,7 +75,7 @@ ITEMS THAT PASS:
 FIXES REQUIRED TO PASS:
 
 1. Either add citations to the "4x boys diagnosed" and "6+ yrs delay" statistics, or replace them with cited statistics (e.g., from DSM-5, recent meta-analyses)
-2. Verify that the Andreana Tadaj testimonial quote exactly matches the real Google review provided by the user
+2. Verify that the [reviewer] testimonial quote exactly matches the real Google review provided by the user
 3. Optional but recommended: Add a disclaimer/disclaimer note about why specific numbers weren't cited if they're based on clinical observation rather than formal studies
 Fixes: To pass verification:
 

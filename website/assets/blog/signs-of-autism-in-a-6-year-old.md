@@ -91,7 +91,7 @@ Keep in mind that screening tools "do not result in diagnoses" ([CDC, screening 
 
 There is no medical test, like a blood test, for autism ([CDC, about autism](https://www.cdc.gov/autism/about/)). In an evaluation, a qualified clinician watches how your child plays, talks and relates to people, and asks you about their development so far. That is where a diagnosis is made or ruled out.
 
-On Target ABA offers [autism evaluations](/autism-testing) for families who don't have a diagnosis yet, at our centers in Cleveland and Columbus, Ohio and Murray, Utah. Our programs focus on children ages 2 to 7, so a 6-year-old is well within that range. If the evaluation confirms autism and ABA therapy is a good fit, our team will explain what therapy would look like for your child and help you plan the next steps.
+On Target ABA offers [autism evaluations](/autism-testing) for families who don't have a diagnosis yet, at our centers in Cleveland and Columbus, Ohio and Murray, Utah. Our evaluations focus on children ages 2 to 7, so a 6-year-old is well within that range. If the evaluation confirms autism and ABA therapy is a good fit, our team will explain what therapy would look like for your child and help you plan the next steps.
 
 ## More in this series
 

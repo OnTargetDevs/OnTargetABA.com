@@ -79,7 +79,7 @@ Clutter can be overwhelming. When too many toys and objects are in view, it is h
 
 ### 5. ABA support can personalize your home
 
-Your child's BCBA and ABA team can help you build strategies around your child's sensory needs, behavior patterns and strengths. Families with On Target ABA in Cleveland, Ohio; Columbus, Ohio; Worthington, Ohio; and Utah often work with their clinicians to find small home adjustments that make a big difference.
+Your child's BCBA and ABA team can help you build strategies around your child's sensory needs, behavior patterns and strengths. Families with On Target ABA in Cleveland, Ohio; Columbus, Ohio; and Utah often work with their clinicians to find small home adjustments that make a big difference.
 
 ## Practical ways to build a calm home
 

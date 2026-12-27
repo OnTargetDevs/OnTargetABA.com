@@ -174,7 +174,7 @@ ABA therapy builds many of the foundational skills driving requires, and it can 
 
 Sustained attention, cognitive flexibility, impulse control, emotional regulation and following complex multi-step procedures are all skills quality ABA therapy builds, and all of them matter for safe driving. Building them early and systematically makes driving instruction more achievable later.
 
-At On Target ABA, we think about independence at every stage of the programs we design. The daily living, executive function and self-regulation goals we work on in childhood and early adolescence are the same skills that support independence in adulthood, including driving.
+At On Target ABA, we think about independence at every stage of the programs we design. The executive function and self-regulation goals we work on in childhood and early adolescence are the same skills that support independence in adulthood, including driving.
 
 ## For families starting this conversation
 

@@ -94,4 +94,4 @@ Happy Autism Acceptance Month.
 
 ## About On Target ABA
 
-On Target ABA provides center-based, home-based, and school-based ABA therapy for children ages 2–12 across Ohio and Utah. They accept most major insurance plans and Medicaid, and offer on-site autism evaluations.
+On Target ABA provides ABA therapy for children ages 2–14 at our centers in Ohio and Utah, and at home and school in Ohio. They accept most major insurance plans and Medicaid, and offer on-site autism evaluations.

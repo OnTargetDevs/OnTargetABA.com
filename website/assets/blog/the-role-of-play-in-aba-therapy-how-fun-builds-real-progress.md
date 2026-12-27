@@ -121,7 +121,6 @@ Play is at the center of what we do at On Target ABA. We want therapy to feel sa
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah
 
 offer structured, play-based learning where we celebrate every milestone, however small.

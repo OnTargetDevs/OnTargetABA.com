@@ -72,7 +72,7 @@ Good next steps are to:
 
 We work with children across a wide range of developmental profiles. Whether your child has autism alone or autism along with other medical conditions, we aim to help them grow and communicate in a way that fits their individual needs.
 
-You can learn more about our center-based services in [Cleveland](https://share.google/dpzR0R5ldtOEAfjvm), [Columbus](https://share.google/CmsVDQqunQE4YPJR5), [Worthington](https://share.google/jTY0n61TqQLWacZLQ), and [Utah](https://share.google/yIbLn4u7L4lJhfTAM). For more reading, the CDC has an autism overview at [https://www.cdc.gov/autism](https://www.cdc.gov/autism).
+You can learn more about our center-based services in [Cleveland](https://share.google/dpzR0R5ldtOEAfjvm), [Columbus](https://share.google/CmsVDQqunQE4YPJR5), and [Utah](https://share.google/yIbLn4u7L4lJhfTAM). For more reading, the CDC has an autism overview at [https://www.cdc.gov/autism](https://www.cdc.gov/autism).
 
 ### Final thoughts
 

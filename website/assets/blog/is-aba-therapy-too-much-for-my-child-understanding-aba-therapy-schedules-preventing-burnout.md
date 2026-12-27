@@ -101,7 +101,7 @@ This is one of the biggest concerns families have. If your child attends school,
 
 At On Target ABA, every child's schedule is based on their needs. Some children benefit from full-day center programs, some need half-day sessions, and some thrive with a mix of center and home. Others need after-school therapy only, or begin slowly and build up over time.
 
-We serve families in Cleveland, Columbus, Worthington, and Utah. Every center gives children structure and warmth, so learning doesn't come at the cost of their happiness or emotional well-being.
+We serve families in Cleveland, Columbus, and Utah. Every center gives children structure and warmth, so learning doesn't come at the cost of their happiness or emotional well-being.
 
 ## ABA should never feel like too much
 

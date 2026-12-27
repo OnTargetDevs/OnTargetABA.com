@@ -143,7 +143,7 @@ Each step is reinforced, so your child gains confidence and independence along t
 
 Parents are a big part of ABA potty training. Your ABA team gives you home strategies, communication tools, reinforcement ideas and daily tracking sheets so both settings work toward the same goals, which speeds up progress.
 
-Families receiving ABA through On Target ABA at our Cleveland, Ohio; Columbus, Ohio; Worthington, Ohio; and Utah locations often tell us that teamwork between clinic and home is what finally made potty training click.
+Families receiving ABA through On Target ABA at our Cleveland, Ohio; Columbus, Ohio; and Utah locations often tell us that teamwork between clinic and home is what finally made potty training click.
 
 ## What parents can expect during ABA potty training
 

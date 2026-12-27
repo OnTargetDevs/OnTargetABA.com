@@ -137,7 +137,7 @@ When children are kind to their autistic peers, they are kind to those families 
 
 At On Target ABA, we build the social, communication and play skills that help autistic children navigate the world, and the world has to meet them halfway.
 
-Our centers in [Cleveland](https://share.google/dpzR0R5ldtOEAfjvm), [Columbus](https://share.google/CmsVDQqunQE4YPJR5), [Worthington](https://share.google/jTY0n61TqQLWacZLQ) and [Utah](https://share.google/yIbLn4u7L4lJhfTAM) work with families to:
+Our centers in [Cleveland](https://share.google/dpzR0R5ldtOEAfjvm), [Columbus](https://share.google/CmsVDQqunQE4YPJR5) and [Utah](https://share.google/yIbLn4u7L4lJhfTAM) work with families to:
 
 *   Prepare children for group settings
 *   Build confidence

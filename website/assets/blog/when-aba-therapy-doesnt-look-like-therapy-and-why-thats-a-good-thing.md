@@ -183,6 +183,6 @@ When [ABA therapy](/blog/posts/is-aba-therapy-too-much-for-my-child-understandin
 
 And when learning feels good, children grow.
 
-If you'd like to learn more about how play-based ABA therapy works at our centers in Cleveland, Columbus, Worthington, or Utah, our team is always here to answer your questions.
+If you'd like to learn more about how play-based ABA therapy works at our centers in Cleveland, Columbus, or Utah, our team is always here to answer your questions.
 
 Because when therapy feels right, progress follows.

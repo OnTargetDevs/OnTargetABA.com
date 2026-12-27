@@ -101,13 +101,13 @@ If someone told you ABA is only for kids with autism, that isn't accurate. ABA i
 
 ABA isn't right for every child or every situation. A more useful question than "Does my child have autism?" is "Is there a behavioral challenge that a structured, evidence-based approach could help with?"
 
-For families in Ohio and Utah looking for support for a child with autism, ADHD, developmental delays or behavioral challenges, [On Target ABA](/our-process) offers center-based, home-based and school-based ABA therapy led by Board Certified Behavior Analysts (BCBAs). Our team builds individualized treatment plans on current, ethical and compassionate ABA practice, with a focus on reducing challenges and building the skills that help children thrive.
+For families in Ohio and Utah looking for support for a child with autism, ADHD, developmental delays or behavioral challenges, [On Target ABA](/our-process) offers ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio, led by Board Certified Behavior Analysts (BCBAs). Our team builds individualized treatment plans on current, ethical and compassionate ABA practice, with a focus on reducing challenges and building the skills that help children thrive.
 
 ## The takeaway
 
 ABA grew out of behavioral science before anyone applied it to autism. Its early use with autism was transformative, and today the science is more versatile, more human-centered and more widely applicable than ever. Whether a child is dealing with autism, ADHD, anxiety or something else, ABA offers a systematic, caring, evidence-based way to help people build better behaviors and live fuller lives.
 
-At On Target ABA, we serve children ages 2 to 12 across Ohio and Utah with evidence-based ABA therapy that sees the whole child, exactly as they are. We accept most insurance. If you have questions about how ABA therapy can support your child's growth, confidence and quality of life, reach out to our team. Every child deserves to be fully seen, in therapy, in culture and in the toy aisle.
+At On Target ABA, we serve children ages 2 to 14 across Ohio and Utah with evidence-based ABA therapy that sees the whole child, exactly as they are. We accept most insurance. If you have questions about how ABA therapy can support your child's growth, confidence and quality of life, reach out to our team. Every child deserves to be fully seen, in therapy, in culture and in the toy aisle.
 
 ### Related reading
 

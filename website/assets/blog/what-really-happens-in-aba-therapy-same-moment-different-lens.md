@@ -127,7 +127,7 @@ Now that you know what happens in ABA therapy behind the scenes, here are a few 
 
 ## See the Difference With On Target ABA
 
-On Target ABA provides compassionate, play-based ABA therapy for children ages 2 to 12. We offer center-based, home-based, and school-based programs across Ohio, including Columbus, Worthington, and the Cleveland area, plus the Salt Lake Valley in Utah.
+On Target ABA provides compassionate, play-based ABA therapy for children ages 2 to 14. We offer center-based, home-based, and school-based programs in Ohio, including Columbus and the Cleveland area, and center-based therapy in Murray, Utah.
 
 ---
 

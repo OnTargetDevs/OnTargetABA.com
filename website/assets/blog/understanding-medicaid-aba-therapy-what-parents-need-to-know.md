@@ -26,7 +26,7 @@ Most children qualify if they have an official autism diagnosis from a licensed 
 
 ## Where can I find ABA therapy that accepts Medicaid?
 
-On Target ABA accepts Medicaid plans in Cleveland, Ohio; Columbus, Ohio; Worthington, Ohio; and Utah. Our intake team checks your coverage and handles the approval paperwork with Medicaid for you.
+On Target ABA accepts Medicaid plans in Cleveland, Ohio; Columbus, Ohio; and Utah. Our intake team checks your coverage and handles the approval paperwork with Medicaid for you.
 
 ## Paying for ABA therapy
 
@@ -141,7 +141,6 @@ We currently accept Medicaid plans in:
 
 * Cleveland, Ohio
 * Columbus, Ohio
-* Worthington, Ohio
 * Utah
 
 If you're ready to start, our intake coordinators can verify your Medicaid coverage in a few minutes.
@@ -157,4 +156,4 @@ Our team stays with you from the first paperwork to the first sessions.
 
 ## Final thoughts
 
-Medicaid gives thousands of families access to evidence-based autism treatment they might not otherwise afford. We're glad to help families in Cleveland, Columbus, Worthington and Utah use it to start therapy, and if you're ready to take that first step, we'd like to hear from you.
+Medicaid gives thousands of families access to evidence-based autism treatment they might not otherwise afford. We're glad to help families in Cleveland, Columbus and Utah use it to start therapy, and if you're ready to take that first step, we'd like to hear from you.
