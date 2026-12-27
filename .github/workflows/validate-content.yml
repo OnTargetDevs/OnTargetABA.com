@@ -70,6 +70,11 @@ jobs:
           print(f"OK: {len(posts)} posts, {len(categories)} categories")
           PY
 
+      - name: Closed days on the thank-you page
+        run: |
+          python3 website/scripts/closed-days.py --check
+          node website/scripts/test-closed-days.js
+
       - name: Validate JSON data files
         run: |
           python3 - <<'PY'
