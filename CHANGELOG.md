@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- RBT pay for Ohio, certified and not yet certified
+
+
+## [Unreleased] &mdash; 2026-12-27
+
+### Added
+
 - take two daily-living lines off seven older ad pages
 
 
