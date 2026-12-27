@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- take two daily-living lines off seven older ad pages
+
+
+## [Unreleased] &mdash; 2026-12-27
+
+### Added
+
 - Brooklyn center opens at 9 AM on every page
 
 ### Fixed
