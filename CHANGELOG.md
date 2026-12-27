@@ -16,6 +16,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-27
+
+### Added
+
+- leave the background loading of form pages out
+- the form shows as soon as it paints, and form pages open sooner
+
+
 ## [Unreleased] &mdash; 2026-12-25
 
 ### Chore
