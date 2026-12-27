@@ -1,34 +1,34 @@
 {
   "/": {
-    "performance": 79.0,
+    "performance": 62.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/aba-for-nonverbal-children": {
-    "performance": 59.0,
+    "performance": 85.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/aba-for-preschoolers": {
-    "performance": 71.0,
+    "performance": 68.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/aba-for-school-age": {
-    "performance": 73.0,
+    "performance": 82.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/aba-for-teenagers": {
-    "performance": 72.0,
+    "performance": 68.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
@@ -42,133 +42,133 @@
     "seo": 100.0
   },
   "/aba-glossary": {
-    "performance": 74.0,
+    "performance": 86.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/aba-therapy-cleveland-lp-g": {
-    "performance": 70.0,
+    "performance": 72.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/aba-therapy-cleveland-lp-g-blanca-test": {
-    "performance": 83.0,
+    "performance": 99.0,
     "accessibility": 100.0,
     "best-practices": 79.0,
     "best-practices-adjusted": 72.7,
     "seo": 100.0
   },
   "/aba-therapy-cleveland-lp-g-brand": {
-    "performance": 71.0,
+    "performance": 77.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/aba-therapy-col-lp-g": {
-    "performance": 62.0,
+    "performance": 55.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/aba-therapy-col-lp-g-brand": {
-    "performance": 68.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/aba-therapy-guide": {
-    "performance": 81.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/aba-therapy-salt-lake-city-lp-g-brand": {
-    "performance": 79.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/aba-therapy-salt-lake-city-lp-g-new": {
-    "performance": 88.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/aba-therapy-ut-pc": {
-    "performance": 90.0,
-    "accessibility": 91.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/aba-vs-occupational-therapy": {
-    "performance": 88.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/aba-vs-speech-therapy": {
-    "performance": 78.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/about": {
-    "performance": 83.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/autism-scholarship-program-ohio": {
-    "performance": 83.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/autism-testing": {
-    "performance": 91.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/autism-testing-autism-evaluations-cleveland-g-lp": {
-    "performance": 87.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/autism-testing-autism-evaluations-columbus-g-lp": {
     "performance": 76.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
+  "/aba-therapy-guide": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/aba-therapy-salt-lake-city-lp-g-brand": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/aba-therapy-salt-lake-city-lp-g-new": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/aba-therapy-ut-pc": {
+    "performance": 89.0,
+    "accessibility": 91.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/aba-vs-occupational-therapy": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/aba-vs-speech-therapy": {
+    "performance": 91.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/about": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/autism-scholarship-program-ohio": {
+    "performance": 82.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/autism-testing": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/autism-testing-autism-evaluations-cleveland-g-lp": {
+    "performance": 93.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/autism-testing-autism-evaluations-columbus-g-lp": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
   "/bcba-jobs": {
-    "performance": 79.0,
+    "performance": 87.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/become-an-rbt": {
-    "performance": 81.0,
+    "performance": 79.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
@@ -182,7 +182,7 @@
     "seo": 86.0
   },
   "/blog": {
-    "performance": 84.0,
+    "performance": 78.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
@@ -1420,6 +1420,1973 @@
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
+  "/blog/posts/10-ways-to-build-your-autistic-childs-independence-starting-today": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/2025-autism-by-the-numbers-what-the-latest-data-means-for-families": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/7-ways-to-help-a-child-with-nonverbal-autism-learn-to-communicate": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/8-practical-tips-for-daily-life-when-caring-for-a-child-with-autism": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/a-fresh-start-new-year-inspiration-for-parents-of-children-with-autism": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/a-look-back-at-autism-awareness-month-chuck-e-cheeses-sensory-sensitive-birthdays-and-what-inclusion-really-looks-like": {
+    "performance": 94.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/a-parents-guide-to-visiting-disneyland-with-a-child-with-autism": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/a-transformed-life-for-children-with-autism-what-healing-really-looks-like": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aac-awareness-month-blog-every-voice-deserves-to-be-heard": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-assessments-what-are-they-used-for": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-for-adhd": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-interventions-for-elopement": {
+    "performance": 82.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-and-apraxia": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-and-potty-training-what-parents-should-expect": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-at-home-vs-center-vs-school-which-setting-is-right-for-my-child": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-ethics-what-every-family-should-know-before-choosing-a-provider": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-for-anxiety": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-for-down-syndrome": {
+    "performance": 94.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-in-public-settings-teaching-real-world-skills-that-last": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-sensory-play-how-it-works-and-how-to-tell-your-child-is-making-progress": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-supports-whole-family": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-vs-cbt": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-vs-play-therapy": {
+    "performance": 82.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-therapy-was-not-created-for-autism-and-its-not-exclusive-to-it": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/aba-vs-speech-therapy-for-autism-understanding-the-difference-and-working-together": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/adult-autism-diagnosis-in-utah-selecthealth-medicaid-resource-guide": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/antecedent-behavior-consequence": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/are-more-children-being-diagnosed-with-autism-understanding-asd-prevalence": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/asd-inclusive-practices-supporting-autism-neurodivergence": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-accommodations-in-school-support-without-stigma": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-anxiety-understanding-the-connection-and-supporting-your-child-for-the-future": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-art-6-practical-creative-hacks-for-sensory-regulation-communication": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-driving-what-families-need-to-know": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-eye-contact-what-every-family-needs-to-know": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-friendships-how-to-help-your-child-build-real-connections": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-heart-health-what-new-research-means-for-your-childs-long-term-wellbeing": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-mental-health-understanding-co-occurring-conditions-and-how-to-get-support": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-music-5-therapeutic-sound-hacks-every-parent-should-try": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-nutrition-understanding-feeding-challenges-and-how-to-help-your-child-thrive": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-pets-how-animals-support-emotional-social-sensory-growth": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-relationships-how-to-build-stronger-connections-with-your-autistic-child": {
+    "performance": 92.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-school-your-childs-rights-a-complete-guide-for-families": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-siblings-how-to-support-the-whole-family": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-sleep-why-children-struggle-and-what-actually-helps": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-trains-why-so-many-autistic-children-love-them-and-how-to-use-that-love": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-and-work-building-skills-today-for-your-childs-future-career": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-barbie-what-advocacy-groups-are-saying-and-why-it-matters-for-your-child": {
+    "performance": 79.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-doctor-visit-tips-how-to-help-your-child-feel-safe-prepared-supported": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-grants-for-families-financial-help-and-support-options-explained": {
+    "performance": 79.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-hygiene-tips-sensory-hacks-and-daily-routines-most-families-have-never-tried": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-nutrition-support-when-to-seek-a-dietitian-how-to-help-your-child-thrive": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-parenting-hacks-practical-tips-most-families-have-never-tried": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-picky-eating-tips-a-supportive-guide-for-parents-from-on-target-aba": {
+    "performance": 93.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-religion-how-faith-communities-can-welcome-and-support-autistic-children": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-self-awareness-how-to-tell-your-child-theyre-autistic-and-why-it-matters": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-sleep-help-a-gentle-guide-for-parents-navigating-bedtime-challenges": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-stigma-what-it-really-looks-like-and-how-families-can-respond": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/autism-summer-to-fall-transition-4-back-to-school-parenting-hacks": {
+    "performance": 82.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/bcbs-aba-copay-question-double-copays-for-split-rbt-shifts": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/being-an-autistic-parent-strengths-challenges-and-support": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/best-sports-for-autistic-children-adaptive-athletics-and-sensory-tips": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/beyond-the-clinic-how-aba-therapy-builds-confidence-in-everyday-life": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/beyond-the-myths-an-educational-guide-to-understanding-the-autism-spectrum": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/both-sides-of-autism-caregiving-the-reality-no-one-talks-about-enough": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/break-cards-in-aba-therapy-giving-children-a-voice-when-they-need-it-most": {
+    "performance": 93.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/bubble-music-party-how-on-target-abas-gahanna-el-center-kicked-off-autism-acceptance-month": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/building-confidence-in-children-with-autism-small-steps-that-lead-to-big-growth": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/building-confidence-in-children-with-autism-through-aba-therapy": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/building-peer-relationships-for-children-with-autism-how-aba-therapy-helps-kids-connect-communicate-and-thrive": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/building-social-skills-through-aba-therapy-helping-kids-connect-play-and-thrive": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/can-aba-therapy-help-with-potty-training": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/can-i-cancel-aba-therapy-what-parents-need-to-know-before-making-a-decision": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/can-parents-be-involved-in-aba-therapy-sessions-the-collaborative-care-guide": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/caring-for-a-child-with-autism-during-a-fever-a-parents-guide": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/caring-without-burning-out-a-parents-guide-to-supporting-a-child-with-autism-and-yourself": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/center-based-aba-for-toddlers-in-columbus-what-a-day-looks-like": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/chill-act-expo-salt-lake-city-2026-exhibitor-guide-to-building-local-trust": {
+    "performance": 94.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/co-occurring-conditions-in-autism-the-truth-about-diagnostic-overshadowing": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/college-transition-support-for-students-with-autism-adhd-how-families-can-prepare-for-success": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/color-connection-confidence-how-group-coloring-activities-support-growth-in-aba-therapy": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/common-behaviors-in-kids-with-autism-what-they-mean-why": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/communication-in-asd-a-parents-guide-to-unlocking-your-childs-voice": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/communication-skills-in-aba-from-gestures-to-words-and-beyond": {
+    "performance": 81.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/do-vaccines-cause-autism-what-the-science-actually-says": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/doctor-visits-for-children-with-autism-a-reassuring-guide-for-parents": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/does-aba-therapy-replace-school": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/does-insurance-cover-aba-therapy-everything-ohio-and-utah-families-need-to-know": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/does-my-child-really-need-aba-therapy-or-something-else": {
+    "performance": 76.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/early-autism-screening": {
+    "performance": 93.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/early-autism-screening-why-it-matters-and-how-to-get-started": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/early-diagnosis-autism": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/early-signs-of-autism-a-parent-friendly-guide-to-understanding-development": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/early-signs-of-autism-in-toddlers-what-parents-in-ohio-and-utah-should-know": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/early-signs-symptoms-of-autism": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/emotion-cards-in-aba-therapy-how-parents-can-introduce-them-at-home": {
+    "performance": 81.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/emotional-regulation-in-aba-therapy-helping-children-manage-big-feelings": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/estimated-expenses-for-aba-therapy-in-ohio-a-parents-guide": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/executive-functioning-and-autism-what-it-is-why-it-matters-and-how-aba-therapy-helps": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/fct-in-aba-therapy-how-to-replace-meltdowns-with-meaningful-communication": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/fecal-smearing-in-toddlers-causes-aba-based-solutions": {
+    "performance": 76.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/fidgets-in-aba-therapy-how-sensory-tools-help-kids-focus-and-learn": {
+    "performance": 93.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/finding-calm-how-downtime-supports-progress-in-aba-therapy": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/finding-the-right-aba-agencies-near-me-how-to-choose-the-best-support-for-your-child": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/finding-the-right-aba-centers-near-me-what-parents-should-know-before-choosing-a-provider": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/finding-your-community-a-guide-for-families-of-children-with-autism": {
+    "performance": 91.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/floortime-vs-aba": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/from-first-concern-to-action-what-to-do-when-you-suspect-your-child-may-have-autism": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/from-meltdowns-to-milestones-understanding-behavior-in-aba-therapy": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/from-nonverbal-to-100-words-real-stories-of-communication-breakthroughs-in-aba-therapy": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/functional-behavior-assessment": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/functional-communication-training": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/grief-and-autism-supporting-autistic-children-and-adults-through-loss": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/gross-motor-skills-in-asd-uncovering-the-hidden-coordination-bottleneck": {
+    "performance": 92.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/hands-on-learning-in-aba-how-making-energy-balls-supports-kids-in-the-autism-scholarship-program": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/helping-children-with-autism-get-ready-for-the-school-bus": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/holiday-air-travel-with-autistic-children-tips-to-make-the-journey-smoother": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/home-meets-therapy-simple-aba-strategies-parents-can-use-every-day": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/homeschooling-or-traditional-school-for-a-child-with-autism-which-is-better": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/hope-and-progress-in-aba-what-every-parent-needs-to-know-about-their-childs-future": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-aba-centers-keep-children-safe-inside-safety-protocols-supervision-and-staff-training": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-aba-helps-children-with-autism-manage-big-feelings": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-aba-therapy-builds-executive-function-skills-in-children-with-autism": {
+    "performance": 82.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-aba-therapy-helps-children-build-communication-skills": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-aba-therapy-supports-reading-skills-in-children-with-autism": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-can-i-help-my-child-with-autism-enjoy-thanksgiving-a-parents-guide-to-stress-free-family-gatherings": {
+    "performance": 93.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-can-i-set-my-child-with-autism-up-for-success-in-adulthood": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-general-education-teachers-can-support-students-with-autism-a-complete-guide": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-long-does-it-take-for-aba-therapy-to-work": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-long-is-an-aba-session-what-parents-should-know-about-therapy-time-and-progress": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-many-hours-of-aba-therapy-does-a-child-need": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-much-does-aba-therapy-cost-in-2026-a-parents-financial-guide": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-play-based-aba-supports-real-world-learning": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-technology-is-transforming-aba-therapy-for-children-with-autism": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-act-around-someone-with-autism-a-practical-guide-for-families-communities": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-advocate-for-your-child-during-iep-meetings": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-become-a-certified-rbt": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-become-an-rbt-a-complete-guide-to-working-as-a-registered-behavior-technician": {
+    "performance": 93.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-create-a-calm-home-environment-for-a-child-with-autism": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-encourage-independence-in-a-child-with-autism-a-parent-friendly-guide": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-get-started-with-aba-therapy-at-on-target-aba-a-step-by-step-guide": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-help-your-child-with-autism-build-independence-at-home": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-prepare-for-an-autism-assessment": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-prepare-siblings-of-a-child-with-autism-building-understanding-empathy-and-connection": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-start-using-pecs-at-home": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-talk-to-an-autistic-teenager-a-guide-for-parents-educators-and-caregivers": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-talk-to-your-childs-school-about-autism-iep-tips-scripts-and-everything-you-need-to-know": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/how-to-talk-to-your-childs-teacher-about-aba-therapy": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/idea-and-autism-what-parents-need-to-know-about-your-childs-education-rights": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/if-my-child-can-talk-they-dont-need-aba-why-this-myth-is-holding-families-back": {
+    "performance": 94.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/inside-an-aba-session-what-parents-can-expect-from-day-one": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/is-aba-therapy-too-much-for-my-child-understanding-aba-therapy-schedules-preventing-burnout": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/is-cocomelon-overstimulating-low-stimulation-shows-for-kids": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/is-my-child-making-progress-a-parents-guide-to-understanding-aba-data": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/life-skills-and-autism-a-complete-guide-to-building-independence-at-every-age": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/long-distance-grandparenting-8-ways-to-stay-connected-with-your-grandchild-with-autism": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/looking-for-an-iep-advocate-in-salt-lake-city-what-they-do-local-leads": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/making-life-easier-with-visual-supports-how-they-help-children-with-autism-thrive": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/math-for-kids-with-autism-10-strategies-that-work-at-home-and-in-therapy": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/medicaid-autism-waiver-ohio-and-utah-what-parents-need-to-know": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/meltdowns-vs-tantrums-whats-the-difference-and-how-aba-can-help": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/mismatch-shoe-tuesday-how-on-target-aba-celebrated-autism-awareness-acceptance-week": {
+    "performance": 91.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/mitochondrial-disease-autism-what-parents-should-know": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/more-than-therapy-the-culture-behind-on-target-aba": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/movie-night-at-on-target-aba-a-sensory-friendly-experience-that-builds-skills": {
+    "performance": 73.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/my-child-might-have-autism-what-should-i-do-next": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/myths-about-aba-therapy-what-parents-should-really-know": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/navigating-family-gatherings-how-to-handle-relatives-reactions-when-your-child-has-autism": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/navigating-medicaid-and-commercial-insurance-for-aba-therapy-coverage": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/neurodivergence-and-coffee-what-caffeine-really-does-for-adhd-and-autistic-brains": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/neurodiversity-at-work-how-to-build-an-inclusive-high-performing-workplace": {
+    "performance": 81.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/occupational-therapy-vs-aba": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/on-target-aba-blog-parent-teacher-communication-for-autism-how-to-build-a-supportive-team": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/on-target-aba-blog-what-to-expect-when-getting-an-adult-autism-diagnosis": {
+    "performance": 91.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/pajama-day-holiday-tree-decorating-a-fun-meaningful-learning-experience-at-on-target-aba": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/parent-led-strategies-to-support-communication-in-children-with-autism": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/parent-training-in-aba-therapy-building-success-beyond-the-session": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/pecs-for-autism-a-parents-guide-to-the-picture-exchange-communication-system": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/pets-and-autism-crucial-tips-for-choosing-the-right-animal-companion": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/planning-and-ongoing-assessment-in-aba-therapy": {
+    "performance": 81.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/preference-assessment-aba": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/preparing-neurodivergent-kids-for-the-holidays-a-family-guide": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/questioned-autism-diagnosis-for-dspd-eligibility-navigating-the-re-evaluation-fear": {
+    "performance": 73.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/rainy-and-snowy-day-activities-for-neurodivergent-kids-a-parents-guide": {
+    "performance": 82.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/reaching-6th-grade-at-a-preschool-reading-level-a-parents-action-guide": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/real-world-autism-interventions-how-aba-therapy-meets-children-where-they-actually-live": {
+    "performance": 92.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/reframe-the-discipline-7-practical-autism-redirection-hacks-most-families-overlook": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/rest-breathe-youve-got-this-an-easter-message-for-autism-caregivers": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/self-esteem-in-autism-how-to-build-confidence-in-neurodivergent-kids": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/sensory-issues-in-autism-understanding-sensory-processing-and-how-to-help": {
+    "performance": 91.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/sharing-a-diagnosis-how-to-let-people-know-about-your-childs-autism": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-a-child-needs-aba-therapy": {
+    "performance": 82.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-a-1-year-old": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-a-2-year-old": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-a-3-year-old": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-a-4-year-old": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-a-5-year-old": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-a-6-year-old": {
+    "performance": 94.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-a-7-year-old": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-an-8-year-old": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-babies": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-kids": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-autism-in-women-and-girls-what-to-know-and-why-it-matters": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/signs-of-dyslexia-in-children-what-parents-should-know": {
+    "performance": 81.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/simple-everyday-tips-to-make-life-easier-for-families-of-children-with-autism-in-2026": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/smiles-costumes-and-community-inside-the-on-target-aba-halloween-party-2025": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/special-needs-school-placement-navigating-autism-and-epilepsy-in-education": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/spirit-week-at-worthington-building-confidence-and-community-through-dress-up-fun": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/spirit-week-building-confidence-and-community-through-dress-up-fun": {
+    "performance": 76.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/stimming-and-autism-what-it-is-what-it-means-and-why-it-should-never-be-suppressed": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/summer-activities-for-autism-fun-sensory-safe-ideas-for-all-ages": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/teaching-kindness-helping-children-understand-and-support-kids-with-special-needs": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/teaching-self-advocacy-skills-in-aba-therapy-helping-kids-speak-up-for-themselves": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-autism-response-team-a-free-resource-every-autism-family-should-know-about": {
+    "performance": 91.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-benefits-of-early-autism-diagnosis-why-early-answers-matter-for-your-child": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-caregiver-skills-training-program-a-free-evidence-based-resource": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-first-week-of-aba-therapy-what-parents-can-expect": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-hidden-barriers-to-aba-therapy-what-families-are-really-up-against": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-power-of-early-intervention-how-aba-therapy-changes-futures-for-children-with-autism": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-power-of-reinforcement-how-positive-aba-strategies-motivate-real-change": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-power-of-routine-in-aba-therapy-why-predictability-helps-children-thrive": {
+    "performance": 75.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-role-of-play-in-aba-therapy-how-fun-builds-real-progress": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/the-sensory-friendly-4th-of-july-playbook-strategic-holiday-support-most-families-have-never-tried": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/to-the-mothers-who-move-mountains-a-mothers-day-letter-from-on-target-aba": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/traveling-with-a-child-who-has-autism-how-aba-therapy-helps-families-prepare-adapt-enjoy-the-journey": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/types-of-therapy-for-autism": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/understanding-aba-data-a-parents-guide-to-tracking-progress-in-aba-therapy": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/understanding-autism-and-aggression-a-parent-friendly-guide-to-whats-really-going-on": {
+    "performance": 79.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/understanding-medicaid-aba-therapy-what-parents-need-to-know": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/understanding-the-abcs-of-behavior-in-aba-therapy-antecedent-behavior-and-consequence-explained": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/understanding-the-autism-diagnosis-process-what-parents-can-expect-and-how-to-prepare": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/unlocking-autism-and-critical-thinking-5-powerful-problem-solving-strategies-for-autistic-kids": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/vaccines-and-autism-regression-navigating-wellness-checkups-with-peace-of-mind": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/violent-autistic-behavior-in-teenagers-crisis-resources-and-parenting-strategies": {
+    "performance": 93.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/virtual-activities-for-kids-with-autism-the-complete-guide-for-families": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/visual-schedules-in-aba-therapy-how-they-help-children-with-autism-thrive": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-causes-autism-understanding-the-science-behind-autism-spectrum-disorder": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-does-a-bcba-do": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-does-a-typical-day-in-aba-therapy-look-like": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-happens-at-an-aba-assessment-and-how-long-does-it-take": {
+    "performance": 79.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-a-bcba-and-why-does-their-caseload-size-actually-matter": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-a-bcba-understanding-the-clinical-heart-of-aba-therapy": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-aba-therapy": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-an-autism-scholarship-program-asp-and-how-can-it-help-your-child": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-autism-really-answering-the-most-common-questions-about-asd-neurodivergence": {
+    "performance": 78.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-discrete-trial-training-dtt-a-complete-guide-for-autism-families": {
+    "performance": 91.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-extended-school-year-esy-a-complete-guide-for-families-of-children-with-autism": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-natural-environment-teaching-a-complete-guide-for-autism-families": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-pans-pandas-a-caregivers-guide-to-inflammatory-brain-flares": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-pivotal-response-treatment-prt-a-complete-guide-for-autism-families": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-is-the-best-medicine-for-autism-aggression": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-most-people-dont-know-about-kids-who-do-aba-therapy": {
+    "performance": 76.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-ohios-autism-scholarship-program-covers-and-how-to-use-it-for-aba-therapy": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-progress-actually-looks-like-in-aba-beyond-big-milestones": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-really-happens-in-aba-therapy-same-moment-different-lens": {
+    "performance": 82.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-to-do-when-your-child-resists-new-foods-aba-tips-for-picky-eating": {
+    "performance": 85.0,
+    "accessibility": 98.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-to-do-while-youre-on-an-aba-waitlist-and-why-you-dont-have-to-wait": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/what-to-expect-starting-aba-therapy": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/when-aba-therapy-doesnt-look-like-therapy-and-why-thats-a-good-thing": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/when-it-comes-to-your-childs-progress-we-move-mountains": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/when-should-aba-therapy-begin": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/when-should-my-child-start-aba-therapy-and-do-they-qualify": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/where-can-i-get-an-autism-diagnosis-a-parents-guide-to-autism-testing-in-utah": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/who-works-with-my-child-in-aba-therapy-understanding-the-aba-therapy-team": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-a-simple-game-of-bowling-is-actually-serious-therapy-turn-taking-and-pretend-play-in-aba": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-consistency-matters-how-routine-strengthens-progress-in-aba-therapy": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-data-matters-in-aba-therapy-turning-small-wins-into-big-results": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-does-my-child-with-autism-throw-things": {
+    "performance": 79.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-does-my-child-with-autism-throw-things-understanding-and-addressing-throwing-behavior": {
+    "performance": 92.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-early-aba-therapy-matters-the-benefits-of-starting-young": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-families-love-in-home-aba-therapy-for-personalized-autism-support": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-is-early-intervention-in-autism-important": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-more-women-are-being-diagnosed-with-autism-later-in-life": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-my-child-with-autism-screams-4-hidden-reasons-behavioral-fixes": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-parent-training-in-aba-therapy-makes-all-the-difference": {
+    "performance": 79.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-physical-fitness-matters-for-autistic-children": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-representation-matters-what-the-new-autism-barbie-means-for-our-children": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/why-the-best-aba-therapy-feels-like-play-and-why-thats-the-point": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/blog/posts/your-questions-about-aba-therapy-answered": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
   "/blog/preference-assessment-aba": {
     "performance": 81.0,
     "accessibility": 100.0,
@@ -2050,85 +4017,99 @@
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
-  "/careers": {
-    "performance": 90.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/center-based-aba-therapy": {
-    "performance": 90.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/cleveland": {
-    "performance": 80.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/cleveland-aba-therapy": {
-    "performance": 67.0,
-    "accessibility": 100.0,
-    "best-practices": 57.0,
-    "best-practices-adjusted": 72.7,
-    "seo": 100.0
-  },
-  "/clinical-philosophy": {
+  "/brooklyn-ohio": {
     "performance": 85.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
-  "/columbus": {
+  "/careers": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/center-based-aba-therapy": {
     "performance": 92.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
-  "/contact": {
-    "performance": 81.0,
+  "/cleveland": {
+    "performance": 86.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
-  "/cookie-consent": {
-    "performance": 80.0,
+  "/cleveland-aba-therapy": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 57.0,
+    "best-practices-adjusted": 72.7,
+    "seo": 100.0
+  },
+  "/cleveland-autism-testing": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 57.0,
+    "best-practices-adjusted": 72.7,
+    "seo": 100.0
+  },
+  "/clinical-philosophy": {
+    "performance": 89.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
-  "/cost-of-autism-evaluation": {
-    "performance": 81.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/disclaimer": {
+  "/columbus": {
     "performance": 82.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
+  "/contact": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/cookie-consent": {
+    "performance": 77.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/cost-of-autism-evaluation": {
+    "performance": 94.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/disclaimer": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
   "/early-intervention-autism-program": {
-    "performance": 79.0,
+    "performance": 88.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/employment-application": {
-    "performance": 86.0,
+    "performance": 85.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
@@ -2142,238 +4123,259 @@
     "seo": 100.0
   },
   "/gahanna-ohio": {
-    "performance": 92.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/how-long-does-aba-therapy-take": {
-    "performance": 79.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/icon-attribution": {
-    "performance": 84.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/in-home-aba-therapy": {
-    "performance": 83.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/insurance": {
-    "performance": 91.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/insurance-aetna": {
-    "performance": 86.0,
-    "accessibility": 96.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/insurance-anthem": {
-    "performance": 81.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/insurance-medicaid-ohio": {
-    "performance": 81.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/insurance-medicaid-utah": {
-    "performance": 81.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/insurance-united-healthcare": {
-    "performance": 80.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/job-application": {
-    "performance": 83.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/late-autism-diagnosis": {
-    "performance": 89.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/locations": {
-    "performance": 91.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/mayfield-ohio": {
-    "performance": 80.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/meet-the-team": {
-    "performance": 84.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/murray-utah": {
-    "performance": 84.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/nondiscrimination-notice": {
-    "performance": 92.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/notice-of-privacy-practices": {
-    "performance": 89.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/on-target-aba-autism-testing-autism-evaluations": {
-    "performance": 78.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/our-process": {
-    "performance": 83.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/our-services": {
-    "performance": 82.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/pre-intake-form": {
-    "performance": 80.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/privacy-policy": {
-    "performance": 84.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/rbt-jobs": {
-    "performance": 90.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/reynoldsburg-ohio": {
-    "performance": 91.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/salt-lake-city": {
-    "performance": 80.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/salt-lake-city-aba-therapy": {
-    "performance": 74.0,
-    "accessibility": 100.0,
-    "best-practices": 57.0,
-    "best-practices-adjusted": 72.7,
-    "seo": 100.0
-  },
-  "/school-based-aba-therapy": {
-    "performance": 83.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/signs-of-autism-in-girls": {
-    "performance": 90.0,
-    "accessibility": 100.0,
-    "best-practices": 61.0,
-    "best-practices-adjusted": 77.3,
-    "seo": 100.0
-  },
-  "/signs-of-autism-in-toddlers": {
     "performance": 87.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
-  "/terms-of-service": {
+  "/gallery": {
+    "performance": 75.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/how-long-does-aba-therapy-take": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/icon-attribution": {
+    "performance": 90.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/in-home-aba-therapy": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/insurance": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/insurance-aetna": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/insurance-anthem": {
+    "performance": 94.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/insurance-medicaid-ohio": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/insurance-medicaid-utah": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/insurance-united-healthcare": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/job-application": {
+    "performance": 91.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/late-autism-diagnosis": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/locations": {
+    "performance": 79.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/mayfield-ohio": {
+    "performance": 84.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/meet-the-team": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/murray-utah": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/nondiscrimination-notice": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/notice-of-privacy-practices": {
+    "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/on-target-aba-autism-testing-autism-evaluations": {
+    "performance": 95.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/our-process": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/our-services": {
+    "performance": 87.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/pre-intake-form": {
+    "performance": 85.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/privacy-policy": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/rbt-jobs": {
+    "performance": 88.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/reynoldsburg-ohio": {
     "performance": 83.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
+  "/salt-lake-city": {
+    "performance": 89.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/salt-lake-city-aba-therapy": {
+    "performance": 71.0,
+    "accessibility": 100.0,
+    "best-practices": 57.0,
+    "best-practices-adjusted": 72.7,
+    "seo": 100.0
+  },
+  "/school-based-aba-therapy": {
+    "performance": 86.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/signs-of-autism-in-girls": {
+    "performance": 83.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/signs-of-autism-in-toddlers": {
+    "performance": 79.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
+  "/terms-of-service": {
+    "performance": 95.0,
+    "accessibility": 100.0,
+    "best-practices": 61.0,
+    "best-practices-adjusted": 77.3,
+    "seo": 100.0
+  },
   "/thank-you": {
-    "performance": 74.0,
+    "performance": 88.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
   "/thank-you-confirmation": {
-    "performance": 81.0,
+    "performance": 84.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
     "seo": 100.0
   },
-  "/why-work-at-on-target-aba": {
+  "/utah-aba-therapy": {
     "performance": 80.0,
+    "accessibility": 100.0,
+    "best-practices": 57.0,
+    "best-practices-adjusted": 72.7,
+    "seo": 100.0
+  },
+  "/utah-autism-testing": {
+    "performance": 76.0,
+    "accessibility": 100.0,
+    "best-practices": 54.0,
+    "best-practices-adjusted": 68.2,
+    "seo": 100.0
+  },
+  "/why-work-at-on-target-aba": {
+    "performance": 87.0,
     "accessibility": 100.0,
     "best-practices": 61.0,
     "best-practices-adjusted": 77.3,
