@@ -30,7 +30,7 @@ SITE = (os.environ.get("SITE_DOMAIN") or "https://ontargetaba.com").rstrip("/")
 INLINE = {"a", "b", "strong", "em", "i", "span", "br", "small", "sup", "sub", "u", "abbr", "mark", "time",
           "svg", "img", "wbr", "cite", "q"}
 SKIP = {"script", "style", "noscript", "template", "svg", "iframe"}
-ATTRS = ("alt", "aria-label", "title", "placeholder", "data-mobile-cta-label")
+ATTRS = ("alt", "aria-label", "title", "placeholder", "data-mobile-cta-label", "data-cta-label")
 METAS = {"description", "og:title", "og:description", "twitter:title", "twitter:description",
          "og:image:alt", "twitter:image:alt"}
 HAS_WORD = re.compile(r"[A-Za-z]{2}")
@@ -259,9 +259,9 @@ def build_page(html: str, page: str, lang: dict, words: dict[str, str], langs: l
     for el in soup.find_all(True):
         if any(p.name == "svg" for p in el.parents):
             continue
-        for a in ("href", "src", "poster", "action", "data-mobile-cta-href"):
+        for a in ("href", "src", "poster", "action", "data-mobile-cta-href", "data-cta-href"):
             if el.get(a):
-                el[a] = localize_url(el[a], pages if el.name == "a" else set(), code)
+                el[a] = localize_url(el[a], pages if el.name == "a" or a == "data-cta-href" else set(), code)
         if el.get("srcset"):
             el["srcset"] = ", ".join(" ".join([localize_url(p.split()[0], set(), code)] + p.split()[1:])
                                      for p in el["srcset"].split(",") if p.strip())
