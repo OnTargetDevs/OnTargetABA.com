@@ -18,6 +18,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-27
 
+### Fixed
+
+- phone button on the translated center pages opens the intake form
+
+
+## [Unreleased] &mdash; 2026-12-27
+
 ### Added
 
 - RBT pay for Ohio, certified and not yet certified
