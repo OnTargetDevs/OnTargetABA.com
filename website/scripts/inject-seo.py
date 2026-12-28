@@ -151,7 +151,7 @@ ORG_LD = {
             "@id": f"{SITE}/#clinic-airport-schoolage",
             "name": "On Target ABA Airport School Age (Columbus)",
             "url": f"{SITE}/gahanna-ohio",
-            "telephone": "+1-380-333-3237",
+            "telephone": "+1-614-681-1030",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "openingHours": "Mo-Fr 08:00-17:00",
             "address": {
@@ -171,7 +171,7 @@ ORG_LD = {
             "@id": f"{SITE}/#clinic-airport-earlylearners",
             "name": "On Target ABA Airport Early Learners (Columbus)",
             "url": f"{SITE}/gahanna-ohio",
-            "telephone": "+1-614-681-1030",
+            "telephone": "+1-380-333-3237",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "openingHours": "Mo-Fr 09:00-17:00",
             "address": {
@@ -255,7 +255,7 @@ ORG_LD = {
         },
         {
             "@type": "ContactPoint",
-            "telephone": "+1-380-333-3237",
+            "telephone": "+1-614-681-1030",
             "contactType": "Columbus Airport School Age Clinic",
             "areaServed": "OH",
         },

@@ -21,7 +21,8 @@ that were made, and integrations that are wired up to specific live IDs.
 | Main / general | — | **(888) 989-5011** |
 | Murray, Utah | 5444 South Green Street, Murray, UT 84123 | (385) 550-3500 |
 | Cleveland / Mayfield | 767 Beta Dr, Suite C, Mayfield Village, OH 44143 | (216) 343-1198 |
-| Columbus / Gahanna (airport) | 2760 Airport Dr, Suite 110, Columbus, OH 43219 | (614) 681-1030 |
+| Columbus / Airport School Age | 2760 Airport Dr, Suite 110, Columbus, OH 43219 | (614) 681-1030 (Columbus main number until its own number is settled) |
+| Columbus / Airport Early Learners | 2740 Airport Dr, Suite 240, Columbus, OH 43219 | (380) 333-3237 |
 | Columbus / Worthington | 130 E Wilson Bridge Rd, Suite 200, Worthington, OH 43085 | (614) 681-1030 |
 
 Hours at all clinics: **Mon–Fri 8:00 AM – 5:00 PM**.
