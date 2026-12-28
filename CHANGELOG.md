@@ -18,6 +18,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-28
 
+### Fixed
+
+- each Airport center shows its own phone number
+
+
+## [Unreleased] &mdash; 2026-12-28
+
 ### Chore
 
 - plain placeholders at six retired file names
