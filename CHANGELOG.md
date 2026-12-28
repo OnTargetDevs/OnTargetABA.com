@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- do not promise on-site autism evaluations
+
+
+## [Unreleased] &mdash; 2026-12-28
+
+### Fixed
+
 - four sentences no longer say CareSource is accepted
 
 
