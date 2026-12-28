@@ -16,6 +16,41 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-28
+
+### Chore
+
+- plain placeholders at six retired file names
+
+
+## [Unreleased] &mdash; 2026-12-28
+
+### Chore
+
+- take three photos out of the gallery
+
+
+## [Unreleased] &mdash; 2026-12-28
+
+### Fixed
+
+- do not promise on-site autism evaluations
+
+
+## [Unreleased] &mdash; 2026-12-28
+
+### Fixed
+
+- four sentences no longer say CareSource is accepted
+
+
+## [Unreleased] &mdash; 2026-12-28
+
+### Fixed
+
+- Worthington is closed, old addresses lead to the Columbus page
+
+
 ## [Unreleased] &mdash; 2026-12-27
 
 ### Chore

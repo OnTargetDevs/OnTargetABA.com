@@ -77,7 +77,7 @@ Once benefits are verified and any prior authorization comes through, we schedul
 
 ### Step 4: The autism evaluation (if needed)
 
-Most insurance companies require a formal autism diagnosis before they authorize ABA therapy. If your child doesn't have one yet, On Target ABA offers on-site autism evaluations. You can contact us directly and we schedule it through our team, so you skip the months-long wait lists at hospital-based developmental clinics and the referral chain.
+Most insurance companies require a formal autism diagnosis before they authorize ABA therapy. If your child doesn't have one yet, On Target ABA offers autism evaluations. You can contact us directly and we schedule it through our team, so you skip the months-long wait lists at hospital-based developmental clinics and the referral chain.
 
 Our evaluation includes:
 
@@ -158,7 +158,7 @@ It depends on your insurance, whether your child needs an evaluation, and schedu
 
 **Q: My child doesn't have a diagnosis yet. Can I still contact you?**
 
-Yes. We can talk through your concerns, explain the evaluation process, and schedule an on-site autism evaluation. You don't need a prior diagnosis to reach out.
+Yes. We can talk through your concerns, explain the evaluation process, and schedule an autism evaluation. You don't need a prior diagnosis to reach out.
 
 **Q: What ages do you serve?**
 
@@ -186,4 +186,4 @@ From the moment you reach out, you have a team that knows your child's name and 
 
 The road from first concern to first session can feel long and uncertain, and we hope this guide made it clearer. We'll walk it with you. Reach out; the first conversation is always free.
 
-_On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid and offer on-site autism evaluations._
+_On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid and offer autism evaluations._

@@ -195,7 +195,7 @@ A BCBA is trained specifically in applied behavior analysis, the science of beha
 
 ### Can a BCBA diagnose autism?
 
-Not typically. Autism is generally diagnosed by developmental pediatricians, child psychologists or psychiatrists using standardized diagnostic tools. BCBAs can conduct functional assessments and behavioral evaluations, and some providers, including On Target ABA, offer on-site evaluations that may involve a BCBA working alongside medical oversight.
+Not typically. Autism is generally diagnosed by developmental pediatricians, child psychologists or psychiatrists using standardized diagnostic tools. BCBAs can conduct functional assessments and behavioral evaluations. At On Target ABA, licensed psychologists do the autism evaluations.
 
 ### How do I know if my child's BCBA is doing a good job?
 
