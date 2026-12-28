@@ -58,9 +58,9 @@
 /blog/7-potty-training-tips-help-nonverbal-kids-with-autism   /blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism   301
 /blog/7-potty-training-tips-for-non-verbal-kids-with-autism/   /blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism   301
 /blog/7-potty-training-tips-for-non-verbal-kids-with-autism   /blog/posts/7-potty-training-tips-for-nonverbal-kids-with-autism   301
-# Worthington center moved to Reynoldsburg (2026-10) -> Reynoldsburg page
-/worthington-ohio/                                 /reynoldsburg-ohio          301
-/worthington-ohio                                  /reynoldsburg-ohio          301
+# Worthington center is closed -> Columbus page (owner, 2026-12-27)
+/worthington-ohio/                                 /columbus          301
+/worthington-ohio                                  /columbus          301
 /thankyou/                                         /thank-you                  301
 /thankyou                                          /thank-you                  301
 /blogs/                                            /blog                       301
@@ -181,8 +181,8 @@
 /locations/aba-therapy-in-ohio/hilliard   /columbus   301
 /locations/aba-therapy-in-ohio/upper-arlington/   /columbus   301
 /locations/aba-therapy-in-ohio/upper-arlington   /columbus   301
-/locations/aba-therapy-in-ohio/worthington/   /reynoldsburg-ohio   301
-/locations/aba-therapy-in-ohio/worthington   /reynoldsburg-ohio   301
+/locations/aba-therapy-in-ohio/worthington/   /columbus   301
+/locations/aba-therapy-in-ohio/worthington   /columbus   301
 /locations/aba-therapy-in-ohio/powell/   /columbus   301
 /locations/aba-therapy-in-ohio/powell   /columbus   301
 /locations/aba-therapy-in-ohio/delaware/   /columbus   301
