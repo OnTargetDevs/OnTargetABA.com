@@ -890,8 +890,18 @@ body {
 .rd-band .rd-lede, .rd-band .rd-body, .rd-band p { color: #D8E7E3; }
 @media (min-width: 768px) {
   .rd-wrap { padding-inline: 40px; }
-  .rd-sec { padding-block: 104px; }
+  .rd-sec { padding-block: 84px; }
 }
+
+.rd-skill p, .rd-step p, .rd-faq__a { font-size: 1.0625rem; }
+
+/* Real photos of the centers: a row on desktop, a swipe row on phones */
+.rd-photos { list-style: none; margin: 32px 0 0; padding: 0 0 6px; display: grid; grid-auto-flow: column; grid-auto-columns: 76%; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; }
+.rd-photos li { scroll-snap-align: start; }
+.rd-photos figure { margin: 0; }
+.rd-photos img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 18px; background: var(--c-sage-soft); }
+.rd-photos figcaption { margin-top: 8px; font-size: 1rem; font-weight: 600; color: var(--c-ink); }
+@media (min-width: 768px) { .rd-photos { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; overflow: visible; } }
 
 /* ---- Type scale: big and thumb-friendly on phones, editorial on desktop ---- */
 .rd-h1, .rd-h2 {
@@ -907,7 +917,7 @@ body {
 .rd-h3 { font-weight: 700; font-size: 1.15rem; line-height: 1.3; letter-spacing: -0.005em; text-wrap: balance; }
 .rd-lede { font-size: 1.125rem; line-height: 1.6; color: var(--c-ink-soft); max-width: 62ch; text-wrap: pretty; }
 .rd-body { font-size: 1.0625rem; line-height: 1.65; color: var(--c-ink-soft); max-width: 65ch; text-wrap: pretty; }
-.rd-small { font-size: .95rem; line-height: 1.55; color: var(--c-mute); }
+.rd-small { font-size: 1rem; line-height: 1.55; color: var(--c-mute); }
 @media (min-width: 768px) {
   .rd-h1 { font-size: clamp(3.1rem, 5.2vw, 4.6rem); line-height: 1.02; }
   .rd-h2 { font-size: clamp(2.3rem, 3.6vw, 3.25rem); margin-bottom: 1.1rem; }
@@ -1021,7 +1031,7 @@ body {
 .rd-center { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
 .rd-center + .rd-center { border-top: 1px solid var(--c-line); }
 .rd-center__name { font-weight: 700; color: var(--c-ink); line-height: 1.3; }
-.rd-center__addr { font-size: .9rem; color: var(--c-mute); line-height: 1.4; margin-top: 2px; }
+.rd-center__addr { font-size: .95rem; color: var(--c-mute); line-height: 1.4; margin-top: 2px; }
 .rd-call {
   flex-shrink: 0; display: inline-flex; align-items: center; gap: .4rem;
   min-height: 44px; padding: 0 .95rem; border-radius: 999px;
@@ -1029,7 +1039,7 @@ body {
   white-space: nowrap;
 }
 .rd-call:hover { background: #FADCDA; color: var(--c-coral-deep); }
-.rd-chips__hours { font-size: .88rem; color: var(--c-mute); padding: 4px 0 10px; border-top: 1px solid var(--c-line); }
+.rd-chips__hours { font-size: .95rem; color: var(--c-mute); padding: 4px 0 10px; border-top: 1px solid var(--c-line); }
 
 /* ---- Photo + text split ---- */
 .rd-split { display: grid; gap: 28px; align-items: center; }
@@ -1144,7 +1154,7 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 .rd-city__state { display: block; font-size: .9rem; font-weight: 600; color: var(--c-mute); }
 .rd-city h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.5rem; letter-spacing: -0.02em; line-height: 1.15; }
 .rd-city .rd-center__name a { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-teal-bright); }
-.rd-city__hours { font-size: .9rem; color: var(--c-mute); padding: 10px 0 14px; border-top: 1px solid var(--c-line); }
+.rd-city__hours { font-size: .95rem; color: var(--c-mute); padding: 10px 0 14px; border-top: 1px solid var(--c-line); }
 @media (min-width: 768px) {
   .rd-cities { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
   .rd-city { padding: 12px 24px 8px; }
@@ -1224,7 +1234,7 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 .rd-ticker { background: #08424C; border-radius: 20px; padding: 18px 0; }
 
 /* Shared location cards (old beta style, one card per center): home and every page that lists centers */
-.rd-home-hrs { font-size: .86rem; font-weight: 600; color: var(--c-teal-deep); margin-top: 2px; }
+.rd-home-hrs { font-size: .95rem; font-weight: 600; color: var(--c-teal-deep); margin-top: 2px; }
 .rd-home-locs { display: grid; gap: 20px; }
 .rd-home-loc {
   position: relative; display: flex; flex-direction: column;
@@ -1242,7 +1252,7 @@ details[open] > summary .rd-plus { transform: rotate(45deg); background: var(--c
 .rd-home-loc__name a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
 .rd-home-loc__name a:focus-visible { outline: none; box-shadow: none; }
 .rd-home-loc:focus-within { box-shadow: 0 0 0 3px var(--c-teal-bright); }
-.rd-home-loc__addr { margin-top: 8px; font-size: .92rem; line-height: 1.5; color: var(--c-ink-soft); }
+.rd-home-loc__addr { margin-top: 8px; font-size: 1rem; line-height: 1.5; color: var(--c-ink-soft); }
 .rd-home-loc .rd-home-hrs { margin-bottom: 18px; }
 .rd-home-loc__call {
   position: relative; z-index: 1; margin-top: auto; padding-top: 14px; min-height: 48px;
