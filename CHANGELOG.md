@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Chore
 
+- plain placeholders at six retired file names
+
+
+## [Unreleased] &mdash; 2026-12-28
+
+### Chore
+
 - take three photos out of the gallery
 
 
