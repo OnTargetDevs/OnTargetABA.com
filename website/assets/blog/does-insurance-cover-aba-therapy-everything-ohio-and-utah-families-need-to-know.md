@@ -26,7 +26,7 @@ Yes. Ohio's Medicaid program covers ABA therapy for eligible children, and On Ta
 
 ## Will insurance cover ABA without an autism diagnosis?
 
-Almost never. Insurance coverage for ABA therapy requires a formal autism spectrum disorder (ASD) diagnosis from a licensed clinician, and the therapy has to be deemed medically necessary. On Target ABA offers on-site autism evaluations, so families don't have to wait for a separate facility.
+Almost never. Insurance coverage for ABA therapy requires a formal autism spectrum disorder (ASD) diagnosis from a licensed clinician, and the therapy has to be deemed medically necessary. On Target ABA offers autism evaluations, so families don't have to wait for a separate facility.
 
 ## Can we afford this?
 

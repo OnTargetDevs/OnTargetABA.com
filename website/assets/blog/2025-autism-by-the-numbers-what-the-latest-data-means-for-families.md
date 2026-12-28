@@ -50,7 +50,7 @@ On age of diagnosis, the 2025 report offers little reassurance. The average is s
 
 Signs often appear before age 2, and a specialist can reliably diagnose autism by age 2. A child diagnosed at 5 has already lost years of potential early intervention, and that window closes a little more each month. What usually stands between a timely diagnosis and a late one is awareness, access and urgency, among parents and in the pediatric and educational systems that see young children.
 
-That is why the [2025 report's emphasis on early identification](/early-intervention-autism-program) matters, and why On Target ABA offers on-site autism evaluations to shorten the time between a family's first concern and a diagnosis.
+That is why the [2025 report's emphasis on early identification](/early-intervention-autism-program) matters, and why On Target ABA offers autism evaluations to shorten the time between a family's first concern and a diagnosis.
 
 ## Co-occurring conditions and healthcare gaps
 

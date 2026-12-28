@@ -22,7 +22,7 @@ Get on several providers' lists at once and ask each one about a cancellation li
 
 ## How can I get ABA therapy without a long waitlist?
 
-Look for a provider built around fast access. On Target ABA serves children ages 2 to 14 across Ohio and Utah, accepts Medicaid and most major insurance plans, and offers on-site autism evaluations at our centers. Most of our families begin therapy within weeks.
+Look for a provider built around fast access. On Target ABA serves children ages 2 to 14 across Ohio and Utah, accepts Medicaid and most major insurance plans, and offers autism evaluations. Most of our families begin therapy within weeks.
 
 ## When you've just been told to wait
 
@@ -82,7 +82,7 @@ Those feelings are valid. Researching, planning, and taking action while you wai
 
 On Target ABA exists to close the gap between diagnosis and treatment. We serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio, and we accept Medicaid and most major insurance plans. Most families begin therapy within weeks of contacting us.
 
-We also offer on-site autism evaluations at our centers, so you don't have to wait for a separate facility to assess your child before therapy starts.
+We also offer autism evaluations, so you don't have to wait for a separate facility to assess your child before therapy starts.
 
 - [Learn how our intake process works](/pre-intake-form)
 - [Read about how long ABA therapy takes to work](/blog/posts/how-long-does-it-take-for-aba-therapy-to-work)
