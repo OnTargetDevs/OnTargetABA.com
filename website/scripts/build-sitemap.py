@@ -91,6 +91,8 @@ STATIC_PAGES = [
     ("/aba-vs-occupational-therapy", "0.7", "monthly"),
     ("/cost-of-autism-evaluation", "0.7", "monthly"),
     ("/how-long-does-aba-therapy-take", "0.7", "monthly"),
+    ("/aba-therapy-cost", "0.7", "monthly"),
+    ("/your-first-visit", "0.7", "monthly"),
     ("/aba-for-toddlers", "0.8", "monthly"),
     ("/aba-for-preschoolers", "0.8", "monthly"),
     ("/aba-for-school-age", "0.8", "monthly"),
