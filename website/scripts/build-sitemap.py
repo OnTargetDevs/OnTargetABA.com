@@ -42,6 +42,7 @@ STATIC_PAGES = [
     ("/murray-utah",                      "0.85", "weekly"),
     ("/mayfield-ohio",                    "0.85", "weekly"),
     ("/brooklyn-ohio",                    "0.85", "weekly"),
+    ("/nela-park-ohio",                    "0.85", "weekly"),
     ("/gahanna-ohio",                     "0.85", "weekly"),
     ("/reynoldsburg-ohio",                "0.85", "weekly"),
     ("/locations",                        "0.8",  "monthly"),
