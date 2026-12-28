@@ -18,7 +18,7 @@ Yes. On Target ABA serves children ages 2 to 14 across Ohio and Utah. Therapy ha
 
 ## What is On Target ABA?
 
-On Target ABA provides personalized, evidence-based ABA therapy for autistic children. We offer on-site autism evaluations, and we accept most major insurance plans and Medicaid. Each child's program is built around four skill areas: communication, social and play skills, emotional regulation, and positive behavior support.
+On Target ABA provides personalized, evidence-based ABA therapy for autistic children. We offer autism evaluations, and we accept most major insurance plans and Medicaid. Each child's program is built around four skill areas: communication, social and play skills, emotional regulation, and positive behavior support.
 
 ## How does ABA therapy handle challenging behavior like property destruction?
 
@@ -122,7 +122,7 @@ Families remember moments like these for decades, and they are why we do this wo
 
 If you want to learn more about ABA therapy, or you have concerns about your child's development and are not sure what to do next, we are here to help.
 
-On Target ABA offers on-site autism evaluations, and we accept most major insurance plans and Medicaid. We serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio.
+On Target ABA offers autism evaluations, and we accept most major insurance plans and Medicaid. We serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio.
 
 Reach out. The first conversation is free.
 

@@ -26,7 +26,7 @@ Two people usually share the work. The BCBA (Board Certified Behavior Analyst) a
 
 ## How do I start ABA therapy in Ohio?
 
-On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. Call us, fill out the contact form at ontargetaba.com or send us an email; no referral is required, and you don't need a diagnosis first because we do on-site autism evaluations. Ohio has an autism insurance mandate, and our intake team checks your coverage before your child begins.
+On Target ABA serves children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. Call us, fill out the contact form at ontargetaba.com or send us an email; no referral is required, and you don't need a diagnosis first because we do autism evaluations. Ohio has an autism insurance mandate, and our intake team checks your coverage before your child begins.
 
 ## The questions families ask first
 
@@ -136,7 +136,7 @@ At On Target ABA, our intake team handles insurance verification and prior autho
 
 ## Can my child start ABA therapy without a diagnosis?
 
-You don't need a formal diagnosis to contact us. On Target ABA offers on-site autism evaluations, so if your child hasn't been diagnosed yet, we can do the evaluation ourselves and you won't wait months on a hospital waitlist. Contact us and we'll schedule it and go from there.
+You don't need a formal diagnosis to contact us. On Target ABA offers autism evaluations, so if your child hasn't been diagnosed yet, we can do the evaluation ourselves and you won't wait months on a hospital waitlist. Contact us and we'll schedule it and go from there.
 
 Because we handle evaluation and therapy in one place, many families get from first concern to first session much faster than through traditional referrals.
 
@@ -176,7 +176,7 @@ Yes, most major insurance plans and Medicaid. Our intake team handles verificati
 
 ### Do I need a diagnosis to contact On Target ABA?
 
-No. We offer on-site autism evaluations, so contact us wherever you are in the diagnostic process.
+No. We offer autism evaluations, so contact us wherever you are in the diagnostic process.
 
 ### What is the difference between an RBT and a BCBA?
 

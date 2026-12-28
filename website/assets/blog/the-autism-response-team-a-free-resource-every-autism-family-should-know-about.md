@@ -153,7 +153,7 @@ From there, the questions to ask any prospective ABA provider include:
 * Does the provider accept our insurance?
 * How long is the typical wait time to begin services?
 
-At On Target ABA, we serve families across Ohio and Utah and are happy to answer all of these questions directly. We accept most major insurance plans and Medicaid, offer on-site autism evaluations, and most families begin therapy within weeks of reaching out.
+At On Target ABA, we serve families across Ohio and Utah and are happy to answer all of these questions directly. We accept most major insurance plans and Medicaid, offer autism evaluations, and most families begin therapy within weeks of reaching out.
 
 ### Additional Autism Speaks Resources Worth Knowing
 
