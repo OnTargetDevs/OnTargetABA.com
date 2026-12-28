@@ -713,6 +713,20 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("Resources", None), ("How Long Does ABA Take", None)],
         "primary_type": "Article",
     },
+    "aba-therapy-cost.html": {
+        "title": 'What ABA therapy costs and how insurance pays | On Target ABA',
+        "desc": 'How insurance pays for ABA therapy, what documents you need, and what to do if your plan does not cover it. A plain guide for parents in Ohio and Utah.',
+        "keywords": "",
+        "crumbs": [("Home", "index.html"), ("Resources", None), ("ABA Therapy Cost", None)],
+        "primary_type": "Article",
+    },
+    "your-first-visit.html": {
+        "title": 'Your First Visit to On Target ABA, Step by Step | On Target ABA',
+        "desc": 'From the first call to the first session: the tour, the screening, the evaluation and the assessment, explained step by step.',
+        "keywords": "",
+        "crumbs": [("Home", "index.html"), ("Resources", None), ("Your First Visit", None)],
+        "primary_type": "Article",
+    },
     "aba-for-toddlers.html": {
         "title": 'ABA Therapy for Toddlers (Ages 2 to 3) | On Target ABA',
         "desc": 'Play-based, one-to-one ABA therapy for toddlers ages 2 to 3 in Ohio and Utah. Why starting early matters. Short or no wait times, and we check your insurance.',
@@ -851,6 +865,8 @@ ARTICLE_DATES = {
     "aba-vs-occupational-therapy.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-04"},
     "cost-of-autism-evaluation.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-04"},
     "how-long-does-aba-therapy-take.html": {"datePublished": "2026-06-17", "dateModified": "2026-12-03"},
+    "aba-therapy-cost.html": {"datePublished": "2026-12-28", "dateModified": "2026-12-28"},
+    "your-first-visit.html": {"datePublished": "2026-12-28", "dateModified": "2026-12-28"},
 }
 
 H1_RE = re.compile(r"<h1\b[^>]*>([\s\S]*?)</h1>", re.I)
