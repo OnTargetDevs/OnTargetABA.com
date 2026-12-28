@@ -117,7 +117,7 @@ What happens after?
 
 Following the diagnostic evaluation, the team should provide the family with comprehensive feedback, including a written report that fully explains all test results. This feedback session and report should be presented in understandable language. If autism is diagnosed, that report is the key document for accessing ABA therapy and other services.
 
-On Target ABA offers on-site autism evaluations. For families in Ohio and Utah, you do not need to navigate a long referral chain or wait months for a clinic appointment. Contact us directly to learn about our evaluation process.
+On Target ABA offers autism evaluations. For families in Ohio and Utah, you do not need to navigate a long referral chain or wait months for a clinic appointment. Contact us directly to learn about our evaluation process.
 
 ### Step 6: Download the Free Resources
 
@@ -196,7 +196,7 @@ A negative result is not a failed process. It provides clarity and may point tow
 
 **Q: How long does the evaluation process take?**
 
-This varies significantly by provider and location. Hospital-based developmental clinics often have long waitlists. On Target ABA offers on-site evaluations in Ohio and Utah, which can significantly reduce the time between first concern and first answer.
+This varies significantly by provider and location. Hospital-based developmental clinics often have long waitlists. On Target ABA offers autism evaluations in Ohio and Utah, which can significantly reduce the time between first concern and first answer.
 
 **Q: What does ABA therapy cost, and does insurance cover it?**
 
@@ -204,7 +204,7 @@ ABA therapy is covered by most major insurance plans and Medicaid in Ohio and Ut
 
 ---
 
-_On Target ABA serves children ages 2–14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid and offer on-site autism evaluations._
+_On Target ABA serves children ages 2–14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid and offer autism evaluations._
 
 [→ Contact us to take the first step toward evaluation and therapy](/contact)
 [→ Access the Autism Speaks First Concern to Action Tool Kit at autismspeaks.org](https://www.autismspeaks.org/first-concern-action)

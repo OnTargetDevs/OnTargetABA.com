@@ -186,4 +186,4 @@ Autism Speaks has resources on autism in women and girls, including signs, evalu
 
 ---
 
-_At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid. We offer on-site autism evaluations._
+_At On Target ABA, we serve children ages 2 to 14 with ABA therapy at our centers in Ohio and Utah, and at home and school in Ohio. We accept most major insurance plans and Medicaid. We offer autism evaluations._
