@@ -116,7 +116,7 @@ Barriers to Early Screening — and How to Overcome Them
 
 Despite the evidence and the recommendations, many children still don’t receive early screening or timely evaluation. Here are the most common barriers — and how families can work around them:
 
-**“My pediatrician says to wait and see.”** This is one of the most frustrating responses parents receive. If you have genuine concerns, you are not obligated to wait. You can request a formal screening using the [M-CHAT-R](https://www.autismspeaks.org/screen-your-child). You can ask for a referral to a developmental pediatrician. You can seek a second opinion. And you can contact ABA providers or evaluation centers directly — many, including On Target ABA, offer on-site evaluations without requiring a pediatrician referral.
+**“My pediatrician says to wait and see.”** This is one of the most frustrating responses parents receive. If you have genuine concerns, you are not obligated to wait. You can request a formal screening using the [M-CHAT-R](https://www.autismspeaks.org/screen-your-child). You can ask for a referral to a developmental pediatrician. You can seek a second opinion. And you can contact ABA providers or evaluation centers directly — many, including On Target ABA, offer autism evaluations without requiring a pediatrician referral.
 
 **“The waitlist for evaluations is months long.”** This is a real and significant barrier in many communities. While you wait, there are steps you can take: contact your state’s Early Intervention program (in Ohio, Help Me Grow; in Utah, Baby Watch Early Intervention), which provides free evaluations and services for children under 3 regardless of diagnosis. Ask your pediatrician for a speech therapy referral — speech therapy does not require an autism diagnosis and can begin immediately. Contact ABA providers about their evaluation processes — some can conduct evaluations more quickly than hospital-based developmental clinics.
 
@@ -124,9 +124,9 @@ Despite the evidence and the recommendations, many children still don’t receiv
 
 **“I’m worried about what the diagnosis might mean.”** A diagnosis is not a ceiling. It is a door. It gives your child access to services, support, and a team of professionals who understand how their brain works and how to help them grow. Many parents describe the diagnosis as a relief — finally having language for what they had been observing, and a path forward.
 
-On Target ABA: On-Site Evaluations for Ohio and Utah Families
+On Target ABA: Autism Evaluations for Ohio and Utah Families
 
-At [On Target ABA](/about), we believe that every family deserves answers as quickly as possible. That’s why we offer on-site autism evaluations — eliminating the need for families to navigate multiple referral chains or wait months for an appointment at an overloaded clinic.
+At [On Target ABA](/about), we believe that every family deserves answers as quickly as possible. That’s why we offer autism evaluations — eliminating the need for families to navigate multiple referral chains or wait months for an appointment at an overloaded clinic.
 
 Our evaluation process is thorough, individualized, and conducted by qualified professionals who understand autism across the full spectrum. We work with families from the very first contact to ensure they understand each step of the process, what to expect, and what comes next.
 
