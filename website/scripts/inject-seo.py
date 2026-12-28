@@ -210,7 +210,7 @@ ORG_LD = {
             "@type": "MedicalClinic",
             "@id": f"{SITE}/#clinic-nelapark",
             "name": "On Target ABA Nela Park (Cleveland)",
-            "url": f"{SITE}/cleveland",
+            "url": f"{SITE}/nela-park-ohio",
             "telephone": "+1-216-343-1198",
             "image": f"{SITE}/assets/images/logo-2026.png",
             "openingHours": "Mo-Fr 08:00-17:00",
@@ -403,6 +403,14 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Brooklyn (Ridge Park)", None)],
         "primary_type": "LocalLocation",
         "clinics": ["clinic-ridgepark"],
+    },
+    "nela-park-ohio.html": {
+        "title": "ABA Therapy at Nela Park, East Cleveland | On Target ABA",
+        "desc": "Our East Cleveland center is in Building 329 on the Nela Park campus. See photos, hours and directions, and book a tour. Call (216) 343-1198.",
+        "keywords": "",
+        "crumbs": [("Home", "index.html"), ("Locations", "locations.html"), ("Nela Park", None)],
+        "primary_type": "LocalLocation",
+        "clinics": ["clinic-nelapark"],
     },
     "gahanna-ohio.html": {
         "title": "ABA Therapy in Gahanna, Ohio | On Target ABA",

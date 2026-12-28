@@ -197,6 +197,20 @@
         null
       ]
     ],
+    "/nela-park-ohio": [
+      [
+        "Home",
+        "/"
+      ],
+      [
+        "Locations",
+        "/locations"
+      ],
+      [
+        "Nela Park",
+        null
+      ]
+    ],
     "/brooklyn-ohio": [
       [
         "Home",
@@ -795,6 +809,7 @@
     "/murray-utah": "Locations",
     "/mayfield-ohio": "Locations",
     "/brooklyn-ohio": "Locations",
+    "/nela-park-ohio": "Locations",
     "/gahanna-ohio": "Locations",
     "/reynoldsburg-ohio": "Locations",
     "/faqs": "FAQs",
