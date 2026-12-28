@@ -615,6 +615,13 @@ SEO_PAGES = {
         "primary_type": "WebPage",
         "clinics": ["clinic-airport-schoolage", "clinic-airport-earlylearners", "clinic-reynoldsburg"],
     },
+    "insurance-ohio-plans.html": {
+        "title": 'Ohio insurance plans and ABA therapy | On Target ABA',
+        "desc": 'Buckeye, Molina Medicaid or Medical Mutual card? See what each means for ABA therapy with us in Ohio, what to have ready, and how the check works.',
+        "keywords": "",
+        "crumbs": [("Home", "index.html"), ("Insurance", "insurance.html"), ("Ohio plans", None)],
+        "primary_type": "WebPage",
+    },
     "insurance-aetna.html": {
         "title": 'Aetna ABA Therapy in Ohio and Utah | On Target ABA',
         "desc": 'On Target ABA accepts Aetna in Ohio and Utah. We call Aetna, check what your plan covers for ABA therapy, and handle the paperwork.',
