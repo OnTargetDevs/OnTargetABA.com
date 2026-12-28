@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- four sentences no longer say CareSource is accepted
+
+
+## [Unreleased] &mdash; 2026-12-28
+
+### Fixed
+
 - Worthington is closed, old addresses lead to the Columbus page
 
 
