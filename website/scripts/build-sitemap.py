@@ -83,6 +83,7 @@ STATIC_PAGES = [
     ("/insurance-united-healthcare", "0.75", "monthly"),
     ("/insurance-medicaid-utah", "0.8", "monthly"),
     ("/insurance-medicaid-ohio", "0.8", "monthly"),
+    ("/insurance-caresource", "0.75", "monthly"),
     ("/autism-scholarship-program-ohio", "0.7", "monthly"),
     ("/signs-of-autism-in-toddlers", "0.7", "monthly"),
     ("/signs-of-autism-in-girls", "0.7", "monthly"),
