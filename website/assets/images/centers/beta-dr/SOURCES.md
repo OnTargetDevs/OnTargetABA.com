@@ -15,7 +15,6 @@ Gallery sizes are 640 and 1280 px wide; the lobby photo (08) was only 640x480, s
 | `beta-dr-play-structure-slides-640/-1280` | 06 | gallery |
 | `beta-dr-play-structure-ring-440/-880` | 06, square crop | mayfield-ohio.html, "What is the Mayfield center like?" ring |
 | `beta-dr-pretend-play-kitchen-640/-1280` | 02 | gallery |
-| `beta-dr-group-room-cubbies-640/-1280` | 10 | gallery |
 | `beta-dr-hallway-work-tables-640/-1280` | 04 | gallery |
 | `beta-dr-play-gym-slides-sunlight-640/-1280` | 01 | gallery |
 | `beta-dr-reception-desk-640/-1280` | 09 | gallery, cleveland.html location cards |

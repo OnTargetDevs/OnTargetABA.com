@@ -9,7 +9,6 @@ Converted with Pillow: EXIF orientation applied, optional crop, WebP quality 78,
 |---|---|---|---|
 | `beta-dr/beta-dr-front-desk-theme-day` | 0660 | 2026-07-27 | right 20% (desk papers, radio label) |
 | `gahanna/gahanna-gym-swings-climbing-wall` | 0076 | 2025-07-31 |  |
-| `gahanna/gahanna-gym-swing-frame-play-tower` | 0121 | 2025-08-14 |  |
 | `gahanna/gahanna-motor-room-soft-blocks` | 0131 | 2025-08-14 |  |
 | `gahanna/gahanna-motor-room-trampoline-trikes` | 0126 | 2025-08-14 |  |
 | `gahanna/gahanna-ride-on-parking` | 0132 | 2025-08-14 |  |
@@ -31,7 +30,6 @@ Converted with Pillow: EXIF orientation applied, optional crop, WebP quality 78,
 | `reynoldsburg/reynoldsburg-sensory-room-clubhouse` | 0823 | 2026-10-19 |  |
 | `reynoldsburg/reynoldsburg-water-table` | 0822 | 2026-10-19 |  |
 | `reynoldsburg/reynoldsburg-group-room-kitchen` | 0821 | 2026-10-19 |  |
-| `reynoldsburg/reynoldsburg-work-room` | 0820 | 2026-10-19 |  |
 | `reynoldsburg/reynoldsburg-waiting-chairs` | 0819 | 2026-10-19 |  |
 | `reynoldsburg/reynoldsburg-meeting-room` | 0816 | 2026-10-19 |  |
 | `nela-park/nela-park-gym-slide-climber` | 0534 | 2026-06-09 |  |
