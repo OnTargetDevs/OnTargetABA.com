@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-29
+
+### Added
+
+- our own rooms in place of one repeated photo on seven pages
+
+
 ## [Unreleased] &mdash; 2026-12-28
 
 ### Added
