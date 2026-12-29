@@ -1,4 +1,4 @@
-"""Soft headline font from Fraunces (SIL OFL 1.1): soft axis at its end, thinner parts thickened, every corner rounded, calm f and j.
+"""Soft headline font from Fraunces (SIL OFL 1.1): soft axis at its end, thinner parts thickened, every corner rounded, calm f, j and J.
 usage: build.py   writes ontarget-soft-600.woff2 and .ttf. Name "On Target Soft": not Fraunces, and no other maker's name."""
 import math, os
 from fontTools import subset
@@ -73,23 +73,25 @@ o = subset.Options(); o.layout_features = ["kern", "mark", "mkmk", "ccmp"]; o.gl
 s = subset.Subsetter(o); s.populate(text=CHARS); s.subset(f)
 f = instantiateVariableFont(f, {"opsz": OPSZ, "wght": WGHT, "SOFT": 100, "WONK": 0})
 gs, cmap, new = f.getGlyphSet(), f.getBestCmap(), {}
-# Fraunces curls its f and j; both come from Literata, scaled so that bar and height match
+# Fraunces curls its f, j and J; all three come from Literata, scaled so that bar and height match
 lit = instantiateVariableFont(TTFont("src/Literata-VF.ttf"), {"opsz": 36, "wght": WGHT}); lgs, lcmap = lit.getGlyphSet(), lit.getBestCmap()
 k = 0.91*f["head"].unitsPerEm/lit["head"].unitsPerEm
-CALM = {cmap[ord(ch)]: lcmap[ord(ch)] for ch in "fj"}
+CALM = {cmap[ord(ch)]: lcmap[ord(ch)] for ch in "fjJ&"}
+top = lambda s, n: max(y for c in flat(s, n) for _, y in c)
+kJ = top(gs, cmap[ord("H")])/top(lgs, lcmap[ord("H")])  # capitals have their own height
 for g in f.getGlyphOrder():
     own = CALM.get(g)
-    c = flat(lgs, own, k) if own else flat(gs, g)
+    kk = kJ if g in (cmap[ord("J")], cmap[ord("&")]) else k; c = flat(lgs, own, kk) if own else flat(gs, g)
     if not c: continue
     new[g] = draw(soften(shape(c)), GROW)
-    if own: f["hmtx"][g] = (round(lit["hmtx"][own][0]*k), 0)
+    if own: f["hmtx"][g] = (round(lit["hmtx"][own][0]*kk), 0)
 for g, gl in new.items():
     f["glyf"][g] = gl; gl.recalcBounds(f["glyf"]); f["hmtx"][g] = (f["hmtx"][g][0] + 2*GROW, gl.xMin)
 for r in f["name"].names[:]:
     if r.nameID in (0, 13, 14): continue
     f["name"].removeNames(nameID=r.nameID)
-for i, v in {1: "On Target Soft", 2: "Regular", 3: "On Target Soft 1.1 2026-12-29", 4: "On Target Soft", 5: "Version 1.100", 6: "OnTargetSoft",
-             10: "Changed from Fraunces by The Fraunces Project Authors (SIL OFL 1.1); the letters f and j from Literata (SIL OFL 1.1)."}.items(): f["name"].setName(v, i, 3, 1, 0x409)
+for i, v in {1: "On Target Soft", 2: "Regular", 3: "On Target Soft 1.2 2026-12-29", 4: "On Target Soft", 5: "Version 1.200", 6: "OnTargetSoft",
+             10: "Changed from Fraunces by The Fraunces Project Authors (SIL OFL 1.1); the letters f, j, J and the & from Literata (SIL OFL 1.1)."}.items(): f["name"].setName(v, i, 3, 1, 0x409)
 for t in ("STAT", "avar", "gasp", "fpgm", "prep", "cvt ", "DSIG", "MVAR", "HVAR"): 
     if t in f: del f[t]
 f["OS/2"].usWeightClass = 600; f.save("ontarget-soft-600.ttf"); f.flavor = "woff2"; f.save("ontarget-soft-600.woff2")

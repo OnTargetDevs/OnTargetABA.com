@@ -1,4 +1,4 @@
-On Target Soft: changed from Fraunces, Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces); the letters f and j are from Literata, see below.
+On Target Soft: changed from Fraunces, Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces); the letters f, j, J and the & are from Literata, see below.
 
 Copyright 2018 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces)
 
