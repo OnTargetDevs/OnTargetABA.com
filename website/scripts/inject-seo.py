@@ -622,6 +622,13 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("Insurance", "insurance.html"), ("Aetna", None)],
         "primary_type": "WebPage",
     },
+    "insurance-caresource.html": {
+        "title": 'CareSource and ABA therapy in Ohio | On Target ABA',
+        "desc": 'Have a CareSource card? See what to have ready, how to find out what your plan covers, and call us to go through your options in Cleveland and Columbus.',
+        "keywords": "",
+        "crumbs": [("Home", "index.html"), ("Insurance", "insurance.html"), ("CareSource", None)],
+        "primary_type": "WebPage",
+    },
     "insurance-anthem.html": {
         "title": 'Anthem Insurance and ABA Therapy | On Target ABA',
         "desc": "Have an Anthem plan? Call our intake team and we will check your child's coverage for ABA therapy.",
