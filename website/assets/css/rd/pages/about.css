@@ -10,7 +10,7 @@
 /* "Why we started": the turn sentence carries the weight the old h3 had */
 .rd-about-turn { display: block; margin-top: 6px; font-weight: 700; color: var(--c-ink); }
 .rd-about-why { margin: 0; width: min(68vw, 260px); }
-.rd-about-why img { display: block; width: 100%; height: auto; border-radius: 50%; box-shadow: 0 0 0 8px var(--c-paper), 0 0 0 11px var(--c-teal-bright), var(--shadow-soft); }
+.rd-about-why img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 8px var(--c-paper), 0 0 0 11px var(--c-teal-bright), var(--shadow-soft); }
 @media (min-width: 768px) { .rd-about-why { width: 100%; max-width: 400px; } }
 
 /* Mission + values on one dark band */
