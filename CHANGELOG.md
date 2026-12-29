@@ -18,6 +18,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased] &mdash; 2026-12-29
 
+### Fixed
+
+- replace the field photo on four pages with our own rooms and a family at home
+
+
+## [Unreleased] &mdash; 2026-12-29
+
 ### Added
 
 - our own rooms in place of one repeated photo on seven pages
