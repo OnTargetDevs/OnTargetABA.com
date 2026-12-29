@@ -79,6 +79,7 @@ STATIC_PAGES = [
     ("/cleveland", "0.85", "monthly"),
     ("/columbus", "0.85", "monthly"),
     ("/insurance-aetna", "0.75", "monthly"),
+    ("/insurance-ohio-plans", "0.75", "monthly"),
     ("/insurance-anthem", "0.75", "monthly"),
     ("/insurance-united-healthcare", "0.75", "monthly"),
     ("/insurance-medicaid-utah", "0.8", "monthly"),
