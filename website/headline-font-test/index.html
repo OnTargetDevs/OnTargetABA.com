@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Headline fonts side by side (test page)</title>
+<link rel="stylesheet" href="/assets/css/app.css">
+<style>
+@font-face{font-family:'On Target Soft';src:url('ontarget-soft-600.woff2') format('woff2');font-weight:400 800;font-display:block}
+body{background:#fffaf3;color:#24382f;font-family:'Plus Jakarta Sans',system-ui,sans-serif;margin:0}
+main{max-width:1240px;margin:0 auto;padding:24px 16px 56px}
+.lead{max-width:62ch;margin:.5rem 0 1.5rem;line-height:1.6}
+.pair{display:grid;gap:20px}
+@media(min-width:900px){.pair{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid #e7dfd2;border-radius:18px;padding:22px;min-width:0}
+.tag{display:inline-block;font-weight:700;font-size:15px;color:#2f8a64;background:#eaf5ef;border-radius:99px;padding:6px 14px;margin-bottom:16px}
+.now{color:#6b5a3a;background:#f6eedf}
+.big{font-size:clamp(34px,4.1vw,54px);line-height:1.08;margin:0 0 18px;font-weight:600;letter-spacing:-.01em;overflow-wrap:break-word}
+.mid{font-size:clamp(24px,2.4vw,32px);line-height:1.2;margin:0 0 10px;font-weight:600}
+.small{font-size:20px;line-height:1.3;margin:0 0 6px;font-weight:600}
+.abc{font-size:22px;line-height:1.5;margin:16px 0 0;overflow-wrap:anywhere;color:#1c3b2f}
+.card p{line-height:1.6;margin:0 0 16px}
+.f1 .h{font-family:'Fraunces',Georgia,serif}.f2 .h{font-family:'On Target Soft',Georgia,serif}
+.plain{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:700}
+.links{display:grid;gap:12px;margin-top:12px}
+@media(min-width:700px){.links{grid-template-columns:repeat(3,1fr)}}
+.links a{display:block;min-height:44px;background:#fff;border:1px solid #cfe5da;border-radius:14px;padding:14px 16px;color:#1f6a4b;font-weight:700;text-decoration:none}
+.links span{display:block;font-weight:400;color:#4a5b53;font-size:15px;margin-top:4px}
+</style>
+</head>
+<body>
+<main>
+<h1 class="plain" style="font-size:28px;margin:0">Headline fonts side by side</h1>
+<p class="lead">Test page. Nothing on the website has changed. First the font we use today, then our own softer one, with the same headlines.</p>
+<div class="pair">
+<section class="card f1"><span class="tag now">Fraunces, today</span>
+<h2 class="big h">Your child&rsquo;s progress can&rsquo;t wait for a spot to open.</h2>
+<p>ABA therapy and autism evaluations in Ohio and Utah.</p>
+<h3 class="mid h">Success looks like your child&hellip;</h3>
+<h4 class="small h">Where are your ABA therapy centers?</h4>
+<h4 class="small h">Do you take my insurance?</h4>
+<p class="abc h">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz 0123456789 &amp; ? !</p>
+</section>
+<section class="card f2"><span class="tag">On Target Soft, our own</span>
+<h2 class="big h">Your child&rsquo;s progress can&rsquo;t wait for a spot to open.</h2>
+<p>ABA therapy and autism evaluations in Ohio and Utah.</p>
+<h3 class="mid h">Success looks like your child&hellip;</h3>
+<h4 class="small h">Where are your ABA therapy centers?</h4>
+<h4 class="small h">Do you take my insurance?</h4>
+<p class="abc h">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz 0123456789 &amp; ? !</p>
+</section>
+</div>
+<h2 class="plain" style="font-size:22px;margin:36px 0 4px">The three paid fonts</h2>
+<p class="lead" style="margin-bottom:0">We have no license for these, so they are not shown here. Each link opens a page with real samples.</p>
+<div class="links">
+<a href="https://fonts.adobe.com/fonts/gelica" target="_blank" rel="noopener">Gelica<span>Samples at Adobe Fonts</span></a>
+<a href="https://fonts.adobe.com/fonts/new-spirit" target="_blank" rel="noopener">New Spirit<span>Samples at Adobe Fonts</span></a>
+<a href="https://p22.com/fonts/mackinac/" target="_blank" rel="noopener">P22 Mackinac<span>Samples from the maker</span></a>
+</div>
+<p style="margin-top:32px;font-size:15px;color:#4a5b53">On Target Soft is changed from Fraunces. Both are free to use under the <a href="OFL.txt" style="color:#1f6a4b">SIL Open Font License</a>.</p>
+</main>
+</body>
+</html>
