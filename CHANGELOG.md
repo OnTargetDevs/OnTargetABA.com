@@ -16,6 +16,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-30
+
+### Added
+
+- llms.txt matches the pages
+- use one credit line for parent reviews
+
+
 ## [Unreleased] &mdash; 2026-12-29
 
 ### Fixed
