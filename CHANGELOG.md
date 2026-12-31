@@ -20,6 +20,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- four new photos on three pages
+
+
+## [Unreleased] &mdash; 2026-12-31
+
+### Added
+
 - hold the Utah page until its pay range is confirmed
 - Ohio pay range and bonus sentence on the Ohio BCBA jobs page
 - one BCBA jobs page per state, the shared page becomes the overview
