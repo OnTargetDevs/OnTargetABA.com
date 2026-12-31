@@ -1,0 +1,16 @@
+name: cookie-check
+on:
+  push:
+    branches: ["test/cookie-check-1231"]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright && playwright install --with-deps chromium
+      - run: |
+          for i in $(seq 1 24); do curl -s https://feat-cookie-notice-1231.ontargetaba.pages.dev/assets/js/cookie-notice.js | grep -q "parent domain" && break; sleep 15; done
+          python .github/cookie-check/check.py https://feat-cookie-notice-1231.ontargetaba.pages.dev
