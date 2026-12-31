@@ -1361,3 +1361,10 @@ p a[href^="tel:"], li a[href^="tel:"], .rd-nobr { white-space: nowrap; }
 .ota-lang-m { margin-inline-start: auto; margin-inline-end: .25rem; }
 .ota-lang-m > summary { padding: 0 .4rem; }
 @media (min-width: 1024px) { .ota-lang-m { display: none; } }
+
+/* Cookie notice (assets/js/cookie-notice.js) */
+.ota-cookie { position: fixed; inset-inline: 12px; bottom: 12px; z-index: 45; max-width: 560px; margin-inline: auto; padding: 16px 18px; background: var(--c-paper); color: var(--c-ink); border: 1.5px solid var(--c-line); border-radius: 20px; box-shadow: 0 10px 30px rgba(8,66,76,.18); }
+.ota-cookie p { margin: 0; font-size: 1rem; line-height: 1.5; }
+.ota-cookie a { display: inline-block; padding: 10px 0; margin: -10px 0; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.ota-cookie div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.ota-cookie .btn { min-height: 48px; justify-content: center; }
