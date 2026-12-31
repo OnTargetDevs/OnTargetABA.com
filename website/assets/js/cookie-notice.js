@@ -3,17 +3,17 @@
 (function (w, d) {
   var KEY = 'ota-cookies';
   var T = {
-    en: ['Cookies', 'We use Google cookies to count visits and see which ads bring families to us. Is that OK?', 'Accept', 'No thanks', 'Read more'],
-    es: ['Cookies', 'Usamos cookies de Google para contar las visitas y ver qué anuncios traen a las familias. ¿Está de acuerdo?', 'Aceptar', 'No, gracias', 'Más información'],
-    ar: ['ملفات تعريف الارتباط', 'نستخدم ملفات تعريف الارتباط من Google لإحصاء الزيارات ومعرفة الإعلانات التي تصل بها العائلات إلينا. هل توافق؟', 'موافق', 'لا، شكرًا', 'اقرأ المزيد'],
-    so: ['Kukiyada', 'Waxaan isticmaalnaa kukiyada Google si aan u tirinno booqashooyinka oo aan u ogaanno xayeysiisyada qoysaska noo keena. Ma ogoshahay?', 'Aqbal', 'Maya, mahadsanid', 'Wax badan akhri'],
-    ru: ['Файлы cookie', 'Мы используем файлы cookie Google, чтобы считать посещения и видеть, какая реклама приводит к нам семьи. Вы согласны?', 'Принять', 'Нет, спасибо', 'Подробнее'],
-    'zh-Hans': ['Cookie', '我们使用 Google 的 Cookie 来统计访问量，并了解哪些广告让家庭找到我们。您同意吗？', '接受', '不用了，谢谢', '了解更多'],
-    uk: ['Файли cookie', 'Ми використовуємо файли cookie Google, щоб рахувати відвідування і бачити, яка реклама приводить до нас родини. Ви згодні?', 'Прийняти', 'Ні, дякую', 'Докладніше'],
-    ne: ['कुकीहरू', 'भ्रमणहरू गन्न र कुन विज्ञापनले परिवारहरूलाई हामीकहाँ ल्याउँछ भनी हेर्न हामी Google का कुकीहरू प्रयोग गर्छौं। के यो ठीक छ?', 'स्वीकार गर्नुहोस्', 'होइन, धन्यवाद', 'थप पढ्नुहोस्'],
-    hi: ['कुकीज़', 'विज़िट गिनने और यह देखने के लिए कि कौन से विज्ञापन परिवारों को हम तक लाते हैं, हम Google की कुकीज़ का उपयोग करते हैं। क्या यह ठीक है?', 'स्वीकार करें', 'नहीं, धन्यवाद', 'और पढ़ें'],
-    'pt-BR': ['Cookies', 'Usamos cookies do Google para contar as visitas e ver quais anúncios trazem as famílias até nós. Tudo bem?', 'Aceitar', 'Não, obrigado', 'Saiba mais'],
-    am: ['ኩኪዎች', 'ጉብኝቶችን ለመቁጠር እና የትኞቹ ማስታወቂያዎች ቤተሰቦችን ወደ እኛ እንደሚያመጡ ለማየት የGoogle ኩኪዎችን እንጠቀማለን። ይስማማሉ?', 'እቀበላለሁ', 'አይ፣ አመሰግናለሁ', 'ተጨማሪ ያንብቡ']
+    en: ['Cookies', 'We use Google cookies to count visits and see which ads bring families to us. Is that OK?', 'Accept', 'No thanks', 'About our cookies'],
+    es: ['Cookies', 'Usamos cookies de Google para contar las visitas y ver qué anuncios traen a las familias. ¿Está de acuerdo?', 'Aceptar', 'No, gracias', 'Sobre nuestras cookies'],
+    ar: ['ملفات تعريف الارتباط', 'نستخدم ملفات تعريف الارتباط من Google لإحصاء الزيارات ومعرفة الإعلانات التي تصل بها العائلات إلينا. هل توافق؟', 'موافق', 'لا، شكرًا', 'حول ملفات تعريف الارتباط'],
+    so: ['Kukiyada', 'Waxaan isticmaalnaa kukiyada Google si aan u tirinno booqashooyinka oo aan u ogaanno xayeysiisyada qoysaska noo keena. Ma ogoshahay?', 'Aqbal', 'Maya, mahadsanid', 'Ku saabsan kukiyada'],
+    ru: ['Файлы cookie', 'Мы используем файлы cookie Google, чтобы считать посещения и видеть, какая реклама приводит к нам семьи. Вы согласны?', 'Принять', 'Нет, спасибо', 'О файлах cookie'],
+    'zh-Hans': ['Cookie', '我们使用 Google 的 Cookie 来统计访问量，并了解哪些广告让家庭找到我们。您同意吗？', '接受', '不用了，谢谢', '关于 Cookie'],
+    uk: ['Файли cookie', 'Ми використовуємо файли cookie Google, щоб рахувати відвідування і бачити, яка реклама приводить до нас родини. Ви згодні?', 'Прийняти', 'Ні, дякую', 'Про файли cookie'],
+    ne: ['कुकीहरू', 'भ्रमणहरू गन्न र कुन विज्ञापनले परिवारहरूलाई हामीकहाँ ल्याउँछ भनी हेर्न हामी Google का कुकीहरू प्रयोग गर्छौं। के यो ठीक छ?', 'स्वीकार गर्नुहोस्', 'होइन, धन्यवाद', 'कुकीहरूको बारेमा'],
+    hi: ['कुकीज़', 'विज़िट गिनने और यह देखने के लिए कि कौन से विज्ञापन परिवारों को हम तक लाते हैं, हम Google की कुकीज़ का उपयोग करते हैं। क्या यह ठीक है?', 'स्वीकार करें', 'नहीं, धन्यवाद', 'कुकीज़ के बारे में'],
+    'pt-BR': ['Cookies', 'Usamos cookies do Google para contar as visitas e ver quais anúncios trazem as famílias até nós. Tudo bem?', 'Aceitar', 'Não, obrigado', 'Sobre os cookies'],
+    am: ['ኩኪዎች', 'ጉብኝቶችን ለመቁጠር እና የትኞቹ ማስታወቂያዎች ቤተሰቦችን ወደ እኛ እንደሚያመጡ ለማየት የGoogle ኩኪዎችን እንጠቀማለን። ይስማማሉ?', 'እቀበላለሁ', 'አይ፣ አመሰግናለሁ', 'ስለ ኩኪዎች']
   };
   var box = null, back = null, memory = null;
 
