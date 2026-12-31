@@ -57,6 +57,7 @@ STATIC_PAGES = [
     ("/become-an-rbt",                    "0.65", "monthly"),
     ("/rbt-jobs",                         "0.65", "monthly"),
     ("/bcba-jobs",                        "0.65", "monthly"),
+    ("/bcba-jobs-ohio",                   "0.65", "monthly"),
     ("/why-work-at-on-target-aba",        "0.6",  "monthly"),
     ("/clinical-philosophy",              "0.65", "monthly"),
     ("/meet-the-team",                    "0.7",  "monthly"),

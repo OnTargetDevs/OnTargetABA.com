@@ -477,6 +477,13 @@ SEO_PAGES = {
         "crumbs": [("Home", "index.html"), ("Careers", "careers.html"), ("BCBA Jobs", None)],
         "primary_type": "WebPage",
     },
+    "bcba-jobs-ohio.html": {
+        "title": "BCBA Jobs in Ohio | On Target ABA",
+        "desc": "BCBA jobs in Ohio at On Target ABA: pay, benefits, small caseloads and a supportive team that puts the kids first. Apply today!",
+        "keywords": "BCBA jobs Ohio, board certified behavior analyst jobs Ohio, ABA careers Ohio",
+        "crumbs": [("Home", "index.html"), ("Careers", "careers.html"), ("BCBA Jobs", "bcba-jobs.html"), ("Ohio", None)],
+        "primary_type": "WebPage",
+    },
     "contact.html": {
         "title": "Contact On Target ABA — We'd Love to Hear From You",
         "desc": "Contact On Target ABA for ABA therapy and autism testing. Call (888) 989-5011 or message our friendly team.",
