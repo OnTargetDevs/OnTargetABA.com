@@ -25,6 +25,10 @@
       const store = (k, v) => { try { sessionStorage.setItem('ot_' + k, v); } catch (e) {} try { document.cookie = 'ot_' + k + '=' + encodeURIComponent(v) + ';max-age=7776000;path=/;SameSite=Lax;Secure'; } catch (e) {} };
       const read = (k) => { try { const s = sessionStorage.getItem('ot_' + k); if (s) return s; } catch (e) {} const m = document.cookie.match(new RegExp('(?:^|; )ot_' + k + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : ''; };
       const purge = () => CLICK_KEYS.forEach((k) => { try { sessionStorage.removeItem('ot_' + k); } catch (e) {} try { document.cookie = 'ot_' + k + '=;max-age=0;path=/;SameSite=Lax;Secure'; } catch (e) {} });
+      // "No thanks" in cookie-notice.js: keep no ad source, and drop one an earlier visit left.
+      let no = false;
+      try { no = localStorage.getItem('ota-cookies') === 'no'; } catch (e) {}
+      if (no) { purge(); return out; }
       if (read('v') !== '2') { purge(); store('v', '2'); }
       // Same rule as the portal chat (static/chat_intake/loader.js): the first ad visit's campaign and
       // utm fields stay; a new Google click replaces only the Google click id, and a new Facebook click

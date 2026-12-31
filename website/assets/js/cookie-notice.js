@@ -19,15 +19,17 @@
 
   function answer() { try { return w.localStorage.getItem(KEY) || memory; } catch (e) { return memory; } }
 
-  function dropGoogleCookies() {
+  // Google's cookies and our own ad source (ot_..., set by app.js).
+  function dropCookies() {
     // Google sets them on a parent domain, so try the host and each of its parents.
     var parts = w.location.hostname.split('.'), doms = [''];
     for (var i = 0; i < parts.length - 1; i++) doms.push('; domain=.' + parts.slice(i).join('.'));
     d.cookie.split(';').forEach(function (c) {
       var n = c.split('=')[0].trim();
-      if (!/^(_ga|_gid|_gat|_gcl)/.test(n)) return;
+      if (!/^(_ga|_gid|_gat|_gcl|ot_)/.test(n)) return;
       doms.forEach(function (dom) { d.cookie = n + '=; Max-Age=0; path=/' + dom; });
     });
+    try { Object.keys(w.sessionStorage).forEach(function (k) { if (/^ot_/.test(k)) w.sessionStorage.removeItem(k); }); } catch (e) { /* no storage, nothing to drop */ }
   }
 
   function save(value) {
@@ -36,7 +38,7 @@
     try { w.localStorage.setItem(KEY, value); } catch (e) { /* private mode: ask again on the next page */ }
     close();
     if (value === 'yes') { w.dispatchEvent(new Event('ota-cookies-yes')); return; }
-    dropGoogleCookies();
+    dropCookies();
     if (was === 'yes') w.location.reload(); // the tags already run on this page
   }
 
@@ -79,7 +81,7 @@
   });
   function start() {
     if (!answer()) open();
-    else if (answer() === 'no') dropGoogleCookies(); // Google rewrites some while the page before is closing
+    else if (answer() === 'no') dropCookies(); // Google rewrites some while the page before is closing
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', start); else start();
 })(window, document);
