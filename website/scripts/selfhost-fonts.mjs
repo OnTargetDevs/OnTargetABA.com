@@ -79,6 +79,8 @@ for (const path of files) {
     /(<link rel="preload" as="font" type="font\/woff2" crossorigin href="(?:\.\.\/|\/)?assets\/fonts\/)(fraunces|plus-jakarta-sans)-(?:400|500|700|800)(\.woff2">)/g,
     '$1$2-600$3',
   );
+  // Headlines use the soft cut (see app.css), so that is the file to preload.
+  html = html.replace(/(<link rel="preload" as="font" type="font\/woff2" crossorigin href="(?:\.\.\/|\/)?assets\/fonts\/)fraunces-600(\.woff2">)/g, '$1ontarget-soft-600$2');
   const seenPreload = new Set();
   html = html.replace(FONT_PRELOAD_RE, (tag, href) => {
     const key = href.replace(/^(?:\.\.\/|\/)/, '');
