@@ -12,5 +12,6 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install playwright && playwright install --with-deps chromium
       - run: |
-          for i in $(seq 1 24); do curl -s https://feat-cookie-notice-1231.ontargetaba.pages.dev/assets/js/cookie-notice.js | grep -q "is closing" && break; sleep 15; done
+          for i in $(seq 1 24); do curl -s https://feat-cookie-notice-1231.ontargetaba.pages.dev/assets/js/cookie-notice.js | grep -q "ot_|gone\|_gcl|ot_" && break; sleep 15; done
           python .github/cookie-check/check.py https://feat-cookie-notice-1231.ontargetaba.pages.dev
+          python .github/cookie-check/ot.py https://f51f6985.ontargetaba.pages.dev https://feat-cookie-notice-1231.ontargetaba.pages.dev
