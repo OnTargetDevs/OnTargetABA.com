@@ -2,7 +2,7 @@
 const assert = require('assert');
 const note = require('../thank-you-confirmation/closed-days.js');
 const at = (text) => note(new Date(text));
-const says = (day) => `Our offices are closed today. We'll call or text you on ${day}.`;
+const says = (day) => `Our offices are closed today. We'll start calling families back on ${day}.`;
 
 assert.strictEqual(at('2026-12-24T15:00:00-05:00'), '', 'working day');
 assert.strictEqual(at('2026-12-25T10:24:00-05:00'), says('Monday, December 28'), 'closed Friday, then the weekend');

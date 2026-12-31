@@ -20,7 +20,7 @@
     if (!isClosed(day)) return '';
     while (isClosed(day)) day.setUTCDate(day.getUTCDate() + 1);
     if (day.getUTCFullYear() > Number(LAST_YEAR)) return '';
-    return 'Our offices are closed today. We\'ll call or text you on ' + DAYS[day.getUTCDay()] + ', ' + MONTHS[day.getUTCMonth()] + ' ' + day.getUTCDate() + '.';
+    return 'Our offices are closed today. We\'ll start calling families back on ' + DAYS[day.getUTCDay()] + ', ' + MONTHS[day.getUTCMonth()] + ' ' + day.getUTCDate() + '.';
   }
 
   if (typeof module !== 'undefined') { module.exports = closedNote; return; }
