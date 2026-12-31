@@ -94,7 +94,7 @@ Details vary by state, but most Medicaid plans cover:
 
 Most of the time Medicaid covers ABA therapy in full and families pay nothing out of pocket.
 
-If you're on a managed care plan such as Molina, Paramount or Buckeye Health Plan, On Target ABA works with that plan directly to keep your coverage continuous.
+If you're on a managed care plan such as Molina or Buckeye Health Plan, On Target ABA works with that plan directly to keep your coverage continuous.
 
 If you need more funding, from private insurance or scholarships for example, our intake team helps you combine those options. Parents shouldn't have to pick between what they can afford and good care, and the process shouldn't add stress.
 
