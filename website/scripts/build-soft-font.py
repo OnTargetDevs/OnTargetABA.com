@@ -1,6 +1,7 @@
 """Soft headline font from Fraunces (SIL OFL 1.1): soft axis at its end, thinner parts thickened, every corner rounded, calm f, j and J.
 usage: build.py   writes ontarget-soft-600.woff2 and .ttf. Name "On Target Soft": not Fraunces, and no other maker's name."""
-import math, os
+import os
+import numpy as np
 from fontTools import subset
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
@@ -47,18 +48,36 @@ def soften(g):
     g = g.buffer(-r, **q).buffer(r + GROW, **q)
     return g.buffer(ROUND*0.6, **q).buffer(-ROUND*0.6, **q)
 
+def fit(P, a, b, err):
+    """Points -> cubic curves with the given end directions, split where the error is largest (Schneider)."""
+    n = len(P)
+    if n == 2:
+        d = np.linalg.norm(P[1]-P[0])/3; return [(P[0]+a*d, P[1]+b*d, P[1])]
+    u = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(P, axis=0), axis=1))]); u /= u[-1]
+    for _ in range(6):
+        s = 1-u; B = np.stack([s**3, 3*s*s*u, 3*s*u*u, u**3], 1)
+        A1, A2 = a*B[:, 1:2], b*B[:, 2:3]; T = P - (B[:, :1]+B[:, 1:2])*P[0] - (B[:, 2:3]+B[:, 3:])*P[-1]
+        C = np.array([[(A1*A1).sum(), (A1*A2).sum()], [(A1*A2).sum(), (A2*A2).sum()]]); X = np.array([(A1*T).sum(), (A2*T).sum()])
+        L = np.linalg.norm(P[-1]-P[0]); al = np.linalg.solve(C, X) if abs(np.linalg.det(C)) > 1e-9 else np.array([L/3, L/3])
+        if al.min() < 1e-3*L: al = np.array([L/3, L/3])
+        c = np.array([P[0], P[0]+a*al[0], P[-1]+b*al[1], P[-1]]); Q = B @ c
+        e = np.linalg.norm(Q-P, axis=1); k = int(e[1:-1].argmax())+1
+        if e[k] < err: return [tuple(c[1:])]
+        d1 = 3*(s[:, None]**2*(c[1]-c[0]) + 2*(s*u)[:, None]*(c[2]-c[1]) + u[:, None]**2*(c[3]-c[2]))
+        d2 = 6*(s[:, None]*(c[2]-2*c[1]+c[0]) + u[:, None]*(c[3]-2*c[2]+c[1]))
+        den = (d1*d1).sum(1) + ((Q-P)*d2).sum(1); u = np.clip(u - np.where(abs(den) > 1e-9, ((Q-P)*d1).sum(1)/np.where(den == 0, 1, den), 0), 0, 1)
+        if (np.diff(u) <= 0).any(): break
+    m = P[k-1]-P[k+1]; m = m/(np.linalg.norm(m) or 1)
+    return fit(P[:k+1], a, m, err) + fit(P[k:], -m, b, err)
+
 def smooth(ring):
-    """Closed ring -> even points -> one curve through them (Catmull-Rom), few points, no visible corners."""
-    pts = list(ring.simplify(0.35).coords)[:-1]; n = len(pts); segs = []
-    for i in range(n):
-        p0, p1, p2, p3 = pts[i-1], pts[i], pts[(i+1) % n], pts[(i+2) % n]
-        L = math.dist(p1, p2); a = min(1, L/(math.dist(p0, p1)+1e-6)); b = min(1, L/(math.dist(p2, p3)+1e-6))
-        t1 = [(p2[k]-p0[k])/6*(a if L < 60 else 0) for k in (0,1)]; t2 = [(p3[k]-p1[k])/6*(b if L < 60 else 0) for k in (0,1)]
-        segs.append(((p1[0]+t1[0], p1[1]+t1[1]), (p2[0]-t2[0], p2[1]-t2[1]), p2))
-    return pts[0], segs
+    """Closed ring -> few smooth curves, never more than about 1/2000 em off the line."""
+    P = np.array(ring.simplify(0.1).segmentize(12).coords)
+    m = P[1]-P[-2]; m = m/np.linalg.norm(m)
+    return tuple(P[0]), [tuple(tuple(q) for q in s) for s in fit(P, m, -m, 0.7)]
 
 def draw(g, dx=0):
-    tt = TTGlyphPen(None); pen = Cu2QuPen(tt, max_err=0.6, reverse_direction=False)
+    tt = TTGlyphPen(None); pen = Cu2QuPen(tt, max_err=0.5, reverse_direction=False)
     for poly in getattr(g, "geoms", [g]):
         if poly.is_empty: continue
         for ring, ccw in [(poly.exterior, False)] + [(h, True) for h in poly.interiors]:
@@ -95,7 +114,7 @@ for g, (w, l) in list(f["hmtx"].metrics.items()):
 for r in f["name"].names[:]:
     if r.nameID in (0, 13, 14): continue
     f["name"].removeNames(nameID=r.nameID)
-for i, v in {1: "On Target Soft", 2: "Regular", 3: "On Target Soft 1.4 2026-12-31", 4: "On Target Soft", 5: "Version 1.400", 6: "OnTargetSoft",
+for i, v in {1: "On Target Soft", 2: "Regular", 3: "On Target Soft 1.5 2026-12-31", 4: "On Target Soft", 5: "Version 1.500", 6: "OnTargetSoft",
              10: "Changed from Fraunces by The Fraunces Project Authors (SIL OFL 1.1); the letters f, j, J and the & from Literata (SIL OFL 1.1)."}.items(): f["name"].setName(v, i, 3, 1, 0x409)
 for t in ("STAT", "avar", "gasp", "fpgm", "prep", "cvt ", "DSIG", "MVAR", "HVAR"): 
     if t in f: del f[t]
