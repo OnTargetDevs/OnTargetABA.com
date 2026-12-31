@@ -112,7 +112,7 @@ Empowered parents nurture empowered children.
 
 ### The On Target ABA Difference
 
-Our centers across [Ohio](https://www.google.com/search?q=On+Target+ABA) and [Utah](https://www.google.com/search?q=On+Target+ABA) create welcoming spaces where therapy feels like play and growth feels natural.
+Our centers across [Ohio](/locations) and [Utah](/salt-lake-city) create welcoming spaces where therapy feels like play and growth feels natural.
 
 Through our Autism Scholarship Program (ASP), center-based sessions, and in-home supports, we focus on helping children:
 

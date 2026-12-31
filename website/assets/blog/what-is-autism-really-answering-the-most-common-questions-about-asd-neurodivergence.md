@@ -98,7 +98,7 @@ Many of the world’s most innovative thinkers, artists, and scientists are beli
 
 ## How Common Is Autism?
 
-[According to the CDC, roughly 1 in 36 children in the U.S](https://abc7news.com/post/estimated-1-31-children-have-autism-diagnosis-rates-increase-us-cdc/16179092/). is identified with autism spectrum disorder. Rates have risen over the past two decades, largely due to broader diagnostic criteria, increased awareness, and better screening — not necessarily a true increase in occurrence.
+[According to the CDC, roughly 1 in 31 children in the U.S](https://abc7news.com/post/estimated-1-31-children-have-autism-diagnosis-rates-increase-us-cdc/16179092/). is identified with autism spectrum disorder. Rates have risen over the past two decades, largely due to broader diagnostic criteria, increased awareness, and better screening — not necessarily a true increase in occurrence.
 
 ## What Kind of Support Actually Helps?
 

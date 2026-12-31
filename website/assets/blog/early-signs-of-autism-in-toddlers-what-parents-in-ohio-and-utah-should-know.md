@@ -24,7 +24,7 @@ This guide is for parents in Ohio and Utah who want to understand the early sign
 
 Autism Spectrum Disorder (ASD) is a neurodevelopmental condition that affects social communication, behavior, and learning. It's called a "spectrum" because it presents across a wide range of severity and characteristics — no two children with autism are exactly alike.
 
-According to the CDC, approximately 1 in 36 children in the United States is diagnosed with ASD. It's more common in boys than girls, though girls are often diagnosed later because their presentations can look different.
+According to the CDC, approximately 1 in 31 children in the United States is diagnosed with ASD. It's more common in boys than girls, though girls are often diagnosed later because their presentations can look different.
 
 [Autism is not caused by parenting. It is not the result of vaccines.](/blog/posts/aba-therapy-is-not-what-you-think-it-is-debunking-the-most-common-myths) It is a complex neurological difference that shapes how a person experiences and interacts with the world.
 

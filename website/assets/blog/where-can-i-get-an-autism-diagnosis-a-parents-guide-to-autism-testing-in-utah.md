@@ -15,7 +15,7 @@ hidden: false
 
 ## Where can I get autism testing in Utah?
 
-An official autism diagnosis has to come from a qualified professional, such as a licensed psychologist, a developmental pediatrician, or a medical provider trained in autism diagnostics. In the Salt Lake City Valley, On Target ABA has partnered with a licensed psychologist to offer full autism evaluations for toddlers and young children without long waitlists. Getting started takes less than 30 seconds.
+An official autism diagnosis has to come from a qualified professional, such as a licensed psychologist, a developmental pediatrician, or a medical provider trained in autism diagnostics. In the Salt Lake City Valley, licensed psychologists at On Target ABA do full autism evaluations for toddlers and young children, with short or no wait times. Getting started takes less than 30 seconds.
 
 ## What happens during an autism evaluation?
 
@@ -51,7 +51,7 @@ When you look for autism testing in Utah, look for a provider that offers:
 * Insurance coordination
 * Timely scheduling
 
-Our evaluations are done by a licensed psychologist we have partnered with, and families don't sit on a long waitlist to get one.
+Licensed psychologists do our evaluations, with short or no wait times.
 
 ## Who can diagnose autism in Utah?
 

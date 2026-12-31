@@ -118,11 +118,11 @@ You can set up something similar at home to reinforce the same skills. Make a sm
 
 Our centers in
 
-- [Cleveland, Ohio](https://www.google.com/search?q=On+Target+ABA&stick=H4sIAAAAAAAA_-NgU1I1qLCwMDZIS0lMNrdMSUoySDa3MqhINk4BCiUDCVNLwySjlEWsvP55CiGJRempJQqOTo4AJu2xTTkAAAA&hl=en&mat=CWx79hwn2pvDElYBTVDHnrxcDz1uX4FR8cL6Yr5rc2kTZODZyv5jh3jMT1UC8TNfNb2LT_7Nt6qLsDpDmXeAm6rT038bVnO0wSVvQ37R3ge8xaUfmlFYEGXJyvF4syacoA&authuser=0)
+- [Cleveland, Ohio](/cleveland)
 
-- [Columbus, Ohio](https://www.google.com/search?q=On+Target+ABA&stick=H4sIAAAAAAAA_-NgU1I1qLCwMLawsEwxNzJKszROS0uzMqhItTQyNzA0TTNOMk9JtTBLXMTK65-nEJJYlJ5aouDo5AgA_c8XKzkAAAA&hl=en&mat=CeNLQBq2uBb4ElcBTVDHni06meB2UiYl7W786cvQ1knUPMb6Y3a2w3JIZEy9o0oTo222n_cvXfWKoeZ5_XL-gAx5RshYsnLUT3sg2lv99sFW_qj528RoGlmrmb_CwYpe0Q4&authuser=0)
+- [Columbus, Ohio](/columbus)
 
 
-- [Utah](https://www.google.com/search?q=On+Target+ABA&stick=H4sIAAAAAAAA_-NgU1I1qLAwNzWysEw0sTQwT0pMMTC0MqgwMU81skg1SjYySzY0Mk4zWMTK65-nEJJYlJ5aouDo5AgAQT_BCDkAAAA&hl=en&mat=CSbWKdqywiEHElcBTVDHnrJv5DB_cb2skgKNS8JmVSYIV99TcmLNLnHm1wkkIIhuxMHuRmAn2TZpApB3oq56XfAAKZyO04iltEc0u-VVlx5--2jNOADp6mjzbBKZxwcDpWU&authuser=0)
+- [Utah](/salt-lake-city)
 
 all offer structured group activities like this one, where children build connections with each other while developing everyday life skills.
