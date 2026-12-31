@@ -20,6 +20,14 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Fixed
 
+- drop the broken email line instead of linking a page we could not open
+- correct facts and links in ten blog posts, align the wait-time line
+
+
+## [Unreleased] &mdash; 2026-12-31
+
+### Fixed
+
 - take a plan we don't accept out of the Medicaid blog post
 
 
