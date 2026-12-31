@@ -12,6 +12,7 @@ from shapely.ops import unary_union
 import pathops
 
 OPSZ, WGHT, GROW, ROUND = 78, 640, 9, 34   # font units of 2000 per em
+TRACK, SPACE = 10, 60   # air left and right of every letter, and extra word space: the site sets headlines 0.02em tight
 CHARS = "".join(map(chr, range(0x20, 0x7F))) + "\u00a0©®°·×÷ÀÁÂÃÇÈÉÊÍÑÓÔÕÚÜàáâãçèéêíñóôõúü¿¡«»→–—‘’“”•…™"
 
 def flat(gs, name, scale=1.0, steps=14):
@@ -87,10 +88,14 @@ for g in f.getGlyphOrder():
     if own: f["hmtx"][g] = (round(lit["hmtx"][own][0]*kk), 0)
 for g, gl in new.items():
     f["glyf"][g] = gl; gl.recalcBounds(f["glyf"]); f["hmtx"][g] = (f["hmtx"][g][0] + 2*GROW, gl.xMin)
+for g, (w, l) in list(f["hmtx"].metrics.items()):
+    if g in new:
+        f["glyf"][g].coordinates.translate((TRACK, 0)); f["glyf"][g].recalcBounds(f["glyf"]); f["hmtx"][g] = (w + 2*TRACK, l + TRACK)
+    elif w: f["hmtx"][g] = (w + SPACE + (0 if g in (cmap[0x20], cmap[0xA0]) else -SPACE), l)
 for r in f["name"].names[:]:
     if r.nameID in (0, 13, 14): continue
     f["name"].removeNames(nameID=r.nameID)
-for i, v in {1: "On Target Soft", 2: "Regular", 3: "On Target Soft 1.3 2026-12-31", 4: "On Target Soft", 5: "Version 1.300", 6: "OnTargetSoft",
+for i, v in {1: "On Target Soft", 2: "Regular", 3: "On Target Soft 1.4 2026-12-31", 4: "On Target Soft", 5: "Version 1.400", 6: "OnTargetSoft",
              10: "Changed from Fraunces by The Fraunces Project Authors (SIL OFL 1.1); the letters f, j, J and the & from Literata (SIL OFL 1.1)."}.items(): f["name"].setName(v, i, 3, 1, 0x409)
 for t in ("STAT", "avar", "gasp", "fpgm", "prep", "cvt ", "DSIG", "MVAR", "HVAR"): 
     if t in f: del f[t]
