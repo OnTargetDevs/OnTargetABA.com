@@ -16,6 +16,13 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2026-12-31
+
+### Fixed
+
+- take a plan we don't accept out of the Medicaid blog post
+
+
 ## [Unreleased] &mdash; 2026-12-30
 
 ### Added
