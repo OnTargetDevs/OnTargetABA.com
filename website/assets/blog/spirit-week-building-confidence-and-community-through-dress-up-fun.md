@@ -89,4 +89,4 @@ Spirit Week at Reynoldsburg was filled with color, laughter, and creativity — 
 
 Through simple, playful dress-up days, our children practiced skills that support confidence, communication, and self-expression — all wrapped in fun and community spirit.
 
-At [On Target ABA Reynoldsburg](https://www.google.com/search?q=On+Target+ABA&stick=H4sIAAAAAAAA_-NgU1I1qLCwMLZIM05JNkgyN0tOMzG0MqgwMzBLTjJOtTAzMbBMTrQwW8TK65-nEJJYlJ5aouDo5AgA0mDGpjkAAAA&hl=en&mat=CfRahVbIEvAcElYBTVDHnga28hqa1kDGocVZ4tU2hRmT8QF4SOzCV_rCNhlI4ZNbQQ22rZLd3ZJIQW5Rj3e5iTDrVq3WuW9VJI8BrGMurIOS5gGoaMYomfkudLT83R_m7w&authuser=0), we’re more than a therapy center — we’re a family that celebrates every small win, every smile, and every bright orange shirt that reminds us how joyful progress can be. 🎃💙
+At [On Target ABA Reynoldsburg](/reynoldsburg-ohio), we’re more than a therapy center — we’re a family that celebrates every small win, every smile, and every bright orange shirt that reminds us how joyful progress can be. 🎃💙

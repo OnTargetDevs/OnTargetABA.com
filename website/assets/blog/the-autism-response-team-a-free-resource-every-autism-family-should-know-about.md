@@ -122,8 +122,6 @@ The ART is accessible by phone, email, and live chat — in both English and Spa
 
 **Phone (Spanish): 1-888-772-9050 para información en Español.**
 
-**Email: [email protected]**
-
 **Live Chat:** Available Monday through Friday on the Autism Speaks website at autismspeaks.org.
 
 If the team is unable to answer your call, please leave a voicemail and someone will call you back as soon as possible.

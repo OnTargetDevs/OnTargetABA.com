@@ -44,7 +44,7 @@ Because when kids feel safe and supported, magic happens. 🌟
 
 Across all our centers, themed costumes filled the day with excitement and imagination.
 
-- In [Worthington](https://www.google.com/search?q=On+Target+ABA&stick=H4sIAAAAAAAA_-NgU1I1qLCwMLZIM05JNkgyN0tOMzG0MqgwMzBLTjJOtTAzMbBMTrQwW8TK65-nEJJYlJ5aouDo5AgA0mDGpjkAAAA&hl=en&mat=CfRahVbIEvAcElcBTVDHnndVv7PN9SaRsVbaSkHlEWcGUPbxZSkqWIG4oOGPmeXRP8YvR2MljbNDt1a59WpO32uX9hwJhMJisprX4XQh0J1oIOECkNopa_me9nO0rSCjGWw&authuser=0), our *BCBAs*, *supervisees*, and *admin team* joined the fun in creative costumes, while clients showed off their own — from superheroes to storybook characters. There was even a special “meeting of the superheroes” photo that perfectly captured the day’s spirit! 💥
+- In Worthington, our *BCBAs*, *supervisees*, and *admin team* joined the fun in creative costumes, while clients showed off their own — from superheroes to storybook characters. There was even a special “meeting of the superheroes” photo that perfectly captured the day’s spirit! 💥
 
 - In Cleveland, families and staff turned the center into a festive mix of pumpkins, pirates, and laughter.
 
