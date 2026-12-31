@@ -20,6 +20,21 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ### Added
 
+- softer headline font, On Target Soft
+
+### Changed
+
+- headline font at half the size, reserve font only when needed
+
+### Fixed
+
+- more air between words in the headline font
+
+
+## [Unreleased] &mdash; 2026-12-31
+
+### Added
+
 - four new photos on three pages
 
 
