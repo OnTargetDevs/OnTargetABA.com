@@ -77,6 +77,9 @@
     var s = e.target.closest && e.target.closest('[data-cookie-settings]');
     if (s) open(s);
   });
-  function start() { if (!answer()) open(); }
+  function start() {
+    if (!answer()) open();
+    else if (answer() === 'no') dropGoogleCookies(); // Google rewrites some while the page before is closing
+  }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', start); else start();
 })(window, document);
