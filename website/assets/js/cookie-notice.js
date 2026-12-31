@@ -20,11 +20,13 @@
   function answer() { try { return w.localStorage.getItem(KEY) || memory; } catch (e) { return memory; } }
 
   function dropGoogleCookies() {
-    var host = w.location.hostname, root = host.split('.').slice(-2).join('.');
+    // Google sets them on a parent domain, so try the host and each of its parents.
+    var parts = w.location.hostname.split('.'), doms = [''];
+    for (var i = 0; i < parts.length - 1; i++) doms.push('; domain=.' + parts.slice(i).join('.'));
     d.cookie.split(';').forEach(function (c) {
       var n = c.split('=')[0].trim();
       if (!/^(_ga|_gid|_gat|_gcl)/.test(n)) return;
-      ['', '; domain=' + host, '; domain=.' + root].forEach(function (dom) { d.cookie = n + '=; Max-Age=0; path=/' + dom; });
+      doms.forEach(function (dom) { d.cookie = n + '=; Max-Age=0; path=/' + dom; });
     });
   }
 
