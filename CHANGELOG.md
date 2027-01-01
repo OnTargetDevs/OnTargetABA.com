@@ -16,6 +16,18 @@ and `Security`. The `changelog.yml` workflow appends new entries to the
 
 ## [Unreleased]
 
+## [Unreleased] &mdash; 2027-01-01
+
+### Added
+
+- say when we start calling back, promise no text message
+- on closed days the thank-you page names the next working day
+
+### Fixed
+
+- closed days from the portal's current calendar, open on MLK Day
+
+
 ## [Unreleased] &mdash; 2026-12-31
 
 ### Added
